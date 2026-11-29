@@ -1,6 +1,9 @@
 #### p. 1
 # Innovation & AI practice
 #### p. 2
+## The Problem
+🎵 [Yesterday; Beatles](https://aigap.no/myb)
+Wealth that makes us lazy
 #### p. 3
 ### Rich and Lazy
 🎵 [Money for Nothing; Dire Straits](https://aigap.no/mmfn)
@@ -17,12 +20,16 @@ Was in conversation with a humble, gifted Chinese woman.
 He spoke in an ungifted, know-it-all manner about legislation for electric scooters, differences in cycling culture between China and Oslo, and what kind of bike one should have in Beijing. All delivered in a monotonous, half-dead voice.
 She, quick, smart, and reflective, without self-worth. The contrast drained me. Painful to experience our decline.
 #### p. 6
+## The Mechanism
+🎵 [Yesterday; Beatles](https://aigap.no/myb)
+How bureaucracy kills novelty creation
 #### p. 7
 ### Suffocating diamond
 🎵 [Crystalized; The xx](https://aigap.no/mcd)
 It begins with a market survey, then we shape people's mental model before they answer. Latest like that. Add a comment field in case people have irrelevant questions or comments. Thankfully, it's rarely used.
 Then we kill the seed of real innovation with the "Triple Diamond."
-Problem filter followed by a solution filter that must go through a realization filter. That's how we solve a scope we want to deliver on. Kill complexity! (which introduces complicatedness, but "hush!") All filters have dictation of the task, illusion of control, and group decision. Three actions three times - Give the problem direction; influence what is to be perceived as relevant.
+Problem filter followed by a solution filter that must go through a realization filter. That's how we solve a scope we want to deliver on. Kill complexity! (which introduces complicatedness, but "hush!")
+All filters have dictation of the task, illusion of control, and group decision. Three actions three times - Give the problem direction; influence what is to be perceived as relevant.
 - Anchor with the co-creators; let them influence the delimited problem.
 - Collective assessment; gather for decision for the next filter.
 #### p. 8
@@ -61,6 +68,9 @@ I paste text into an LLM chat, and it says the text is fantastic. The sound of t
 The creaking sound of library staff disturbing the writing almost as much as my clattering on the keyboard irritates me, but I have decided not to tell them off because they tell me off. Learn from Dostoevsky and Adams, ignore Nietzsche. Let reality die, make room for popular truths.
 The lady at the library distributes fruit she has arranged and pierced with small sticks. "They were actually for the children", she smiles and gives them to us adults inside in the fine weather. Now I'm going out into summer traffic, somewhere to resist new contempt for humanity.
 #### p. 13
+## The Alternative
+🎵 [Yesterday; Beatles](https://aigap.no/myb)
+Novelty creation, not just innovation
 #### p. 14
 ### Novelty creation at work
 🎵 [On Being Blue; The Art Of Noise](https://aigap.no/mobb)
@@ -78,6 +88,9 @@ Open Your Mind. We are prisoners of our mental models, whether we, like the salm
 Open, You're Mine. Coral at the mercy of calm water for survival; the beautiful creature I admire and appreciate is another book. Here the old dies to make room for new life.
 Be free, think for yourself. Open up, you are mine. Or captive.
 #### p. 19
+## The Toolkit
+🎵 [Yesterday; Beatles](https://aigap.no/myb)
+Axes, change and change management
 #### p. 20
 ### Dimensionality. Axes
 🎵 [Teardrop; Massive Attack](https://aigap.no/mtd)
@@ -111,6 +124,9 @@ If you make leadership groups feel stupid, you become unpopular, burned out, and
 ADKAR framework and the "won't, can't"
 framework. The first is useful for reflection; the other for execution.
 #### p. 24
+## My Part
+🎵 [Yesterday; Beatles](https://aigap.no/myb)
+My contribution and my ambivalence
 #### p. 25
 ### Professors
 🎵 [Born to Run; Bruce Springsteen](https://aigap.no/mbtr)
@@ -139,7 +155,8 @@ She tasted a piece of gum; why was it always bad with Bubble Gum after Fisherman
 Her sex addiction had forced her to find other sources of virtual happiness.
 #### p. 29
 The smell of old books she liked; she simulated a purchase of an old book online. Toril loved to window-shop online, dreaming of buying old books from estates and then fantasizing about the personality of the deceased. In this particular estate, there was a fitting book, but also a picture she didn't like. She loved Cubism a little too much; the ad contained a picture of a cube that wasn't overly cubist; the unused opportunity to exaggerate 3D projection in 2D was annoyingly naturalistic for its era.
-Then Toril caught herself in the obvious error; she downgraded her intellect one notch. Most people don't have a curious interest in playing with dimensionality, art, and online shopping. Unnatural cross-linking, The link association was deleted and compensated three nanoseconds later; she dropped the art interest and replaced it with handball and skiing.
+Then Toril caught herself in the obvious error; she downgraded her intellect one notch. Most people don't have a curious interest in playing with dimensionality, art, and online shopping. Unnatural cross-linking,
+The link association was deleted and compensated three nanoseconds later; she dropped the art interest and replaced it with handball and skiing.
 The self-adjustment was over for this time, but for next time, the night's dreams must be written down and interpreted. "This particular Android does Dream of Electric Sheep".
 But today, a human was going to intervene and adjust Toril.
 #### p. 30
@@ -154,3 +171,6 @@ Alcoholism fully developed before the first year in the ER was over.
 #### p. 33
 Then on with the skis and out on the slopes. Another two-hour workday completed.
 #### p. 34
+## Conclusion
+🎵 [Yesterday; Beatles](https://aigap.no/myb)
+Openness or passivity
