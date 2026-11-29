@@ -448,19 +448,17 @@ Noen formerer seg ikke planlagt, som mine foreldre, men det har sikkert med tide
 Sykkelen er ødelagt, forsøkt stjålet. Jeg kan like godt rydde opp.
 #### p. 69
 ### Selvhatende prokrastinerer
-🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
-🎵 [Spotify Playlist](https://aigap.no/mlist)
-“Til tjeneste, kjære” sier jeg. Hun vet jeg lyver. Jeg vet det ikke.
-Skal tenke på hvordan jeg skal fikse det ødelagte klesskapet hele dagen. Legge på ekstra planke? Lime? i tilfelle med hvilken type lim? slå i en spiker? skru inn en skrue? med drill?
-Velger man gi etter for tvangsmessig perfeksjonisme kan slik planlegging ta mye mer energi enn å fikse skapet.
-Prokrastinerer jobben. Jobben i seg selv er propkrastinering unna det jeg egentlig burde. Gjøre ferdig plan for oppussing.
-Løken har mange lag, distraksjon på alle nivåer. Driven etter å prokrastinere er god, for det å tillate svakheten kan jeg aldri tillate meg i jobbsammenheng. På hjemmeplan slipper jeg villdyret løs.
-Aldri sen, aldri upresis, den sevldiggende prokrastinatoren får
+🎵 [Time Is on My Side; The Rolling Stones](https://aigap.no/mtims)
+“Til tjeneste, kjære”. Hun vet jeg lyver. Jeg vet det ikke. Skal tenke på hvordan jeg skal fikse det ødelagte klesskapet hele dagen. Legge på ekstra planke? Lime? i tilfelle med hvilken type lim? slå i en spiker? skru inn en skrue? med drill?
+(mer dialog, bygg inn, ikke belær) “Du er tvangsmessig perfeksjonist”, hun er sint fordi planleggingen tar mer tid enn å fikse skapet, uansett hvordan.
+Hele reparasjonen er prokrastinering unna det jeg egentlig burde gjøre. Ferdigstille plan for oppussing av hytta.
+“Jeg liker å prokrastinere”, sker jeg. “Bra for meg. De tåler det ikke i jobben min”. På hjemmeplan slipper jeg villdyret løs.
+Planer om planer i planer uten handling. Distraksjon.
 #### p. 70
-ikke lov til å komme frem mellom åtte og seksten. Så jeg gir henne all svakheten. Hun er glad for å kunne fylle behovet og er uendelig tålmodig. Bra dame.
-En gang skal vi pensjonere oss. Da vil hun rømme,for nytten i de små tingene, ventil for svakheter som ikke kan komme ut i det profesjonelle liv, blir unødvendig. Det polerte vesenet hun da får blir ugjenkjennelig og kjedelig.
-Kanskje jeg overtenker.
-Kan aldri pensjonere meg, da går hun lei.
+På jobben er ikke prokrastionering tillatt. Så jeg er aldri sen, aldri upresis; den selvdiggende prokrastinatoren får ikke komme frem mellom åtte og seksten. Så jeg gir samboer all svakheten. Hun er glad for å kunne fylle behovet uendelig tålmodig. Bra dame.
+En gang skal vi pensjonere oss. Ventilen jeg trenger i dag, for svakheter som ikke kan komme ut i det profesjonelle liv, blir unødvendig.
+Ugjenkjennelig og kjedelig. Kanskje jeg overtenker.
+Pensjonerer jeg meg, pensjonerer jeg henne.
 #### p. 71
 ### Raring normal
 🎵 [I Was Going Somewhere With This; Chris Rewired](https://aigap.no/miwgswt)
