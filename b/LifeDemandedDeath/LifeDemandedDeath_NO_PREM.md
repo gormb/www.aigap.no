@@ -431,7 +431,8 @@ Historiske røtter til nulloppsummerings død Det sublime i ødeleggelsen Edmund
 #### p. 66
 Historiske røtter til nulloppsummerings død Posthumanistisk sorg Donna Haraway, Byung-Chul Han Haraways “Staying with the Trouble” (2016) argumenterer for at vi kan lære å leve med ødeleggelsen, ikke mot den. Nær døden, ulykker og knuste liv er eksempler på Haraways "Chthulucene", en tid der mennesket ikke er sentrum, men del av nettverket av sammenbrudd. Byung-Chul Hans “The Burnout Society” (2010) ville se handlinger i dødsforakt som symptom på senkapitalismens positivitetsutmatning: når selvrealisering blir tvang, søker man utslettelse for å føle noe.
 Der Han ser patologi, ser Haraway mulighet, i møte med veterinæren som redder ham, eller i en kvinnes utholdenhet, ligger frø til ny form for fellesskap. Ikke basert på helhet, men sammenføyde brudd.
-"We are all lacerated and wounded, but the wound is where the light enters you". (Rumi, 13. århundre, gjenfortolket av Coleman Barks) Historiske røtter til nulloppsummerings død Døden bla Ernst Hemmingway Død gir mening til livet, ved å oppleve død opplever jeg livet til sitt ytterste. Vi føler gjennom kontraster, så hvis man slutter å ta ting for gitt kan man se det med neutrale øyne og for at
+"We are all lacerated and wounded, but the wound is where the light enters you". (Rumi, 13. århundre, gjenfortolket av Coleman Barks)
+Historiske røtter til nulloppsummerings død Døden bla Ernst Hemmingway Død gir mening til livet, ved å oppleve død opplever jeg livet til sitt ytterste. Vi føler gjennom kontraster, så hvis man slutter å ta ting for gitt kan man se det med neutrale øyne og for at
 #### p. 67
 livet ikke skal være en selvfølge må døden bli en reell mulighet.
 “You can never lose here, because you always have a good time”.
@@ -652,7 +653,8 @@ Konsulenttimer til det offentlige, hvis man har mastergrad, kan gjemme deg i kom
 🎵 [Crystalized; The xx](https://aigap.no/mcd)
 Det begynner med en markedsundersøkelse, slik former vi folks mentale modell før de svarer. Latest sånn. Legg til et kommentarfelt i tilfelle folk har irrelevante spørsmål eller kommentarer. Blir heldigvis lite utfylt.
 Så dreper vi kime til reell innovasjon med “Triple Diamond”.
-Problemfilter etterfulgt av løsningsfilter som skal gjennom et realiseringsfilter. Slik løser vi et omfang vi vil levere på. Drep kompleksitet! (drap innfører kompliserthet, men “hysj!”) Alle filtre har diktering av oppgave, illusjon av kontroll og gruppeavgjørelse. Tre handlinger tre ganger - Gi problemet retning; påvirk hva som oppfattes relevant - Forankre hos medskaperne; la påvirke avgrenset problem.
+Problemfilter etterfulgt av løsningsfilter som skal gjennom et realiseringsfilter. Slik løser vi et omfang vi vil levere på. Drep kompleksitet! (drap innfører kompliserthet, men “hysj!”)
+Alle filtre har diktering av oppgave, illusjon av kontroll og gruppeavgjørelse. Tre handlinger tre ganger - Gi problemet retning; påvirk hva som oppfattes relevant - Forankre hos medskaperne; la påvirke avgrenset problem.
 - Kollektiv vurdering; samle til beslutning for neste filter.
 #### p. 101
 Problemet forsterkes hvis medskaperne foretrekker “trygghetsvandring”, ordet brukes i byggbransjen om folk som flytter, de aller fleste flytter ikke så veldig langt, hverken geografisk eller kulturelt. Man vandrer trygt.
@@ -791,7 +793,8 @@ Han er full av arr i ansiktet etter slossing og da han var 17 år spiste han et 
 “Dama mi har slått opp, vi bodde sammen”, sier K. “Hvor bor hun?”. Nei vi måtte begge flytte. Nå bor jeg hos kompiser”. Han ser etter nye måter å prøve seg livet på.
 Gjerne sloss litt, som man gjør der han vokste opp. Tilbake til barnsben, liksom. Gult belte i Brazillian Jiu Jitzu har det blitt, og han bråker med de som er 20 cm høyere enn ham.
 #### p. 123
-Vi blir kjent med K og tar en øl. Hyggelig, men stadig usikkert om vi kommer i en konfliktsituasjon, han har så mye opparbeidet sinne at det ligger en anstrengt stemning i luften C som ser ned på K fra Haugesund Han sitter ved siden av oss og bedømmer samtalen vår. Plutselig smiler han triumferende når K går for å bomme røyk tre bord bortenfor. “Han er rar, ikke sant!”. Nå er han i sitt ess. En jeg er med sier “Ja mye energi for en homo”... “Usikker stillhet”... “jeg håper ikke du har noe i mot homofile?”
+Vi blir kjent med K og tar en øl. Hyggelig, men stadig usikkert om vi kommer i en konfliktsituasjon, han har så mye opparbeidet sinne at det ligger en anstrengt stemning i luften
+C som ser ned på K fra Haugesund Han sitter ved siden av oss og bedømmer samtalen vår. Plutselig smiler han triumferende når K går for å bomme røyk tre bord bortenfor. “Han er rar, ikke sant!”. Nå er han i sitt ess. En jeg er med sier “Ja mye energi for en homo”... “Usikker stillhet”... “jeg håper ikke du har noe i mot homofile?”
 #### p. 124
 ### Mikrorelasjoner
 🎵 [Goth (Slowed + Reverb); Sidewalks and Skeletons](https://aigap.no/mgsr)
@@ -869,7 +872,10 @@ Vi speilet hverandre hele kvelden. Hennes varme energi var befriende, en livline
 Om hun, som meg, har for høy selvtillit og lav selvfølelse, eller bare er hypersensitiv og speilende, kan være hva det vil. Etter å ha vært så nær å forsvinne, føles det irrelevant å plassere folk i kategorier. Hun er der. Noe i meg reagerer. Det mystiske i henne eksisterer uten å bli forklart. Fravær av kontroll gir liv.
 #### p. 135
 Nytt får plass der gammelt kollapser. En som kan bry seg.
-Hun tror ting jeg ikke tror, men vi gir hverandre plass. Uenighet blir berikelse. Borte er nullsumspill der alt må vinnes eller tapes, så oppstår noe som ikke krever at noe annet skal dø. Ukjent, helt alene “Ødelagte ting er vakre” sier rollefiguren i bildet fra serie hun sender meg bilde av. Livsgjerningen hennes i en ideologisk organisasjon kan være mening, eller en måte å håndtere lagene i seg selv på. Kanskje er det ikke enten eller. Kanskje er det slik mennesker bygger seg selv etter brudd. Kjøtt og blod som ser etter små signaler gjennom tilværelsen Jeg har bare skrapet i overflaten av henne. Går jeg analytisk frem, misforstår jeg det som faktisk skjer. Instinktene peker raskere og mer presist enn tanken, som fortsatt henger igjen i et liv som ikke lenger finnes. Det handler om tro Vi fortjener å begjære og bli begjært uten å dissekere det levende i oss. Analyse døyver instinktene. Dualismen ble kanskje oppfunnet for å bevare mystikken, men mellom oss er den overflødig. Det som skjer, skjer direkte, uten mellomledd.
+Hun tror ting jeg ikke tror, men vi gir hverandre plass. Uenighet blir berikelse. Borte er nullsumspill der alt må vinnes eller tapes, så oppstår noe som ikke krever at noe annet skal dø. Ukjent, helt alene
+“Ødelagte ting er vakre” sier rollefiguren i bildet fra serie hun sender meg bilde av. Livsgjerningen hennes i en ideologisk organisasjon kan være mening, eller en måte å håndtere lagene i seg selv på. Kanskje er det ikke enten eller. Kanskje er det slik mennesker bygger seg selv etter brudd. Kjøtt og blod som ser etter små signaler gjennom tilværelsen
+Jeg har bare skrapet i overflaten av henne. Går jeg analytisk frem, misforstår jeg det som faktisk skjer. Instinktene peker raskere og mer presist enn tanken, som fortsatt henger igjen i et liv som ikke lenger finnes. Det handler om tro
+Vi fortjener å begjære og bli begjært uten å dissekere det levende i oss. Analyse døyver instinktene. Dualismen ble kanskje oppfunnet for å bevare mystikken, men mellom oss er den overflødig. Det som skjer, skjer direkte, uten mellomledd.
 #### p. 136
 Jeg er ikke lett å få tak i, og jeg tar ikke kontakt. Det er en del av meg som fortsatt spiller spill, som gjør seg utilgjengelig. Det er greit å være utfordrende, hun trenger kanskje en “mission”. Jeg ser det for meg: hun sier stille til seg selv “Mission accepted”.
 Sånn blir det. To dager senere kommer meldingen på Facebook, nesten oppskriftsmessig. Vi har en felles venn der, hun har nok spurt henne. Likevel føles det ikke kalkulert, bare som en bevegelse videre. Noe er i gang.
@@ -1101,7 +1107,8 @@ Eieren skulte på oss. “Hei,- ”, sa jeg så jeg så lavt at hun umulig kunne
 #### p. 171
 “Jeg liker super-Toscana”. “Det har vi ikke” sa hun stramt, som om jeg hadde fornærmet henne. Hun hadde trodd jeg var et bud, og nå hadde jeg en smak dyrere enn stedet hennes. Hun hatet meg og ville sparke både oppover og nedover samtidig.
 Selvfølelsen lå i at hun hadde god dømmekraft. og instinktet var at hun ikke likte meg, det skulle opprettholdes..
-Bakgrunnsmusikken var av Charlie Jeer, en slags techno, gladjass, popinstrumental som fylte rommet med ungdommelig glede og energi, lavmelt men energisk. Musikken var perfekt, det luktet godt. Men pretentiøs overmøblering, kjedelig vin og dårlig mottagelse fra eieren gjorde det umulig for de unge spreke serviceinnstilte Jeg kommer ikke tilbake.
+Bakgrunnsmusikken var av Charlie Jeer, en slags techno, gladjass, popinstrumental som fylte rommet med ungdommelig glede og energi, lavmelt men energisk. Musikken var perfekt, det luktet godt. Men pretentiøs overmøblering, kjedelig vin og dårlig mottagelse fra eieren gjorde det umulig for de unge spreke serviceinnstilte
+Jeg kommer ikke tilbake.
 #### p. 172
 ### Emilio
 🎵 [Smooth Operator, Shade](https://aigap.no/mso)
@@ -1152,13 +1159,15 @@ Regler og taktikk er underordnet. Vi heier! Ro!
 ### Elghjerte; E
 🎵 [Hungry Like the Wolf; Duran Duran](https://aigap.no/mhltw)
 Den som dreper elgen har rett på hjertet. Min venn dreper mer enn 20 elg hvert år, han er ekspert på å drepe dyr andre har skadet «the expert marksman».
-Problemet med å drepe så mange er at han får for mye elghjerte. Et hjerte veier omtrent to kilo, og skal man spise 40 kg elghjertekjøtt selv blir det hovedingrediens mer enn halvparten av måltidene gjennom året. Han har for mye, Jeg spiste mye av det på turene gjennom Norge.
+Problemet med å drepe så mange er at han får for mye elghjerte. Et hjerte veier omtrent to kilo, og skal man spise 40 kg elghjertekjøtt selv blir det hovedingrediens mer enn halvparten av måltidene gjennom året. Han har for mye,
+Jeg spiste mye av det på turene gjennom Norge.
 #### p. 180
 ### I betraktet av mann fra forrige årtusen
 🎵 [Skin Deep; The Stranglers](https://aigap.no/msd)
 I er alltid så snill hun kan. Hun har alltid vært så snill hun kan.
 Hun kommer til den lokale baren og gir den første hun ser en stor klem. Han har tidligere hatt sex med henne. I er 34 år, fortsatt modellpen og går med dyr unik forlovelsesring.
-Mannen hun klemmer er gjennomsnittlig på alle måter. Han tror han tror han elsker henne Hun går videre inn i lokalet og kaster armene rundt en ny mann hun kysser på munnen. De har hatt et eventyr. Slik fortsetter hun gjennom lokalet med halvparten av mennene. I setter seg ned med meg og får en klem av hunden min, hun har den på fanget.
+Mannen hun klemmer er gjennomsnittlig på alle måter. Han tror han tror han elsker henne
+Hun går videre inn i lokalet og kaster armene rundt en ny mann hun kysser på munnen. De har hatt et eventyr. Slik fortsetter hun gjennom lokalet med halvparten av mennene. I setter seg ned med meg og får en klem av hunden min, hun har den på fanget.
 I forteller at hun er forlovet. Jeg mistenker det er mer enn
 #### p. 181
 ti år siden det var sant, og virkeligheten om at forholdet sprakk knakk henne. Hun forteller hun har et middelsstort hus far har kjøpt henne på vestkanten, hun framstår som rik.
@@ -1270,7 +1279,8 @@ De som i USA hadde sett Hulk Hogan, titusenvis på stadion, regjerer landet vår
 🎵 [Freedom; Rage Against the Machine](https://aigap.no/mfratm)
 “ ⚠ FARE! ⚠ Grunnet SVÆRT ustabile masser under veien er det forbundet med LIVSFARE å passere sperringene!
 Vennligst benytt stien på andre siden av vannet!”
-Skiltet står på en grusvei i nordmarka der det ikke er lovlig ferdsel for bil. Skiltet gjelder for gående og syklister. Dødsfall grunnet ras på grusveier i utmark er ikke registrert siden de begynte detaljert registrering for 700 år siden. Grusveien er nå bare litt tryggere enn stien. Inne i skogen. Ta dere sammen Hunden bjeffer selv om det ikke er fare. Tror den selv grunnen til at det ikke er fare er at den bjeffer?
+Skiltet står på en grusvei i nordmarka der det ikke er lovlig ferdsel for bil. Skiltet gjelder for gående og syklister. Dødsfall grunnet ras på grusveier i utmark er ikke registrert siden de begynte detaljert registrering for 700 år siden. Grusveien er nå bare litt tryggere enn stien. Inne i skogen. Ta dere sammen
+Hunden bjeffer selv om det ikke er fare. Tror den selv grunnen til at det ikke er fare er at den bjeffer?
 Flere har dødd av blodpropp mens de laget dumme skilt enn antall liv reddet av skiltene. Jeg går gjennom.
 #### p. 197
 ### Oleksa
@@ -1317,7 +1327,8 @@ Gale og Gurli trener klokken 11 for å finne tid sammen. Far og datter bruker lu
 Hikaru og Hayden trener klokken 12 for å strekke ut med yoga. Hun trener thai boxing på Frontline, han BJJ. Fordi Joe Rogan har sagt Yoga er bra gjør de det. De drikker også vitaminvannet han reklamerer på og drømmer om stamcellebehandling i fremtiden.
 #### p. 204
 Ingrid og Inès trener klokken 13 for å utnytte at de kan føre to timers trening som arbeidstid hver uke. “Kan ikke skrive med kvinnes stemme, men forsøkte en vinkling da dama på pilates var borte hos meg hele tida, selv om jeg var lengst mulig unna henne og bare ville strekke meg i fred”, skrev han i ukebrevet på jobben. “Klar for Holmenkollstafetten, har fått med tre reserve fra helsestudio i dag” skrev hun.
-Jamie og Jude trener klokken 14 for …det Kerry og Kim trener klokken 15 for …
+Jamie og Jude trener klokken 14 for …det
+Kerry og Kim trener klokken 15 for …
 Logan og Lumi trener klokken 16 for …
 #### p. 205
 Milan og Marley trener klokken 17 for å vise at de er fremgangsrike. Han går på spinning hele året for å være god på Birken, bruker skimaskinen hele året av samme grunn. Hun har beste “Personal Trainer” fordi hun kan, og sikrer at etter-sex sminken ser bra ut etter svetting. Selfie på SoMe er viktigere enn trening. Alle som betyr noe trykker “like” på bildet etter trening. De er suksess!
