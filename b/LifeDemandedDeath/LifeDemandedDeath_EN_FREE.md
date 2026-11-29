@@ -294,11 +294,20 @@ Everything must be cleaned up after you. Either by you or others. Either while y
 Clutter is inherited. At home it's messy; at a brother's and two sisters' it's messy. At one sister's it's tidy; she has broken the pattern. She has introduced a tidiness that is going to be inherited. Tidiness is a dominant "inherited" trait in the sense that the tidy ones reproduce in a planned manner more often than the messy ones. I think. Some don't reproduce in a planned manner, like my parents, but that probably has to do with the time one lives in. The 60s idealized mess, the 90s idealized tidiness. The 20s I don't know if one reproduces at all.
 The bike is broken, attempted stolen. I might as well clean up.
 #### p. 69
-### Subchapter Title
-🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
-"Garamond" After the book, you remember the feeling it gave you, not what it was about. Written in the font "Garamond". This is the standard typeface used for the free text. It represents the open and accessible content of the book, and is characterized by a clean, modern, and standardized expression with good readability.
+### Self-hating procrastinator
+🎵 [Time Is on My Side; The Rolling Stones](https://aigap.no/mtims)
+"At your service, dear." She knows I'm lying. I don't know it. I'm going to spend the whole day thinking about how to fix the broken wardrobe.
+Add an extra plank? Glue? In that case, with what type of glue?
+Hammer in a nail? Screw in a screw? With a drill?
+"You're a compulsive perfectionist," she says—angry, because the planning is taking more time than fixing the wardrobe would, no matter how it's done.
+The whole repair is procrastination away from what I really ought to be doing. Finishing the renovation plan for the cabin.
+"I like to procrastinate," I say. "Good for me. They can't take it at work." At home, I let the wild animal loose.
 #### p. 70
-"Garamond" After the book, you remember the feeling it gave you, not what it was about. Written in the font "Garamond". This is the standard typeface used for the free text. It represents the open and accessible content of the book, and is characterized by a clean, modern, and standardized expression with good readability. Freemium “Calibri” (Buy the whole text in menu)
+Plans within plans within plans, without action. Distraction.
+At work, procrastination is not permitted. So I am never late, never imprecise; the self-disciplined procrastinator is not allowed to come out between eight and four. So I give my partner all the weakness. She is happy to be able to fill the need, endlessly patient. Good woman.
+One day we will retire. The vent I need today, for weaknesses that cannot come out in professional life, becomes unnecessary.
+Unrecognizable and boring. Maybe I'm overthinking.
+If I retire, I retire her.
 #### p. 71
 ### Oddball Normal
 🎵 [I Was Going Somewhere With This; Chris Rewired](https://aigap.no/miwgswt)
