@@ -254,8 +254,9 @@ def _better_song(a, b):
 _END_RE = re.compile(r'[.?!…]["»”’]?$|["»”’]$')  # linje slutter på .!? eller lukkende anførselstegn → nytt avsnitt
 
 def _para_lines(spans, keep):
-    """Slå spans til linjer (etter y), og koble innrykkede linjer til avsnitt
-    (linjer som slutter på .!? avslutter avsnittet) – stripper ekstra newlines.
+    """Slå spans til linjer (etter y), og koble linjer til avsnitt – et avsnitt
+    avsluttes av en linje som slutter på .!? eller av vertikal luft mellom linjene
+    (tomrommet put_para legger mellom avsnitt). Stripper ekstra newlines.
     Hvit tekst og spans utenfor `keep` hoppes over."""
     grouped = []
     for sp in sorted(spans, key=lambda s: (s['y'], s['x'])):
@@ -267,13 +268,18 @@ def _para_lines(spans, keep):
             grouped[-1][1].append(sp)
         else:
             grouped.append([sp['y'], [sp]])
-    paras, cur = [], []
-    for _, grp in grouped:
+    paras, cur, prev = [], [], None
+    for y, grp in grouped:
         txt = ' '.join(s['text'] for s in sorted(grp, key=lambda s: s['x']))
+        sz = max((s.get('size') or 10) for s in grp)
+        if cur and prev is not None and (y - prev) > sz * 1.9:  # vertikal luft = nytt avsnitt
+            paras.append(' '.join(cur))
+            cur = []
         cur.append(txt)
         if _END_RE.search(txt):
             paras.append(' '.join(cur))
             cur = []
+        prev = y
     if cur:
         paras.append(' '.join(cur))
     return paras

@@ -17,9 +17,12 @@ De fire utgavene og sidecarene skrives av sync-books.py::extract(), slik at en v
 får nøyaktig samme fasong som en vanlig bok. Mal-blokken legges bakerst i spredningen,
 for det er der sync-books.py leter etter den.
 
+Til slutt legges variantens shortlenke i public.redir, slik at https://aigap.no?<variant>
+åpner leseren på varianten.
+
 Brukes av .github/workflows/build-variant.yml (workflow_dispatch book+variant).
 """
-import importlib.util, json, os, re, subprocess, sys, tempfile, unicodedata
+import importlib.util, json, os, re, subprocess, sys, tempfile, unicodedata, urllib.request
 
 import pymupdf  # PyMuPDF - samme bibliotek som sync-books.py
 
@@ -275,6 +278,46 @@ def put_text(page, text, tmpl, cx, alias, font, down=False):
     return size, lines
 
 
+PARA_LEAD = 1.35   # linjeavstand i en beskrivelse
+PARA_GAP = 0.7     # ekstra luft mellom avsnitt – leses tilbake som nytt avsnitt
+
+
+def put_para(page, text, tmpl, cx, alias, font, bottom=None):
+    """Skriv en beskrivelse som avsnitt, sentrert om cx.
+
+    Eksplisitte linjeskift betyr noe: en blank linje skiller avsnitt, et enkelt
+    linjeskift er et linjebrudd inne i avsnittet. Første linje ligger på malens
+    grunnlinje, resten vokser nedover. Krympes bare hvis den ikke får plass til
+    `bottom`. Avsnittsskillet er en vertikal luft som sync-books.py leser tilbake."""
+    if not text:
+        return None
+    blocks = [b for b in re.split(r'\n[ \t]*\n', text.strip('\n')) if b.strip()]
+    if not blocks:
+        return None
+    size = tmpl['size']
+    while True:
+        rows = []
+        for bi, blk in enumerate(blocks):
+            for ln in blk.split('\n'):
+                rows += wrap(font, ln.strip(), size, MAXW) or ['']
+            if bi < len(blocks) - 1:
+                rows.append(None)  # avsnittsskille
+        h = sum((PARA_GAP if r is None else PARA_LEAD) * size for r in rows)
+        if bottom is None or tmpl['origin'][1] + h <= bottom or size <= 6:
+            break
+        size -= 0.25
+    y = tmpl['origin'][1]
+    for r in rows:
+        if r is None:
+            y += PARA_GAP * size
+            continue
+        if r:
+            w = font.text_length(r, size)
+            page.insert_text((cx - w / 2, y), r, fontname=alias, fontsize=size, color=(0, 0, 0))
+        y += PARA_LEAD * size
+    return size, [r for r in rows if r]
+
+
 # --------------------------------------------------------------------------- bygget
 def build(book, variant, url, key):
     hdrs = {'apikey': key, 'Authorization': f'Bearer {key}'}
@@ -363,12 +406,15 @@ def build(book, variant, url, key):
         for a in ('sc', 'sci', 'pd', 'pdi'):
             pg.insert_font(fontname=a, fontfile=F[a])
         for text, key, cx in ((no_t, 'Kapitteltittelen', HALF),
-                              (no_d, 'Kapittelbeskrivelsen', HALF),
-                              (en_t, 'The Chapter Title', HALF_EN),
-                              (en_d, 'The Chapter Description', HALF_EN)):
+                              (en_t, 'The Chapter Title', HALF_EN)):
             if text and key in sp:
                 fk = pick_font(sp[key]['font'])
                 put_text(pg, text, sp[key], cx, fk, fm[fk])
+        for text, key, cx in ((no_d, 'Kapittelbeskrivelsen', HALF),
+                              (en_d, 'The Chapter Description', HALF_EN)):
+            if text and key in sp:
+                fk = pick_font(sp[key]['font'])
+                put_para(pg, text, sp[key], cx, fk, fm[fk], bottom=pg.rect.height - 26)
 
     out_dir = os.path.join(BOOK_DIR, book, variant)
     os.makedirs(out_dir, exist_ok=True)
@@ -388,11 +434,31 @@ def build(book, variant, url, key):
     pix.save(os.path.join(out_dir, f'{variant}.jpg'), jpg_quality=82)
     doc.close()
 
+    # 5) aigap.no-shortlenka: https://aigap.no?<variant> → leseren (ingenting la den inn før)
+    link = {'id': variant,
+            'url': f'https://aigap.no/b/_r?book=../{book}/{variant}/{variant}.pdf',
+            'desc': title_no, 'group': 'Book'}
+    try:
+        redir_row(url, key, link)
+        print(f'[{book}/{variant}] redir {variant} -> {link["url"]}')
+    except Exception as e:
+        gh('warning', f'[{book}/{variant}] kunne ikke skrive redir-raden: {e}')
+
     print(f'[{book}/{variant}] {len(chaps)} kapitler, {len(placed)} sider -> '
           f'{os.path.relpath(spread, REPO)} + 4 utgaver, fra {os.path.basename(md_path or "")}')
     for m in missing:
         gh('warning', f'[{book}/{variant}] fant ikke underkapittelet i bokas md: {m}')
     return len(missing)
+
+
+def redir_row(url, key, row):
+    """Sett shortlenka https://aigap.no?<variant> → leseren (public.redir, samme tabell som dbAdm)."""
+    hdrs = {'apikey': key, 'Authorization': f'Bearer {key}',
+            'Content-Type': 'application/json',
+            'Prefer': 'resolution=merge-duplicates,return=minimal'}
+    req = urllib.request.Request(f'{url}/rest/v1/redir', data=json.dumps([row]).encode(),
+                                 headers=hdrs, method='POST')
+    urllib.request.urlopen(req).read()
 
 
 def main():

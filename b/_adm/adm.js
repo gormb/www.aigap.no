@@ -128,6 +128,17 @@ let tcBook='LifeDemandedDeath',tcRows=[],tcChapters=[],tcPool=[],tcUnplacedName=
 document.addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey)tcMods=true});
 document.addEventListener('keyup',e=>{if(!e.ctrlKey&&!e.metaKey)tcMods=false});
 const tcNorm=s=>String(s||'').replace(/[\u201c\u201d]/g,'"').replace(/[\u2018\u2019]/g,"'").replace(/\u00a0/g,' ').replace(/\s+/g,' ').trim();
+const tcText=el=>{ // contenteditable → text med CR bevart (textContent mister <br>/blokk-brudd)
+  let s='';
+  (function walk(n){for(const c of n.childNodes){
+    if(c.nodeType===3)s+=c.nodeValue;
+    else if(c.nodeType===1){
+      if(c.tagName==='BR')s+='\n';
+      else{const blk=/^(DIV|P|LI|TR|H[1-6])$/.test(c.tagName);if(blk&&s&&!s.endsWith('\n'))s+='\n';walk(c);if(blk&&!s.endsWith('\n'))s+='\n';}
+    }
+  }})(el);
+  return s.replace(/\u00a0/g,' ').replace(/[ \t]+\n/g,'\n').replace(/\n{3,}/g,'\n\n').replace(/^\s+|\s+$/g,'');
+};
 const tcSubs=r=>String(r.subchapters||'').split('|').map(s=>s.trim()).filter(Boolean);
 const tcBookChapters=async()=>{ // the book's own ## / ### headings, read from the book (md)
   for(const ed of ['NO_PREM','NO_FREE','EN_PREM','EN_FREE']){
@@ -189,8 +200,8 @@ window.tcSave=async()=>{ // one row per chapter, subchapters pipe-delimited (Upl
   tcBoardEl.querySelectorAll('.tcCol:not([data-unplaced])').forEach(col=>{
     const variant=col.dataset.variant;
     col.querySelectorAll(':scope > .tcList > .tcMain').forEach((m,i)=>{
-      const main=tcJoin([0,1,2,3].map(n=>{const el=m.querySelector(`:scope > .tcHead > .tcFields > .tcName[data-i="${n}"]`);return el?el.textContent:''}));
-      const subs=[...m.querySelectorAll(':scope > .tcSubs > .tcChip > .tcName')].map(s=>s.textContent.trim()).filter(Boolean);
+      const main=tcJoin([0,1,2,3].map(n=>{const el=m.querySelector(`:scope > .tcHead > .tcFields > .tcName[data-i="${n}"]`);return el?tcText(el):''}));
+      const subs=[...m.querySelectorAll(':scope > .tcSubs > .tcChip > .tcName')].map(s=>tcText(s).replace(/\s+/g,' ').trim()).filter(Boolean);
       rows.push({book:tcBook,variant:variant,mainchapter:main,subchapters:subs.join('|'),ord:i});
     });
   });
