@@ -60,7 +60,7 @@ Både i TOC og som parameter kan man velkge bok
 - Språkbytte tømmer TOC-cachen; automatisk bytte ved horisontal scroll er fjernet (bare knappen).
 - `nLg0`/`nLg1` er skjulte knapper som dyp-lenker bruker for å sette språk deterministisk.
 ### Premium (PIN) og freemium
-- 🔓/👑 (`nPr`): 6-sifret PIN (`nPin`) sjekkes ved hvert tastetrykk (ingen Enter) mot Supabase-tabellen `codes` via `db.js` (`codeValid(code, boknavn)`, gyldighetsvindu dtfrom–dtto).
+- 🔓/👑 (`nPr`): 6-sifret PIN (`nPin`) sjekkes ved hvert tastetrykk (ingen Enter) mot Supabase-tabellen `codes` via `db.js` (`codeValid(code, boknavn)`, gyldighetsvindu dtfrom–dtto). En kode med tom `book` (eller `*`) er universell og gjelder alle bøker (`_bookOk`); ellers må `book` matche boka.
 - Gyldig kode gir premium og lagres per bok (`LdD.<bok>.code`); ugyldig gir lesbar melding i 4 s (`nPinMsg`) og feltet åpnes for nytt forsøk.
 - Premium slås av bare fra åpen meny; av = lagret kode slettes. Utenfor menyen vises 👑-knappen ikke.
 - Bakgrunnssjekk hvert `premiumCheckInterval` sekund (Supabase, default 60) via `stillValid`: mistet rett (andre har tatt over) → freemium; teknisk feil → bli premium. `prem.Load()` går også i bakgrunnen ved oppstart.

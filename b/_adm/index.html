@@ -14,7 +14,7 @@
 <form id="f" onsubmit="save(event)">
   <table><tr>
     <td>code <input id="code" required></td>
-    <td>book <input id="c_book" placeholder="LifeDemandedDeath"></td>
+    <td>book <input id="c_book" placeholder="blank = all books" title="A book name limits the code to that book; leave blank for one premium code valid for every book"></td>
     <td>from <input id="dtFrom" type="datetime-local" required></td>
     <td>to <input id="dtTo" type="datetime-local" required></td>
     <td>mails (comma) <input id="mails"></td>
@@ -27,7 +27,7 @@
 <summary>Create tables (SQL in Supabase)</summary>
 <pre>create table if not exists public.codes (
   code text primary key,
-  book text not null default '',
+  book text not null default '',  -- '' (or '*') = universal code, valid for every book
   dtfrom timestamptz not null default now(),
   dtto timestamptz not null default '2099-12-31 23:59:59+00',
   use_limit integer,
