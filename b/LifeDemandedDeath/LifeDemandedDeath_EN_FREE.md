@@ -160,7 +160,8 @@ In the life that was, the person I was still lingers. I can never.
 🎵 [Memories; David Guetta](https://aigap.no/mmem)
 We sat for six hours talking at a hip Grünerløkka place and couldn't finish a bottle of champagne; we had far too much to talk about. But it ended with that evening; we never met again.
 #### p. 34
-The night was still young and things escalated; that choice I would really overdo later.
+The night was still young and things escalated;
+that choice I would really overdo later.
 #### p. 35
 ### Child abuse and wounds
 🎵 [Hurt; Johnny Cash](https://aigap.no/mhjc)
@@ -254,7 +255,8 @@ She tasted a piece of gum; why was it always bad with Bubble Gum after Fisherman
 Her sex addiction had forced her to find other sources of virtual happiness.
 #### p. 56
 The smell of old books she liked; she simulated a purchase of an old book online. Toril loved to window-shop online, dreaming of buying old books from estates and then fantasizing about the personality of the deceased. In this particular estate, there was a fitting book, but also a picture she didn't like. She loved Cubism a little too much; the ad contained a picture of a cube that wasn't overly cubist; the unused opportunity to exaggerate 3D projection in 2D was annoyingly naturalistic for its era.
-Then Toril caught herself in the obvious error; she downgraded her intellect one notch. Most people don't have a curious interest in playing with dimensionality, art, and online shopping. Unnatural cross-linking, The link association was deleted and compensated three nanoseconds later; she dropped the art interest and replaced it with handball and skiing.
+Then Toril caught herself in the obvious error; she downgraded her intellect one notch. Most people don't have a curious interest in playing with dimensionality, art, and online shopping. Unnatural cross-linking,
+The link association was deleted and compensated three nanoseconds later; she dropped the art interest and replaced it with handball and skiing.
 The self-adjustment was over for this time, but for next time, the night's dreams must be written down and interpreted. "This particular Android does Dream of Electric Sheep".
 But today, a human was going to intervene and adjust Toril.
 #### p. 57
@@ -281,7 +283,8 @@ The spine had compression fractures in the 2nd, 3rd, and 6th vertebrae from the 
 🎵 [Dreaming in Color; The Art Of Noise](https://aigap.no/mdic)
 Even a coma can be a good thing, when you wake up.
 #### p. 65
-The sublime in destruction Playing with death, seeking mortal danger to feel alive, is a hunt for that sublime moment where death makes life more intense, and numbness disappears. Schiller's "On Naive and Sentimental Poetry"
+The sublime in destruction
+Playing with death, seeking mortal danger to feel alive, is a hunt for that sublime moment where death makes life more intense, and numbness disappears. Schiller's "On Naive and Sentimental Poetry"
 (1795) would call this sentimentality a longing for a lost innocence that can never be regained. A lament for a nature that no longer sings, because man has destroyed it.
 #### p. 66
 Death see Ernest Hemingway Death gives meaning to life; by experiencing death, I experience life to its fullest. We feel through contrasts
@@ -435,7 +438,8 @@ I have found three fine answers to inactivity in my own life, and researchers ha
 🎵 [Crystalized; The xx](https://aigap.no/mcd)
 It begins with a market survey, then we shape people's mental model before they answer. Latest like that. Add a comment field in case people have irrelevant questions or comments. Thankfully, it's rarely used.
 Then we kill the seed of real innovation with the "Triple Diamond."
-Problem filter followed by a solution filter that must go through a realization filter. That's how we solve a scope we want to deliver on. Kill complexity! (which introduces complicatedness, but "hush!") All filters have dictation of the task, illusion of control, and group decision. Three actions three times - Give the problem direction; influence what is to be perceived as relevant.
+Problem filter followed by a solution filter that must go through a realization filter. That's how we solve a scope we want to deliver on. Kill complexity! (which introduces complicatedness, but "hush!")
+All filters have dictation of the task, illusion of control, and group decision. Three actions three times - Give the problem direction; influence what is to be perceived as relevant.
 - Anchor with the co-creators; let them influence the delimited problem.
 - Collective assessment; gather for decision for the next filter.
 #### p. 101
@@ -590,7 +594,8 @@ Three years after discharge, I tracked her down and sent a message. The adventur
 #### p. 134
 ### The Chaplain
 🎵 [Personal Jesus; Depeche Mode](https://aigap.no/mpj)
-Her warm energy was liberating, a lifeline into something that is not zero-sum, has high self-confidence and low self-esteem, or is just hypersensitive and mirroring, can be what it will.
+Her warm energy was liberating, a lifeline into something that is not zero-sum,
+has high self-confidence and low self-esteem, or is just hypersensitive and mirroring, can be what it will.
 #### p. 135
 "Broken things are beautiful", says the character in the image from the series she sends me a picture of.
 #### p. 136
@@ -977,7 +982,8 @@ Gale and Gurli train at 11 o'clock to find time together. Father and daughter sp
 Hikaru and Hayden train at 12 o'clock to stretch out with yoga. She trains Thai boxing at Frontline; he does BJJ. Because Joe Rogan has said yoga is good, they do it. They also drink the vitamin water he advertises and dream of stem cell treatment in the future.
 #### p. 204
 Ingrid and Inès train at 13 o'clock to take advantage of being able to log two hours of training as working time each week. "Can't write in a woman's voice, but attempted an angle when the woman at pilates was over at my spot the whole time, even though I was as far away from her as possible and just wanted to stretch in peace," he wrote in the weekly newsletter at work. "Ready for the Holmenkoll relay; have brought three reserves from the health studio today," she wrote.
-Jamie and Jude train at 14 o'clock for … it Kerry and Kim train at 15 o'clock for …
+Jamie and Jude train at 14 o'clock for … it
+Kerry and Kim train at 15 o'clock for …
 Logan and Lumi train at 16 o'clock for …
 #### p. 205
 Milan and Marley train at 17 o'clock to show that they are successful. He does spinning all year to be good at Birken, uses the ski machine all year for the same reason. She has the best "Personal Trainer" because she can, and ensures that the after-sex makeup looks good after sweating. Selfie on social media is more important than training. Everyone who matters presses "like" on the picture after training. They are success!
@@ -990,6 +996,7 @@ Quan and Quincy train at 21 o'clock for …
 Robin and Rei train at 22 o'clock for …
 Shannon and Sydney train at 23 o'clock for …
 #### p. 207
-Thank you Harald Ellefsen for clothes that gave comfort, and SPECTRAVIDEO 328 which gave career Thanks to her who was there when I began to live.
+Thank you Harald Ellefsen for clothes that gave comfort, and SPECTRAVIDEO 328 which gave career
+Thanks to her who was there when I began to live.
 Anew.
 Thanks to grandparents for love I gave the next generation
