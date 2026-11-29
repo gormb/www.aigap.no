@@ -1,6 +1,9 @@
 #### p. 1
 # LddPortrett
 #### p. 2
+## Encounters in Public Places
+🎵 [Yesterday; Beatles](https://aigap.no/myb)
+Bars, libraries, gym and street
 #### p. 3
 ### Funny at the gas station
 🎵 [Harder Than You Think; Public Enemy](https://aigap.no/mhtyt)
@@ -170,6 +173,9 @@ He remembers the "Gold Digging Mission" at Ullevål hospital. Where he systemati
 "You're in the way. Maybe you'd like to stand in front of the door", he said. "No one has to take a detour; I hinder and prevent no one". "It's because the scaffolding is standing here," said the economist triumphantly.
 "The scaffolding is standing there. Thanks for talk; I'm done with you".
 #### p. 33
+## Seducers and Deceivers
+🎵 [Yesterday; Beatles](https://aigap.no/myb)
+Facade and self-presentation
 #### p. 34
 ### Micro-relationships
 🎵 [Goth (Slowed + Reverb); Sidewalks and Skeletons](https://aigap.no/mgsr)
@@ -230,6 +236,9 @@ For the others competing for female, and for that matter male, attention, the co
 The bartender is probably a good musician and sits playing with the guitar between servings and has close contact with Emilio, who reaches toward him at intimate distance. Here everything is allowed, and shame has never died—it has never been there.
 Seven or eight girlfriends, a group of women where one lives in Oslo and the rest are staying over, they are from Hamar, Mjøndalen, or similar, and have dressed up to go out. Emilio dances with all of them, and each and every one feels unique and believes they can have him. He goes home to his wife.
 #### p. 45
+## Women
+🎵 [Yesterday; Beatles](https://aigap.no/myb)
+Closeness, mirroring and loss
 #### p. 46
 ### Lotte
 🎵 [Carmina Burana: O Fortuna; Carl Orff](https://aigap.no/mcb)
@@ -274,7 +283,8 @@ In the life that was, the person I was still lingers. I can never.
 🎵 [Memories; David Guetta](https://aigap.no/mmem)
 We sat for six hours talking at a hip Grünerløkka place and couldn't finish a bottle of champagne; we had far too much to talk about. But it ended with that evening; we never met again.
 #### p. 53
-The night was still young and things escalated; that choice I would really overdo later.
+The night was still young and things escalated;
+that choice I would really overdo later.
 #### p. 54
 ### Dishes
 🎵 [Road to Nowhere; Talking Heads](https://aigap.no/mrtn)
@@ -344,7 +354,8 @@ My thoughts went to Lotta. Was that how I exhausted her? I lifted myself up and 
 #### p. 68
 ### The Chaplain
 🎵 [Personal Jesus; Depeche Mode](https://aigap.no/mpj)
-Her warm energy was liberating, a lifeline into something that is not zero-sum, has high self-confidence and low self-esteem, or is just hypersensitive and mirroring, can be what it will.
+Her warm energy was liberating, a lifeline into something that is not zero-sum,
+has high self-confidence and low self-esteem, or is just hypersensitive and mirroring, can be what it will.
 #### p. 69
 "Broken things are beautiful", says the character in the image from the series she sends me a picture of.
 #### p. 70
@@ -356,6 +367,9 @@ Love. Loved. Thank you.
 🎵 [O Mio Babbino Caro; Maria Callas](https://aigap.no/mombc)
 This book is about women and death. What do women have to do with death? Both have to do with life. At any given time, a woman is the most important thing in a man's life, and life cannot exist without death. Even though the woman can represent the opposite of death, both give meaning or make room for life.
 #### p. 73
+## Toril and Kjell
+🎵 [Yesterday; Beatles](https://aigap.no/myb)
+The home doctor of the future
 #### p. 74
 ### Toril MyHomeDoctor
 🎵 [Electric Dreams; Philip Oakey & Giorgio Moroder](https://aigap.no/med)
@@ -369,7 +383,8 @@ She tasted a piece of gum; why was it always bad with Bubble Gum after Fisherman
 Her sex addiction had forced her to find other sources of virtual happiness.
 #### p. 76
 The smell of old books she liked; she simulated a purchase of an old book online. Toril loved to window-shop online, dreaming of buying old books from estates and then fantasizing about the personality of the deceased. In this particular estate, there was a fitting book, but also a picture she didn't like. She loved Cubism a little too much; the ad contained a picture of a cube that wasn't overly cubist; the unused opportunity to exaggerate 3D projection in 2D was annoyingly naturalistic for its era.
-Then Toril caught herself in the obvious error; she downgraded her intellect one notch. Most people don't have a curious interest in playing with dimensionality, art, and online shopping. Unnatural cross-linking, The link association was deleted and compensated three nanoseconds later; she dropped the art interest and replaced it with handball and skiing.
+Then Toril caught herself in the obvious error; she downgraded her intellect one notch. Most people don't have a curious interest in playing with dimensionality, art, and online shopping. Unnatural cross-linking,
+The link association was deleted and compensated three nanoseconds later; she dropped the art interest and replaced it with handball and skiing.
 The self-adjustment was over for this time, but for next time, the night's dreams must be written down and interpreted. "This particular Android does Dream of Electric Sheep".
 But today, a human was going to intervene and adjust Toril.
 #### p. 77
@@ -384,6 +399,9 @@ Alcoholism fully developed before the first year in the ER was over.
 #### p. 80
 Then on with the skis and out on the slopes. Another two-hour workday completed.
 #### p. 81
+## Wounded Lives
+🎵 [Yesterday; Beatles](https://aigap.no/myb)
+Those who carry the darkness
 #### p. 82
 ### Training
 🎵 [Call on Me; Eric Prydz](https://aigap.no/mcom)
@@ -404,7 +422,8 @@ Gale and Gurli train at 11 o'clock to find time together. Father and daughter sp
 Hikaru and Hayden train at 12 o'clock to stretch out with yoga. She trains Thai boxing at Frontline; he does BJJ. Because Joe Rogan has said yoga is good, they do it. They also drink the vitamin water he advertises and dream of stem cell treatment in the future.
 #### p. 85
 Ingrid and Inès train at 13 o'clock to take advantage of being able to log two hours of training as working time each week. "Can't write in a woman's voice, but attempted an angle when the woman at pilates was over at my spot the whole time, even though I was as far away from her as possible and just wanted to stretch in peace," he wrote in the weekly newsletter at work. "Ready for the Holmenkoll relay; have brought three reserves from the health studio today," she wrote.
-Jamie and Jude train at 14 o'clock for … it Kerry and Kim train at 15 o'clock for …
+Jamie and Jude train at 14 o'clock for … it
+Kerry and Kim train at 15 o'clock for …
 Logan and Lumi train at 16 o'clock for …
 #### p. 86
 Milan and Marley train at 17 o'clock to show that they are successful. He does spinning all year to be good at Birken, uses the ski machine all year for the same reason. She has the best "Personal Trainer" because she can, and ensures that the after-sex makeup looks good after sweating. Selfie on social media is more important than training. Everyone who matters presses "like" on the picture after training. They are success!
@@ -417,7 +436,8 @@ Quan and Quincy train at 21 o'clock for …
 Robin and Rei train at 22 o'clock for …
 Shannon and Sydney train at 23 o'clock for …
 #### p. 88
-Thank you Harald Ellefsen for clothes that gave comfort, and SPECTRAVIDEO 328 which gave career Thanks to her who was there when I began to live.
+Thank you Harald Ellefsen for clothes that gave comfort, and SPECTRAVIDEO 328 which gave career
+Thanks to her who was there when I began to live.
 Anew.
 Thanks to grandparents for love I gave the next generation
 #### p. 89
