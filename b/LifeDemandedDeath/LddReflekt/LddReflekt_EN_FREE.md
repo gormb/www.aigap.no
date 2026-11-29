@@ -1,6 +1,9 @@
 #### p. 1
 # Loss Post Rationalization
 #### p. 2
+## Truth and Realization
+🎵 [Yesterday; Beatles](https://aigap.no/myb)
+What is true for me
 #### p. 3
 ### Miswired
 🎵 [Remember Me; Blue Boy](https://aigap.no/mrm)
@@ -75,6 +78,10 @@ He said: "don't read the rest of this chapter."
 He had caught the truth with his peripheral vision for so long that he was tired of it. Now it was time to use the analytical brain to get to the bottom of the story.
 Is that how it goes when the brain gets bored?
 #### p. 15
+The Body after the
+## Breakdown
+🎵 [Yesterday; Beatles](https://aigap.no/myb)
+Injury, delirium and rebuilding
 #### p. 16
 ### 20 km/h, and bellow
 🎵 [Flower; Moby](https://aigap.no/mfm)
@@ -122,13 +129,17 @@ For us to benefit from our memories, rewriting for new situations is useful. So 
 🎵 [Dreaming in Color; The Art Of Noise](https://aigap.no/mdic)
 Even a coma can be a good thing, when you wake up.
 #### p. 28
-The sublime in destruction Playing with death, seeking mortal danger to feel alive, is a hunt for that sublime moment where death makes life more intense, and numbness disappears. Schiller's "On Naive and Sentimental Poetry"
+The sublime in destruction
+Playing with death, seeking mortal danger to feel alive, is a hunt for that sublime moment where death makes life more intense, and numbness disappears. Schiller's "On Naive and Sentimental Poetry"
 (1795) would call this sentimentality a longing for a lost innocence that can never be regained. A lament for a nature that no longer sings, because man has destroyed it.
 #### p. 29
 Death see Ernest Hemingway Death gives meaning to life; by experiencing death, I experience life to its fullest. We feel through contrasts
 #### p. 30
 (in the same way that death gives us perspective on life); is altruism born of killing?
 #### p. 31
+## Trauma and Evil
+🎵 [Yesterday; Beatles](https://aigap.no/myb)
+Guilt, justice and wounds
 #### p. 32
 ### Child abuse and wounds
 🎵 [Hurt; Johnny Cash](https://aigap.no/mhjc)
@@ -175,6 +186,9 @@ I don't have any answers; they are right. This is not a book about their truths 
 The overlap with life under communism is significant. Wondering how much of Norwegian classical culture is an indirect result of Russian propaganda, and how much comes from genuine idealism. Many genuinely good people I have met are anarchists, because they don't believe evil can come from people, only systems. Others' systems. Then they or their next generation become older cynical bitcoin investors who line up at the shops "Black Friday" and never work on Fridays.
 Those who had seen Hulk Hogan in the USA in groups of tens of thousands at stadiums rule our country with justice. That's fine.
 #### p. 44
+## Love and Loss
+🎵 [Yesterday; Beatles](https://aigap.no/myb)
+That which did not last
 #### p. 45
 ### As best we could
 🎵 [Strange Little Girl; The Stranglers](https://aigap.no/mslg)
@@ -232,6 +246,9 @@ It ended; the joy of the time we had is everything and enough. I praise you, bea
 #### p. 56
 Zero-sum again; her birthdays were not celebrated; mine were.
 #### p. 57
+## Status and Self-Deception
+🎵 [Yesterday; Beatles](https://aigap.no/myb)
+Money, power and post-rationalization
 #### p. 58
 ### 200 km/h, and beyond
 🎵 [Battle Without Honor or Humanity; HOTEI](https://aigap.no/mbwhoh)
@@ -291,6 +308,9 @@ Sometimes it's okay to focus on what you can control; the IT manager said he had
 Time to tidy up. Fifteen minutes every day between the shower and the front door.
 Go!
 #### p. 68
+## The Book's Method
+🎵 [Yesterday; Beatles](https://aigap.no/myb)
+Music, meta and ending
 #### p. 69
 ### Meta for book, music, and more
 🎵 [Bitter Sweet Symphony; The Verve](https://aigap.no/mbss)

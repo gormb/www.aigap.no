@@ -1,6 +1,9 @@
 #### p. 1
 # Loss Post Rationalization
 #### p. 2
+## Truth and Realization
+🎵 [Yesterday; Beatles](https://aigap.no/myb)
+What is true for me
 #### p. 3
 ### Miswired
 🎵 [Remember Me; Blue Boy](https://aigap.no/mrm)
@@ -84,6 +87,10 @@ He said: "don't read the rest of this chapter."
 He had caught the truth with his peripheral vision for so long that he was tired of it. Now it was time to use the analytical brain to get to the bottom of the story.
 Is that how it goes when the brain gets bored?
 #### p. 15
+The Body after the
+## Breakdown
+🎵 [Yesterday; Beatles](https://aigap.no/myb)
+Injury, delirium and rebuilding
 #### p. 16
 ### 20 km/h, and bellow
 🎵 [Flower; Moby](https://aigap.no/mfm)
@@ -128,7 +135,8 @@ I have time. It will take time to move on. Closer.
 ### Strength is as before
 🎵 [Stranglehold; Ted Nugent](https://aigap.no/msh)
 The Dane sat across the table; he had long experience with MCs from MC clubs like Rabis MC. I don't have much experience with MC clubs , but I used to party at Rabis MC in Lillestrøm when I was 20 and had a girlfriend from the area; they had open house longer than "Martins" and other local watering holes nearby.
-Instead, I shared with him that I had spoken with SBS in the military; they are part of the British special forces SAS, which has traditions with MC clubs. He was quiet for a while, then suddenly said he doesn't know anything about HA, which is short for Hells Angels. Maybe he was afraid I had connections to HA, which I don't, and that he had insulted someone with connections to Hells Angels.
+Instead,
+I shared with him that I had spoken with SBS in the military; they are part of the British special forces SAS, which has traditions with MC clubs. He was quiet for a while, then suddenly said he doesn't know anything about HA, which is short for Hells Angels. Maybe he was afraid I had connections to HA, which I don't, and that he had insulted someone with connections to Hells Angels.
 #### p. 24
 I said we could be friends and gave him my name using the phonetic alphabet. He had shared that he had killed over 100 people in service but didn't know the international spelling alphabet the military uses, which would have been the way one communicated when he was supposed to have carried out the missions. Either he had stretched the truth a bit, or more likely retold things he had heard from others.
 To me, it made no difference; I thought the guy was nice, but life had probably had such a strong chokehold on him that the stories he built his self-esteem on strayed further and further from reality.
@@ -158,11 +166,15 @@ Historical roots of the death of zero-sum The sublime in destruction Edmund Burk
 #### p. 29
 Historical roots of the death of zero-sum Posthumanist grief Donna Haraway, Byung-Chul Han Haraway's "Staying with the Trouble" (2016) argues that we can learn to live with destruction, not against it. Near-death experiences, accidents, and shattered lives are examples of Haraway's "Chthulucene", a time where man is not the center but part of the network of collapse. Byung-Chul Han's "The Burnout Society" (2010) would see actions in contempt for death as a symptom of late capitalism's positivity exhaustion: when self-realization becomes coercion, one seeks annihilation to feel something. Where Han sees pathology, Haraway sees possibility—in meeting the veterinarian who saves him, or in a woman's endurance—lies the seed of a new form of community.
 Not based on wholeness, but on joined fractures.
-"We are all lacerated and wounded, but the wound is where the light enters you". (Rumi, 13th century, reinterpreted by Coleman Barks) Historical roots of the death of zero-sum Death see Ernest Hemingway Death gives meaning to life; by experiencing death, I experience life to its fullest. We feel through contrasts , so if you stop taking things for granted, you can see them with
+"We are all lacerated and wounded, but the wound is where the light enters you". (Rumi, 13th century, reinterpreted by Coleman Barks)
+Historical roots of the death of zero-sum Death see Ernest Hemingway Death gives meaning to life; by experiencing death, I experience life to its fullest. We feel through contrasts , so if you stop taking things for granted, you can see them with
 #### p. 30
 neutral eyes, and so that life won't be a given, death must become a real possibility. "You can never lose here, because you always have a good time". Fear, if you don't let the anxiety come forward, can therefore be a formidable source of joy in life.
 Historical roots of the death of zero-sum The Kill see Ernest Hemingway A cheetah cub that is sick is healed by humans; we hope that one day, when we release it, we will never see it again. If it manages to kill, it is free from our human world and inﬂuence; it returns to nature. Is it through losing our humanity that we appreciate it (in the same way that death gives us perspective on life); is altruism born of killing?
 #### p. 31
+## Trauma and Evil
+🎵 [Yesterday; Beatles](https://aigap.no/myb)
+Guilt, justice and wounds
 #### p. 32
 ### Child abuse and wounds
 🎵 [Hurt; Johnny Cash](https://aigap.no/mhjc)
@@ -246,6 +258,9 @@ I don't have any answers; they are right. This is not a book about their truths 
 The overlap with life under communism is significant. Wondering how much of Norwegian classical culture is an indirect result of Russian propaganda, and how much comes from genuine idealism. Many genuinely good people I have met are anarchists, because they don't believe evil can come from people, only systems. Others' systems. Then they or their next generation become older cynical bitcoin investors who line up at the shops "Black Friday" and never work on Fridays.
 Those who had seen Hulk Hogan in the USA in groups of tens of thousands at stadiums rule our country with justice. That's fine.
 #### p. 44
+## Love and Loss
+🎵 [Yesterday; Beatles](https://aigap.no/myb)
+That which did not last
 #### p. 45
 ### As best we could
 🎵 [Strange Little Girl; The Stranglers](https://aigap.no/mslg)
@@ -328,6 +343,9 @@ Little to say about two normal years; most of it was just right. I drank Whisky 
 The nervous system adjusted. Love born under large amounts of morphine, gave euphoria that unsurprisingly came from her warmth. Will she ﬁnd what she seeks? Not? It is no longer my concern. We didn't have children, and I will never see the dog again.
 The woman was the world to me, then completely gone. Zero-sum again; her birthdays were not celebrated; mine were. The path we walked together I carry with me; will always celebrate you.
 #### p. 57
+## Status and Self-Deception
+🎵 [Yesterday; Beatles](https://aigap.no/myb)
+Money, power and post-rationalization
 #### p. 58
 ### 200 km/h, and beyond
 🎵 [Battle Without Honor or Humanity; HOTEI](https://aigap.no/mbwhoh)
@@ -397,6 +415,9 @@ Sometimes it's okay to focus on what you can control; the IT manager said he had
 Time to tidy up. Fifteen minutes every day between the shower and the front door.
 Go!
 #### p. 68
+## The Book's Method
+🎵 [Yesterday; Beatles](https://aigap.no/myb)
+Music, meta and ending
 #### p. 69
 ### Meta for book, music, and more
 🎵 [Bitter Sweet Symphony; The Verve](https://aigap.no/mbss)
