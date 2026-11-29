@@ -111,50 +111,66 @@ Endelig forsvinner smerter og spenninger i kroppen, det er ikke plass til å ans
 Alle psykiske problemer er irrelevant, smerte også. Den ultimate stillheten ligger midt i et øredøvende bråk man kan høre langt unna, men ikke hvis man sitter der lyden kommer fra. Du trenger ikke Freud eller Jung, du leges. Eller dør.
 Nullsumlivet dør, skapelse uten ødeleggelse blir mulig. Død gir plass til nytt liv.
 #### p. 21
+### Oljen renner ut
+🎵 [Aint no Sunshine When Shes Gone; Bill Withers](https://aigap.no/mans)
+Batteriet på sykkelen er tomt for strøm, jeg rekker ikke lade det opp. Neste gang jeg stopper vil jeg ikke komme i gang.
+Tomt for parkeringsplasser foran operaen, ledig bak. Luksus.
+Det blir fort sent, sykkelen står parkert over natten.
+Morgen kommer og mobilstarter lånt fra Y er klar, jeg står nær jobben hans. Startkabler og booster er klar og til sammen vet vi hvordan de brukes.
+Det tar en halvtime å lade. La sykkelen gå på tomgang. Denne har for høy romgang, den lader på tomgang.
+Godt å bo der folk ikke stjeler på høylys dag.
+#### p. 22
+Det har ikke vært høylys dag, det har vært natt. Sykkelen har stått i sentrum, ikke hjemme. Forskjellen forstår jeg når jeg ser tenningslåsen skadet.
+“Nøkkelen går fint inn” sier jeg til Y. Så vi starter sykkel og lar den gå. I første gir hopper den frem selv med clutchen inne.
+Hjelmen som hang på sykkelen var stjålet så jeg måtte hjem og hente en ekstra. Frem og tilbake; For masete å kjøre rundt i sentrum uten hjelm.
+“Med hettegenser kunne du teoretisk kjørt uten hjelm”, sa Y, men MC ført av noen uten noe på hodet er som å kjøre i bar overkropp. Minner om sydentur.
+Det tok en halv dag å få sykkel inn i venns garage der den nå lekker. Olje.
+Ringer politi og forsikringsselskap mandag, er sesong slutt?
+#### p. 23
 ### Når du åpner øynene er du tilbake
 🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
 Den hyggelige sykehuspresten kom til det lokale vannhullet, vi snakket om ”det ondes problem”; hvordan ondskap kan finnes i en tilværelse der gud er god. Husker ikke hvordan jeg kom inn på det, men sa: “Jeg har selv vært psykotisk, falt i delir etter operasjoner fire år siden". “Det er ikke psykose” sa den erfarne sjelesørgeren. “Man får medisin og blir bra, men maksimalt ti dager”. Jeg nikket bekreftende. “To dager for meg”. Fire dagers samtale, to dagers medisinbruk med det jeg bare kan gjette er en ledende lege på sitt område.
 “Hvordan så han ut?”, jeg kjenner mange ved Rikshospitalet.
 “Det var en kvinne, hun var høy og smart”, jeg beskrev henne i detalj. ”Hun er professor innen dette området, du var en enkel sak for en av hennes kaliber”. Så fikk jeg videresendt en takk til henne. Hun var der, jeg fornektet galskap, valgte livet.
-#### p. 22
+#### p. 24
 ## Kropp, trening og motstand
 🎵 [Yesterday; Beatles](https://aigap.no/myb)
 Det som tåler trøkk
-#### p. 23
+#### p. 25
 ### Trening
 🎵 [Call on Me; Eric Prydz](https://aigap.no/mcom)
 Aya og Andrea trener klokken 05 for å se bra ut. Han sminker seg subtilt. Skal se bra ut under trening, og etter svetting. Trening og sex: han ser best ut etterpå. Hun ser best ut før. Operert J.Lo rompe fra 18-års dagen holdt ved like som 40-åring. J-Lo slanket sin.
 Bo og Basma trener klokken 06 fordi det er oppskriften på å leve riktig konformt. Han står for det meste mellom apparatene og snakker med kollega fra et “Big four” konsulentselskap, de fire forherligende vikarbyråene som forlenger det offentlige med fleksibel arbeidskraft. Tre promille av de ansatte blir rike, resten får innpass i mellomledelse hos kundene. Du vil ikke vite hva de snakker om, det er viktig og spennende for akkurat dem, ikke andre. IT. Finans.
-#### p. 24
+#### p. 26
 Hun er høy og bruker skimaskinen for å forberede seg til vinterturene med mor og far. Føler seg keitete på andre maskiner, skimaskinen virker. Snart kommer endelig vinteren.
 Cory og Chris trener klokken 07 for å fortsette livet sammen. Hun sitter i sal 2 på Majorstua Yoga fra halv syv og får sine daglige ensomme minutter. Barna kjøres i barnehagen av ham, som kommer inn ett minutt på.  De har trent i tolv år og møtte hverandre ved push-up stangen for ni år siden.
 Dakota og Dominique trener klokken 08 for å utnytte søndagen maksimalt. Han yoga som eneste mann, hun styrkeløft som eneste kvinne. Den kvinnelige yogainstruktøren retter på ham fem ganger, "womansplaner", hvordan han skal gjøre Yin. “Bare fem?”, skal styrkeløfteren kommentere når han senere forteller henne det. Han visste ikke at "mansplaning" er like vanlig som “womansplaning” er sjelden.
 Eden og Eli trener klokken 09 for å ha noe å gjøre lørdag morgen. Han har store overarmer trent hele voksne liv. Bryter tilværelse fra ensomhet. 22 kvadratmeters hjem på Furuholmen. Aker Brygge Yoga og henne. Hun fra hjem med tildekking av hår.
 Gjemmer seg ikke. Ti år yoga endelig instruktør. Instruerer ham i ny strekkeøvelse. Perfekt. Om en uke ses de igjen.
-#### p. 25
+#### p. 27
 Frida og Finley trener klokken 10 for å holde seg i form før alderdommen.
 Hun er fysioterapeut, han håndterapeut. Strikker og kroppsvekt er vekter nok, som eksperter på treningsteknikk får de fullstendig gjennomgang av alle muskelgrupper med 25 minutters trening i uken, dusj og skifting tar fem minutter.
 Gale og Gurli trener klokken 11 for å finne tid sammen. Far og datter bruker lunsjen to dager i uka på elitistisk treningssenter. Senteret uten navn har basseng, boblebad, og finsk sauna. De fleste bruker personlig trener, men ikke far og datter, de har sitt eget opplegg. Hun får pappa 100%, og han får være den faren han ikke tok seg tid til å være da hun vokste opp. Det står “1-1 bærekraft” i begges kalenderoppføring.
 Hikaru og Hayden trener klokken 12 for å strekke ut med yoga. Hun trener thai boxing på Frontline, han BJJ. Fordi Joe Rogan har sagt Yoga er bra gjør de det. De drikker også vitaminvannet han reklamerer på og drømmer om stamcellebehandling i fremtiden.
-#### p. 26
+#### p. 28
 Ingrid og Inès trener klokken 13 for å utnytte at de kan føre to timers trening som arbeidstid hver uke. “Kan ikke skrive med kvinnes stemme, men forsøkte en vinkling da dama på pilates var borte hos meg hele tida, selv om jeg var lengst mulig unna henne og bare ville strekke meg i fred”, skrev han i ukebrevet på jobben. “Klar for Holmenkollstafetten, har fått med tre reserve fra helsestudio i dag” skrev hun.
 Jamie og Jude trener klokken 14 for …det Kerry og Kim trener klokken 15 for …
 Logan og Lumi trener klokken 16 for …
-#### p. 27
+#### p. 29
 Milan og Marley trener klokken 17 for å vise at de er fremgangsrike. Han går på spinning hele året for å være god på Birken, bruker skimaskinen hele året av samme grunn. Hun har beste “Personal Trainer” fordi hun kan, og sikrer at etter-sex sminken ser bra ut etter svetting. Selfie på SoMe er viktigere enn trening. Alle som betyr noe trykker “like” på bildet etter trening. De er suksess!
 Nour og Nicky trener klokken 18 for …
 Oakley og Ori trener klokken 19 for …
-#### p. 28
+#### p. 30
 Paris og Peri trener klokken 20 for å møte den rette. Begge har stått i den fulle heisen. Tre etasjer ned fra gaten, en etasje opp fra parkeringen på SATS Colosseum. Begge topp ti prosent mest attraktiv på Tinder, ingen av dem topp syv prosent. Far lot ham bli mann da han vokste til 160 cm. Han fikk lov til å gå på treningsstudio og bli “Alpha” slik som ham. Far er 164 cm i sokkelessen, men har alltid innlegg i skoene. Sønn trener høyinsentiv og har gjort det fem år. Oslo Marathon og Birken blir Peace of Cake når arbeidslivet kommer. Kliner med henne på basketbanen. Hun som gjør boksing og yoga og har hatt fast følge med noen andre i fire år. Hun skal avansere til ham når alt er på stell. Når han er økonom som far, skal de ha HHBB, tre barn og puddel.
 Quan og Quincy trener klokken 21 for …
 Robin og Rei trener klokken 22 for …
 Shannon og Sydney trener klokken 23 for …
-#### p. 29
+#### p. 31
 nødvendig    skrivekurs
 var der da jeg begynte å leve.
 På nytt.
 kjærlighet jeg gav videre til neste generasjon
-#### p. 30
+#### p. 32
 ### Ulykken
 🎵 [Time to Die; The Stranglers](https://aigap.no/mttd)
 Jeg tok en Brun Tequila med M og dama hennes.
@@ -163,37 +179,37 @@ Det gav erfaringer som aldri kan avlæres.
 Den delen av meg som døde av den livreddende behandlingen på akutten ga mulighet for slutten på et liv, en identitet, et selv.
 Hvor mye jeg skulle beholde av det jeg hadde vært, det kunne jeg velge selv. Fordelen av koma og delir er at så lite er igjen av den man var, at man kan omskrive seg selv.
 Fysisk sett var livet som jeg kjente det over. En måned på akutten og månedsvis med morfin endret alt. Aksepten for at livet jeg hadde før var borte var enkel, en uklar periode hadde fått en varig avslutning og kroppen ble leget.
-#### p. 31
+#### p. 33
 Livreddende behandling ved polytraume gis med lite eller stort team, et lite var nok for meg. Skadene inkluderte brist i noen av de øverste ryggvirvlene, lungeblødning, elleve knekte ribbein, høyenergibrudd og en knekt lillefinger. Ingen gadd å bry seg med lillefingeren, så den ser litt rar ut fortsatt. Noen ting er ekstreme nok til at de må oppleves for at man skal kunne forstå dem.
 Det var ikke skadene som fikk meg til å gå fra forstanden.
 Lungeemfysem, en blødning etter operasjonene eller ulykken, hadde nådd lungene. For lite oksygen til hjernen. Selv merket jeg det som vrangforestillinger og fysisk angst. Noe som skiller fysisk angst fra intellektuell, er at det er nyttig å rasjonalisere med en som har den intellektuelle typen.
 Jeg fløy over styret på motorsykkelen i fart, langsomt nok for overlevelse, fort nok for store skader. Det første som treffer bakken går i stykker, for meg var det høyre ben.
 Skader Det ble brudd av kategori type 3b. Brudd deles inn i nivå en, to og tre. Nivå tre deles igjen inn i a, b og c. Statistisk sett ender 3a, b og c med amputasjon henholdsvis 5, 25 og 50 prosent av tilfellene. Mitt brudd medførte 25% sjanse for amputasjon, multitraume og alvorlige skader rundt omkring i kroppen.
 Sannsynlighet for kognitiv reduksjon. Forskjellige typer varige men av fysisk og psykisk art.
-#### p. 32
+#### p. 34
 “Like shifting sands in an ocean's bed”. Blodoppsamling i lungene begrenset oksygentilførselen til hjernen nok til at jeg, ifølge journaler, hadde ukontrollerte skjelvinger og angst, så jeg gikk i den psykotiske tilstanden delir. Ingenting var lengre stabilt; identitet, kropp og virkelighet var i bevegelse.
 Ryggraden hadde kompresjonsbrudd i 2., 3. og 6. virvel ovenfra, men jeg ble ikke lam.
 Selv om halvparten av ribbeina var knekt hadde de holdt seg på plass, og de som var forskjøvet punkterte ikke vitale organer. Jeg våknet med plast langs hele den ene siden av brystkassen, men vet ikke om det var fordi de plukket ut grusrester av meg eller hadde justert punkterende ribbein, det er ikke viktig.
 Mindre skader, som brister i et skulderblad, og brudd i en lillefinger ble ignorert den første uken mens de mange livsnødvendige operasjonene ble utført og benet ble reddet.
 Derfor sitter jeg igjen med bagatellmessige varige men som en skjev lillefinger og et nervesystem som ikke kjenner nok smerte når det egentlig burde.
-#### p. 33
+#### p. 35
 ### Behandling
 🎵 [Magic Arrow; Timber Timbre](https://aigap.no/mma)
 Behandlinger inkluderte et utall operasjoner, hudtransplantasjon, bli lagt i koma og behandling av delir. Delir er en psykotisk tilstand mange får når medisinbruk, operasjoner, manglende oksygentilførsel til hjernen og andre skader går over grensen for hva man som menneske kan takle.
 Man vet ikke hvor mye som skal til før man mister forstanden, før det skjer.
 Morfin av alle typer ble innoperert i kroppen, satt i ryggen, gitt intravenøst og servert i pilleform. Hurtigvirkende og langtidsvirkende.
 Etter at det verste var over fysisk ble det psykiatrimedisin to dager, og delir forsvant. Et uventet glimt av håp, en liten gnist var nok til å komme tilbake fra avgrunnen. Jeg kom ufortjent helt tilbake uten hverken beroliggende eller sovemedisin.
-#### p. 34
+#### p. 36
 Opplevelse Under delir var jeg overbevist om at operasjonene var finansiert av naken-TV, og at droner angrep sykehuset ute etter å ta livet mitt. Jeg hadde det jeg vil betegne som fysisk angst, noe vesensforskjellig fra intellektuell angst. Overbevist om at datter hadde ansiktstatovering og at min ukrainske venninne burde ta seg av planleggingen av behandlingen min, var jeg sikkert en irriterende pasient. Intens desorientering må oppleves for å forstås; delir, kaos og hallusinasjon er ikke mer forståelig enn kvantefysikk. Etter episoden har jeg aldri igjen bedt noen ta seg sammen hvis de er redde, jeg er nå klar over at det ikke er gitt at det er mulig . Perioden med delir framstår som ekte fullgode minner, der jeg hadde en annen forståelse av virkeligheten, det er en fortid jeg aksepterer. Kunnskap, håp, og selvopplevelse glir bort, som minner som ikke holder seg; tapet av kontroll er varig, jeg takker hver dag for at jeg er fri for angst og paranoia.
 Småsøsken S så en gang en kort film av meg fra før ulykken og jeg forsto ikke hvorfor hun gråt. Mennesker rundt meg har nok en dypere innsikt i hvor mye ulykken har endret meg enn det er mulig for meg å ha selv. Jeg vet at blodproppen som beveget seg rundt i kroppen er en av tingene som kunne ha drept meg, og kan ha gitt meg varige skader. Kroppen gikk inn i ukontrollerte skjelvinger jeg ikke husker, og på tross av at jeg var sterk og klar
-#### p. 35
+#### p. 37
 gjennom skader, operasjoner og medisinbruk gikk jeg i delir da kroppen kjempet for livet. Oksygenmangel til hjernen endret alt.
 Min yngste søster trodde aldri jeg skulle bli den samme igjen.
 Mens legene kjempet for livet mitt så hun to mulige utfall.
 Eldste bror skulle dø, eller bli invalid, og friheten han endelig fikk med MC-livet var over. Sjansen for at alt skulle bli som før var for henne minimal. Jeg får aldri vite om jeg ble som før, bare hun vet.
 Fordelen med å bli gal er, som det også sies om døden og dumskap, at det ikke er ens eget problem, bare et problem for de nærmeste. Ulempen med å bli gal er at det er et problem for dem rundt deg. Det er ikke viktig for meg å vite om jeg har endt opp med en varig personlighetsendring eller lavere kognitive evner, det ligger utenfor horisonten og gir ikke noe glede å vite det. Ikke mulig for meg å se eller måle, og hvis jeg spør noen av mine nærmeste, kan de være for formet av egne traumer, av å tro de skulle miste meg, til å være i stand til å svare.
 Jeg sitter fast i den kollapserte versjonen av meg selv, kan ikke tillate meg å flyte tilbake til et farlig liv uten å skade dem jeg elsker. Vurderinger rundt eget og andres potensial blir fort begrenset av hvordan man observerer, akkurat som at kvantefysikk er utilgjengelig for hjernen vår. Superposisjoner i kvanteverden blir begrenset ned til å følge behovet til den som observerer. Vil vurderinger av meg være i kontekst av forholdet jeg har til den som observerer, vår intuitive forståelse av både
-#### p. 36
+#### p. 38
 dimensjonalitet og sannsynlighet er formet av vår evne til å observere, både følelsesmessig og abstrakt.
 “Elsk meg for det jeg er, ikke mitt potensial” har jeg sagt til forelskede, men aldri en søster eller datter.
 Forholdet til mine søstre og døtre har blitt dårligere.
@@ -202,7 +218,7 @@ Vrangforestillinger Ikke alle vrangforestillinger kan jeg skrive om. Noen er for
 Avdelingen ved Ullevål sykehus der de driver akutt kamp for livredning, traumesenteret, akutten, har helikopterplass der det stadig lander helikoptre. Hver gang et helikopter landet, utspant det i hjernen min et droneangrep der jeg skulle drepes.
 Det begynte da hodet fikk for lite oksygen. Journalen avslører at ekstremitetene, armer og bein, begynte å skjelve ukontrollert.
 Jeg skulle dø. Hjernen fikk for lite oksygen og vrangforestillinger sto for tur. Først fløy det en uskyldig drone rundt den kunstige næringen jeg fikk, dronen tok bilder.
-#### p. 37
+#### p. 39
 Jeg klaget over den innbilte dronen og husker sykepleierne nikket forståelsesfullt, men ikke løste problemet. Fordi mannen til bonusdatter på det tidspunktet fløy droner i politiet tolker jeg det dithen at familien var der og fulgte med.
 Så kom veteraner i militæret etter meg. Først en mc-klubb fra Trøndelag, de var ute etter meg fordi jeg gav meg for tidlig fra militæret. Tok ikke utenlandstjeneste. En dame fra mc-klubben gikk inn og ut og skulle koordinere hvordan de skulle ta meg ut av spill.
 Etterhvert som tiden gikk grodde historiene sammen, og alle fra militært landsskytterstevne, som var avholdt et sted jeg nylig hadde besøkt, skulle drepe meg med droner fra lang avstand. Jeg visste døden var nær forestående og fikk stadig oppgitt nye tidspunkt jeg skulle skytes.
