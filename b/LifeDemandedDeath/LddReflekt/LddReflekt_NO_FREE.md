@@ -1,5 +1,5 @@
 #### p. 1
-# Tap Post-Rationalization etterrasjonalisering
+# Tap etter rasjonalisering
 #### p. 2
 ## Sannhet og erkjennelse
 🎵 [Yesterday; Beatles](https://aigap.no/myb)
