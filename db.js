@@ -60,14 +60,16 @@ window.db = {
     }
     return { myFp, active };
   },
+  // A code whose book is empty or '*' is universal – valid for every book.
+  _bookOk: (rowBook, book) => !rowBook || rowBook === '*' || rowBook === book,
   // Valid: {ok:true}. Invalid: {ok:false, reason:'notfound'|'window'|'error'|'connection'|'noconfig'}.
   async codeValid(code, book) {
     if (!SUPABASE || SUPABASE.url.includes('YOUR-') || !code) return { ok: false, reason: 'noconfig' };
     try {
       const h = db.h(), e = encodeURIComponent;
-      const r = await fetch(SUPABASE.url + '/rest/v1/codes?code=eq.' + e(code) + '&book=eq.' + e(book || '') + '&select=code,dtfrom,dtto', { headers: h });
+      const r = await fetch(SUPABASE.url + '/rest/v1/codes?code=eq.' + e(code) + '&select=code,book,dtfrom,dtto', { headers: h });
       if (!r.ok) return { ok: false, reason: 'error', status: r.status }; // HTTP error = technical failure
-      const row = (await r.json())[0];
+      const row = (await r.json()).find(x => db._bookOk(x.book, book)); // universal code or exact book match
       if (!row) return { ok: false, reason: 'notfound' };
       const n = Date.now();
       if (new Date(row.dtfrom).getTime() > n || n > new Date(row.dtto).getTime()) return { ok: false, reason: 'window' };
@@ -79,9 +81,9 @@ window.db = {
     if (!SUPABASE || SUPABASE.url.includes('YOUR-') || !code) return { ok: false, reason: 'noconfig' };
     try {
       const h = db.h(), e = encodeURIComponent;
-      const r = await fetch(SUPABASE.url + '/rest/v1/codes?code=eq.' + e(code) + '&book=eq.' + e(book || '') + '&select=code,dtfrom,dtto,use_limit', { headers: h });
+      const r = await fetch(SUPABASE.url + '/rest/v1/codes?code=eq.' + e(code) + '&select=code,book,dtfrom,dtto,use_limit', { headers: h });
       if (!r.ok) return { ok: false, reason: 'error', status: r.status };
-      const row = (await r.json())[0];
+      const row = (await r.json()).find(x => db._bookOk(x.book, book)); // universal code or exact book match
       if (!row) return { ok: false, reason: 'notfound' };
       const n = Date.now();
       if (new Date(row.dtfrom).getTime() > n || n > new Date(row.dtto).getTime()) return { ok: false, reason: 'window' };
