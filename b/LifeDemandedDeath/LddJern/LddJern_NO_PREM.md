@@ -90,7 +90,8 @@ Historiske røtter til nulloppsummerings død Det sublime i ødeleggelsen Edmund
 #### p. 16
 Historiske røtter til nulloppsummerings død Posthumanistisk sorg Donna Haraway, Byung-Chul Han Haraways “Staying with the Trouble” (2016) argumenterer for at vi kan lære å leve med ødeleggelsen, ikke mot den. Nær døden, ulykker og knuste liv er eksempler på Haraways "Chthulucene", en tid der mennesket ikke er sentrum, men del av nettverket av sammenbrudd. Byung-Chul Hans “The Burnout Society” (2010) ville se handlinger i dødsforakt som symptom på senkapitalismens positivitetsutmatning: når selvrealisering blir tvang, søker man utslettelse for å føle noe.
 Der Han ser patologi, ser Haraway mulighet, i møte med veterinæren som redder ham, eller i en kvinnes utholdenhet, ligger frø til ny form for fellesskap. Ikke basert på helhet, men sammenføyde brudd.
-"We are all lacerated and wounded, but the wound is where the light enters you". (Rumi, 13. århundre, gjenfortolket av Coleman Barks) Historiske røtter til nulloppsummerings død Døden bla Ernst Hemmingway Død gir mening til livet, ved å oppleve død opplever jeg livet til sitt ytterste. Vi føler gjennom kontraster, så hvis man slutter å ta ting for gitt kan man se det med neutrale øyne og for at
+"We are all lacerated and wounded, but the wound is where the light enters you". (Rumi, 13. århundre, gjenfortolket av Coleman Barks)
+Historiske røtter til nulloppsummerings død Døden bla Ernst Hemmingway Død gir mening til livet, ved å oppleve død opplever jeg livet til sitt ytterste. Vi føler gjennom kontraster, så hvis man slutter å ta ting for gitt kan man se det med neutrale øyne og for at
 #### p. 17
 livet ikke skal være en selvfølge må døden bli en reell mulighet.
 “You can never lose here, because you always have a good time”.
@@ -154,7 +155,8 @@ Gale og Gurli trener klokken 11 for å finne tid sammen. Far og datter bruker lu
 Hikaru og Hayden trener klokken 12 for å strekke ut med yoga. Hun trener thai boxing på Frontline, han BJJ. Fordi Joe Rogan har sagt Yoga er bra gjør de det. De drikker også vitaminvannet han reklamerer på og drømmer om stamcellebehandling i fremtiden.
 #### p. 28
 Ingrid og Inès trener klokken 13 for å utnytte at de kan føre to timers trening som arbeidstid hver uke. “Kan ikke skrive med kvinnes stemme, men forsøkte en vinkling da dama på pilates var borte hos meg hele tida, selv om jeg var lengst mulig unna henne og bare ville strekke meg i fred”, skrev han i ukebrevet på jobben. “Klar for Holmenkollstafetten, har fått med tre reserve fra helsestudio i dag” skrev hun.
-Jamie og Jude trener klokken 14 for …det Kerry og Kim trener klokken 15 for …
+Jamie og Jude trener klokken 14 for …det
+Kerry og Kim trener klokken 15 for …
 Logan og Lumi trener klokken 16 for …
 #### p. 29
 Milan og Marley trener klokken 17 for å vise at de er fremgangsrike. Han går på spinning hele året for å være god på Birken, bruker skimaskinen hele året av samme grunn. Hun har beste “Personal Trainer” fordi hun kan, og sikrer at etter-sex sminken ser bra ut etter svetting. Selfie på SoMe er viktigere enn trening. Alle som betyr noe trykker “like” på bildet etter trening. De er suksess!

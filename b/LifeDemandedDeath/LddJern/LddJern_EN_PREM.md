@@ -1,6 +1,10 @@
 #### p. 1
 # Beauty in Iron and Asphalt
 #### p. 2
+The Body after the
+## Breakdown
+🎵 [Yesterday; Beatles](https://aigap.no/myb)
+Injury, delirium and rebuilding
 #### p. 3
 ### 20 km/h, and bellow
 🎵 [Flower; Moby](https://aigap.no/mfm)
@@ -45,7 +49,8 @@ I have time. It will take time to move on. Closer.
 ### Strength is as before
 🎵 [Stranglehold; Ted Nugent](https://aigap.no/msh)
 The Dane sat across the table; he had long experience with MCs from MC clubs like Rabis MC. I don't have much experience with MC clubs , but I used to party at Rabis MC in Lillestrøm when I was 20 and had a girlfriend from the area; they had open house longer than "Martins" and other local watering holes nearby.
-Instead, I shared with him that I had spoken with SBS in the military; they are part of the British special forces SAS, which has traditions with MC clubs. He was quiet for a while, then suddenly said he doesn't know anything about HA, which is short for Hells Angels. Maybe he was afraid I had connections to HA, which I don't, and that he had insulted someone with connections to Hells Angels.
+Instead,
+I shared with him that I had spoken with SBS in the military; they are part of the British special forces SAS, which has traditions with MC clubs. He was quiet for a while, then suddenly said he doesn't know anything about HA, which is short for Hells Angels. Maybe he was afraid I had connections to HA, which I don't, and that he had insulted someone with connections to Hells Angels.
 #### p. 11
 I said we could be friends and gave him my name using the phonetic alphabet. He had shared that he had killed over 100 people in service but didn't know the international spelling alphabet the military uses, which would have been the way one communicated when he was supposed to have carried out the missions. Either he had stretched the truth a bit, or more likely retold things he had heard from others.
 To me, it made no difference; I thought the guy was nice, but life had probably had such a strong chokehold on him that the stories he built his self-esteem on strayed further and further from reality.
@@ -75,11 +80,15 @@ Historical roots of the death of zero-sum The sublime in destruction Edmund Burk
 #### p. 16
 Historical roots of the death of zero-sum Posthumanist grief Donna Haraway, Byung-Chul Han Haraway's "Staying with the Trouble" (2016) argues that we can learn to live with destruction, not against it. Near-death experiences, accidents, and shattered lives are examples of Haraway's "Chthulucene", a time where man is not the center but part of the network of collapse. Byung-Chul Han's "The Burnout Society" (2010) would see actions in contempt for death as a symptom of late capitalism's positivity exhaustion: when self-realization becomes coercion, one seeks annihilation to feel something. Where Han sees pathology, Haraway sees possibility—in meeting the veterinarian who saves him, or in a woman's endurance—lies the seed of a new form of community.
 Not based on wholeness, but on joined fractures.
-"We are all lacerated and wounded, but the wound is where the light enters you". (Rumi, 13th century, reinterpreted by Coleman Barks) Historical roots of the death of zero-sum Death see Ernest Hemingway Death gives meaning to life; by experiencing death, I experience life to its fullest. We feel through contrasts , so if you stop taking things for granted, you can see them with
+"We are all lacerated and wounded, but the wound is where the light enters you". (Rumi, 13th century, reinterpreted by Coleman Barks)
+Historical roots of the death of zero-sum Death see Ernest Hemingway Death gives meaning to life; by experiencing death, I experience life to its fullest. We feel through contrasts , so if you stop taking things for granted, you can see them with
 #### p. 17
 neutral eyes, and so that life won't be a given, death must become a real possibility. "You can never lose here, because you always have a good time". Fear, if you don't let the anxiety come forward, can therefore be a formidable source of joy in life.
 Historical roots of the death of zero-sum The Kill see Ernest Hemingway A cheetah cub that is sick is healed by humans; we hope that one day, when we release it, we will never see it again. If it manages to kill, it is free from our human world and inﬂuence; it returns to nature. Is it through losing our humanity that we appreciate it (in the same way that death gives us perspective on life); is altruism born of killing?
 #### p. 18
+## Asphalt, Speed and Engine
+🎵 [Yesterday; Beatles](https://aigap.no/myb)
+Iron and motion
 #### p. 19
 ### 200 km/h, and beyond
 🎵 [Battle Without Honor or Humanity; HOTEI](https://aigap.no/mbwhoh)
@@ -117,6 +126,10 @@ The friendly hospital priest came to the local watering hole; we talked about "t
 "What did he look like?" I know many people at Rikshospitalet.
 "It was a woman; she was tall and smart," I described her in detail. "She is a professor in this ﬁeld; you were an easy case for someone of her caliber." Then I had a thank-you forwarded to her. She was there; I denied madness, chose life.
 #### p. 24
+Body, Training and
+## Resistance
+🎵 [Yesterday; Beatles](https://aigap.no/myb)
+What withstands a beating
 #### p. 25
 ### Training
 🎵 [Call on Me; Eric Prydz](https://aigap.no/mcom)
@@ -137,7 +150,8 @@ Gale and Gurli train at 11 o'clock to find time together. Father and daughter sp
 Hikaru and Hayden train at 12 o'clock to stretch out with yoga. She trains Thai boxing at Frontline; he does BJJ. Because Joe Rogan has said yoga is good, they do it. They also drink the vitamin water he advertises and dream of stem cell treatment in the future.
 #### p. 28
 Ingrid and Inès train at 13 o'clock to take advantage of being able to log two hours of training as working time each week. "Can't write in a woman's voice, but attempted an angle when the woman at pilates was over at my spot the whole time, even though I was as far away from her as possible and just wanted to stretch in peace," he wrote in the weekly newsletter at work. "Ready for the Holmenkoll relay; have brought three reserves from the health studio today," she wrote.
-Jamie and Jude train at 14 o'clock for … it Kerry and Kim train at 15 o'clock for …
+Jamie and Jude train at 14 o'clock for … it
+Kerry and Kim train at 15 o'clock for …
 Logan and Lumi train at 16 o'clock for …
 #### p. 29
 Milan and Marley train at 17 o'clock to show that they are successful. He does spinning all year to be good at Birken, uses the ski machine all year for the same reason. She has the best "Personal Trainer" because she can, and ensures that the after-sex makeup looks good after sweating. Selfie on social media is more important than training. Everyone who matters presses "like" on the picture after training. They are success!
@@ -150,7 +164,8 @@ Quan and Quincy train at 21 o'clock for …
 Robin and Rei train at 22 o'clock for …
 Shannon and Sydney train at 23 o'clock for …
 #### p. 31
-Thank you Harald Ellefsen for clothes that gave comfort, and SPECTRAVIDEO 328 which gave career Thanks to her who was there when I began to live.
+Thank you Harald Ellefsen for clothes that gave comfort, and SPECTRAVIDEO 328 which gave career
+Thanks to her who was there when I began to live.
 Anew.
 Thanks to grandparents for love I gave the next generation
 #### p. 32

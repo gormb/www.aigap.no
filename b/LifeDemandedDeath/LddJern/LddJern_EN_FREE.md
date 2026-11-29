@@ -1,6 +1,10 @@
 #### p. 1
 # Beauty in Iron and Asphalt
 #### p. 2
+The Body after the
+## Breakdown
+🎵 [Yesterday; Beatles](https://aigap.no/myb)
+Injury, delirium and rebuilding
 #### p. 3
 ### 20 km/h, and bellow
 🎵 [Flower; Moby](https://aigap.no/mfm)
@@ -48,13 +52,17 @@ For us to benefit from our memories, rewriting for new situations is useful. So 
 🎵 [Dreaming in Color; The Art Of Noise](https://aigap.no/mdic)
 Even a coma can be a good thing, when you wake up.
 #### p. 15
-The sublime in destruction Playing with death, seeking mortal danger to feel alive, is a hunt for that sublime moment where death makes life more intense, and numbness disappears. Schiller's "On Naive and Sentimental Poetry"
+The sublime in destruction
+Playing with death, seeking mortal danger to feel alive, is a hunt for that sublime moment where death makes life more intense, and numbness disappears. Schiller's "On Naive and Sentimental Poetry"
 (1795) would call this sentimentality a longing for a lost innocence that can never be regained. A lament for a nature that no longer sings, because man has destroyed it.
 #### p. 16
 Death see Ernest Hemingway Death gives meaning to life; by experiencing death, I experience life to its fullest. We feel through contrasts
 #### p. 17
 (in the same way that death gives us perspective on life); is altruism born of killing?
 #### p. 18
+## Asphalt, Speed and Engine
+🎵 [Yesterday; Beatles](https://aigap.no/myb)
+Iron and motion
 #### p. 19
 ### 200 km/h, and beyond
 🎵 [Battle Without Honor or Humanity; HOTEI](https://aigap.no/mbwhoh)
@@ -79,6 +87,10 @@ Calling the police and insurance company on Monday; is the season over?
 about "the problem of evil"; how evil can exist in an existence where God is good. I don't remember how I got onto it, but I said, "I have myself been psychotic, fell into delirium after operations four years ago." "That's not psychosis," said the experienced spiritual counselor.
 She was there; I denied madness, chose life.
 #### p. 24
+Body, Training and
+## Resistance
+🎵 [Yesterday; Beatles](https://aigap.no/myb)
+What withstands a beating
 #### p. 25
 ### Training
 🎵 [Call on Me; Eric Prydz](https://aigap.no/mcom)
@@ -99,7 +111,8 @@ Gale and Gurli train at 11 o'clock to find time together. Father and daughter sp
 Hikaru and Hayden train at 12 o'clock to stretch out with yoga. She trains Thai boxing at Frontline; he does BJJ. Because Joe Rogan has said yoga is good, they do it. They also drink the vitamin water he advertises and dream of stem cell treatment in the future.
 #### p. 28
 Ingrid and Inès train at 13 o'clock to take advantage of being able to log two hours of training as working time each week. "Can't write in a woman's voice, but attempted an angle when the woman at pilates was over at my spot the whole time, even though I was as far away from her as possible and just wanted to stretch in peace," he wrote in the weekly newsletter at work. "Ready for the Holmenkoll relay; have brought three reserves from the health studio today," she wrote.
-Jamie and Jude train at 14 o'clock for … it Kerry and Kim train at 15 o'clock for …
+Jamie and Jude train at 14 o'clock for … it
+Kerry and Kim train at 15 o'clock for …
 Logan and Lumi train at 16 o'clock for …
 #### p. 29
 Milan and Marley train at 17 o'clock to show that they are successful. He does spinning all year to be good at Birken, uses the ski machine all year for the same reason. She has the best "Personal Trainer" because she can, and ensures that the after-sex makeup looks good after sweating. Selfie on social media is more important than training. Everyone who matters presses "like" on the picture after training. They are success!
@@ -112,7 +125,8 @@ Quan and Quincy train at 21 o'clock for …
 Robin and Rei train at 22 o'clock for …
 Shannon and Sydney train at 23 o'clock for …
 #### p. 31
-Thank you Harald Ellefsen for clothes that gave comfort, and SPECTRAVIDEO 328 which gave career Thanks to her who was there when I began to live.
+Thank you Harald Ellefsen for clothes that gave comfort, and SPECTRAVIDEO 328 which gave career
+Thanks to her who was there when I began to live.
 Anew.
 Thanks to grandparents for love I gave the next generation
 #### p. 32
