@@ -2,7 +2,8 @@
 # Loss Post Rationalization
 #### p. 2
 ## Truth and Realization
-What is true for me. Realization comes after the act.
+What is true for me.
+Realization comes after the act.
 #### p. 3
 ### Miswired
 🎵 [Remember Me; Blue Boy](https://aigap.no/mrm)
@@ -79,7 +80,8 @@ Is that how it goes when the brain gets bored?
 #### p. 15
 The Body after the
 ## Breakdown
-Injury, delirium and rebuilding. The body seen again, after the story is finished.
+Injury, delirium and rebuilding.
+The body seen again, after the story is finished.
 #### p. 16
 ### 20 km/h, and bellow
 🎵 [Flower; Moby](https://aigap.no/mfm)
@@ -136,7 +138,8 @@ Death see Ernest Hemingway Death gives meaning to life; by experiencing death, I
 (in the same way that death gives us perspective on life); is altruism born of killing?
 #### p. 31
 ## Trauma and Evil
-Guilt, justice and wounds. What we do with what hurt.
+Guilt, justice and wounds.
+What we do with what hurt.
 #### p. 32
 ### Child abuse and wounds
 🎵 [Hurt; Johnny Cash](https://aigap.no/mhjc)
@@ -184,7 +187,8 @@ The overlap with life under communism is significant. Wondering how much of Norw
 Those who had seen Hulk Hogan in the USA in groups of tens of thousands at stadiums rule our country with justice. That's fine.
 #### p. 44
 ## Love and Loss
-That which did not last. What lasted briefly.
+That which did not last.
+What lasted briefly.
 #### p. 45
 ### As best we could
 🎵 [Strange Little Girl; The Stranglers](https://aigap.no/mslg)
@@ -243,7 +247,8 @@ It ended; the joy of the time we had is everything and enough. I praise you, bea
 Zero-sum again; her birthdays were not celebrated; mine were.
 #### p. 57
 ## Status and Self-Deception
-Money, power and post-rationalization.Explanation came after choice.
+Money, power and post-rationalization.
+Explanation came after choice.
 #### p. 58
 ### 200 km/h, and beyond
 🎵 [Battle Without Honor or Humanity; HOTEI](https://aigap.no/mbwhoh)

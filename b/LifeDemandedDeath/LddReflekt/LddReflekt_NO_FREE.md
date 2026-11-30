@@ -2,7 +2,8 @@
 # Tap etter rasjonalisering
 #### p. 2
 ## Sannhet og erkjennelse
-Hva som er sant for meg. Erkjennelsen kommer etter handlingen.
+Hva som er sant for meg.
+Erkjennelsen kommer etter handlingen.
 #### p. 3
 ### Feilkobla
 🎵 [Remember Me; Blue Boy](https://aigap.no/mrm)
@@ -73,7 +74,8 @@ Er det sånn det går når hjernen kjeder seg?
 #### p. 15
 Kroppen etter
 ## sammenbruddet
-Skade, delir og gjenoppbygging. Kroppen sett på nytt, etter at fortellingen er ferdig.
+Skade, delir og gjenoppbygging.
+Kroppen sett på nytt, etter at fortellingen er ferdig.
 #### p. 16
 ### 20 km/t og under
 🎵 [Flower; Moby](https://aigap.no/mfm)
@@ -132,7 +134,8 @@ Døden bla Ernst Hemmingway Død gir mening til livet, ved å oppleve død opple
 (på samme måte som at død gir oss perspektiv på liv); er altruisme født av drap?
 #### p. 31
 ## Traumer og ondskap
-Skyld, rett og sår. Hva vi gjør med det som gjorde vondt.
+Skyld, rett og sår.
+Hva vi gjør med det som gjorde vondt.
 #### p. 32
 ### Barnemisbruk og sår
 🎵 [Hurt; Johnny Cash](https://aigap.no/mhjc)
@@ -181,7 +184,8 @@ Overlapp med livet under kommunismen er betydelig. Lurer på hvor mye av norsk k
 De som i USA hadde sett Hulk Hogan, titusenvis på stadion, regjerer landet vårt med deres rettferdighet. Det er greit.
 #### p. 44
 ## Kjærlighet og tap
-Det som ikke varte.Det som varte kort.
+Det som ikke varte.
+Det som varte kort.
 #### p. 45
 ### Så godt vi kunne
 🎵 [Strange Little Girl; The Stranglers](https://aigap.no/mslg)
@@ -240,7 +244,8 @@ Det tok slutt, gleden over tiden vi fikk er alt, og nok. Jeg feirer deg, vakre.
 Nullsum igjen; hennes fødselsdager ble ikke feiret, mine ble.
 #### p. 57
 ## Status og selvbedrag
-Penger, makt og etterrasjonalisering. Forklaringen etter valget.
+Penger, makt og etterrasjonalisering.
+Forklaringen etter valget.
 #### p. 58
 ### 200 km/t og oppover
 🎵 [Battle Without Honor or Humanity; HOTEI](https://aigap.no/mbwhoh)
