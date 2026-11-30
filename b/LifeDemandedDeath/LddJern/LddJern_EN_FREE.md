@@ -3,7 +3,8 @@
 #### p. 2
 The Body after the
 ## Breakdown
-Injury, delirium and rebuilding. The body that had to be put back together.
+Injury, delirium and rebuilding.
+The body that had to be put back together.
 #### p. 3
 ### 20 km/h, and bellow
 🎵 [Flower; Moby](https://aigap.no/mfm)
@@ -60,7 +61,8 @@ Death see Ernest Hemingway Death gives meaning to life; by experiencing death, I
 (in the same way that death gives us perspective on life); is altruism born of killing?
 #### p. 18
 ## Asphalt, Speed and Engine
-Speed, engine and iron. The beautiful and the dangerous are the same thing.
+Speed, engine and iron.
+The beautiful and the dangerous are the same thing.
 #### p. 19
 ### 200 km/h, and beyond
 🎵 [Battle Without Honor or Humanity; HOTEI](https://aigap.no/mbwhoh)
@@ -87,7 +89,8 @@ Calling the police and insurance company on Monday; is the season over?
 #### p. 24
 Body, Training and
 ## Resistance
-Training, accident and treatment. What withstands pressure is what remains.
+Training, accident and treatment.
+What withstands pressure is what remains.
 #### p. 25
 ### Training
 🎵 [Call on Me; Eric Prydz](https://aigap.no/mcom)

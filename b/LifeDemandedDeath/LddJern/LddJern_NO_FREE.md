@@ -3,7 +3,8 @@
 #### p. 2
 Kroppen etter
 ## sammenbruddet
-Skade, delir og gjenoppbygging. Kroppen som måtte settes sammen igjen.
+Skade, delir og gjenoppbygging.
+Kroppen som måtte settes sammen igjen.
 #### p. 3
 ### 20 km/t og under
 🎵 [Flower; Moby](https://aigap.no/mfm)
@@ -62,7 +63,8 @@ Døden bla Ernst Hemmingway Død gir mening til livet, ved å oppleve død opple
 (på samme måte som at død gir oss perspektiv på liv); er altruisme født av drap?
 #### p. 18
 ## Asfalt, fart og motor
-Fart, motor og jern. Det vakre og det farlige er samme sak.
+Fart, motor og jern.
+Det vakre og det farlige er samme sak.
 #### p. 19
 ### 200 km/t og oppover
 🎵 [Battle Without Honor or Humanity; HOTEI](https://aigap.no/mbwhoh)
@@ -88,7 +90,8 @@ Det har ikke vært høylys dag, det har vært natt. Sykkelen har stått i sentru
 Ringer politi og forsikringsselskap mandag, er sesong slutt?
 #### p. 24
 ## Kropp, trening og motstand
-Trening, ulykke og behandling. Det som tåler trykk er det som står igjen.
+Trening, ulykke og behandling.
+Det som tåler trykk er det som står igjen.
 #### p. 25
 ### Trening
 🎵 [Call on Me; Eric Prydz](https://aigap.no/mcom)

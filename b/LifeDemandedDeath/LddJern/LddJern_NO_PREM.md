@@ -3,7 +3,8 @@
 #### p. 2
 Kroppen etter
 ## sammenbruddet
-Skade, delir og gjenoppbygging. Kroppen som måtte settes sammen igjen.
+Skade, delir og gjenoppbygging.
+Kroppen som måtte settes sammen igjen.
 #### p. 3
 ### 20 km/t og under
 🎵 [Flower; Moby](https://aigap.no/mfm)
@@ -98,7 +99,8 @@ Frykten, hvis man ikke lar angsten komme frem, kan derfor være en formidabel ki
 Historiske røtter til nulloppsummerings død Drapet bla Ernst Hemmingway En gepard-valp som er syk blir leget av mennesker, vi håper at en gang vi slipper den ut, at vi aldri skal se den igjen. Hvis den klarer å drepe er den fri fra vår menneskelige verden og påvirkning, den går tilbake til naturen. Er det slik at vi gjennom å miste vår menneskelighet setter pris på den, (på samme måte som at død gir oss perspektiv på liv); er altruisme født av drap?
 #### p. 18
 ## Asfalt, fart og motor
-Fart, motor og jern. Det vakre og det farlige er samme sak.
+Fart, motor og jern.
+Det vakre og det farlige er samme sak.
 #### p. 19
 ### 200 km/t og oppover
 🎵 [Battle Without Honor or Humanity; HOTEI](https://aigap.no/mbwhoh)
@@ -133,7 +135,8 @@ Det tok en halv dag å få sykkel inn i venns garage der den nå lekker. Olje.
 Ringer politi og forsikringsselskap mandag, er sesong slutt?
 #### p. 24
 ## Kropp, trening og motstand
-Trening, ulykke og behandling. Det som tåler trykk er det som står igjen.
+Trening, ulykke og behandling.
+Det som tåler trykk er det som står igjen.
 #### p. 25
 ### Trening
 🎵 [Call on Me; Eric Prydz](https://aigap.no/mcom)
