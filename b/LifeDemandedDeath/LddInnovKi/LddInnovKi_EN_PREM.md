@@ -23,7 +23,8 @@ He spoke in an ungifted, know-it-all manner about legislation for electric scoot
 She, quick, smart, and reflective, without self-worth. The contrast drained me. Painful to experience our decline.
 #### p. 6
 ## The Mechanism
-No one decides to stop the new. It happens through small, sensible choices.
+No one decides to stop the new.
+It happens through small, sensible choices.
 #### p. 7
 ### Suffocating diamond
 🎵 [Crystalized; The xx](https://aigap.no/mcd)
@@ -70,7 +71,8 @@ The creaking sound of library staff disturbing the writing almost as much as my 
 The lady at the library distributes fruit she has arranged and pierced with small sticks. "They were actually for the children", she smiles and gives them to us adults inside in the fine weather. Now I'm going out into summer traffic, somewhere to resist new contempt for humanity.
 #### p. 13
 ## The Alternative
-Innovation improves what exists. Novelty creation makes what did not exist.
+Innovation improves what exists.
+Novelty creation makes what did not exist.
 #### p. 14
 ### Novelty creation at work
 🎵 [On Being Blue; The Art Of Noise](https://aigap.no/mobb)
@@ -138,7 +140,8 @@ Competence in change management is not a requirement for those of us who create 
 framework. The first is useful for reflection; the other for execution.
 #### p. 24
 ## My Part
-Easy to criticize the system. Harder to see yourself in the mirror.
+Easy to criticize the system.
+Harder to see yourself in the mirror.
 #### p. 25
 ### Professors
 🎵 [Born to Run; Bruce Springsteen](https://aigap.no/mbtr)

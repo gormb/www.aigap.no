@@ -22,7 +22,8 @@ Han snakket ubegavet allvitende om lovverk for elektriske sparkesykler, forskjel
 Hun kjapp, smart og reflektert, uten egenverd. Kontrasten slet meg ut. Vondt å oppleve vårt forfall.
 #### p. 6
 ## Mekanismen
-Ingen tar beslutningen om å stoppe det nye. Det skjer gjennom små, fornuftige valg.
+Ingen tar beslutningen om å stoppe det nye.
+Det skjer gjennom små, fornuftige valg.
 #### p. 7
 ### Kvelende diamant
 🎵 [Crystalized; The xx](https://aigap.no/mcd)
@@ -69,7 +70,8 @@ Any day”, skrev Douglas Adams for mange år siden. Den knirkende lyden av bibl
 Damen på biblioteket deler ut frukt hun har dandert og penetrert med små pinner. “De var egentlig til barna”, hun smiler og gir det til oss voksne inne i det fine været. Nå skal jeg ut i sommertrafikken, et sted å motstå ny forakt for menneskeheten.
 #### p. 13
 ## Alternativet
-Innovasjon forbedrer det som finnes. Nyskaping lager det som ikke fantes.
+Innovasjon forbedrer det som finnes.
+Nyskaping lager det som ikke fantes.
 #### p. 14
 ### Nyskaping på jobben
 🎵 [On Being Blue; The Art Of Noise](https://aigap.no/mobb)
@@ -139,7 +141,8 @@ Endringsledelse anbefaler jeg for alle, jeg har to versjoner, rammeverket ADKAR 
 Den ene er nyttig for refleksjon, den andre for gjennomføring
 #### p. 24
 ## Min del
-Lett å kritisere systemet. Vanskeligere å se seg selv i speilet.
+Lett å kritisere systemet.
+Vanskeligere å se seg selv i speilet.
 #### p. 25
 ### Professorne´
 🎵 [Born to Run; Bruce Springsteen](https://aigap.no/mbtr)
