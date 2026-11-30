@@ -6,7 +6,7 @@
 
 <script src="https://aigap.no/db.js?v=8"></script>
 <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.6/Sortable.min.js"></script>
-<link rel="stylesheet" href="adm.css?v=3">
+<link rel="stylesheet" href="adm.css?v=5">
 </head>
 <body>
 <details>
@@ -139,7 +139,7 @@ create policy book_variant_all on public.book_variant for all using (true) with 
 <form onsubmit="return false">
   <table><tr>
     <td>book <input id="tc_book" value="LifeDemandedDeath"></td>
-    <td><button type="button" onclick="tcLoad()">Load</button></td>
+    <td><button type="button" id="tc_load" onclick="tcLoad()">Load</button></td>
     <td id="tc_msg"></td>
   </tr></table>
 </form>
@@ -185,6 +185,6 @@ create policy usage_all on public.usage for all using (true) with check (true);<
 </details>
 <div id="gridU"></div>
 </details>
-<script type="module" src="adm.js?v=12"></script>
+<script type="module" src="adm.js?v=15"></script>
 </body>
 </html>

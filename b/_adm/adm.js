@@ -124,7 +124,7 @@ window.bookLog=async b=>{const el=document.getElementById('bLog');
 // === book_chapter (TOC per variant; drag subchapters between variants, Ctrl/⌘ = copy) ===
 const tcBoardEl=document.getElementById('tcBoard'),tcMsgEl=document.getElementById('tc_msg');
 const TC_UNPLACED='LddUnplaced';
-let tcBook='LifeDemandedDeath',tcRows=[],tcChapters=[],tcPool=[],tcUnplacedName='Uplassert og ubestemt',tcMods=false;
+let tcBook='LifeDemandedDeath',tcRows=[],tcChapters=[],tcPool=[],tcUnplacedName='Uplassert og ubestemt',tcMods=false,tcReady=false;
 document.addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey)tcMods=true});
 document.addEventListener('keyup',e=>{if(!e.ctrlKey&&!e.metaKey)tcMods=false});
 const tcNorm=s=>String(s||'').replace(/[\u201c\u201d]/g,'"').replace(/[\u2018\u2019]/g,"'").replace(/\u00a0/g,' ').replace(/\s+/g,' ').trim();
@@ -169,9 +169,12 @@ const tcChip=s=>`<span class="tcChip"><span class="tcGripS" title="dra · Ctrl =
 // mainchapter = «NO tittel|NO undertittel|EN tittel|EN undertittel» – fire felt, engelsk valgfritt
 const tcParts=s=>{const p=String(s||'').split('|').map(x=>x.trim());return [p[0]||'',p[1]||'',p[2]||'',p[3]||'']};
 const tcJoin=p=>{const a=p.map(x=>String(x||'').trim());while(a.length&&!a[a.length-1])a.pop();return a.join('|')};
-const tcField=(p,i,ph)=>`<span class="tcName" contenteditable="true" data-i="${i}" data-ph="${ph}" title="${ph}">${esc(p[i])}</span>`;
+const tcVal=el=>el&&(el.tagName==='INPUT'||el.tagName==='TEXTAREA')?el.value:tcText(el); // felt-verdi / contenteditable-tekst
+const tcField=(p,i,ph,rows)=>rows // beskrivelsen er flerlinjet (textarea), tittelen enlinjet (input)
+  ?`<textarea class="tcInp" data-i="${i}" rows="${rows}" placeholder="${ph}" title="${ph}">${esc(p[i])}</textarea>`
+  :`<input class="tcInp" type="text" data-i="${i}" placeholder="${ph}" title="${ph}" value="${esc(p[i])}">`;
 const tcCardHTML=(main,subs)=>{const p=tcParts(main);
-  return `<div class="tcMain"><div class="tcHead"><div class="tcFields">${tcField(p,0,'NO tittel')}${tcField(p,2,'EN title')}${tcField(p,1,'NO undertittel')}${tcField(p,3,'EN subtitle')}</div><button type="button" class="tcBtn" onclick="tcAddSub(this)" title="underkapittel">+</button><button type="button" class="tcBtn" onclick="tcDel(this)" title="slett kapittel">×</button></div><div class="tcSubs">${(subs||[]).map(s=>tcChip(s)).join('')}</div></div>`};
+  return `<div class="tcMain"><div class="tcHead"><div class="tcFields">${tcField(p,0,'NO tittel')}${tcField(p,2,'EN title')}${tcField(p,1,'NO undertittel',3)}${tcField(p,3,'EN subtitle',3)}</div><button type="button" class="tcBtn" onclick="tcAddSub(this)" title="underkapittel">+</button><button type="button" class="tcBtn" onclick="tcDel(this)" title="slett kapittel">×</button></div><div class="tcSubs">${(subs||[]).map(s=>tcChip(s)).join('')}</div></div>`};
 // Uplassert er avledet av boken og lagres aldri – derfor bare en etikett, ikke de fire feltene
 const tcUnplacedHTML=()=>`<div class="tcCol tcUp" data-variant="${TC_UNPLACED}" data-unplaced="1"><div class="tcTitle">Uplassert <small>· ${tcPool.length} fra boken</small> <button type="button" class="tcBtn" onclick="tcLoad()" title="hent på nytt fra boken">↻</button></div><div class="tcList"><div class="tcMain"><div class="tcHead"><span class="tcName tcChap">${esc(tcUnplacedName)}</span></div><div class="tcSubs">${tcPool.map(s=>tcChip(s)).join('')}</div></div></div></div>`;
 const tcRender=variants=>{
@@ -196,11 +199,12 @@ window.tcAddMain=v=>{tcBoardEl.querySelector('.tcCol[data-variant="'+v+'"] > .tc
 window.tcAddSub=btn=>{btn.closest('.tcMain').querySelector('.tcSubs').insertAdjacentHTML('beforeend',tcChip('Nytt underkapittel'));tcSort()};
 window.tcDel=btn=>{(btn.closest('.tcChip')||btn.closest('.tcMain')).remove();tcSave()};
 window.tcSave=async()=>{ // one row per chapter, subchapters pipe-delimited (Uplassert is derived, never stored)
+  if(!tcReady){if(tcMsgEl)tcMsgEl.textContent='vent – bordet lastes';return} // aldri skriv et halvlastet bord (tcSave sletter ellers alle radene og setter inn på nytt)
   const rows=[];
   tcBoardEl.querySelectorAll('.tcCol:not([data-unplaced])').forEach(col=>{
     const variant=col.dataset.variant;
     col.querySelectorAll(':scope > .tcList > .tcMain').forEach((m,i)=>{
-      const main=tcJoin([0,1,2,3].map(n=>{const el=m.querySelector(`:scope > .tcHead > .tcFields > .tcName[data-i="${n}"]`);return el?tcText(el):''}));
+      const main=tcJoin([0,1,2,3].map(n=>{const el=m.querySelector(`:scope > .tcHead > .tcFields > .tcInp[data-i="${n}"]`);return tcVal(el)}));
       const subs=[...m.querySelectorAll(':scope > .tcSubs > .tcChip > .tcName')].map(s=>tcText(s).replace(/\s+/g,' ').trim()).filter(Boolean);
       rows.push({book:tcBook,variant:variant,mainchapter:main,subchapters:subs.join('|'),ord:i});
     });
@@ -218,17 +222,23 @@ window.tcSave=async()=>{ // one row per chapter, subchapters pipe-delimited (Upl
   if(tcMsgEl)tcMsgEl.textContent='lagret '+new Date().toLocaleTimeString();
 };
 window.tcLoad=async()=>{
-  tcBook=(document.getElementById('tc_book').value||'').trim()||'LifeDemandedDeath';
-  if(tcMsgEl)tcMsgEl.textContent='…';
-  const d=await db();
-  const{data,error}=await d.from('book_chapter').select('*').eq('book',tcBook).order('ord',{ascending:true});
-  if(error){tcBoardEl.innerHTML=`<p class="exp">${error.message}</p>`;if(tcMsgEl)tcMsgEl.textContent='';return}
-  tcRows=data||[];
-  const{data:vars}=await d.from('book_variant').select('variant').eq('book',tcBook);
-  tcChapters=await tcBookChapters();
-  tcPool=tcPoolFrom();
-  tcRender([...new Set([...(vars||[]).map(v=>v.variant),...tcRows.map(r=>r.variant)])].filter(Boolean));
-  if(tcMsgEl)tcMsgEl.textContent=tcPool.length+' uplassert · Ctrl-dra = kopi';
+  tcReady=false; // redigering av et halvlastet bord er av: fjerner alle kort og sperrer lagring til lastingen er ferdig
+  const btn=document.getElementById('tc_load');if(btn)btn.disabled=true;
+  tcBoardEl.innerHTML='<p class="soon">laster …</p>';
+  try{
+    tcBook=(document.getElementById('tc_book').value||'').trim()||'LifeDemandedDeath';
+    if(tcMsgEl)tcMsgEl.textContent='…';
+    const d=await db();
+    const{data,error}=await d.from('book_chapter').select('*').eq('book',tcBook).order('ord',{ascending:true});
+    if(error){tcBoardEl.innerHTML=`<p class="exp">${error.message}</p>`;if(tcMsgEl)tcMsgEl.textContent='';return}
+    tcRows=data||[];
+    const{data:vars}=await d.from('book_variant').select('variant').eq('book',tcBook);
+    tcChapters=await tcBookChapters();
+    tcPool=tcPoolFrom();
+    tcRender([...new Set([...(vars||[]).map(v=>v.variant),...tcRows.map(r=>r.variant)])].filter(Boolean));
+    if(tcMsgEl)tcMsgEl.textContent=tcPool.length+' uplassert · Ctrl-dra = kopi';
+    tcReady=true; // hele bordet er på plass – nå kan det redigeres og lagres
+  }finally{if(btn)btn.disabled=false}
 };
-tcBoardEl.addEventListener('blur',e=>{if(e.target.classList&&e.target.classList.contains('tcName'))tcSave()},true);
+tcBoardEl.addEventListener('blur',e=>{if(e.target.classList&&(e.target.classList.contains('tcName')||e.target.classList.contains('tcInp')))tcSave()},true);
 tcLoad();
