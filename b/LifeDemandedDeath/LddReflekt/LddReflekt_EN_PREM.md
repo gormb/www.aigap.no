@@ -2,8 +2,7 @@
 # Loss Post Rationalization
 #### p. 2
 ## Truth and Realization
-🎵 [Yesterday; Beatles](https://aigap.no/myb)
-What is true for me
+What is true for me. Realization comes after the act.
 #### p. 3
 ### Miswired
 🎵 [Remember Me; Blue Boy](https://aigap.no/mrm)
@@ -89,8 +88,7 @@ Is that how it goes when the brain gets bored?
 #### p. 15
 The Body after the
 ## Breakdown
-🎵 [Yesterday; Beatles](https://aigap.no/myb)
-Injury, delirium and rebuilding
+Injury, delirium and rebuilding. The body seen again, after the story is finished.
 #### p. 16
 ### 20 km/h, and bellow
 🎵 [Flower; Moby](https://aigap.no/mfm)
@@ -173,8 +171,7 @@ neutral eyes, and so that life won't be a given, death must become a real possib
 Historical roots of the death of zero-sum The Kill see Ernest Hemingway A cheetah cub that is sick is healed by humans; we hope that one day, when we release it, we will never see it again. If it manages to kill, it is free from our human world and inﬂuence; it returns to nature. Is it through losing our humanity that we appreciate it (in the same way that death gives us perspective on life); is altruism born of killing?
 #### p. 31
 ## Trauma and Evil
-🎵 [Yesterday; Beatles](https://aigap.no/myb)
-Guilt, justice and wounds
+Guilt, justice and wounds. What we do with what hurt.
 #### p. 32
 ### Child abuse and wounds
 🎵 [Hurt; Johnny Cash](https://aigap.no/mhjc)
@@ -259,8 +256,7 @@ The overlap with life under communism is significant. Wondering how much of Norw
 Those who had seen Hulk Hogan in the USA in groups of tens of thousands at stadiums rule our country with justice. That's fine.
 #### p. 44
 ## Love and Loss
-🎵 [Yesterday; Beatles](https://aigap.no/myb)
-That which did not last
+That which did not last. What lasted briefly.
 #### p. 45
 ### As best we could
 🎵 [Strange Little Girl; The Stranglers](https://aigap.no/mslg)
@@ -344,8 +340,7 @@ The nervous system adjusted. Love born under large amounts of morphine, gave eup
 The woman was the world to me, then completely gone. Zero-sum again; her birthdays were not celebrated; mine were. The path we walked together I carry with me; will always celebrate you.
 #### p. 57
 ## Status and Self-Deception
-🎵 [Yesterday; Beatles](https://aigap.no/myb)
-Money, power and post-rationalization
+Money, power and post-rationalization.Explanation came after choice.
 #### p. 58
 ### 200 km/h, and beyond
 🎵 [Battle Without Honor or Humanity; HOTEI](https://aigap.no/mbwhoh)
@@ -416,8 +411,7 @@ Time to tidy up. Fifteen minutes every day between the shower and the front door
 Go!
 #### p. 68
 ## The Book's Method
-🎵 [Yesterday; Beatles](https://aigap.no/myb)
-Music, meta and ending
+Music carries the feeling.
 #### p. 69
 ### Meta for book, music, and more
 🎵 [Bitter Sweet Symphony; The Verve](https://aigap.no/mbss)
