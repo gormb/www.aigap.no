@@ -2,7 +2,8 @@
 # LddPortrett
 #### p. 2
 ## Encounters in Public Places
-People in bars, libraries, gyms and on the street. Glances caught in peripheral vision.
+People in bars, libraries, gyms and on the street.
+Glances caught in peripheral vision.
 #### p. 3
 ### Funny at the gas station
 🎵 [Harder Than You Think; Public Enemy](https://aigap.no/mhtyt)
@@ -173,7 +174,8 @@ He remembers the "Gold Digging Mission" at Ullevål hospital. Where he systemati
 "The scaffolding is standing there. Thanks for talk; I'm done with you".
 #### p. 33
 ## Seducers and Deceivers
-Facade and self-presentation. What works, and what lies.
+Facade and self-presentation.
+What works, and what lies.
 #### p. 34
 ### Micro-relationships
 🎵 [Goth (Slowed + Reverb); Sidewalks and Skeletons](https://aigap.no/mgsr)
@@ -235,7 +237,8 @@ The bartender is probably a good musician and sits playing with the guitar betwe
 Seven or eight girlfriends, a group of women where one lives in Oslo and the rest are staying over, they are from Hamar, Mjøndalen, or similar, and have dressed up to go out. Emilio dances with all of them, and each and every one feels unique and believes they can have him. He goes home to his wife.
 #### p. 45
 ## Women
-Closeness, mirroring and loss. What lasts, and what doesn't.
+Closeness, mirroring and loss.
+What lasts, and what doesn't.
 #### p. 46
 ### Lotte
 🎵 [Carmina Burana: O Fortuna; Carl Orff](https://aigap.no/mcb)
@@ -365,7 +368,7 @@ Love. Loved. Thank you.
 This book is about women and death. What do women have to do with death? Both have to do with life. At any given time, a woman is the most important thing in a man's life, and life cannot exist without death. Even though the woman can represent the opposite of death, both give meaning or make room for life.
 #### p. 73
 ## Toril and Kjell
-The home doctor, the one who makes it, and the one who makes the one who makes.
+The home doctor, the one who makes it, the one who makes the one who makes.
 #### p. 74
 ### Toril MyHomeDoctor
 🎵 [Electric Dreams; Philip Oakey & Giorgio Moroder](https://aigap.no/med)
