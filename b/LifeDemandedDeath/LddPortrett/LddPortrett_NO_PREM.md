@@ -2,8 +2,7 @@
 # Møter fanget av Sidesynet
 #### p. 2
 ## Møter på steder
-🎵 [Yesterday; Beatles](https://aigap.no/myb)
-Barer, bibliotek, gym og gate
+Folk på bar, bibliotek, gym og gate. Blikk som fanges i sidesynet.
 #### p. 3
 ### Vittig på bensinstasjonen
 🎵 [Sola Skinner; Jokke & Valentinerne](https://aigap.no/mss)
@@ -193,8 +192,7 @@ Han tenkte på “Gullgravingsoppdraget” på Ullevål sykehus.
 “Du står i veien, kanskje du vil blokkere døra” sa han.. “Ingen må gå omvei jeg hemmer og forhindrerer ingen”. “Det er bare fordi stilaset står her” sa økonomen triumferende. “Stilaset står der. Takk for praten, jeg er ferdig med å prate med deg”.
 #### p. 33
 ## Forførere og bedragere
-🎵 [Yesterday; Beatles](https://aigap.no/myb)
-Fasade og selvfremstilling
+Fasade og selvfremstilling. Det som virker, og det som lyver.
 #### p. 34
 ### Mikrorelasjoner
 🎵 [Goth (Slowed + Reverb); Sidewalks and Skeletons](https://aigap.no/mgsr)
@@ -261,8 +259,7 @@ Bartenderen er trolig god musiker og sitter og leker med gitaren mellom serverin
 Syv-åtte venninner, en gruppe damer hvorav en bor i Oslo og resten overnatter. De er fra Hamar, Mjøndalen eller lignende og har pyntet seg for å gå ut. Emilio danser med alle, og alle føler seg unike og tror de kan få ham. Han går hjem til kona.
 #### p. 45
 ## Kvinner
-🎵 [Yesterday; Beatles](https://aigap.no/myb)
-Nærhet, speiling og tap
+Nærhet, speiling og tap. Hva som varer, og hva som ikke gjør det.
 #### p. 46
 ### Lotte
 🎵 [Carmina Burana: O Fortuna; Carl Orff](https://aigap.no/mcb)
@@ -440,8 +437,7 @@ Elsker. Elsket. Takk. Vi hadde kommet inn i hverandre. Ikke på den måten man l
 Denne boken er om kvinner og døden. Hva har kvinner med døden å gjøre? Begge deler har med livet å gjøre. På et gitt tidspunkt er en kvinne det viktigste i livet til en mann og liv kan ikke finnes uten død. Selv om kvinnen kan representere det motsatte av død, gir begge mening eller plass til liv.
 #### p. 73
 ## Toril og Kjell
-🎵 [Yesterday; Beatles](https://aigap.no/myb)
-Framtidas hjemmelege
+Hjemmelegen, den som lager den, og den som lager den som lager.
 #### p. 74
 ### Toril HjemmelegenMin
 🎵 [Electric Dreams; Philip Oakey & Giorgio Moroder](https://aigap.no/med)
@@ -490,8 +486,7 @@ Kjell kodet om opplevelsen av søndagens pasientopplevelse.
 Så var det på med ski og ut i bakken. Enda en totimersdag på jobb var fullført.
 #### p. 81
 ## Skadde liv
-🎵 [Yesterday; Beatles](https://aigap.no/myb)
-De som bærer mørket
+De som bærer mørket.
 #### p. 82
 ### Trening
 🎵 [Call on Me; Eric Prydz](https://aigap.no/mcom)
@@ -523,7 +518,7 @@ Quan og Quincy trener klokken 21 for …
 Robin og Rei trener klokken 22 for …
 Shannon og Sydney trener klokken 23 for …
 #### p. 88
-nødvendig    skrivekurs
+nødvendig   skrivekurs
 var der da jeg begynte å leve.
 På nytt.
 kjærlighet jeg gav videre til neste generasjon
