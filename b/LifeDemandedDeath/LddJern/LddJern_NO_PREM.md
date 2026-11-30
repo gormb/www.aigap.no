@@ -3,8 +3,7 @@
 #### p. 2
 Kroppen etter
 ## sammenbruddet
-🎵 [Yesterday; Beatles](https://aigap.no/myb)
-Skade, delir og gjenoppbygging
+Skade, delir og gjenoppbygging. Kroppen som måtte settes sammen igjen.
 #### p. 3
 ### 20 km/t og under
 🎵 [Flower; Moby](https://aigap.no/mfm)
@@ -99,8 +98,7 @@ Frykten, hvis man ikke lar angsten komme frem, kan derfor være en formidabel ki
 Historiske røtter til nulloppsummerings død Drapet bla Ernst Hemmingway En gepard-valp som er syk blir leget av mennesker, vi håper at en gang vi slipper den ut, at vi aldri skal se den igjen. Hvis den klarer å drepe er den fri fra vår menneskelige verden og påvirkning, den går tilbake til naturen. Er det slik at vi gjennom å miste vår menneskelighet setter pris på den, (på samme måte som at død gir oss perspektiv på liv); er altruisme født av drap?
 #### p. 18
 ## Asfalt, fart og motor
-🎵 [Yesterday; Beatles](https://aigap.no/myb)
-Jern og bevegelse
+Fart, motor og jern. Det vakre og det farlige er samme sak.
 #### p. 19
 ### 200 km/t og oppover
 🎵 [Battle Without Honor or Humanity; HOTEI](https://aigap.no/mbwhoh)
@@ -112,6 +110,12 @@ Endelig forsvinner smerter og spenninger i kroppen, det er ikke plass til å ans
 Alle psykiske problemer er irrelevant, smerte også. Den ultimate stillheten ligger midt i et øredøvende bråk man kan høre langt unna, men ikke hvis man sitter der lyden kommer fra. Du trenger ikke Freud eller Jung, du leges. Eller dør.
 Nullsumlivet dør, skapelse uten ødeleggelse blir mulig. Død gir plass til nytt liv.
 #### p. 21
+### Når du åpner øynene er du tilbake
+🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
+Den hyggelige sykehuspresten kom til det lokale vannhullet, vi snakket om ”det ondes problem”; hvordan ondskap kan finnes i en tilværelse der gud er god. Husker ikke hvordan jeg kom inn på det, men sa: “Jeg har selv vært psykotisk, falt i delir etter operasjoner fire år siden". “Det er ikke psykose” sa den erfarne sjelesørgeren. “Man får medisin og blir bra, men maksimalt ti dager”. Jeg nikket bekreftende. “To dager for meg”. Fire dagers samtale, to dagers medisinbruk med det jeg bare kan gjette er en ledende lege på sitt område.
+“Hvordan så han ut?”, jeg kjenner mange ved Rikshospitalet.
+“Det var en kvinne, hun var høy og smart”, jeg beskrev henne i detalj. ”Hun er professor innen dette området, du var en enkel sak for en av hennes kaliber”. Så fikk jeg videresendt en takk til henne. Hun var der, jeg fornektet galskap, valgte livet.
+#### p. 22
 ### Oljen renner ut
 🎵 [Aint no Sunshine When Shes Gone; Bill Withers](https://aigap.no/mans)
 Batteriet på sykkelen er tomt for strøm, jeg rekker ikke lade det opp. Neste gang jeg stopper vil jeg ikke komme i gang.
@@ -120,23 +124,16 @@ Det blir fort sent, sykkelen står parkert over natten.
 Morgen kommer og mobilstarter lånt fra Y er klar, jeg står nær jobben hans. Startkabler og booster er klar og til sammen vet vi hvordan de brukes.
 Det tar en halvtime å lade. La sykkelen gå på tomgang. Denne har for høy romgang, den lader på tomgang.
 Godt å bo der folk ikke stjeler på høylys dag.
-#### p. 22
+#### p. 23
 Det har ikke vært høylys dag, det har vært natt. Sykkelen har stått i sentrum, ikke hjemme. Forskjellen forstår jeg når jeg ser tenningslåsen skadet.
 “Nøkkelen går fint inn” sier jeg til Y. Så vi starter sykkel og lar den gå. I første gir hopper den frem selv med clutchen inne.
 Hjelmen som hang på sykkelen var stjålet så jeg måtte hjem og hente en ekstra. Frem og tilbake; For masete å kjøre rundt i sentrum uten hjelm.
 “Med hettegenser kunne du teoretisk kjørt uten hjelm”, sa Y, men MC ført av noen uten noe på hodet er som å kjøre i bar overkropp. Minner om sydentur.
 Det tok en halv dag å få sykkel inn i venns garage der den nå lekker. Olje.
 Ringer politi og forsikringsselskap mandag, er sesong slutt?
-#### p. 23
-### Når du åpner øynene er du tilbake
-🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
-Den hyggelige sykehuspresten kom til det lokale vannhullet, vi snakket om ”det ondes problem”; hvordan ondskap kan finnes i en tilværelse der gud er god. Husker ikke hvordan jeg kom inn på det, men sa: “Jeg har selv vært psykotisk, falt i delir etter operasjoner fire år siden". “Det er ikke psykose” sa den erfarne sjelesørgeren. “Man får medisin og blir bra, men maksimalt ti dager”. Jeg nikket bekreftende. “To dager for meg”. Fire dagers samtale, to dagers medisinbruk med det jeg bare kan gjette er en ledende lege på sitt område.
-“Hvordan så han ut?”, jeg kjenner mange ved Rikshospitalet.
-“Det var en kvinne, hun var høy og smart”, jeg beskrev henne i detalj. ”Hun er professor innen dette området, du var en enkel sak for en av hennes kaliber”. Så fikk jeg videresendt en takk til henne. Hun var der, jeg fornektet galskap, valgte livet.
 #### p. 24
 ## Kropp, trening og motstand
-🎵 [Yesterday; Beatles](https://aigap.no/myb)
-Det som tåler trøkk
+Trening, ulykke og behandling. Det som tåler trykk er det som står igjen.
 #### p. 25
 ### Trening
 🎵 [Call on Me; Eric Prydz](https://aigap.no/mcom)
@@ -168,7 +165,7 @@ Quan og Quincy trener klokken 21 for …
 Robin og Rei trener klokken 22 for …
 Shannon og Sydney trener klokken 23 for …
 #### p. 31
-nødvendig    skrivekurs
+nødvendig   skrivekurs
 var der da jeg begynte å leve.
 På nytt.
 kjærlighet jeg gav videre til neste generasjon

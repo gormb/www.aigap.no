@@ -3,8 +3,7 @@
 #### p. 2
 The Body after the
 ## Breakdown
-🎵 [Yesterday; Beatles](https://aigap.no/myb)
-Injury, delirium and rebuilding
+Injury, delirium and rebuilding. The body that had to be put back together.
 #### p. 3
 ### 20 km/h, and bellow
 🎵 [Flower; Moby](https://aigap.no/mfm)
@@ -87,8 +86,7 @@ neutral eyes, and so that life won't be a given, death must become a real possib
 Historical roots of the death of zero-sum The Kill see Ernest Hemingway A cheetah cub that is sick is healed by humans; we hope that one day, when we release it, we will never see it again. If it manages to kill, it is free from our human world and inﬂuence; it returns to nature. Is it through losing our humanity that we appreciate it (in the same way that death gives us perspective on life); is altruism born of killing?
 #### p. 18
 ## Asphalt, Speed and Engine
-🎵 [Yesterday; Beatles](https://aigap.no/myb)
-Iron and motion
+Speed, engine and iron. The beautiful and the dangerous are the same thing.
 #### p. 19
 ### 200 km/h, and beyond
 🎵 [Battle Without Honor or Humanity; HOTEI](https://aigap.no/mbwhoh)
@@ -101,6 +99,13 @@ All psychological troubles become irrelevant, pain too.
 Ultimate silence lies at heart of a deafening roar, sound audible from afar, unheard when you are sitting where the noise originates. You do not need Freud nor Jung; you are healed. Or die.
 Zero-sum life dies; creation without destruction becomes possible. Death makes way for new life.
 #### p. 21
+### When you open your eyes, you're back
+🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
+The friendly hospital priest came to the local watering hole; we talked about "the problem of evil"; how evil can exist in an existence where God is good. I don't remember how I got onto it, but I said, "I have myself been psychotic, fell into delirium after operations four years ago." "That's not psychosis," said the experienced spiritual counselor.
+"You get medication and get better, but at most ten days." I nodded in conﬁrmation. "Two days for me." Four days of conversation, two days of medication with what I can only guess is a leading doctor in her ﬁeld.
+"What did he look like?" I know many people at Rikshospitalet.
+"It was a woman; she was tall and smart," I described her in detail. "She is a professor in this ﬁeld; you were an easy case for someone of her caliber." Then I had a thank-you forwarded to her. She was there; I denied madness, chose life.
+#### p. 22
 ### Oil leaks out
 🎵 [Aint no Sunshine When Shes Gone; Bill Withers](https://aigap.no/mans)
 The motorcycle battery is out of power; I don't have time to charge it. The next time I stop, I won't be able to start again.
@@ -110,7 +115,7 @@ It quickly gets late; the bike is parked overnight.
 Morning comes, and the mobile starter borrowed from Y is ready; I'm near his workplace. Jumper cables and booster are ready, and together we know how to use them.
 It takes half an hour to charge. Let the bike idle. This one has too high an idle speed; it charges at idle.
 Good to live where people don't steal in broad daylight.
-#### p. 22
+#### p. 23
 It hasn't been broad daylight; it's been night. The bike has been parked in the city center, not at home. I understand the difference when I see the ignition lock is damaged.
 "The key goes in ﬁne," I say to Y. So we start the bike and let it run. In ﬁrst gear, it jumps forward even with the clutch pulled in.
 The helmet that was hanging on the bike was stolen, so I had to go home and get a spare. Back and forth; too much hassle to ride around the city center without a helmet.
@@ -118,18 +123,10 @@ The helmet that was hanging on the bike was stolen, so I had to go home and get 
 said Y, but an MC ridden by someone with nothing on their head is like riding shirtless. Reminds me of southern trips.
 It took half a day to get the bike into a friend's garage, where it's now leaking. Oil.
 Calling the police and insurance company on Monday; is the season over?
-#### p. 23
-### When you open your eyes, you're back
-🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
-The friendly hospital priest came to the local watering hole; we talked about "the problem of evil"; how evil can exist in an existence where God is good. I don't remember how I got onto it, but I said, "I have myself been psychotic, fell into delirium after operations four years ago." "That's not psychosis," said the experienced spiritual counselor.
-"You get medication and get better, but at most ten days." I nodded in conﬁrmation. "Two days for me." Four days of conversation, two days of medication with what I can only guess is a leading doctor in her ﬁeld.
-"What did he look like?" I know many people at Rikshospitalet.
-"It was a woman; she was tall and smart," I described her in detail. "She is a professor in this ﬁeld; you were an easy case for someone of her caliber." Then I had a thank-you forwarded to her. She was there; I denied madness, chose life.
 #### p. 24
 Body, Training and
 ## Resistance
-🎵 [Yesterday; Beatles](https://aigap.no/myb)
-What withstands a beating
+Training, accident and treatment. What withstands pressure is what remains.
 #### p. 25
 ### Training
 🎵 [Call on Me; Eric Prydz](https://aigap.no/mcom)
@@ -164,8 +161,8 @@ Quan and Quincy train at 21 o'clock for …
 Robin and Rei train at 22 o'clock for …
 Shannon and Sydney train at 23 o'clock for …
 #### p. 31
-Thank you Harald Ellefsen for clothes that gave comfort, and SPECTRAVIDEO 328 which gave career
-Thanks to her who was there when I began to live.
+Thank you Jorunn Greiff Solli and Gro Dahle for Thank you Harald Ellefsen necessary   writing course. for clothes that gave comfort, and SPECTRAVIDEO 328 which gave career
+Thanks to she who was there when I began to live.
 Anew.
 Thanks to grandparents for love I gave the next generation
 #### p. 32
