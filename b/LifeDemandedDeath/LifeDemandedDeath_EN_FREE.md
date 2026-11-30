@@ -3,7 +3,7 @@
 #### p. 2
 ## Zero Sum
 🎵 [Spotify Playlist](https://aigap.no/mlist)
-"Riding my motorcycle from Kiel to Alicante averaging  170 km/h, I could have been arrested all over Europe", I said.
+"Motorcycle from Kiel to Alicante averaging  170 km/h, I could have been arrested all over Europe", I said.
 The lawyer I had just met over a Whisky chuckled.
 "No, you should be dead"
 Maybe so, but I feel nothing anyway, except shame towards my loved ones. Perhaps through Music, I can experience the loss of sanity as sound, time standing still, breakdown and realization.
@@ -996,7 +996,7 @@ Quan and Quincy train at 21 o'clock for …
 Robin and Rei train at 22 o'clock for …
 Shannon and Sydney train at 23 o'clock for …
 #### p. 207
-Thank you Harald Ellefsen for clothes that gave comfort, and SPECTRAVIDEO 328 which gave career
-Thanks to her who was there when I began to live.
+Thank you Jorunn Greiff Solli and Gro Dahle for Thank you Harald Ellefsen necessary   writing course. for clothes that gave comfort, and SPECTRAVIDEO 328 which gave career
+Thanks to she who was there when I began to live.
 Anew.
 Thanks to grandparents for love I gave the next generation
