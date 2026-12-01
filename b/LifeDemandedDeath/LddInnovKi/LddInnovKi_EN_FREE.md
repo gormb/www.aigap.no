@@ -2,8 +2,7 @@
 # Innovation & AI practice
 #### p. 2
 ## The Problem
-🎵 [Yesterday; Beatles](https://aigap.no/myb)
-Wealth that makes us lazy
+When everything works, we stop asking why.
 #### p. 3
 ### Rich and Lazy
 🎵 [Money for Nothing; Dire Straits](https://aigap.no/mmfn)
@@ -21,8 +20,8 @@ He spoke in an ungifted, know-it-all manner about legislation for electric scoot
 She, quick, smart, and reflective, without self-worth. The contrast drained me. Painful to experience our decline.
 #### p. 6
 ## The Mechanism
-🎵 [Yesterday; Beatles](https://aigap.no/myb)
-How bureaucracy kills novelty creation
+No one decides to stop the new.
+It happens through small, sensible choices.
 #### p. 7
 ### Suffocating diamond
 🎵 [Crystalized; The xx](https://aigap.no/mcd)
@@ -69,8 +68,8 @@ The creaking sound of library staff disturbing the writing almost as much as my 
 The lady at the library distributes fruit she has arranged and pierced with small sticks. "They were actually for the children", she smiles and gives them to us adults inside in the fine weather. Now I'm going out into summer traffic, somewhere to resist new contempt for humanity.
 #### p. 13
 ## The Alternative
-🎵 [Yesterday; Beatles](https://aigap.no/myb)
-Novelty creation, not just innovation
+Innovation improves what exists.
+Novelty creation makes what did not exist.
 #### p. 14
 ### Novelty creation at work
 🎵 [On Being Blue; The Art Of Noise](https://aigap.no/mobb)
@@ -89,8 +88,7 @@ Open, You're Mine. Coral at the mercy of calm water for survival; the beautiful 
 Be free, think for yourself. Open up, you are mine. Or captive.
 #### p. 19
 ## The Toolkit
-🎵 [Yesterday; Beatles](https://aigap.no/myb)
-Axes, change and change management
+Change happens in more than one direction.
 #### p. 20
 ### Dimensionality. Axes
 🎵 [Teardrop; Massive Attack](https://aigap.no/mtd)
@@ -125,8 +123,8 @@ ADKAR framework and the "won't, can't"
 framework. The first is useful for reflection; the other for execution.
 #### p. 24
 ## My Part
-🎵 [Yesterday; Beatles](https://aigap.no/myb)
-My contribution and my ambivalence
+Easy to criticize the system.
+Harder to see yourself in the mirror.
 #### p. 25
 ### Professors
 🎵 [Born to Run; Bruce Springsteen](https://aigap.no/mbtr)
@@ -172,5 +170,4 @@ Alcoholism fully developed before the first year in the ER was over.
 Then on with the skis and out on the slopes. Another two-hour workday completed.
 #### p. 34
 ## Conclusion
-🎵 [Yesterday; Beatles](https://aigap.no/myb)
 Openness or passivity

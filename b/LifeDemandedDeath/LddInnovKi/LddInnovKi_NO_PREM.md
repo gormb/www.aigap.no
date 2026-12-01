@@ -2,8 +2,7 @@
 # Innovasjon og KI i praksis
 #### p. 2
 ## Problemet
-🎵 [Yesterday; Beatles](https://aigap.no/myb)
-Rikdom som gjør oss late
+Når alt fungerer, slutter vi å spørre hvorfor.
 #### p. 3
 ### Rik og lat
 🎵 [Money for Nothing; Dire Straits](https://aigap.no/mmfn)
@@ -23,14 +22,14 @@ Han snakket ubegavet allvitende om lovverk for elektriske sparkesykler, forskjel
 Hun kjapp, smart og reflektert, uten egenverd. Kontrasten slet meg ut. Vondt å oppleve vårt forfall.
 #### p. 6
 ## Mekanismen
-🎵 [Yesterday; Beatles](https://aigap.no/myb)
-Hvordan byråkratiet dreper nyskaping
+Ingen tar beslutningen om å stoppe det nye.
+Det skjer gjennom små, fornuftige valg.
 #### p. 7
 ### Kvelende diamant
 🎵 [Crystalized; The xx](https://aigap.no/mcd)
 Det begynner med en markedsundersøkelse, slik former vi folks mentale modell før de svarer. Latest sånn. Legg til et kommentarfelt i tilfelle folk har irrelevante spørsmål eller kommentarer. Blir heldigvis lite utfylt.
 Så dreper vi kime til reell innovasjon med “Triple Diamond”.
-Problemfilter etterfulgt av løsningsfilter som skal gjennom et realiseringsfilter. Slik løser vi et omfang vi vil levere på. Drep kompleksitet! (drap innfører kompliserthet, men “hysj!”)
+Problemfilter etterfulgt av løsningsfilter som skal gjennom et realiseringsfilter. Slik løser vi et omfang vi vil levere på. Drep kompleksitet! (drapet introduserer kompliserthet, men “hysj!”)
 Alle filtre har diktering av oppgave, illusjon av kontroll og gruppeavgjørelse. Tre handlinger tre ganger - Gi problemet retning; påvirk hva som oppfattes relevant - Forankre hos medskaperne; la påvirke avgrenset problem.
 - Kollektiv vurdering; samle til beslutning for neste filter.
 #### p. 8
@@ -71,8 +70,8 @@ Any day”, skrev Douglas Adams for mange år siden. Den knirkende lyden av bibl
 Damen på biblioteket deler ut frukt hun har dandert og penetrert med små pinner. “De var egentlig til barna”, hun smiler og gir det til oss voksne inne i det fine været. Nå skal jeg ut i sommertrafikken, et sted å motstå ny forakt for menneskeheten.
 #### p. 13
 ## Alternativet
-🎵 [Yesterday; Beatles](https://aigap.no/myb)
-Nyskaping, ikke bare innovasjon
+Innovasjon forbedrer det som finnes.
+Nyskaping lager det som ikke fantes.
 #### p. 14
 ### Nyskaping på jobben
 🎵 [On Being Blue; The Art Of Noise](https://aigap.no/mobb)
@@ -104,8 +103,7 @@ Open Your Mind. Vi er fanger av våre mentale modeller, om vi som laksen må sv�
 Open, You’re Mine. Korall prisgitt rolig vann for overlevelse, den vakre skapningen jeg beundrer og setter pris på, er en annen bok. Her dør det gamle for å gi plass til nytt liv. Vær fri, tenk selv. Åpne opp, du er min. Eller fanget.
 #### p. 19
 ## Verktøyet
-🎵 [Yesterday; Beatles](https://aigap.no/myb)
-Akser, endring og endringsledelse
+Endring skjer i flere retninger, ikke bare én.
 #### p. 20
 ### Dimensjonalitet. Akser
 🎵 [Teardrop; Massive Attack](https://aigap.no/mtd)
@@ -143,8 +141,8 @@ Endringsledelse anbefaler jeg for alle, jeg har to versjoner, rammeverket ADKAR 
 Den ene er nyttig for refleksjon, den andre for gjennomføring
 #### p. 24
 ## Min del
-🎵 [Yesterday; Beatles](https://aigap.no/myb)
-Mitt bidrag og min ambivalens
+Lett å kritisere systemet.
+Vanskeligere å se seg selv i speilet.
 #### p. 25
 ### Professorne´
 🎵 [Born to Run; Bruce Springsteen](https://aigap.no/mbtr)
@@ -208,5 +206,4 @@ Kjell kodet om opplevelsen av søndagens pasientopplevelse.
 Så var det på med ski og ut i bakken. Enda en totimersdag på jobb var fullført.
 #### p. 34
 ## Konklusjon
-🎵 [Yesterday; Beatles](https://aigap.no/myb)
 Åpenhet eller passivitet

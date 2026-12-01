@@ -3,8 +3,8 @@
 #### p. 2
 Kroppen etter
 ## sammenbruddet
-🎵 [Yesterday; Beatles](https://aigap.no/myb)
-Skade, delir og gjenoppbygging
+Skade, delir og gjenoppbygging.
+Kroppen som måtte settes sammen igjen.
 #### p. 3
 ### 20 km/t og under
 🎵 [Flower; Moby](https://aigap.no/mfm)
@@ -63,8 +63,8 @@ Døden bla Ernst Hemmingway Død gir mening til livet, ved å oppleve død opple
 (på samme måte som at død gir oss perspektiv på liv); er altruisme født av drap?
 #### p. 18
 ## Asfalt, fart og motor
-🎵 [Yesterday; Beatles](https://aigap.no/myb)
-Jern og bevegelse
+Fart, motor og jern.
+Det vakre og det farlige er samme sak.
 #### p. 19
 ### 200 km/t og oppover
 🎵 [Battle Without Honor or Humanity; HOTEI](https://aigap.no/mbwhoh)
@@ -76,22 +76,22 @@ Endelig forsvinner smerter og spenninger i kroppen, det er ikke plass til å ans
 Alle psykiske problemer er irrelevant, smerte også. Den ultimate stillheten ligger midt i et øredøvende bråk man kan høre langt unna, men ikke hvis man sitter der lyden kommer fra. Du trenger ikke Freud eller Jung, du leges. Eller dør.
 Nullsumlivet dør, skapelse uten ødeleggelse blir mulig. Død gir plass til nytt liv.
 #### p. 21
-### Oljen renner ut
-🎵 [Aint no Sunshine When Shes Gone; Bill Withers](https://aigap.no/mans)
-Godt å bo der folk ikke stjeler på høylys dag.
-#### p. 22
-Det har ikke vært høylys dag, det har vært natt. Sykkelen har stått i sentrum, ikke hjemme. Forskjellen forstår jeg når jeg ser tenningslåsen skadet.
-Ringer politi og forsikringsselskap mandag, er sesong slutt?
-#### p. 23
 ### Når du åpner øynene er du tilbake
 🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
 Den om ”det ondes problem”; hvordan ondskap kan finnes i en tilværelse der gud er god.
 “Det er ikke psykose” sa den erfarne sjelesørgeren.
 Hun var der, jeg fornektet galskap, valgte livet.
+#### p. 22
+### Oljen renner ut
+🎵 [Aint no Sunshine When Shes Gone; Bill Withers](https://aigap.no/mans)
+Godt å bo der folk ikke stjeler på høylys dag.
+#### p. 23
+Det har ikke vært høylys dag, det har vært natt. Sykkelen har stått i sentrum, ikke hjemme. Forskjellen forstår jeg når jeg ser tenningslåsen skadet.
+Ringer politi og forsikringsselskap mandag, er sesong slutt?
 #### p. 24
 ## Kropp, trening og motstand
-🎵 [Yesterday; Beatles](https://aigap.no/myb)
-Det som tåler trøkk
+Trening, ulykke og behandling.
+Det som tåler trykk er det som står igjen.
 #### p. 25
 ### Trening
 🎵 [Call on Me; Eric Prydz](https://aigap.no/mcom)
@@ -123,7 +123,7 @@ Quan og Quincy trener klokken 21 for …
 Robin og Rei trener klokken 22 for …
 Shannon og Sydney trener klokken 23 for …
 #### p. 31
-nødvendig    skrivekurs
+nødvendig   skrivekurs
 var der da jeg begynte å leve.
 På nytt.
 kjærlighet jeg gav videre til neste generasjon
