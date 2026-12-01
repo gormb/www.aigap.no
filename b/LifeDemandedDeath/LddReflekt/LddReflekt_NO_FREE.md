@@ -2,8 +2,7 @@
 # Tap etter rasjonalisering
 #### p. 2
 ## Sannhet og erkjennelse
-Hva som er sant for meg.
-Erkjennelsen kommer etter handlingen.
+Hva som er sant for meg
 #### p. 3
 ### Feilkobla
 🎵 [Remember Me; Blue Boy](https://aigap.no/mrm)
@@ -74,8 +73,7 @@ Er det sånn det går når hjernen kjeder seg?
 #### p. 15
 Kroppen etter
 ## sammenbruddet
-Skade, delir og gjenoppbygging.
-Kroppen sett på nytt, etter at fortellingen er ferdig.
+Skade, delir og gjenoppbygging
 #### p. 16
 ### 20 km/t og under
 🎵 [Flower; Moby](https://aigap.no/mfm)
@@ -134,8 +132,7 @@ Døden bla Ernst Hemmingway Død gir mening til livet, ved å oppleve død opple
 (på samme måte som at død gir oss perspektiv på liv); er altruisme født av drap?
 #### p. 31
 ## Traumer og ondskap
-Skyld, rett og sår.
-Hva vi gjør med det som gjorde vondt.
+Skyld, rett og sår
 #### p. 32
 ### Barnemisbruk og sår
 🎵 [Hurt; Johnny Cash](https://aigap.no/mhjc)
@@ -184,8 +181,7 @@ Overlapp med livet under kommunismen er betydelig. Lurer på hvor mye av norsk k
 De som i USA hadde sett Hulk Hogan, titusenvis på stadion, regjerer landet vårt med deres rettferdighet. Det er greit.
 #### p. 44
 ## Kjærlighet og tap
-Det som ikke varte.
-Det som varte kort.
+Det som ikke varte
 #### p. 45
 ### Så godt vi kunne
 🎵 [Strange Little Girl; The Stranglers](https://aigap.no/mslg)
@@ -243,9 +239,8 @@ Det tok slutt, gleden over tiden vi fikk er alt, og nok. Jeg feirer deg, vakre.
 #### p. 56
 Nullsum igjen; hennes fødselsdager ble ikke feiret, mine ble.
 #### p. 57
-## Status og selvbedrag
-Penger, makt og etterrasjonalisering.
-Forklaringen etter valget.
+## Status og innsikt
+Penger, makt og etterrasjonalisering
 #### p. 58
 ### 200 km/t og oppover
 🎵 [Battle Without Honor or Humanity; HOTEI](https://aigap.no/mbwhoh)
@@ -306,16 +301,24 @@ Av og til er det greit å fokusere på det man kan kontrollere, En IT-sjef hos e
 På tide å rydde. Femten minutter hver dag mellom dusjen og utgangsdøra.
 Go!
 #### p. 68
-## Bokens metode
-Musikken bærer følelsen.
+### Etterklang
+🎵 [Life is People; Bill Fay](https://aigap.no/mlip)
+Jeg får ikke med meg alt som skjer rundtomkring.. Heldigvis.
+Før jeg begynte å skrive  trodde jeg at jeg fikk med meg mer enn andre. Nå mistenker jeg at jeg registrerer mindre. Roen i det å slippe kontrollen. Det er min meditasjon, bedre enn meditasjon.
+Jeg ser folk møtes, fungerer, og ikke. Det er like mye å registrere med meg som dem. Min oppførsel viser like mye liv som andres!
+Musikk får verden til å henge sammen et øyeblikk. Så slipper sammenhengen taket. Det uforutsigbare finner tilbake. Kaos stimulerer til at tankene fornyes. Alt fortsetter, med uten meg.
+Men nå er jeg del av det mer enn en som betrakter. Takk.
 #### p. 69
+## Bokens metode
+Musikk, meta og avslutning
+#### p. 70
 ### Meta for bok, musikk og akser
 🎵 [Bitter Sweet Symphony; The Verve](https://aigap.no/mbss)
 🎵 [Spotify Playlist](https://aigap.no/mlist)
 Bakgrunnsmusikk kan gi stemning til tekst, assosiert musikk dybde og nytt innhold.
 Et eksempel fra film og serier og TV er serien Miami Vice. Jan Hammer, ansvarlig for musikken, så musikken som den tredje hovedrolleinnehaveren i tillegg til Ricardo og Tubbs.
 Filmskapere har både før og etter hatt samme innstilling. I denne boka er musikken til det enkelte kapittel uttrykk for følelser da kapittelet ble skrevet.
-#### p. 70
+#### p. 71
 ### Musikk som følelsesbærer
 🎵 [Revolutionary Etude; Chopin](https://aigap.no/mre)
 Ord på følelser er vanskelig; Vi tenker i stor grad gjennom språket. Konsepter jeg ikke har ord for er vanskelig å fatte for min analytiske hjerne. Følelser er vanskelig å sette ord på og kommunisere til andre. Musikk er en bærer av følelse mellom folk uten ord, man kan dele en følelse gjennom assosiasjoner til musikk. Det blir det ikke presis kommunikasjon, men presisjon er overvurdert. Derfor oppgir jeg musikk som bærer av følelsen i mange underkapitler og kobler historien mot musikken for å kommunisere følelsestilknytningen på nye måter. “Revolutionsetuden, Chopin” ble laget etter en mislykket revolusjon, ironien er ikke tapt for meg.

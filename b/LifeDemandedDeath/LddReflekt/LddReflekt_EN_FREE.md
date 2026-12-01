@@ -2,8 +2,7 @@
 # Loss Post Rationalization
 #### p. 2
 ## Truth and Realization
-What is true for me.
-Realization comes after the act.
+What is true for me
 #### p. 3
 ### Miswired
 🎵 [Remember Me; Blue Boy](https://aigap.no/mrm)
@@ -80,8 +79,7 @@ Is that how it goes when the brain gets bored?
 #### p. 15
 The Body after the
 ## Breakdown
-Injury, delirium and rebuilding.
-The body seen again, after the story is finished.
+Injury, delirium and rebuilding
 #### p. 16
 ### 20 km/h, and bellow
 🎵 [Flower; Moby](https://aigap.no/mfm)
@@ -138,8 +136,7 @@ Death see Ernest Hemingway Death gives meaning to life; by experiencing death, I
 (in the same way that death gives us perspective on life); is altruism born of killing?
 #### p. 31
 ## Trauma and Evil
-Guilt, justice and wounds.
-What we do with what hurt.
+Guilt, justice and wounds
 #### p. 32
 ### Child abuse and wounds
 🎵 [Hurt; Johnny Cash](https://aigap.no/mhjc)
@@ -187,8 +184,7 @@ The overlap with life under communism is significant. Wondering how much of Norw
 Those who had seen Hulk Hogan in the USA in groups of tens of thousands at stadiums rule our country with justice. That's fine.
 #### p. 44
 ## Love and Loss
-That which did not last.
-What lasted briefly.
+That which did not last
 #### p. 45
 ### As best we could
 🎵 [Strange Little Girl; The Stranglers](https://aigap.no/mslg)
@@ -246,9 +242,8 @@ It ended; the joy of the time we had is everything and enough. I praise you, bea
 #### p. 56
 Zero-sum again; her birthdays were not celebrated; mine were.
 #### p. 57
-## Status and Self-Deception
-Money, power and post-rationalization.
-Explanation came after choice.
+## Status and insight
+Money, power and post-rationalization
 #### p. 58
 ### 200 km/h, and beyond
 🎵 [Battle Without Honor or Humanity; HOTEI](https://aigap.no/mbwhoh)
@@ -308,14 +303,21 @@ Sometimes it's okay to focus on what you can control; the IT manager said he had
 Time to tidy up. Fifteen minutes every day between the shower and the front door.
 Go!
 #### p. 68
-## The Book's Method
-Music carries the feeling.
+### Aftermath
+🎵 [Life is People; Bill Fay](https://aigap.no/mlip)
+I don't catch everything that happens around me. Thankfully. Before I began writing, I thought I caught more than others. Now I suspect I register less. The calm in letting go of control. That is my meditation, better than meditation.
+I see people meet, function, and not. There is just as much to register about me as about them. My behavior shows just as much life as others'!
+Music makes the world hang together for a moment. Then the connection lets go. The unpredictable finds its way back. Chaos stimulates my thoughts to renew. Everything continues, with or without me.
+But now I am part of it more than one who observes. Thank you,
 #### p. 69
+## The Book's Method
+Music, meta and ending
+#### p. 70
 ### Meta for book, music, and more
 🎵 [Bitter Sweet Symphony; The Verve](https://aigap.no/mbss)
 🎵 [Spotify Playlist](https://aigap.no/mlist)
 Background music can give atmosphere to the text; associated music can give depth and new content. An example from film and TV series is the show Miami Vice. Jan Hammer, responsible for the music, saw the music as the third lead actor in addition to Ricardo and Tubbs. Filmmakers both before and after have had the same attitude. In this book, the music of each chapter is an expression of feelings when the chapter was written.
-#### p. 70
+#### p. 71
 ### Music as emotional carrier
 🎵 [Revolutionary Etude; Chopin](https://aigap.no/mre)
 Words for emotions are difficult; we think largely through language.
