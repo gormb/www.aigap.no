@@ -124,7 +124,7 @@ window.bookLog=async b=>{const el=document.getElementById('bLog');
 // === book_chapter (TOC per variant; drag subchapters between variants, Ctrl/⌘ = copy) ===
 const tcBoardEl=document.getElementById('tcBoard'),tcMsgEl=document.getElementById('tc_msg');
 const TC_UNPLACED='LddUnplaced';
-let tcBook='LifeDemandedDeath',tcRows=[],tcChapters=[],tcPool=[],tcUnplacedName='Uplassert og ubestemt',tcMods=false,tcReady=false;
+let tcBook='LifeDemandedDeath',tcRows=[],tcChapters=[],tcPool=[],tcUnplacedName='Uplassert og ubestemt',tcMods=false,tcReady=false,tcDragging=false;
 document.addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey)tcMods=true});
 document.addEventListener('keyup',e=>{if(!e.ctrlKey&&!e.metaKey)tcMods=false});
 const tcNorm=s=>String(s||'').replace(/[\u201c\u201d]/g,'"').replace(/[\u2018\u2019]/g,"'").replace(/\u00a0/g,' ').replace(/\s+/g,' ').trim();
@@ -174,31 +174,50 @@ const tcField=(p,i,ph,rows)=>rows // beskrivelsen er flerlinjet (textarea), titt
   ?`<textarea class="tcInp" data-i="${i}" rows="${rows}" placeholder="${ph}" title="${ph}">${esc(p[i])}</textarea>`
   :`<input class="tcInp" type="text" data-i="${i}" placeholder="${ph}" title="${ph}" value="${esc(p[i])}">`;
 const tcCardHTML=(main,subs)=>{const p=tcParts(main);
-  return `<div class="tcMain"><div class="tcHead"><div class="tcFields">${tcField(p,0,'NO tittel')}${tcField(p,2,'EN title')}${tcField(p,1,'NO undertittel',3)}${tcField(p,3,'EN subtitle',3)}</div><button type="button" class="tcBtn" onclick="tcAddSub(this)" title="underkapittel">+</button><button type="button" class="tcBtn" onclick="tcDel(this)" title="slett kapittel">×</button></div><div class="tcSubs">${(subs||[]).map(s=>tcChip(s)).join('')}</div></div>`};
+  return `<div class="tcMain"><div class="tcHead"><span class="tcGripM" title="dra · Ctrl = kopi">⠿</span><div class="tcFields">${tcField(p,0,'NO tittel')}${tcField(p,2,'EN title')}${tcField(p,1,'NO undertittel',3)}${tcField(p,3,'EN subtitle',3)}</div><button type="button" class="tcBtn tcAddSub" onclick="tcAddSub(this)" title="underkapittel">+</button><button type="button" class="tcBtn tcFold" onclick="tcFoldMain(this)" title="brett sammen/ut">▾</button><button type="button" class="tcBtn" onclick="tcDel(this)" title="slett kapittel">×</button></div><div class="tcChapTitle"></div><div class="tcSubs">${(subs||[]).map(s=>tcChip(s)).join('')}</div></div>`};
 // Uplassert er avledet av boken og lagres aldri – derfor bare en etikett, ikke de fire feltene
-const tcUnplacedHTML=()=>`<div class="tcCol tcUp" data-variant="${TC_UNPLACED}" data-unplaced="1"><div class="tcTitle">Uplassert <small>· ${tcPool.length} fra boken</small> <button type="button" class="tcBtn" onclick="tcLoad()" title="hent på nytt fra boken">↻</button></div><div class="tcList"><div class="tcMain"><div class="tcHead"><span class="tcName tcChap">${esc(tcUnplacedName)}</span></div><div class="tcSubs">${tcPool.map(s=>tcChip(s)).join('')}</div></div></div></div>`;
+const tcUnplacedHTML=()=>`<div class="tcCol tcUp" data-variant="${TC_UNPLACED}" data-unplaced="1"><div class="tcTitle"><button type="button" class="tcBtn tcFold" onclick="tcFoldCol(this)" title="brett sammen/ut">▾</button>Uplassert <small>· ${tcPool.length} fra boken</small> <button type="button" class="tcBtn" onclick="tcLoad()" title="hent på nytt fra boken">↻</button></div><div class="tcList"><div class="tcMain"><div class="tcHead"><span class="tcName tcChap">${esc(tcUnplacedName)}</span></div><div class="tcSubs">${tcPool.map(s=>tcChip(s)).join('')}</div></div></div></div>`;
 const tcRender=variants=>{
   const cols=[...variants.filter(v=>v!==TC_UNPLACED).sort((a,b)=>String(a).localeCompare(String(b))),TC_UNPLACED];
   tcBoardEl.innerHTML=cols.map(v=>{
     if(v===TC_UNPLACED)return tcUnplacedHTML();
     const by={},order=[];
     tcRows.filter(r=>r.variant===v).forEach(r=>{if(!(r.mainchapter in by)){by[r.mainchapter]=order.length;order.push({main:r.mainchapter,subs:tcSubs(r)})}else order[by[r.mainchapter]].subs.push(...tcSubs(r))});
-    return `<div class="tcCol" data-variant="${esc(v)}"><div class="tcTitle">${esc(v)} <button type="button" class="tcBtn" onclick="tcAddMain('${q(v)}')" title="nytt kapittel">+</button></div><div class="tcList">${order.map(m=>tcCardHTML(m.main,m.subs)).join('')}</div></div>`;
+    return `<div class="tcCol" data-variant="${esc(v)}"><div class="tcTitle"><button type="button" class="tcBtn tcFold" onclick="tcFoldCol(this)" title="brett sammen/ut">▾</button>${esc(v)} <small>· ${order.length}</small> <button type="button" class="tcBtn" onclick="tcAddMain('${q(v)}')" title="nytt kapittel">+</button></div><div class="tcList">${order.map(m=>tcCardHTML(m.main,m.subs)).join('')}</div></div>`;
   }).join('');
   tcSort();
   tcMarkDups();
 };
-const tcSort=()=>{ // only subchapters are dragged; Ctrl (⌘) keeps a copy behind in the source
+const tcSort=()=>{ // sub- AND main chapters are dragged; Ctrl (⌘) keeps a copy behind in the source
   tcBoardEl.querySelectorAll('.tcSubs').forEach(el=>{if(el._tc)return;el._tc=1;
-    new Sortable(el,{group:{name:'tcSub',pull:true,put:el.closest('.tcCol').dataset.unplaced!=='1'},handle:'.tcGripS',animation:150,onEnd:evt=>{
+    new Sortable(el,{group:{name:'tcSub',pull:true,put:to=>to.el.closest('.tcCol').dataset.unplaced!=='1'&&!to.el.closest('.tcCol').classList.contains('tcCollapsed')},handle:'.tcGripS',animation:150,
+    onStart:()=>{tcDragging=true},
+    onEnd:evt=>{tcDragging=false;
       if(tcMods&&evt.from){const dup=evt.item.cloneNode(true);evt.from.insertBefore(dup,evt.from.children[evt.oldDraggableIndex]||null)}
       tcSave();
     }});});
+  // main chapters: reorder up/down inside a variant, or drag to another variant (Uplassert takes no drops)
+  tcBoardEl.querySelectorAll('.tcCol:not([data-unplaced]) > .tcList').forEach(el=>{if(el._tcM)return;el._tcM=1;
+    new Sortable(el,{group:{name:'tcMain',pull:true,put:to=>!to.el.closest('.tcCol').classList.contains('tcCollapsed')},handle:'.tcGripM',animation:150,
+    onStart:()=>{tcDragging=true},
+    onEnd:evt=>{tcDragging=false;
+      if(tcMods&&evt.from){ // cloneNode copies input *attributes*, not edited values – copy the live values across
+        const dup=evt.item.cloneNode(true),src=evt.item.querySelectorAll('.tcInp');
+        dup.querySelectorAll('.tcInp').forEach((x,i)=>x.value=src[i].value);
+        evt.from.insertBefore(dup,evt.from.children[evt.oldDraggableIndex]||null);
+      }
+      tcSave();
+    }});});
 };
+window.tcFoldCol=btn=>{const col=btn.closest('.tcCol');col.classList.toggle('tcCollapsed');btn.textContent=col.classList.contains('tcCollapsed')?'▸':'▾'};
+window.tcFoldMain=btn=>{const m=btn.closest('.tcMain');const t=m.querySelector('.tcChapTitle'),inp=m.querySelector('.tcFields .tcInp[data-i="0"]');
+  if(t)t.textContent=(inp?tcVal(inp):'')||'(uten tittel)';
+  m.classList.toggle('tcCollapsed');btn.textContent=m.classList.contains('tcCollapsed')?'▸':'▾'};
 window.tcAddMain=v=>{tcBoardEl.querySelector('.tcCol[data-variant="'+v+'"] > .tcList').insertAdjacentHTML('beforeend',tcCardHTML('Nytt kapittel|',[]));tcSort()};
 window.tcAddSub=btn=>{btn.closest('.tcMain').querySelector('.tcSubs').insertAdjacentHTML('beforeend',tcChip('Nytt underkapittel'));tcSort()};
 window.tcDel=btn=>{(btn.closest('.tcChip')||btn.closest('.tcMain')).remove();tcSave()};
 window.tcSave=async()=>{ // one row per chapter, subchapters pipe-delimited (Uplassert is derived, never stored)
+  if(tcDragging)return; // en blur-save midt i en dra-operasjon må ikke skrive om bordet
   if(!tcReady){if(tcMsgEl)tcMsgEl.textContent='vent – bordet lastes';return} // aldri skriv et halvlastet bord (tcSave sletter ellers alle radene og setter inn på nytt)
   const rows=[];
   tcBoardEl.querySelectorAll('.tcCol:not([data-unplaced])').forEach(col=>{
@@ -209,6 +228,11 @@ window.tcSave=async()=>{ // one row per chapter, subchapters pipe-delimited (Upl
       rows.push({book:tcBook,variant:variant,mainchapter:main,subchapters:subs.join('|'),ord:i});
     });
   });
+  // samme variant+tittel er samme primærnøkkel – avbryt før sletting så bordet ikke tømmes ved kollisjon
+  const seen=new Set();
+  for(const r of rows){const k=r.variant+'\u0000'+r.mainchapter;
+    if(seen.has(k)){alert('To hovedkapitler i «'+r.variant+'» har samme tittel – slå dem sammen eller gi dem ulik tittel:\n'+(r.mainchapter||'(uten tittel)').replace(/\|/g,' | '));return}
+    seen.add(k)}
   const d=await db();
   const del=await d.from('book_chapter').delete().eq('book',tcBook);
   if(del.error){alert(del.error.message);return}
@@ -216,7 +240,9 @@ window.tcSave=async()=>{ // one row per chapter, subchapters pipe-delimited (Upl
   tcRows=rows;
   tcPool=tcPoolFrom();
   const up=tcBoardEl.querySelector('.tcCol[data-unplaced]');
+  const upFolded=up&&up.classList.contains('tcCollapsed');
   if(up)up.outerHTML=tcUnplacedHTML();
+  if(upFolded){const u=tcBoardEl.querySelector('.tcCol[data-unplaced]');u.classList.add('tcCollapsed');u.querySelector('.tcFold').textContent='▸'}
   tcSort();
   tcMarkDups();
   if(tcMsgEl)tcMsgEl.textContent='lagret '+new Date().toLocaleTimeString();

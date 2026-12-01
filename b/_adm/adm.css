@@ -15,7 +15,13 @@ textarea.tcInp{resize:vertical;line-height:1.2}
 .tcInp::placeholder{color:#aaa}
 .tcSubs{min-height:1.5rem;min-width:0;display:flex;flex-wrap:wrap;align-content:flex-start;gap:.15rem}
 .tcChip{display:inline-flex;align-items:flex-start;gap:.2rem;max-width:100%;border:1px solid #e2e2e2;border-radius:3px;background:#fff;padding:0 .2rem}
-.tcGripS{cursor:grab;color:#aaa;user-select:none}
+.tcGripS,.tcGripM{cursor:grab;color:#aaa;user-select:none}
+.tcMain.tcCollapsed{grid-template-columns:1fr}
+.tcMain.tcCollapsed .tcFields,.tcMain.tcCollapsed .tcSubs,.tcMain.tcCollapsed .tcAddSub{display:none}
+.tcChapTitle{display:none;font-weight:600;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tcMain.tcCollapsed .tcChapTitle{display:block}
+.tcCol.tcCollapsed{flex:0 0 auto}
+.tcCol.tcCollapsed .tcList{display:none}
 .tcName{flex:1;min-width:3rem;outline:none;white-space:pre-wrap;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .tcName:focus{display:block;-webkit-line-clamp:unset;overflow:visible}
 .tcChap{font-weight:600}

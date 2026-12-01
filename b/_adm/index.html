@@ -6,7 +6,7 @@
 
 <script src="https://aigap.no/db.js?v=8"></script>
 <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.6/Sortable.min.js"></script>
-<link rel="stylesheet" href="adm.css?v=5">
+<link rel="stylesheet" href="adm.css?v=6">
 </head>
 <body>
 <details>
@@ -135,7 +135,7 @@ create policy book_variant_all on public.book_variant for all using (true) with 
 </details>
 <hr>
 <details>
-<summary>adm; book_chapter (TOC per variant – dra underkapitler mellom varianter; Ctrl = kopi)</summary>
+<summary>adm; book_chapter (TOC per variant – dra hoved- og underkapitler mellom varianter; Ctrl = kopi; ▾/▸ = brett sammen)</summary>
 <form onsubmit="return false">
   <table><tr>
     <td>book <input id="tc_book" value="LifeDemandedDeath"></td>
@@ -185,6 +185,6 @@ create policy usage_all on public.usage for all using (true) with check (true);<
 </details>
 <div id="gridU"></div>
 </details>
-<script type="module" src="adm.js?v=15"></script>
+<script type="module" src="adm.js?v=16"></script>
 </body>
 </html>
