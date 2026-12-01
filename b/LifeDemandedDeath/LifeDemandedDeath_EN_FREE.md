@@ -717,11 +717,11 @@ Concepts I have no words for are difficult for my analytical brain to grasp. Emo
 Emotions are something too big to fit into my brain, like a monotheistic God. The need for a God arises when we cannot fill our brains without them breaking.
 #### p. 157
 ### Aftermath
-🎵 [Life is People, Bill Fay](https://aigap.no/mlip)
-I don't catch everything that happens around me. Thankfully. Before, I thought I caught more than others did. Now I suspect I register less than average. The calm in that is like the calm of letting go of control; it is, and is better than, meditation.
-Where I see people meet, people function, and don't, there is just as much to register about me and my behavior. Just as alive as others!
-Music suddenly makes the whole world hang together for a moment. Then the connections let go, and the unpredictable real finds its way back. The chaos stimulates the thought models to renew. Everything continues, with or without analysis.
-Glad to be part of it rather than observing. Thank you.
+🎵 [Life is People; Bill Fay](https://aigap.no/mlip)
+I don't catch everything that happens around me. Thankfully. Before I began writing, I thought I caught more than others. Now I suspect I register less. The calm in letting go of control. That is my meditation, better than meditation.
+I see people meet, function, and not. There is just as much to register about me as about them. My behavior shows just as much life as others'!
+Music makes the world hang together for a moment. Then the connection lets go. The unpredictable finds its way back. Chaos stimulates my thoughts to renew. Everything continues, with or without me.
+But now I am part of it more than one who observes. Thank you,
 #### p. 158
 ## Unplaced & undecided
 🎵 [Yesterday; Beatles](https://aigap.no/myb)

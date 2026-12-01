@@ -731,7 +731,7 @@ Ord på følelser er vanskelig; Vi tenker i stor grad gjennom språket. Konsepte
 Følelser er noe som er for stort til å passe inn i min hjerne, som med en monotistisk Gud. Behov for en Gud kommer når vi ikke kan fylle hjernen uten at den går i stykker.
 #### p. 157
 ### Etterklang
-🎵 [Life is People, Bill Fay](https://aigap.no/mlip)
+🎵 [Life is People; Bill Fay](https://aigap.no/mlip)
 Jeg får ikke med meg alt som skjer rundt meg.. Heldigvis. Før jeg begynte å skrive  trodde jeg at jeg fikk med meg mer enn andre. Nå mistenker jeg at jeg registrerer mindre. Roen i det å slippe kontrollen. Det er min meditasjon, bedre enn meditasjon.
 Jeg ser folk møtes, fungerer, og ikke. Det er like mye å registrere med meg som dem. Min oppførsel viser like mye liv som andres!
 Musikk får verden til å henge sammen et øyeblikk. Så slipper sammenhengen taket. Det uforutsigbare finner tilbake. Kaos stimulerer til at tankene mine fornyes. Alt fortsetter, med eller uten meg.
