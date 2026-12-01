@@ -733,10 +733,10 @@ Følelser er noe som er for stort til å passe inn i min hjerne, som med en mono
 ### Etterklang
 🎵 [Life is People; Bill Fay](https://aigap.no/mlip)
 Jeg får ikke med meg alt som skjer rundtomkring.. Heldigvis.
-Før jeg begynte å skrive  trodde jeg at jeg fikk med meg mer enn andre. Nå mistenker jeg at jeg registrerer mindre. Roen i det å slippe kontrollen. Det er min meditasjon, bedre enn meditasjon.
+Før jeg begynte å skrive trodde jeg at jeg fikk med meg mer enn andre. Nå mistenker jeg at jeg registrerer mindre. Roen i det å slippe kontrollen. Det er min meditasjon, bedre enn meditasjon.
 Jeg ser folk møtes, fungerer, og ikke. Det er like mye å registrere med meg som dem. Min oppførsel viser like mye liv som andres!
 Musikk får verden til å henge sammen et øyeblikk. Så slipper sammenhengen taket. Det uforutsigbare finner tilbake. Kaos stimulerer til at tankene fornyes. Alt fortsetter, med uten meg.
-Men nå er jeg del av det mer enn en som betrakter. Takk.
+Men nå er jeg del av det mer enn en som betrakter. Takk,-
 #### p. 158
 ## Uplassert og ubestemt
 🎵 [Yesterday; Beatles](https://aigap.no/myb)
