@@ -76,8 +76,10 @@ window.saveVr=async e=>{e.preventDefault();
   await (await db()).from('book_variant').upsert({book:vr_book.value.trim(),variant:vr_variant.value.trim(),title_no:vr_title_no.value.trim(),title_en:vr_title_en.value.trim(),description:vr_desc.value.trim(),dtfrom:utc(vr_dtFrom.value)||new Date().toISOString(),dtto:utc(vr_dtTo.value)||'2099-12-31T23:59:59Z'});
   resetVr();tcLoad();tcMsg('variant lagret')};
 // Create: dispatcher build-variant.yml – den skriver b/<book>/<variant>/<variant>.{md,pdf} og committer
-window.buildVr=async(b,v)=>{
-  tcMsg(`${esc(v)}: dispatcher …`);
+// Statusen skrives ved knappen (alltid synlig i treet) og i den globale statuslinjen
+window.buildVr=async(btn,b,v)=>{
+  const show=h=>{const e=btn&&btn.closest('.tcVarBody')&&btn.closest('.tcVarBody').querySelector('.tcVarMsg');if(e)e.innerHTML=h;tcMsg(h)};
+  show(`${esc(v)}: dispatcher …`);
   try{
     const{data,error}=await (await db()).from('cfg').select('val').eq('id','ghtoken').single();
     if(error||!(data&&data.val))throw new Error('mangler cfg-rad id=ghtoken (GitHub-token med Actions: write)');
@@ -86,8 +88,8 @@ window.buildVr=async(b,v)=>{
       headers:{Authorization:'Bearer '+data.val,Accept:'application/vnd.github+json','Content-Type':'application/json'},
       body:JSON.stringify({ref:'main',inputs:{book:b,variant:v}})});
     if(r.status!==204)throw new Error('github: '+((await r.json().catch(()=>({}))).message||r.status));
-    tcMsg(`${esc(v)}: bygg startet → <a href="https://github.com/gormb/www.aigap.no/actions/workflows/build-variant.yml" target="_blank">se kjøringen ↗</a> · skriver b/${esc(b)}/${esc(v)}/<b>${esc(v)}</b>.md + .pdf`);
-  }catch(e){tcMsg(`${esc(v)}: ${esc(e.message)}`)}
+    show(`${esc(v)}: bygg startet → <a href="https://github.com/gormb/www.aigap.no/actions/workflows/build-variant.yml" target="_blank">se kjøringen ↗</a> · skriver b/${esc(b)}/${esc(v)}/<b>${esc(v)}</b>.md + .pdf`);
+  }catch(e){show(`${esc(v)}: ${esc(e.message)}`)}
 };
 resetVr();
 // === usage (logg) – gruppert (bok → kode) og utvidbar ===
@@ -115,7 +117,7 @@ window.bookLog=async b=>{const el=document.getElementById('bLog');
 // === book_chapter (TOC: bok → variant → hovedkapittel → underkapittel; dra = flytt, Ctrl/⌘ = kopi) ===
 const tcBoardEl=document.getElementById('tcBoard');
 const TC_UNPLACED='LddUnplaced';
-let tcVers={},tcChapRows=[],tcBooks=[],tcChapters={},tcPools={},tcUnplacedNames={},tcMods=false,tcReady=false,tcDragging=false;
+let tcVers={},tcChapRows=[],tcBooks=[],tcChapters={},tcMods=false,tcReady=false,tcDragging=false;
 document.addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey)tcMods=true});
 document.addEventListener('keyup',e=>{if(!e.ctrlKey&&!e.metaKey)tcMods=false});
 const tcMsg=h=>{const e=document.getElementById('vrMsg');if(e)e.innerHTML=h};
@@ -132,29 +134,19 @@ const tcText=el=>{ // contenteditable → text med CR bevart (textContent mister
   return s.replace(/\u00a0/g,' ').replace(/[ \t]+\n/g,'\n').replace(/\n{3,}/g,'\n\n').replace(/^\s+|\s+$/g,'');
 };
 const tcSubs=r=>String(r.subchapters||'').split('|').map(s=>s.trim()).filter(Boolean);
-const tcBookChapters=async book=>{ // bokens egne ## / ### overskrifter, lest fra boken (md)
-  if(tcChapters[book])return tcChapters[book];
-  let out=[];
+const tcBookChapters=async book=>{ // bokens egne ## / ### overskrifter, lest på nytt fra boken (md) hver gang
   for(const ed of ['NO_PREM','NO_FREE','EN_PREM','EN_FREE']){
     try{const r=await fetch(`../${book}/${book}_${ed}.md`,{cache:'no-store'});if(!r.ok)continue;
       const ch=[];let cur=null;
       (await r.text()).split('\n').forEach(l=>{const m=l.match(/^(#{2,3})\s+(.*)$/);if(!m)return;
         const t=tcNorm(m[2].replace(/\s*#+\s*$/,''));
         if(m[1]==='##'){cur={name:t,subs:[]};ch.push(cur)}else if(cur)cur.subs.push(t)});
-      if(ch.length){out=ch;break}
+      if(ch.length)return ch;
     }catch(e){}
   }
-  tcChapters[book]=out;return out;
+  return [];
 };
-const tcPoolFor=book=>{ // uplassert = underkapittel i boken som ikke er plassert i en variant
-  const placed=new Set(tcChapRows.filter(r=>r.variant!==TC_UNPLACED).flatMap(tcSubs).map(tcNorm));
-  const chs=tcChapters[book]||[];
-  const up=chs.find(c=>/uplassert|ubestemt/i.test(c.name));
-  if(up)tcUnplacedNames[book]=up.name;
-  const seen=new Set(),out=[];
-  chs.forEach(c=>c.subs.forEach(s=>{const k=tcNorm(s);if(!placed.has(k)&&!seen.has(k)){seen.add(k);out.push(s)}}));
-  return out;
-};
+const tcTOC=book=>tcChapters[book]||[]; // hele bokens kapittelliste (alle hoved- og underkapitler)
 const tcVarsOf=book=>{ // varianter fra book_variant + ev. varianter som bare finnes i book_chapter
   const s=new Set(Object.keys(tcVers[book]||{}));
   tcChapRows.forEach(r=>{if(r.book===book&&r.variant&&r.variant!==TC_UNPLACED)s.add(r.variant)});
@@ -174,19 +166,34 @@ const tcVal=el=>el&&(el.tagName==='INPUT'||el.tagName==='TEXTAREA')?el.value:tcT
 const tcField=(p,i,ph,rows)=>rows // undertittelen er flerlinjet (textarea), tittelen enlinjet (input)
   ?`<textarea class="tcInp" data-i="${i}" rows="${rows}" placeholder="${ph}" title="${ph}">${esc(p[i])}</textarea>`
   :`<input class="tcInp" type="text" data-i="${i}" placeholder="${ph}" title="${ph}" value="${esc(p[i])}">`;
-const tcCardHTML=(main,subs)=>{const p=tcParts(main); // hovedkapittel starter sammenbrettet
-  return `<div class="tcMain tcCollapsed"><div class="tcHead"><span class="tcGripM" title="dra · Ctrl = kopi">⠿</span><div class="tcFields">${tcField(p,0,'NO tittel')}${tcField(p,2,'EN title')}${tcField(p,1,'NO undertittel',3)}${tcField(p,3,'EN subtitle',3)}</div><button type="button" class="tcBtn tcAddSub" onclick="tcAddSub(this)" title="nytt underkapittel">+</button><button type="button" class="tcBtn tcFold" onclick="tcFoldMain(this)" title="brett sammen/ut">▸</button><button type="button" class="tcBtn" onclick="tcDel(this)" title="slett kapittel">×</button></div><div class="tcChapTitle">${esc(p[0])||'(uten tittel)'}</div><div class="tcSubs">${(subs||[]).map(tcChip).join('')}</div></div>`};
+const tcCardHTML=(main,subs)=>{const p=tcParts(main);
+  return `<div class="tcMain tcCollapsed"><div class="tcHead"><span class="tcGripM" title="dra · Ctrl = kopi">⠿</span><div class="tcChapTitle">${esc(p[0])||'(uten tittel)'}</div><div class="tcFields">${tcField(p,0,'NO tittel')}${tcField(p,2,'EN title')}${tcField(p,1,'NO undertittel',3)}${tcField(p,3,'EN subtitle',3)}</div><button type="button" class="tcBtn tcAddSub" onclick="tcAddSub(this)" title="nytt underkapittel">+</button><button type="button" class="tcBtn tcFold" onclick="tcFoldMain(this)" title="brett sammen/ut">▸</button><button type="button" class="tcBtn" onclick="tcDel(this)" title="slett kapittel">×</button></div><div class="tcSubs">${(subs||[]).map(tcChip).join('')}</div></div>`};
 const tcVarHTML=(book,vr)=>{ // én variant = ett <details>, sammenbrettet som standard
   const rows=tcChapRows.filter(r=>r.book===book&&r.variant===vr);const by={},order=[];
   rows.forEach(r=>{if(!(r.mainchapter in by)){by[r.mainchapter]=order.length;order.push({main:r.mainchapter,subs:tcSubs(r)})}else order[by[r.mainchapter]].subs.push(...tcSubs(r))});
   const m=(tcVers[book]||{})[vr]||{},t=[m.title_no,m.title_en].filter(Boolean).join(' / ');
   const span=(m.dtfrom||m.dtto)?`<small>· ${esc((m.dtfrom||'').slice(0,10))} → ${esc((m.dtto||'').slice(0,10))}</small>`:'';
-  return `<details class="tcVar" data-variant="${esc(vr)}"><summary><b>${esc(vr)}</b>${t?` <small>· ${esc(t)}</small>`:''} <small class="tcCapCount">· ${order.length} kap</small></summary><div class="tcVarBody"><div class="tcVarBar"><a href="${esc(vrUrl(book,vr))}" target="_blank" title="åpne varianten i leseren">View ↗</a><button type="button" onclick="buildVr('${q(book)}','${q(vr)}')" title="bygg varianten som md + pdf (GitHub Actions)">Create</button><button type="button" onclick="editVr('${q(book)}','${q(vr)}')" title="rediger varianten i skjemaet over">✎</button><button type="button" onclick="tcAddMain(this)" title="nytt hovedkapittel">+ kapittel</button><button type="button" onclick="tcDelVar(this)" title="slett varianten">× variant</button>${span}</div><div class="tcList">${order.map(o=>tcCardHTML(o.main,o.subs)).join('')}</div></div></details>`;
+  return `<details class="tcVar" data-variant="${esc(vr)}"><summary><b>${esc(vr)}</b>${t?` <small>· ${esc(t)}</small>`:''} <small class="tcCapCount">· ${order.length} kap</small></summary><div class="tcVarBody"><div class="tcVarBar"><a href="${esc(vrUrl(book,vr))}" target="_blank" title="åpne varianten i leseren">View ↗</a><button type="button" onclick="buildVr(this,'${q(book)}','${q(vr)}')" title="bygg varianten som md + pdf (GitHub Actions)">Create</button><button type="button" onclick="editVr('${q(book)}','${q(vr)}')" title="rediger varianten i skjemaet over">✎</button><button type="button" onclick="tcAddMain(this)" title="nytt hovedkapittel">+ kapittel</button><button type="button" onclick="tcDelVar(this)" title="slett varianten">× variant</button><span class="tcVarMsg"></span>${span}</div><div class="tcList">${order.map(o=>tcCardHTML(o.main,o.subs)).join('')}</div></div></details>`;
 };
-// Uplassert er avledet av boken og lagres aldri – derfor bare en etikett, ikke de fire feltene
-const tcUpVarHTML=book=>`<details class="tcVar tcUp" data-variant="${TC_UNPLACED}" data-unplaced="1"><summary><b>Uplassert</b> <small class="tcUpCount">· ${(tcPools[book]||[]).length} fra boken</small> <button type="button" class="tcBtn" onclick="event.preventDefault();event.stopPropagation();tcLoad(true)" title="hent på nytt fra boken">↻</button></summary><div class="tcVarBody"><div class="tcList"><div class="tcMain"><div class="tcHead"><span class="tcName tcChap">${esc(tcUnplacedNames[book]||'Uplassert og ubestemt')}</span></div><div class="tcSubs">${(tcPools[book]||[]).map(tcChip).join('')}</div></div></div></div></details>`;
+// Uplassert = ÉN «Uplassert»-hovedkapittel med de underkapitlene i boken som ennå ikke er plassert i en variant
+const tcUpName=book=>{const c=tcTOC(book).find(x=>/uplassert|ubestemt/i.test(x.name));return c?c.name:'Uplassert og ubestemt'};
+const tcUpPool=book=>{ // alle underkapitler i boken som ikke finnes i en variant
+  const placed=new Set();
+  tcChapRows.filter(r=>r.book===book&&r.variant!==TC_UNPLACED).forEach(r=>tcSubs(r).forEach(x=>placed.add(tcNorm(x))));
+  const seen=new Set(),out=[];
+  tcTOC(book).forEach(c=>c.subs.forEach(s=>{const k=tcNorm(s);if(!placed.has(k)&&!seen.has(k)){seen.add(k);out.push(s)}}));
+  return out;
+};
+const tcUpListHTML=book=>`<div class="tcMain"><div class="tcHead"><span class="tcName tcChap">${esc(tcUpName(book))}</span></div><div class="tcSubs">${tcUpPool(book).map(tcChip).join('')}</div></div>`;
+const tcUpVarHTML=book=>`<details class="tcVar tcUp" data-variant="${TC_UNPLACED}" data-unplaced="1"><summary><b>Uplassert</b> <small class="tcUpCount">· ${tcUpPool(book).length} fra boken</small> <button type="button" class="tcBtn" onclick="event.preventDefault();event.stopPropagation();tcLoad(true)" title="les bokens .md på nytt">↻</button></summary><div class="tcVarBody"><div class="tcList">${tcUpListHTML(book)}</div></div></details>`;
+const tcRefreshUps=()=>{ // oppdater listen – den krymper etter hvert som noe plasseres i en variant
+  tcBoardEl.querySelectorAll('.tcBook').forEach(bk=>{const book=bk.dataset.book,up=bk.querySelector('.tcVar[data-unplaced]');if(!up)return;
+    const list=up.querySelector(':scope > .tcVarBody > .tcList');if(list)list.innerHTML=tcUpListHTML(book);
+    const c=up.querySelector('.tcUpCount');if(c)c.textContent='· '+tcUpPool(book).length+' fra boken';
+  });
+};
 const tcBookHTML=book=>{const vars=tcVarsOf(book); // bok = åpen som standard, slik at bok-variant-nivået vises
-  return `<details class="tcBook" data-book="${esc(book)}" open><summary>📕 <b>${esc(book)}</b> <small>· ${vars.length} varianter</small></summary>${vars.map(v=>tcVarHTML(book,v)).join('')}${(tcChapters[book]||[]).length?tcUpVarHTML(book):''}</details>`};
+  return `<details class="tcBook" data-book="${esc(book)}" open><summary>📕 <b>${esc(book)}</b> <small>· ${vars.length} varianter</small></summary>${vars.map(v=>tcVarHTML(book,v)).join('')}${tcUpVarHTML(book)}</details>`};
 const tcRender=()=>{tcBoardEl.innerHTML=tcBooks.length?tcBooks.map(tcBookHTML).join(''):'<p>(ingen bøker med varianter)</p>';tcSort();tcMarkDups()};
 const sameBook=(to,from)=>{const a=from.el.closest('.tcBook'),b=to.el.closest('.tcBook');return !!a&&!!b&&a.dataset.book===b.dataset.book};
 const tcSort=()=>{ // under- og hovedkapitler dras; Ctrl (⌘) beholder en kopi i kilden
@@ -248,11 +255,10 @@ window.tcSave=async()=>{ // én rad per kapittel; Uplassert er avledet og lagres
   }
   tcChapRows=perBook.flatMap(([,rows])=>rows);
   tcBoardEl.querySelectorAll('.tcBook').forEach(bk=>{const book=bk.dataset.book;
-    tcPools[book]=tcPoolFor(book);
-    const up=bk.querySelector('.tcVar[data-unplaced]');
-    if(up){const s=up.querySelector('.tcSubs');if(s)s.innerHTML=(tcPools[book]||[]).map(tcChip).join('');const c=up.querySelector('.tcUpCount');if(c)c.textContent='· '+(tcPools[book]||[]).length+' fra boken'}
     bk.querySelectorAll('.tcVar:not([data-unplaced])').forEach(vn=>{const n=vn.querySelectorAll(':scope > .tcVarBody > .tcList > .tcMain').length;const c=vn.querySelector('.tcCapCount');if(c)c.textContent='· '+n+' kap'});
   });
+  tcRefreshUps(); // kilden fylles på igjen (den er avledet av boken, ikke av radene)
+  tcSort();
   tcMarkDups();
   tcMsg('lagret '+new Date().toLocaleTimeString());
 };
@@ -261,17 +267,18 @@ window.tcLoad=async fresh=>{
   const btn=document.getElementById('tc_reload');if(btn)btn.disabled=true;
   tcBoardEl.innerHTML='<p class="soon">laster …</p>';
   try{
-    if(fresh)tcChapters={};
     const d=await db();
     const{data:vers,error:ev}=await d.from('book_variant').select('*').order('book',{ascending:true}).order('variant',{ascending:true});
     if(ev){tcBoardEl.innerHTML=`<p class="exp">${ev.message}</p>`;return}
     const{data:rows,error:er}=await d.from('book_chapter').select('*').order('book',{ascending:true}).order('ord',{ascending:true});
     if(er){tcBoardEl.innerHTML=`<p class="exp">${er.message}</p>`;return}
+    const{data:bks}=await d.from('book_versions').select('book'); // alle bøker systemet kjenner – alle får en Uplassert
     tcVers={};(vers||[]).forEach(v=>{(tcVers[v.book]=tcVers[v.book]||{})[v.variant]=v});
     tcChapRows=rows||[];
-    tcBooks=[...new Set([...(vers||[]).map(v=>v.book),...tcChapRows.map(r=>r.book)].filter(Boolean))].sort((a,b)=>String(a).localeCompare(String(b)));
-    await Promise.all(tcBooks.map(b=>tcBookChapters(b)));
-    tcPools={};tcBooks.forEach(b=>tcPools[b]=tcPoolFor(b));
+    tcBooks=[...new Set([...(bks||[]).map(b=>b.book),...(vers||[]).map(v=>v.book),...tcChapRows.map(r=>r.book)].filter(Boolean))].sort((a,b)=>String(a).localeCompare(String(b)));
+    // alltid fersk kapittelliste fra bokens .md (fanger endringer; «↻» og «Reload» gjør det samme)
+    tcChapters={};
+    await Promise.all(tcBooks.map(async b=>{tcChapters[b]=await tcBookChapters(b)}));
     tcRender();
     tcMsg(tcChapRows.length+' kapitler · Ctrl-dra = kopi');
     tcReady=true;

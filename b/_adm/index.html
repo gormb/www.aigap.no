@@ -6,7 +6,7 @@
 
 <script src="https://aigap.no/db.js?v=8"></script>
 <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.6/Sortable.min.js"></script>
-<link rel="stylesheet" href="adm.css?v=7">
+<link rel="stylesheet" href="adm.css?v=9">
 </head>
 <body>
 <details>
@@ -114,7 +114,7 @@ create policy book_versions_all on public.book_versions for all using (true) wit
     <td><button>Add / Update variant</button> <button type="button" onclick="resetVr()">New</button></td>
   </tr></table>
 </form>
-<p class="tcHint">Treet under viser <b>bok → variant → hovedkapittel → underkapittel</b>. Klikk ▸ for å brette ut. Dra hoved-/underkapitler for å flytte dem (hold <b>Ctrl/⌘</b> for å beholde en kopi). Alt lagres automatisk. ✎ laster varianten inn i skjemaet over for redigering.</p>
+<p class="tcHint">Treet viser <b>bok → variant → hovedkapittel → underkapittel</b>. Klikk ▸ for å brette ut. <b>Uplassert</b> er ett kort med de underkapitlene i boken som ennå ikke er plassert i en variant (lest fra bokens .md) – dra dem derfra og inn i en variant (hold <b>Ctrl/⌘</b> for kopi). Alt lagres automatisk. ✎ laster varianten inn i skjemaet over for redigering.</p>
 <div id="vrMsg"></div>
 <p><button type="button" id="tc_reload" onclick="tcLoad(true)">Reload ⟳</button></p>
 <div id="tcBoard"></div>
@@ -173,6 +173,6 @@ create policy usage_all on public.usage for all using (true) with check (true);<
 </details>
 <div id="gridU"></div>
 </details>
-<script type="module" src="adm.js?v=17"></script>
+<script type="module" src="adm.js?v=21"></script>
 </body>
 </html>
