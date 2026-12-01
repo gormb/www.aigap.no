@@ -6,7 +6,7 @@
 
 <script src="https://aigap.no/db.js?v=8"></script>
 <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.6/Sortable.min.js"></script>
-<link rel="stylesheet" href="adm.css?v=6">
+<link rel="stylesheet" href="adm.css?v=7">
 </head>
 <body>
 <details>
@@ -101,7 +101,7 @@ create policy book_versions_all on public.book_versions for all using (true) wit
 </details>
 <hr>
 <details>
-<summary>adm; book_variant (varianter per book, gir EN+NO og FREE+PREM)</summary>
+<summary>adm; book_variant + book_chapter (varianter og TOC: bok → variant → hoved- → underkapittel · dra = flytt, Ctrl = kopi, ▸/▾ = brett)</summary>
 <form id="fVr" onsubmit="saveVr(event)">
   <table><tr>
     <td>book <input id="vr_book" required placeholder="LifeDemandedDeath"></td>
@@ -111,11 +111,13 @@ create policy book_versions_all on public.book_versions for all using (true) wit
     <td>description <input id="vr_desc" placeholder="valgfri"></td>
     <td>from <input id="vr_dtFrom" type="datetime-local"></td>
     <td>to <input id="vr_dtTo" type="datetime-local"></td>
-    <td><button>Save</button> <button type="button" onclick="resetVr()">New</button></td>
+    <td><button>Add / Update variant</button> <button type="button" onclick="resetVr()">New</button></td>
   </tr></table>
 </form>
-<div id="gridVr"></div>
+<p class="tcHint">Treet under viser <b>bok → variant → hovedkapittel → underkapittel</b>. Klikk ▸ for å brette ut. Dra hoved-/underkapitler for å flytte dem (hold <b>Ctrl/⌘</b> for å beholde en kopi). Alt lagres automatisk. ✎ laster varianten inn i skjemaet over for redigering.</p>
 <div id="vrMsg"></div>
+<p><button type="button" id="tc_reload" onclick="tcLoad(true)">Reload ⟳</button></p>
+<div id="tcBoard"></div>
 <details>
 <summary>Create tables (SQL in Supabase)</summary>
 <pre>create table if not exists public.book_variant (
@@ -130,23 +132,9 @@ create policy book_versions_all on public.book_versions for all using (true) wit
 );
 alter table public.book_variant enable row level security;
 drop policy if exists book_variant_all on public.book_variant;
-create policy book_variant_all on public.book_variant for all using (true) with check (true);</pre>
-</details>
-</details>
-<hr>
-<details>
-<summary>adm; book_chapter (TOC per variant – dra hoved- og underkapitler mellom varianter; Ctrl = kopi; ▾/▸ = brett sammen)</summary>
-<form onsubmit="return false">
-  <table><tr>
-    <td>book <input id="tc_book" value="LifeDemandedDeath"></td>
-    <td><button type="button" id="tc_load" onclick="tcLoad()">Load</button></td>
-    <td id="tc_msg"></td>
-  </tr></table>
-</form>
-<div id="tcBoard"></div>
-<details>
-<summary>Create tables (SQL in Supabase)</summary>
-<pre>create table if not exists public.book_chapter (
+create policy book_variant_all on public.book_variant for all using (true) with check (true);
+
+create table if not exists public.book_chapter (
   book text not null default '',
   variant text not null default '',
   mainchapter text not null default '',
@@ -185,6 +173,6 @@ create policy usage_all on public.usage for all using (true) with check (true);<
 </details>
 <div id="gridU"></div>
 </details>
-<script type="module" src="adm.js?v=16"></script>
+<script type="module" src="adm.js?v=17"></script>
 </body>
 </html>
