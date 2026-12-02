@@ -1,0 +1,3 @@
+#first try
+
+Bellow C:\doc\www.aigap.no\bldd create homepage for my book "Life Demanded Death", all the variants (except Signaler), link to music lists, using https://aigap.no/m to read them (and the full versions of course) and the https://aigap.no/play with short descrtiptions of everything. Add as menu choice (on the left side) in https://aigap.no/h.html and make it modern and professional looking (this particular subpage) with nice styles etc fit for a book presentation page. Also write a bit about what I do in play and with AR/VR ettc and with wasm (unreal engine stuff). This will be read by Book Publishers, so make a subpage about me where I can have my "Writer CV" as a book writer
