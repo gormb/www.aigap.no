@@ -57,6 +57,25 @@ if ($t -notmatch 'ueCompat\.check\s*=\s*function') {
 }
 [IO.File]::WriteAllText((Join-Path $Pack 'index_notest.html'), $t, (New-Object System.Text.UTF8Encoding($false)))
 
+# 3b. Spotify music layer: ship spotify-music.js and make both pages load it.
+#     Source of truth: Build\Wasm\Template\spotify-music.js (tracked in git).
+#     Config (playlists) is read at runtime from spotify-music.json or the cfg row id='spotify_music'.
+$musicSrc = Join-Path (Split-Path $PSCommandPath -Parent) 'Build\Wasm\Template\spotify-music.js'
+if (Test-Path $musicSrc) {
+    Copy-Item $musicSrc (Join-Path $Pack 'spotify-music.js') -Force
+    foreach ($page in @('index.html', 'index_notest.html')) {
+        $p = Join-Path $Pack $page
+        if (Test-Path $p) {
+            $h = [IO.File]::ReadAllText($p)
+            if ($h -notmatch 'spotify-music\.js') {
+                $h = $h.Replace('</body>', '<script src="spotify-music.js" defer></script></body>')
+                [IO.File]::WriteAllText($p, $h, (New-Object System.Text.UTF8Encoding($false)))
+                Say "${page}: + spotify-music.js"
+            }
+        }
+    }
+} else { Say 'spotify-music.js not found (skipping music layer)' }
+
 # 4. Summary of what a visitor actually downloads.
 $wasmGz = Get-ChildItem $binDir -Filter *.wasm.gz -File | Select-Object -First 1
 $threads = [regex]::Match([IO.File]::ReadAllText($page), '<meta name="ue-threads-desktop" content="([a-z]+)">').Groups[1].Value
