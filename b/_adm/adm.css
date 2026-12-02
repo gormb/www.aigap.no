@@ -6,6 +6,10 @@ summary{cursor:pointer;font-weight:600;margin:.35rem 0}
 #vrMsg:empty{display:none}
 .tcVarMsg{color:#b76e00;font-size:.85rem}
 .tcVarMsg a{color:inherit}
+.tcBookBar{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap;margin:.1rem 0 .3rem 1rem;font-size:.85rem}
+.tcBookMsg{color:#b76e00;font-size:.85rem}
+.tcBookMsg a{color:inherit}
+.tcBookMsg:empty{display:none}
 .tcBoard{display:block}
 .tcBook{border:1px solid #e2e2e2;border-radius:4px;background:#fcfcfc;margin:.35rem 0;padding:.15rem .45rem}
 .tcBook>summary{font-weight:600}

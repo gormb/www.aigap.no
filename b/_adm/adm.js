@@ -91,6 +91,74 @@ window.buildVr=async(btn,b,v)=>{
     show(`${esc(v)}: bygg startet → <a href="https://github.com/gormb/www.aigap.no/actions/workflows/build-variant.yml" target="_blank">se kjøringen ↗</a> · skriver b/${esc(b)}/${esc(v)}/<b>${esc(v)}</b>.md + .pdf`);
   }catch(e){show(`${esc(v)}: ${esc(e.message)}`)}
 };
+// === Radio ("Update Music"): per bok og per variant – Spotify-spillelista «<tittel> Radio» + public.redir-raden r<…> ===
+// Knappene «♪ Update Music» sitter på hver bok og hver variant i treet under.
+// Sangene leses fra variantens/bokens egen .md-sidecar (NO_PREM først), løses via redir (Music) til
+// Spotify-spor, og skrives inn i spillelista. Shortlenka https://aigap.no/r<…> peker på spillelista.
+// Spotify-tokenen ligger i cfg-raden id='spotify' (val = access token; kan leses av alle med site-nøkkelen).
+const RADIO_GROUP='Radio', RADIO_SORT=4.5, RADIO_ED=['NO_PREM','NO_FREE','EN_PREM','EN_FREE'];
+const radBookKey=b=>'r'+String(b||'').split(/(?=[A-Z])/).map(w=>w[0]||'').join('').toLowerCase(); // LifeDemandedDeath→rldd
+const radVarKey=v=>'r'+String(v||'').toLowerCase();                                                       // LddInnovKi→rlddinnovki
+const radSidecar=async(book,variant)=>{ // variantens/bokens .md: NO_PREM først, så de andre utgavene
+  const base=variant?`../${book}/${variant}/${variant}`:`../${book}/${book}`;
+  for(const ed of RADIO_ED){try{const r=await fetch(`${base}_${ed}.md`,{cache:'no-store'});if(r.ok)return{text:await r.text(),ed,base}}catch(e){}}
+  return null};
+const radSongs=txt=>{ // 🎵 [tittel; artist](https://aigap.no/m<key>) → [{key,label}]
+  const out=[],re=/^\u{1F3B5}\s*\[([^\]]*)\]\((\S+?)\)/u,key=/(?:aigap\.no\/m|gormb\.github\.io\/_\/?\?m)([A-Za-z0-9]+)/;
+  for(const line of String(txt||'').split(/\r?\n/)){const m=re.exec(line.trim());if(!m)continue;const k=key.exec(m[2]);if(k)out.push({key:k[1],label:m[1].trim()})}
+  return out};
+const radRedirMap=async()=>{ // samme aliaser som music.js: id, m+id, id uten m, uten qr/qra
+  const{data,error}=await(await db()).from('redir').select('id,url').eq('group','Music');
+  if(error)throw new Error('redir: '+error.message);
+  const out={};(data||[]).forEach(r=>{const i=String(r.id||'').trim();if(!i)return;
+    const keys=[i,'m'+i];if(i[0]==='m')keys.push(i.slice(1));if(i.endsWith('qr'))keys.push(i.slice(0,-2));if(i.endsWith('qra'))keys.push(i.slice(0,-3));
+    keys.forEach(k=>{if(out[k]==null)out[k]=r.url})});
+  return out};
+const radUris=async songs=>{const map=await radRedirMap(),uris=[],skip=[];
+  for(const s of songs){const url=map[s.key],m=/open\.spotify\.com\/(track|playlist|album|episode)\/([A-Za-z0-9]+)/.exec(url||'');
+    if(!url)skip.push(`${s.key}: ikke i redir`);else if(m&&m[1]==='track')uris.push('spotify:track:'+m[2]);else skip.push(`${s.key}: ${m?m[1]:'ikke spotify'}`)}
+  return{uris:[...new Set(uris)],skip}};
+const radTitle=async(book,variant)=>{const d=await db();
+  if(variant){const{data}=await d.from('book_variant').select('title_no,title_en').eq('book',book).eq('variant',variant).maybeSingle();
+    return ((data&&(data.title_en||data.title_no))||variant)+' Radio'}
+  const{data}=await d.from('book_versions').select('version,name').eq('book',book);
+  const en=(data||[]).find(x=>x.version==='EN'),no=(data||[]).find(x=>x.version==='NO');
+  return ((en&&en.name)||(no&&no.name)||book)+' Radio'};
+const radToken=async()=>{const{data,error}=await(await db()).from('cfg').select('val').eq('id','spotify').maybeSingle();
+  if(error)throw new Error('cfg: '+error.message);
+  const t=data&&data.val&&String(data.val).trim();if(!t)throw new Error("mangler cfg-rad id='spotify' (Spotify access-token)");
+  return t.replace(/^Bearer\s+/i,'')};
+const spCall=async(tok,path,opt={})=>{const r=await fetch('https://api.spotify.com/v1'+path,
+    {...opt,headers:{Authorization:'Bearer '+tok,'Content-Type':'application/json',...(opt.headers||{})}});
+  if(r.status===204)return null;const j=await r.json().catch(()=>({}));
+  if(!r.ok)throw new Error('spotify: '+((j.error&&j.error.message)||r.status)+(r.status===401?" — sett/oppdater cfg-raden id='spotify' med en gyldig access-token":''));return j};
+window.updateMusic=async(btn,book,variant)=>{ // opprett/oppdater Spotify-spillelista og r-raden i redir
+  const host=btn&&btn.closest('.tcVarBody')
+    ,box=(host&&host.querySelector('.tcVarMsg'))||(btn&&btn.closest('.tcBook')&&btn.closest('.tcBook').querySelector('.tcBookMsg'))||null
+    ,show=h=>{if(box)box.innerHTML=h;tcMsg(`♪ ${esc(book)}${variant?'/'+esc(variant):''}: ${h}`)};
+  if(btn)btn.disabled=true;
+  try{
+    show('leser .md …');
+    const title=await radTitle(book,variant),sc=await radSidecar(book,variant);
+    if(!sc)throw new Error('finner ingen .md-sidecar for '+(variant?`${book}/${variant}`:book));
+    const songs=radSongs(sc.text),{uris,skip}=await radUris(songs);
+    if(!songs.length)throw new Error('ingen 🎵-linjer i '+esc(sc.ed)+'-sidecaren');
+    if(!uris.length)throw new Error('ingen Spotify-spor kunne løses ('+(skip.slice(0,3).join('; ')||'—')+')');
+    show(`.md (${esc(sc.ed)}): ${songs.length} sanger, ${uris.length} spor${skip.length?`, ${skip.length} hoppet over`:''} — spotify …`);
+    const tok=await radToken(),d=await db(),idRad=variant?radVarKey(variant):radBookKey(book);
+    const{data:ex}=await d.from('redir').select('id,url').eq('id',idRad).maybeSingle();
+    let pid=(ex&&/playlist\/([A-Za-z0-9]+)/.exec(ex.url||'')||[])[1],made=false;
+    if(pid)await spCall(tok,`/playlists/${pid}`,{method:'PUT',body:JSON.stringify({name:title})});
+    else{const pl=await spCall(tok,'/me/playlists',{method:'POST',body:JSON.stringify({name:title,public:false,description:'https://aigap.no/'+idRad})});pid=pl.id;made=true}
+    if(uris.length){await spCall(tok,`/playlists/${pid}/tracks`,{method:'PUT',body:JSON.stringify({uris:uris.slice(0,100)})});
+      for(let i=100;i<uris.length;i+=100)await spCall(tok,`/playlists/${pid}/tracks`,{method:'POST',body:JSON.stringify({uris:uris.slice(i,i+100)})})}
+    const url='https://open.spotify.com/playlist/'+pid;
+    const{error}=await d.from('redir').upsert({id:idRad,url,desc:title,group:RADIO_GROUP,sort:RADIO_SORT,present:'none'});
+    if(error)throw new Error('redir: '+error.message);
+    show(`${made?'laget':'oppdatert'} «${esc(title)}» · ${uris.length} spor → <a href="${esc(url)}" target="_blank">spilleliste ↗</a> · <a href="https://aigap.no/${esc(idRad)}" target="_blank">aigap.no/${esc(idRad)} ↗</a>`);
+  }catch(e){show('<span class="exp">'+esc(e.message||e)+'</span>')}
+  finally{if(btn)btn.disabled=false}
+};
 resetVr();
 // === usage (logg) – gruppert (bok → kode) og utvidbar ===
 const gridUEl=document.getElementById('gridU');
@@ -173,7 +241,7 @@ const tcVarHTML=(book,vr)=>{ // én variant = ett <details>, sammenbrettet som s
   rows.forEach(r=>{if(!(r.mainchapter in by)){by[r.mainchapter]=order.length;order.push({main:r.mainchapter,subs:tcSubs(r)})}else order[by[r.mainchapter]].subs.push(...tcSubs(r))});
   const m=(tcVers[book]||{})[vr]||{},t=[m.title_no,m.title_en].filter(Boolean).join(' / ');
   const span=(m.dtfrom||m.dtto)?`<small>· ${esc((m.dtfrom||'').slice(0,10))} → ${esc((m.dtto||'').slice(0,10))}</small>`:'';
-  return `<details class="tcVar" data-variant="${esc(vr)}"><summary><b>${esc(vr)}</b>${t?` <small>· ${esc(t)}</small>`:''} <small class="tcCapCount">· ${order.length} kap</small></summary><div class="tcVarBody"><div class="tcVarBar"><a href="${esc(vrUrl(book,vr))}" target="_blank" title="åpne varianten i leseren">View ↗</a><button type="button" onclick="buildVr(this,'${q(book)}','${q(vr)}')" title="bygg varianten som md + pdf (GitHub Actions)">Create</button><button type="button" onclick="editVr('${q(book)}','${q(vr)}')" title="rediger varianten i skjemaet over">✎</button><button type="button" onclick="tcAddMain(this)" title="nytt hovedkapittel">+ kapittel</button><button type="button" onclick="tcDelVar(this)" title="slett varianten">× variant</button><span class="tcVarMsg"></span>${span}</div><div class="tcList">${order.map(o=>tcCardHTML(o.main,o.subs)).join('')}</div></div></details>`;
+  return `<details class="tcVar" data-variant="${esc(vr)}"><summary><b>${esc(vr)}</b>${t?` <small>· ${esc(t)}</small>`:''} <small class="tcCapCount">· ${order.length} kap</small></summary><div class="tcVarBody"><div class="tcVarBar"><a href="${esc(vrUrl(book,vr))}" target="_blank" title="åpne varianten i leseren">View ↗</a><button type="button" onclick="buildVr(this,'${q(book)}','${q(vr)}')" title="bygg varianten som md + pdf (GitHub Actions)">Create</button><button type="button" onclick="updateMusic(this,'${q(book)}','${q(vr)}')" title="opprett/oppdater Spotify-spillelista «… Radio» og shortlenka https://aigap.no/r…">♪ Update Music</button><button type="button" onclick="editVr('${q(book)}','${q(vr)}')" title="rediger varianten i skjemaet over">✎</button><button type="button" onclick="tcAddMain(this)" title="nytt hovedkapittel">+ kapittel</button><button type="button" onclick="tcDelVar(this)" title="slett varianten">× variant</button><span class="tcVarMsg"></span>${span}</div><div class="tcList">${order.map(o=>tcCardHTML(o.main,o.subs)).join('')}</div></div></details>`;
 };
 // Uplassert = ÉN «Uplassert»-hovedkapittel med de underkapitlene i boken som ennå ikke er plassert i en variant
 const tcUpName=book=>{const c=tcTOC(book).find(x=>/uplassert|ubestemt/i.test(x.name));return c?c.name:'Uplassert og ubestemt'};
@@ -193,7 +261,7 @@ const tcRefreshUps=()=>{ // oppdater listen – den krymper etter hvert som noe 
   });
 };
 const tcBookHTML=book=>{const vars=tcVarsOf(book); // bok = åpen som standard, slik at bok-variant-nivået vises
-  return `<details class="tcBook" data-book="${esc(book)}" open><summary>📕 <b>${esc(book)}</b> <small>· ${vars.length} varianter</small></summary>${vars.map(v=>tcVarHTML(book,v)).join('')}${tcUpVarHTML(book)}</details>`};
+  return `<details class="tcBook" data-book="${esc(book)}" open><summary>📕 <b>${esc(book)}</b> <small>· ${vars.length} varianter</small></summary><div class="tcBookBar"><button type="button" onclick="updateMusic(this,'${q(book)}')" title="opprett/oppdater Spotify-spillelista «… Radio» og shortlenka https://aigap.no/r…">♪ Update Music</button><span class="tcBookMsg"></span></div>${vars.map(v=>tcVarHTML(book,v)).join('')}${tcUpVarHTML(book)}</details>`};
 const tcRender=()=>{tcBoardEl.innerHTML=tcBooks.length?tcBooks.map(tcBookHTML).join(''):'<p>(ingen bøker med varianter)</p>';tcSort();tcMarkDups()};
 const sameBook=(to,from)=>{const a=from.el.closest('.tcBook'),b=to.el.closest('.tcBook');return !!a&&!!b&&a.dataset.book===b.dataset.book};
 const tcSort=()=>{ // under- og hovedkapitler dras; Ctrl (⌘) beholder en kopi i kilden

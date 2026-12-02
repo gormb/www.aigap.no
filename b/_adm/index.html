@@ -6,7 +6,7 @@
 
 <script src="https://aigap.no/db.js?v=8"></script>
 <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.6/Sortable.min.js"></script>
-<link rel="stylesheet" href="adm.css?v=9">
+<link rel="stylesheet" href="adm.css?v=10">
 </head>
 <body>
 <details>
@@ -116,6 +116,7 @@ create policy book_versions_all on public.book_versions for all using (true) wit
 </form>
 <p class="tcHint">Treet viser <b>bok → variant → hovedkapittel → underkapittel</b>. Klikk ▸ for å brette ut. <b>Uplassert</b> er ett kort med de underkapitlene i boken som ennå ikke er plassert i en variant (lest fra bokens .md) – dra dem derfra og inn i en variant (hold <b>Ctrl/⌘</b> for kopi). Alt lagres automatisk. ✎ laster varianten inn i skjemaet over for redigering.</p>
 <div id="vrMsg"></div>
+<p class="tcHint">♪ <b>Update Music</b> (på hver bok og hver variant) bygger/oppdaterer Spotify-spillelista <b>«&lt;tittel&gt; Radio»</b> fra variantens/bokens egen sidecar (<b>NO_PREM</b> først) og skriver shortlenka <code>https://aigap.no/r…</code> (<code>r</code> + varianten med små bokstaver – <code>LddInnovKi</code> → <code>rlddinnovki</code>; <code>r</code> + bokens camelCase-initialer – <code>LifeDemandedDeath</code> → <code>rldd</code>) i <code>public.redir</code> (gruppe <b>Radio</b>). Spotify-tokenen ligger i <code>cfg</code>-raden <code>id='spotify'</code>.</p>
 <p><button type="button" id="tc_reload" onclick="tcLoad(true)">Reload ⟳</button></p>
 <div id="tcBoard"></div>
 <details>
@@ -144,7 +145,12 @@ create table if not exists public.book_chapter (
 );
 alter table public.book_chapter enable row level security;
 drop policy if exists book_chapter_all on public.book_chapter;
-create policy book_chapter_all on public.book_chapter for all using (true) with check (true);</pre>
+create policy book_chapter_all on public.book_chapter for all using (true) with check (true);
+
+-- Spotify access-token for «Update Music» (♪ i varianttreet). Sett/oppdater cfg-raden id='spotify' (val = token).
+create table if not exists public.cfg (id text primary key, val text);
+insert into public.cfg (id, val) values ('spotify', 'DIN_SPOTIFY_TOKEN')
+  on conflict (id) do nothing;</pre>
 </details>
 </details>
 <hr>
@@ -173,6 +179,6 @@ create policy usage_all on public.usage for all using (true) with check (true);<
 </details>
 <div id="gridU"></div>
 </details>
-<script type="module" src="adm.js?v=21"></script>
+<script type="module" src="adm.js?v=22"></script>
 </body>
 </html>
