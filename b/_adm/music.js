@@ -63,7 +63,7 @@ const radVarKey=v=>'r'+String(v||'').toLowerCase();                             
 window.mkKey=()=>{const v=r_from.value.trim();if(!v)return;
   r_id.value=v.includes('/')?radVarKey(v.split('/').pop().trim()):radBookKey(v)};
 window.loadR=async()=>{const{data,error}=await(await db()).from('redir').select('*')
-    .or(`"group".eq.${RADIO},id.like.r%`).order('sort',{ascending:true}).order('id',{ascending:true});
+    .or(`"group".eq.${RADIO},id.like.r*`).order('sort',{ascending:true}).order('id',{ascending:true});
   if(error){document.getElementById('gridR').innerHTML=`<p class="exp">${error.message}</p>`;return}
   RROWS=(data||[]).filter(r=>r.group===RADIO||/^r/.test(r.id));drawR()};
 window.drawR=()=>{const k=rQ.value.trim().toLowerCase();
@@ -91,7 +91,7 @@ window.saveR=async e=>{e.preventDefault();
 const loadM=async()=>{const el=document.getElementById('gridM');
   const[mu,ro]=await Promise.all([
     (await db()).from('music').select('*',{count:'exact',head:true}),
-    (await db()).from('redir').select('*',{count:'exact',head:true}).or('"group".eq.Music,id.like.m%')]);
+    (await db()).from('redir').select('*',{count:'exact',head:true}).or('"group".eq.Music,id.like.m*')]);
   const books=await(await db()).from('music_vw').select('book');const byBook={};
   (books.data||[]).forEach(r=>byBook[r.book||'(uten bok)']=(byBook[r.book||'(uten bok)']||0)+1);
   el.innerHTML=`<p><b>${mu.count??'?'}</b> sanger i <code>music</code> · <b>${ro.count??'?'}</b> rader i <code>redir</code> (Music/m…) · <a href="../_r/music.html">rediger ✎</a></p>`+
