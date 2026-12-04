@@ -5,7 +5,8 @@
 Here the statements and notation are fixed: src/Statements.lean and Mathlib's RiemannHypothesis, the three axioms, and the base types in Lib/General.
 #### p. 3
 ### Concepts and definitions
-The proof is written in Lean 4, an interactive proof assistant. Everything is a statement in Lean's type system. The file Statements.lean imports only Mathlib and defines the four statements the proof rests on: RiemannZetaZerosOnLine, DirichletLNonvanishingRightOfHalf, DirichletLZerosOnLine and PrimitiveDirichletLZerosOnLine. The notation is Mathlib's: riemannZeta s is the Riemann zeta function, DirichletCharacter.LFunction χ s is the Dirichlet L-function of the character χ modulo N, and s.re is the real part of the complex number s.
+The proof is written in Lean 4, an interactive proof assistant.
+Everything is a statement in Lean's type system. The file Statements.lean imports only Mathlib and defines the four statements the proof rests on: RiemannZetaZerosOnLine, DirichletLNonvanishingRightOfHalf, DirichletLZerosOnLine and PrimitiveDirichletLZerosOnLine. The notation is Mathlib's: riemannZeta s is the Riemann zeta function, DirichletCharacter.LFunction χ s is the Dirichlet L-function of the character χ modulo N, and s.re is the real part of the complex number s.
 #### p. 4
 import Mathlib
 def RiemannZetaZerosOnLine : Prop :=
@@ -21,8 +22,7 @@ def PrimitiveDirichletLZerosOnLine : Prop :=
 ∀ s : ℂ , 0 < s.re → s.re < 1 → DirichletCharacter.LFunction χ s = 0 → s.re = 1 / 2
 #### p. 5
 ### Supporting lemmas
-The foundation is three axioms: propext, Classical.choice and Quot.sound.
-These are Lean's standard axioms for extensionality, choice and quotients — not mathematical assumptions about primes or the zeta function. Beyond them the proof uses only Mathlib's definitions. The files Lib/Speed.lean and Lib/General/LinearAlgebra/Base.lean set simp lemmas and instance priorities that hold for the whole project; they add no axiom.
+The foundation is three axioms: propext, Classical.choice and Quot.sound. These are Lean's standard axioms for extensionality, choice and quotients — not mathematical assumptions about primes or the zeta function. Beyond them the proof uses only Mathlib's definitions. The files Lib/Speed.lean and Lib/General/LinearAlgebra/Base.lean set simp lemmas and instance priorities that hold for the whole project; they add no axiom.
 #### p. 6
 ### Intermediate theorems
 The goal is already known to Lean: Mathlib has defined RiemannHypothesis. The proof must therefore produce a term of exactly that type, not a private variant. The four definitions in Statements.lean export the result in a form that can be compared mechanically, independently of how the proof itself is written.
@@ -85,8 +85,7 @@ The supporting lemmas here are convergence and bound results: where the series c
 The intermediate results include the Euler product, which writes ζ(s) as a product over the primes, and the basic properties of the L-functions: multiplicativity, bounds, and behaviour at the pole.
 #### p. 25
 ### Main results
-The main result is that ζ and the L-functions are identified as the objects the rest of the proof talks about, with precise definitions taken from Mathlib.
-Nothing has been reworked into a private variant.
+The main result is that ζ and the L-functions are identified as the objects the rest of the proof talks about, with precise definitions taken from Mathlib. Nothing has been reworked into a private variant.
 Deep dive: that ζ and L are Mathlib's own objects is part of the credibility of the proof. One does not prove a look-alike function but the function itself, as defined in a library many others use too.
 #### p. 26
 ### Dependencies on earlier chapters
@@ -96,7 +95,8 @@ Parts I to III. The definitions come from Part I, the inputs from Part II, the a
 The continuation of ζ and L to the whole plane, and the functional equation: the symmetry relating s to 1 − s, which makes the half-plane statement equivalent to the statement about the zeros.
 #### p. 28
 ### Concepts and definitions
-Analytic continuation means that a function defined on one region is extended uniquely to a larger region, as long as it stays holomorphic. Zeta is continued from Re s > 1 to the whole plane, with only the pole at s = 1.
+Analytic continuation means that a function defined on one region is extended uniquely to a larger region, as long as it stays holomorphic.
+Zeta is continued from Re s > 1 to the whole plane, with only the pole at s = 1.
 #### p. 29
 ### Supporting lemmas
 The supporting lemmas here are meromorphic continuation arguments and the symmetries the functional equation rests on. They require keeping track of the regions on which the function is defined and of why the continuation is unique.
@@ -132,23 +132,23 @@ Deep dive: this is the heart of the proof. The three theorems describe two ways 
 Parts I to V. The three theorems build on the definitions of Part I, the number theory of Part II, the analysis of Part III and the continuation of Parts IV and V.
 #### p. 39
 ## Part VII — The Main Theorem
-The bridge lemmas from New to Statements, the five theorems of Main.lean, and New.grh. The reduction is done in New; Main.lean is only the translation.
+The bridge lemmas from New to Statements, the five theorems of Main.lean, and New.grh. The reduction is done in New; Main.lean is only the translation.
 #### p. 40
 ### Concepts and definitions
 The bridge lemmas connect the reduction in New to the concrete statements of Statements: that L is non-zero for Re s > 1/2, and that the zeros in the strip lie on the line Re s = 1/2. The comment at the top of New/Main.lean lists the inputs, what cancels, the scales and the errors.
-/-! The inequality ( ⋆ ), an upper bound for weighted non-split primes. For admissible data with
-scales x and x ₁ , the product formula and height bounds for twisted volumes show that the normalised
-error of the weighted count of non-split primes ≡ 1 mod N ₀ at x, minus that at x ₁ , plus a weight
-gives the times the error over all classes at x ₁ , is at most x^(−1/2+O(ε)), and a good choice of x ₁ gives the
-one-sided bound x^(8ε−1/2) for the error at x alone. Prime sums bounded by size against divisibility
-are known (Chebyshev-order bounds, conditional CM heights, curves over F_q). Related work: Pritske
-The Gelfond–Schnirelman method in prime number theory, 2005; Granville–Stark, ABC implies no
-zeros, 2000; Bombieri, Counting points on curves over finite fields, Sém. Bourbaki 430, 1973; van
+/-! The inequality ( ⋆ ), an upper bound for weighted non-split primes. For admissible data w
+scales x and x₁, the product formula and height bounds for twisted volumes show that the no
+error of the weighted count of non-split primes ≡ 1 mod N₀ at x, minus that at x₁, plus a weig
+times the error over all classes at x₁, is at most x^(−1/2+O(ε)), and a good choice of x₁ gives th
+one-sided bound x^(8ε−1/2) for the error at x alone. Prime sums bounded by size against di
+are known (Chebyshev-order bounds, conditional CM heights, curves over F_q). Related wor
+The Gelfond–Schnirelman method in prime number theory, 2005; Granville–Stark, ABC
+zeros, 2000; Bombieri, Counting points on curves over finite fields, Sém. Bourbaki 430, 1973
 Frankenhuijsen, The Riemann hypothesis for function fields over a finite field, 2008.
-No Dirichlet L-function vanishes in Re s > 1/2. For every Dirichlet character χ of any modulus,
+No Dirichlet L-function vanishes in Re s > 1/2. For every Dirichlet character χ of any modu
 L(s,χ) ≠ 0 when Re s > 1/2 (with s ≠ 1 if χ is principal), so by the functional equation the
-non-trivial zeros of ζ and of all Dirichlet L-functions lie on Re s = 1/2, which is the Riemann
-hypothesis and its generalisation and the final result of the argument. Related work: Bombieri,
+non-trivial zeros of ζ and of all Dirichlet L-functions lie on Re s = 1/2, which is the Rieman
+hypothesis and its generalisation and the final result of the argument. Related work: Bombi
 #### p. 41
 ### Supporting lemmas
 The supporting lemmas are the last auxiliary results around New.grh and the transformations of characters and moduli that let the general case be read off the half-plane statement.
@@ -163,7 +163,7 @@ import New.Main
 -- The proof is Levent Alpöge's, with Claude.
 theorem riemannHypothesis : RiemannHypothesis := New.zeta_zeros_on_line New.grh
 theorem riemannZeta_eq_zero_re : RiemannZetaZerosOnLine := riemannHypothesis
-theorem LFunction_ne_zero_of_half_lt_re : DirichletLNonvanishingRightOfHalf := New.grh
+theorem LFunction_ne_zero_of_half_lt_re : DirichletLNonvanishingRightOfHalf := New
 theorem LFunction_eq_zero_re : DirichletLZerosOnLine := New.zeros_on_line New.grh
 theorem LFunction_eq_zero_re_of_isPrimitive : PrimitiveDirichletLZerosOnLine :=
 fun N _ χ _ ↦ LFunction_eq_zero_re N χ
@@ -184,7 +184,7 @@ The supporting lemmas are the executable checks. Challenge.lean states the five 
 #### p. 49
 import Statements
 /-! The five theorems of `src/Main.lean`, with `sorry` in place of their proofs, for the tool
-Comparator. This file imports only `src/Statements.lean`, which imports only Mathlib. Nothing
+Comparator. This file imports only `src/Statements.lean`, which imports only Mathlib. Not
 imports this file. -/
 theorem riemannHypothesis : RiemannHypothesis := by
 sorry

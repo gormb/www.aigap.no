@@ -22,18 +22,18 @@ def PrimitiveDirichletLZerosOnLine : Prop :=
 ∀ s : ℂ , 0 < s.re → s.re < 1 → DirichletCharacter.LFunction χ s = 0 → s.re = 1 / 2
 #### p. 5
 ### Støttende lemmaer
-Grunnlaget er tre aksiomer: propext, Classical.choice og Quot.sound. Dette er Leans standardaksiomer for ekstensjonalitet, utvalg og kvotienter — ikke matematiske antakelser om primtall eller zeta-funksjonen. Utover dem bruker beviset bare Mathlibs definisjoner. Filene Lib/Speed.lean og Lib/General/LinearAlgebra/Base.lean setter simp-regler og instansprioriteter som gjelder for hele prosjektet; de legger ikke til noe aksiom.
+Grunnlaget er tre aksiomer: propext, Classical.choice og Quot.sound. Dette er Leans standardaksiomer for ekstensjonalitet, utvalg og kvotienter — ikke matematiske antakelser om primtall eller zeta-funksjonen. Utover dem bruker beviset bare Mathlibs definisjoner. Filene Lib/Speed.lean og Lib/General/LinearAlgebra/Base.lean setter simp-regler og instansprioriteter som gjelder for hele prosjektet; de legger ikke til noe aksiom.
 #### p. 6
 ### Mellomliggende teoremer
 Målet er allerede kjent for Lean: Mathlib har definert RiemannHypothesis. Beviset må derfor produsere et ledd av nettopp den typen, ikke en egen variant. De fire definisjonene i Statements.lean eksporterer resultatet i en form som kan sammenlignes maskinelt, uavhengig av hvordan selve beviset er skrevet.
 #### p. 7
 ### Hovedresultater
-Hovedresultatet i grunnlaget er at problemet kan formuleres helt presist på forhånd. Før man beviser noe, ser man nøyaktig hva som skal bevises, og hvilke ord som ikke er tillatt å bruke uten definisjon. Det er denne adskillelsen mellom utsagn og bevis som gjør den senere maskinkontrollen mulig.
+Hovedresultatet i grunnlaget er at problemet kan formuleres helt presist på forhånd. Før man beviser noe, ser man nøyaktig hva som skal bevises, og hvilke ord som ikke er tillatt å bruke uten definisjon.
+Det er denne adskillelsen mellom utsagn og bevis som gjør den senere maskinkontrollen mulig.
 Fordypning: at utsagnet og beviset holdes fra hverandre, er ikke en formalitet. Det er det som gjør at en leser kan vurdere kravet uten å lese 76 000 linjer med bevis, og at et program kan avgjøre om kravet er innfridd.
 #### p. 8
 ### Avhengigheter til tidligere kapitler
-Ingen. Dette er det første laget, og alt annet bygger på det.
-Mathlib er den eneste eksterne avhengigheten, og den er låst til en bestemt commit slik at bygget er reproduserbart.
+Ingen. Dette er det første laget, og alt annet bygger på det. Mathlib er den eneste eksterne avhengigheten, og den er låst til en bestemt commit slik at bygget er reproduserbart.
 #### p. 9
 ## Del II — Tallteori
 Dirichlet-karakterer, primtall og multiplikative funksjoner, og bakgrunnsresultatene i src/Lib som mangler i Mathlib: ClassField, Cyclotomic, GaloisRep og CM.
@@ -134,18 +134,18 @@ Fordypning: dette er hjertet av beviset. De tre teoremene beskriver to måter å
 Del I til V. De tre teoremene bygger på definisjonene i Del I, tallteorien i Del II, analysen i Del III og fortsettelsen i Del IV og V.
 #### p. 39
 ## Del VII — Hovedteoremet
-Brolemmaene fra New til Statements, de fem teoremene i Main.lean, og New.grh. Reduksjonen er gjort i New; Main.lean er bare oversettelsen.
+Brolemmaene fra New til Statements, de fem teoremene i Main.lean, og New.grh. Reduksjonen er gjort i New; Main.lean er bare oversettelsen.
 #### p. 40
 ### Begreper og definisjoner
 Brolemmaene knytter reduksjonen i New til de konkrete utsagnene i Statements: at L ikke er null for Re s > 1/2, og at nullene i stripa ligger på linja Re s = 1/2. Kommentaren øverst i New/Main.lean lister inngangene, hva som kansellerer, skalaene og feilleddene.
 /-! The inequality ( ⋆ ), an upper bound for weighted non-split primes. For admissible data with
-scales x and x ₁ , the product formula and height bounds for twisted volumes show that the normalised
-error of the weighted count of non-split primes ≡ 1 mod N ₀ at x, minus that at x ₁ , plus a weight
-times the error over all classes at x ₁ , is at most x^(−1/2+O(ε)), and a good choice of x ₁
+scales x and x₁, the product formula and height bounds for twisted volumes show that the normalised
+error of the weighted count of non-split primes ≡ 1 mod N₀ at x, minus that at x₁, plus a weight
+times the error over all classes at x₁, is at most x^(−1/2+O(ε)), and a good choice of x₁ gives the
 one-sided bound x^(8ε−1/2) for the error at x alone. Prime sums bounded by size against divisibility
 are known (Chebyshev-order bounds, conditional CM heights, curves over F_q). Related work: Pritsker,
-The Gelfond–Schnirelman method in prime number theory, 2005; Granville–Stark, ABC implies no Siegel
-zeros, 2000; Bombieri, Counting points on curves over finite fields, Sém. Bourbaki 430, 1973; van
+The Gelfond–Schnirelman method in prime number theory, 2005; Granville–Stark, ABC implies no Siegel
+zeros, 2000; Bombieri, Counting points on curves over finite fields, Sém. Bourbaki 430, 1973; van
 Frankenhuijsen, The Riemann hypothesis for function fields over a finite field, 2008.
 No Dirichlet L-function vanishes in Re s > 1/2. For every Dirichlet character χ of any modulus,
 L(s,χ) ≠ 0 when Re s > 1/2 (with s ≠ 1 if χ is principal), so by the functional equation the
@@ -180,7 +180,8 @@ Kjernen, nanoda, Comparator og aksiomrevisjonen: PrintAxioms.lean, Challenge.lea
 Verifikasjon betyr her tre ting: at hver fil kompilerer med den låste Lean- og Mathlib-versjonen uten feil og uten sorry, at hvert bevis er spilt gjennom Leans kjerne, og at de fem teoremene bare avhenger av de tre aksiomene.
 #### p. 48
 ### Støttende lemmaer
-Støttel-emmaene er de kjørbare kontrollene. Challenge.lean uttrykker de fem teoremene med sorry i stedet for bevis, og comparator.json setter opp verktøyet Comparator, som sammenlikner dem med Main.lean og kontrollerer bevisene på nytt. Ingenting importerer Challenge.lean.
+Støttel-emmaene er de kjørbare kontrollene. Challenge.lean uttrykker de fem teoremene med sorry i stedet for bevis, og comparator.json setter opp verktøyet Comparator, som sammenlikner dem med Main.lean og kontrollerer bevisene på nytt.
+Ingenting importerer Challenge.lean.
 #### p. 49
 import Statements
 /-! The five theorems of `src/Main.lean`, with `sorry` in place of their proofs, for the tool
@@ -207,7 +208,8 @@ import Main
 #print axioms LFunction_eq_zero_re_of_isPrimitive
 #### p. 51
 ### Hovedresultater
-Hovedresultatet er at maskinen, ikke en matematiker, har kontrollert beviset. Det er både styrken og begrensningen: en kjerne kan ikke overses, men den leser ingen kommentarer og ingen guide. Comparatorgodkjenningen og aksiomlista er det nærmeste man kommer en kvittering.
+Hovedresultatet er at maskinen, ikke en matematiker, har kontrollert beviset. Det er både styrken og begrensningen: en kjerne kan ikke overses, men den leser ingen kommentarer og ingen guide.
+Comparatorgodkjenningen og aksiomlista er det nærmeste man kommer en kvittering.
 #### p. 52
 {
 "challenge_module": "Challenge",
