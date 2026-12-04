@@ -365,3 +365,4 @@ Append one line per completed task:
 
 2026-12-04 · P0-1 · ingest 794 filer / 112 827 linjer / 8789 dekl.; grep -c ADVARSEL=6 · 4271663
 2026-12-04 · P0-2 · structure.md 18 subchapters; grep -c '^### '=18, grep -c '^| '=20 · 614e486
+2026-12-04 · P0-3 · 18 parts; ingest 797 filer/9709 dekl./0 uten kilder; ADVARSEL=19 (per-slot tom); matchet ingen kilder=0; compose book.md 5672 linjer · 2950e17
