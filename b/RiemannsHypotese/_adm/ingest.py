@@ -8,13 +8,14 @@ scripts/PrintAxioms.lean), indexes its module docstring (/-!), its declarations
 (theorem/lemma/def/abbrev/structure/class/instance/inductive) and their /-- docstrings,
 and writes, per part:
 
-    _adm/parts/part-01.md ... part-08.md     the editable descriptions (NO + EN + @auto)
+    _adm/parts/part-01.md ... part-18.md     the editable descriptions (NO + EN + @auto)
     _adm/generated/index.json                the machine index (for verify.py)
 
 The @auto blocks are recomputed from the source on every run; the NO:/EN: lines are
 **preserved** if the file already exists, so hand-written sentences survive. The first
 time a file is written, NO/EN are seeded from content.py so nothing authored is lost.
 """
+import fnmatch
 import json
 import os
 import re
@@ -25,7 +26,10 @@ BOOK = os.path.dirname(HERE)
 PARTS = os.path.join(HERE, "parts")
 GEN = os.path.join(HERE, "generated")
 
-DECL = re.compile(r"^\s*(?:@\[[^\]]*\]\s*)?(theorem|lemma|def|abbrev|structure|class|instance|inductive)\s+([^\s:{(\[]+)")
+MODS = r"(?:(?:@\[[^\]]*\]|private|protected|noncomputable|unsafe|partial|scoped|local)\s*)*"
+DECL = re.compile(r"^\s*" + MODS +
+                  r"(theorem|lemma|def|abbrev|structure|class|instance|inductive)"
+                  r"(?=\s|[:({\[]|$)(?:\s+([^\s:{(\[]+))?")
 MODDOC = re.compile(r"^\s*/-!")
 DOCSTART = re.compile(r"^\s*/--")
 IMPORT = re.compile(r"^\s*import\s+(\S+)")
@@ -56,62 +60,121 @@ def _clean(s):
     return s[:DOCW] + ("…" if len(s) > DOCW else "")
 
 
+def _index_file(path, rel):
+    """One {rel, dir, lines, moddoc, imports, decls} record for one source file."""
+    moddoc, doc, decls, imports = "", "", [], []
+    with open(path, encoding="utf-8", errors="replace") as fh:
+        in_mod = in_doc = False
+        for ln in fh:
+            if in_mod:
+                moddoc += ln.strip().rstrip("-/") + " "
+                if ln.rstrip().endswith("-/"):
+                    in_mod = False
+                continue
+            if in_doc:
+                doc += " " + ln.strip().rstrip("-/")
+                if ln.rstrip().endswith("-/"):
+                    in_doc = False
+                continue
+            if MODDOC.match(ln):
+                in_mod = True
+                moddoc = ln.strip().lstrip("/-!").strip()
+                continue
+            m = IMPORT.match(ln)
+            if m:
+                imports.append(m.group(1))
+                continue
+            if DOCSTART.match(ln):
+                in_doc, doc = True, ln.strip().lstrip("/-").strip().rstrip("-/")
+                continue
+            d = DECL.match(ln)
+            if d:
+                decls.append({"kind": d.group(1),
+                              "name": d.group(2) or f"<anonym {d.group(1)}>",
+                              "doc": _clean(doc)})
+                doc = ""
+            elif ln.strip():
+                doc = ""
+    with open(path, encoding="utf-8", errors="replace") as fh:
+        nlines = sum(1 for _ in fh)
+    return {"rel": rel, "dir": os.path.dirname(rel), "lines": nlines,
+            "moddoc": _clean(moddoc), "imports": imports, "decls": decls}
+
+
 def index_tree(src):
-    """[{rel, dir, lines, moddoc, imports, decls:[{kind,name,doc}]}] for every .lean file."""
+    """[{rel, dir, lines, moddoc, imports, decls:[{kind,name,doc}]}] for every source file."""
     root = os.path.join(src, "src")
     recs = []
     for dp, _, fs in os.walk(root):
         for f in sorted(fs):
-            if not f.endswith(".lean"):
-                continue
-            path = os.path.join(dp, f)
-            rel = "src/" + os.path.relpath(path, root).replace("\\", "/")
-            moddoc, doc, decls, imports = "", "", [], []
-            with open(path, encoding="utf-8", errors="replace") as fh:
-                in_mod = in_doc = False
-                for ln in fh:
-                    if in_mod:
-                        moddoc += ln.strip().rstrip("-/") + " "
-                        if ln.rstrip().endswith("-/"):
-                            in_mod = False
-                        continue
-                    if in_doc:
-                        doc += " " + ln.strip().rstrip("-/")
-                        if ln.rstrip().endswith("-/"):
-                            in_doc = False
-                        continue
-                    if MODDOC.match(ln):
-                        in_mod = True
-                        moddoc = ln.strip().lstrip("/-!").strip()
-                        continue
-                    m = IMPORT.match(ln)
-                    if m:
-                        imports.append(m.group(1))
-                        continue
-                    if DOCSTART.match(ln):
-                        in_doc, doc = True, ln.strip().lstrip("/-").strip().rstrip("-/")
-                        continue
-                    d = DECL.match(ln)
-                    if d:
-                        decls.append({"kind": d.group(1), "name": d.group(2),
-                                      "doc": _clean(doc)})
-                        doc = ""
-                    elif ln.strip():
-                        doc = ""
-            with open(path, encoding="utf-8", errors="replace") as fh:
-                nlines = sum(1 for _ in fh)
-            recs.append({"rel": rel, "dir": os.path.dirname(rel), "lines": nlines,
-                         "moddoc": _clean(moddoc), "imports": imports, "decls": decls})
+            if f.endswith(".lean"):
+                path = os.path.join(dp, f)
+                recs.append(_index_file(path, "src/" + os.path.relpath(path, root).replace("\\", "/")))
+    # The verification files sit beside src/, not inside it: Challenge.lean,
+    # comparator.json and scripts/PrintAxioms.lean. Index them too, keyed with the same
+    # "src/" prefix as the walk and tagged origin=extra, so parts-map may name them with
+    # or without that prefix. Part VIII selects and quotes them.
+    for rel in ("Challenge.lean", "comparator.json", "scripts/PrintAxioms.lean"):
+        path = os.path.join(src, rel)
+        if os.path.isfile(path):
+            rec = _index_file(path, "src/" + rel)
+            rec["origin"] = "extra"
+            recs.append(rec)
     return recs
+
+
+def _bare(rel):
+    return rel[4:] if rel.startswith("src/") else rel
+
+
+def _glob_match(rel, pat):
+    """fnmatch with match_on_double_star: "**/" spans zero or more directories, while a
+    single "*" does not cross "/". So "src/Lib/**/*Bound*.lean" matches nested files
+    (a plain fnmatch "*" would too, but this keeps the intent explicit)."""
+    if "**" not in pat:
+        return fnmatch.fnmatch(rel, pat)
+    rx, i = "", 0
+    while i < len(pat):
+        if pat.startswith("**/", i):
+            rx += "(?:[^/]+/)*"
+            i += 3
+        elif pat.startswith("**", i):
+            rx += ".*"
+            i += 2
+        elif pat[i] == "*":
+            rx += "[^/]*"
+            i += 1
+        elif pat[i] == "?":
+            rx += "[^/]"
+            i += 1
+        else:
+            rx += re.escape(pat[i])
+            i += 1
+    return re.match(rx + r"\Z", rel) is not None
+
+
+def matches_one(rec, g):
+    """True if one part token g (dir, file path or glob) selects rec.
+
+    index.json keys every path with a "src/" prefix, but parts-map may name the same
+    source with or without it; so g is tried against the full rel, the bare rel
+    (no "src/") and against g with a "src/" prefix forced on.
+    """
+    rel, bare = rec["rel"], _bare(rec["rel"])
+    if any(c in g for c in "*?["):
+        return (_glob_match(rel, g) or _glob_match(bare, g)
+                or _glob_match(rel, "src/" + g))
+    return (rel == g or bare == g or rel == "src/" + g
+            or rec["dir"] == g or rec["dir"] == "src/" + g
+            or rec["dir"].startswith(g + "/") or rec["dir"].startswith("src/" + g + "/")
+            or rel.startswith(g + "/") or bare.startswith(g + "/"))
 
 
 def _matches(rec, entry):
     if entry.get("rel") == rec["rel"]:
         return True
-    for d in entry.get("dirs", []):
-        if rec["rel"] == d or rec["dir"] == d or rec["dir"].startswith(d + "/") or rec["rel"].startswith(d + "/"):
-            return True
-    return False
+    return any(matches_one(rec, g) for g in entry.get("dirs", [])
+               + entry.get("files", []) + entry.get("globs", []))
 
 
 def _lines(title, rows, total=None):
@@ -120,6 +183,40 @@ def _lines(title, rows, total=None):
     if total is not None and total > len(rows):
         out.append(f"  … {total - len(rows)} flere")
     return out
+
+
+def seed_slot(sd, src):
+    """Lines that fill one otherwise-empty slot, from that slot's seed descriptor.
+
+    "from_grep": the matching lines of a source file. "from_json": one line per top-level
+    key, "key: preview-60-chars". Used by Part VIII (kernel / comparator).
+    """
+    if not sd:
+        return []
+    if "from_grep" in sd:
+        g = sd["from_grep"]
+        path = os.path.join(src, g["file"])
+        if not os.path.isfile(path):
+            return []
+        with open(path, encoding="utf-8", errors="replace") as fh:
+            return ["  " + ln.rstrip("\n") for ln in fh if g["pattern"] in ln]
+    if "from_json" in sd:
+        path = os.path.join(src, sd["from_json"]["file"])
+        if not os.path.isfile(path):
+            return []
+        try:
+            with open(path, encoding="utf-8", errors="replace") as fh:
+                data = json.load(fh)
+        except Exception:
+            return []
+        if isinstance(data, dict):
+            out = []
+            for k, v in data.items():
+                preview = v if isinstance(v, str) else json.dumps(v, ensure_ascii=False)
+                out.append(f"  {k}: {preview[:60]}")
+            return out
+        return ["  " + ln for ln in json.dumps(data, ensure_ascii=False, indent=2).split("\n")]
+    return []
 
 
 def auto_blocks(part, recs, src):
@@ -155,8 +252,14 @@ def auto_blocks(part, recs, src):
         roots[k] = roots.get(k, 0) + 1
     deps = [f"importer fra denne delen: {len(imports)} moduler"] + \
            [f"  {k}:{v}" for k, v in sorted(roots.items(), key=lambda kv: -kv[1])]
-    return {"concepts": concepts, "supporting": supporting, "intermediate": intermediate,
-            "main": main, "deps": deps}
+    out = {"concepts": concepts, "supporting": supporting, "intermediate": intermediate,
+           "main": main, "deps": deps}
+    # A slot that matched no declarations is filled from part['seed'][slot] (Part VIII),
+    # so the three analytical slots never ship as a bare header line.
+    for k in ("concepts", "supporting", "intermediate"):
+        if len(out[k]) <= 1:
+            out[k] = out[k] + seed_slot((part.get("seed") or {}).get(k), src)
+    return out
 
 
 def code_blocks(part, src):
@@ -276,13 +379,20 @@ def main():
     empty = 0
     for i, part in enumerate(parts):
         blocks = auto_blocks(part, recs, src)
+        if not [r for r in recs if _matches(r, part)]:
+            empty += 1
+            print(f"  ADVARSEL: del {part['part']} matchet ingen kilder")
         for k in ("concepts", "supporting", "intermediate"):
             if len(blocks[k]) <= 1:
-                empty += 1
-                print(f"  ADVARSEL: del {part['part']} / {k} matchet ingen kilder")
-        seed = {"lede": seed_parts[i].get("lede", ("", ""))[:2],
-                "slots": {k: seed_parts[i]["slots"][k][:2] for k in SLOTS
-                          if k in seed_parts[i].get("slots", {})}}
+                print(f"  ADVARSEL: del {part['part']} / {k} tom")
+        for g in part.get("dirs", []) + part.get("files", []) + part.get("globs", []):
+            if not any(matches_one(r, g) for r in recs):
+                print(f"  ADVARSEL: del {part['part']}: kilde uten treff: {g}")
+        # content.py still has 8 entries: seed parts 1-8 by index; 9-18 stay empty until
+        # authored (an open gap recorded in FIXPLAN P0-3, which verify.py will flag).
+        sp = seed_parts[i] if i < len(seed_parts) else {"lede": ("", ""), "slots": {}}
+        seed = {"lede": sp.get("lede", ("", ""))[:2],
+                "slots": {k: sp["slots"][k][:2] for k in SLOTS if k in sp.get("slots", {})}}
         write_md(os.path.join(PARTS, f"part-{part['part']:02d}.md"), part, seed, blocks)
 
     idx = {"src": src, "files": [{"path": r["rel"], "lines": r["lines"],
@@ -292,7 +402,7 @@ def main():
                       "decls": sum(len(r["decls"]) for r in recs)}}
     json.dump(idx, open(os.path.join(GEN, "index.json"), "w", encoding="utf-8"))
     print(f"ingest: {len(recs)} filer · {idx['counts']['decls']} deklarasjoner · "
-          f"{empty} tomme @auto-blokker · skrev {len(parts)} parts/*.md")
+          f"{empty} deler uten kilder · skrev {len(parts)} parts/*.md")
 
 
 if __name__ == "__main__":

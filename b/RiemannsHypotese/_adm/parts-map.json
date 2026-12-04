@@ -1,77 +1,376 @@
 {
-  "_comment": "Maps the 8 main chapters to the Lean sources that feed them (aggregated from structure.md). ingest.py resolves these globs, warns on any that matches nothing, and fills the @auto blocks in parts/*.md.",
+  "_comment": "Maps the 18 subchapters from structure.md (plan.md §6) to the Lean sources that feed them. ingest.py resolves dirs/files/globs, warns on any token that matches nothing, and fills the @auto blocks in parts/*.md. Each entry keeps its 8-group title in part_group.",
+  "part_groups": [
+    {
+      "no": "Del I — Grunnlaget",
+      "en": "Part I — Foundations"
+    },
+    {
+      "no": "Del II — Tallteori",
+      "en": "Part II — Number Theory"
+    },
+    {
+      "no": "Del III — Analyse",
+      "en": "Part III — Analysis"
+    },
+    {
+      "no": "Del IV — Riemanns zeta-funksjon",
+      "en": "Part IV — The Riemann Zeta Function"
+    },
+    {
+      "no": "Del V — Analytisk fortsettelse",
+      "en": "Part V — Analytic Continuation"
+    },
+    {
+      "no": "Del VI — Den kritiske stripa",
+      "en": "Part VI — The Critical Strip"
+    },
+    {
+      "no": "Del VII — Hovedteoremet",
+      "en": "Part VII — The Main Theorem"
+    },
+    {
+      "no": "Del VIII — Verifikasjon",
+      "en": "Part VIII — Verification"
+    }
+  ],
   "parts": [
     {
       "part": 1,
-      "no": "Del I — Grunnlaget",
-      "en": "Part I — Foundations",
-      "dirs": ["src/Statements.lean", "src/Main.lean", "src/Lib/General"],
-      "files": []
+      "part_group": {
+        "no": "Del I — Grunnlaget",
+        "en": "Part I — Foundations"
+      },
+      "no": "Del I — Statements.lean og målgrensesnittet",
+      "en": "Part I — Statements.lean / target interface",
+      "dirs": [
+        "src/Statements.lean",
+        "src/Main.lean"
+      ],
+      "files": [],
+      "code": [
+        {
+          "path": "src/Statements.lean"
+        }
+      ],
+      "goal": "Fix the four statements, the notation, and the Mathlib target interface."
     },
     {
       "part": 2,
-      "no": "Del II — Tallteori",
-      "en": "Part II — Number Theory",
-      "dirs": ["src/Lib/NumberTheory", "src/Lib/ClassField", "src/Lib/Cyclotomic", "src/Lib/CM",
-               "src/Lib/GaloisRep", "src/Lib/Adelic", "src/Lib/GLn", "src/Lib/LocalGL"],
-      "files": []
+      "part_group": {
+        "no": "Del I — Grunnlaget",
+        "en": "Part I — Foundations"
+      },
+      "no": "Del I — Grunnlagstyper i Lib/General",
+      "en": "Part I — Lib/General baseline types",
+      "dirs": [
+        "src/Lib/General"
+      ],
+      "files": [],
+      "code": [],
+      "goal": "Baseline types and the simp/instance plumbing shared by later parts."
     },
     {
       "part": 3,
-      "no": "Del III — Analyse",
-      "en": "Part III — Analysis",
-      "dirs": ["src/Lib/Analytic", "src/Lib/Cohomology", "src/Lib/Shimura", "src/Lib/SiegelWeil"],
-      "files": []
+      "part_group": {
+        "no": "Del II — Tallteori",
+        "en": "Part II — Number Theory"
+      },
+      "no": "Del II — Aritmetikk, primtall, multiplikative funksjoner",
+      "en": "Part II — arithmetic, primes, multiplicative",
+      "dirs": [
+        "src/Lib/General/NumberTheory",
+        "src/Lib/CM",
+        "src/Lib/Cyclotomic"
+      ],
+      "files": [],
+      "code": [],
+      "goal": "Elementary arithmetic, primes, and multiplicative functions."
     },
     {
       "part": 4,
-      "no": "Del IV — Riemanns zeta-funksjon",
-      "en": "Part IV — The Riemann Zeta Function",
-      "dirs": ["src/Statements.lean", "src/Lib/NumberTheory"],
-      "files": []
+      "part_group": {
+        "no": "Del II — Tallteori",
+        "en": "Part II — Number Theory"
+      },
+      "no": "Del II — Dirichlet-karakterer og grenser",
+      "en": "Part II — Dirichlet characters, bounds",
+      "dirs": [
+        "src/Lib/ClassField",
+        "src/Lib/GaloisRep"
+      ],
+      "files": [],
+      "code": [],
+      "goal": "Dirichlet characters and their arithmetic/character bounds."
     },
     {
       "part": 5,
-      "no": "Del V — Analytisk fortsettelse",
-      "en": "Part V — Analytic Continuation",
-      "dirs": ["src/Lib/Weil", "src/Lib/Cohomology", "src/Lib/Analytic",
-               "src/Lib/PadicComparison", "src/Lib/PadicHodge", "src/Lib/DiscreteSeries"],
-      "files": []
+      "part_group": {
+        "no": "Del II — Tallteori",
+        "en": "Part II — Number Theory"
+      },
+      "no": "Del II — Stepanov- og theta-løft-aritmetikk",
+      "en": "Part II — Stepanov / theta-lift arithmetic",
+      "dirs": [
+        "src/New/Curve",
+        "src/New/TwistedHecke",
+        "src/New/Core"
+      ],
+      "files": [],
+      "code": [],
+      "goal": "Stepanov-style and theta-lift arithmetic background lemmas."
     },
     {
       "part": 6,
-      "no": "Del VI — Den kritiske stripa",
-      "en": "Part VI — The Critical Strip",
-      "dirs": ["src/New/Endgame", "src/New/Data", "src/New/Heights", "src/New/Exchange",
-               "src/New/Seesaw", "src/New/Rows", "src/New/Selmer", "src/New/Filling",
-               "src/New/RealPlace", "src/New/DiscreteSeries", "src/New/Curve", "src/New/Columns",
-               "src/New/TwistedHecke", "src/New/Core", "src/New/Trace", "src/New/Forms",
-               "src/New/SiegelWeil", "src/New/Weil", "src/New/Lift", "src/New/Patching",
-               "src/New/GaloisRep"],
+      "part_group": {
+        "no": "Del III — Analyse",
+        "en": "Part III — Analysis"
+      },
+      "no": "Del III — Kompleks analyse og normer",
+      "en": "Part III — complex analysis, norms",
+      "dirs": [
+        "src/Lib/Analytic",
+        "src/Lib/General/Analysis",
+        "src/Lib/General/Measure"
+      ],
       "files": [],
-      "code": [
-        {"path": "src/New/Main.lean", "decl": "lemma star_inequality"},
-        {"path": "src/New/Main.lean", "decl": "lemma eventually_primeError_le_rpow"}
-      ]
+      "code": [],
+      "goal": "Complex analysis, norms, and bounds missing from Mathlib."
     },
     {
       "part": 7,
-      "no": "Del VII — Hovedteoremet",
-      "en": "Part VII — The Main Theorem",
-      "dirs": ["src/New/Main.lean", "src/New/Endgame", "src/New/Data"],
+      "part_group": {
+        "no": "Del III — Analyse",
+        "en": "Part III — Analysis"
+      },
+      "no": "Del III — Vekst- og integralestimater",
+      "en": "Part III — growth/integral estimates",
+      "dirs": [],
       "files": [],
-      "code": [
-        {"path": "src/New/Main.lean", "decl": "lemma New.grh"},
-        {"path": "src/Main.lean"},
-        {"path": "src/Statements.lean"}
+      "code": [],
+      "goal": "Analytic / integral / growth estimates supporting the proof.",
+      "globs": [
+        "src/Lib/**/*Bound*.lean",
+        "src/Lib/**/*Integral*.lean"
       ]
     },
     {
       "part": 8,
-      "no": "Del VIII — Verifikasjon",
-      "en": "Part VIII — Verification",
+      "part_group": {
+        "no": "Del IV — Riemanns zeta-funksjon",
+        "en": "Part IV — The Riemann Zeta Function"
+      },
+      "no": "Del IV — Zeta- og L-oppsett",
+      "en": "Part IV — zeta / L setup",
+      "dirs": [
+        "src/Statements.lean"
+      ],
+      "files": [],
+      "code": [
+        {
+          "path": "src/Statements.lean"
+        }
+      ],
+      "goal": "Zeta series, convergence regions, and Dirichlet L-function setup."
+    },
+    {
+      "part": 9,
+      "part_group": {
+        "no": "Del IV — Riemanns zeta-funksjon",
+        "en": "Part IV — The Riemann Zeta Function"
+      },
+      "no": "Del IV — Eulerprodukter og egenskaper",
+      "en": "Part IV — Euler products, properties",
+      "dirs": [
+        "src/Lib/General/NumberTheory"
+      ],
+      "files": [],
+      "code": [],
+      "goal": "Euler products, character L-functions, and core properties."
+    },
+    {
+      "part": 10,
+      "part_group": {
+        "no": "Del V — Analytisk fortsettelse",
+        "en": "Part V — Analytic Continuation"
+      },
+      "no": "Del V — Fortsettelse av ζ og L",
+      "en": "Part V — continuation of ζ and L",
+      "dirs": [
+        "src/Lib/Analytic"
+      ],
+      "files": [],
+      "code": [],
+      "goal": "Meromorphic / analytic continuation of ζ(s) and L(χ, s)."
+    },
+    {
+      "part": 11,
+      "part_group": {
+        "no": "Del V — Analytisk fortsettelse",
+        "en": "Part V — Analytic Continuation"
+      },
+      "no": "Del V — Funksjonalligninger",
+      "en": "Part V — functional equations",
+      "dirs": [
+        "src/Lib/Weil",
+        "src/Lib/Cohomology"
+      ],
+      "files": [],
+      "code": [],
+      "goal": "Functional equations and symmetry relations."
+    },
+    {
+      "part": 12,
+      "part_group": {
+        "no": "Del VI — Den kritiske stripa",
+        "en": "Part VI — The Critical Strip"
+      },
+      "no": "Del VI — Stripe- og halvplansgrenser",
+      "en": "Part VI — strip / half-plane bounds",
+      "dirs": [
+        "src/New/Heights",
+        "src/New/Exchange"
+      ],
+      "files": [],
+      "code": [],
+      "goal": "Critical-strip / half-plane bounds and error estimates."
+    },
+    {
+      "part": 13,
+      "part_group": {
+        "no": "Del VI — Den kritiske stripa",
+        "en": "Part VI — The Critical Strip"
+      },
+      "no": "Del VI — OneSidedBound (ensidig kriterium)",
+      "en": "Part VI — OneSidedBound",
+      "dirs": [
+        "src/New/Endgame/OneSidedCriterion.lean"
+      ],
+      "files": [],
+      "code": [],
+      "goal": "The one-sided criterion feeding the main inequality."
+    },
+    {
+      "part": 14,
+      "part_group": {
+        "no": "Del VI — Den kritiske stripa",
+        "en": "Part VI — The Critical Strip"
+      },
+      "no": "Del VI — MainInequality (hovedulikheten)",
+      "en": "Part VI — MainInequality",
+      "dirs": [
+        "src/New/Main.lean"
+      ],
+      "files": [],
+      "code": [
+        {
+          "path": "src/New/Main.lean",
+          "decl": "lemma star_inequality"
+        },
+        {
+          "path": "src/New/Main.lean",
+          "decl": "lemma eventually_primeError_le_rpow"
+        }
+      ],
+      "goal": "The main inequality, star_inequality."
+    },
+    {
+      "part": 15,
+      "part_group": {
+        "no": "Del VII — Hovedteoremet",
+        "en": "Part VII — The Main Theorem"
+      },
+      "no": "Del VII — Brolemmaer",
+      "en": "Part VII — bridge lemmas",
+      "dirs": [
+        "src/New/Endgame",
+        "src/New/Data"
+      ],
+      "files": [],
+      "code": [],
+      "goal": "Bridge lemmas from the New reduction to the strip/half-plane claims."
+    },
+    {
+      "part": 16,
+      "part_group": {
+        "no": "Del VII — Hovedteoremet",
+        "en": "Part VII — The Main Theorem"
+      },
+      "no": "Del VII — Avsluttende bevis i Main.lean",
+      "en": "Part VII — Main.lean closing proofs",
+      "dirs": [
+        "src/Main.lean"
+      ],
+      "files": [],
+      "code": [
+        {
+          "path": "src/New/Main.lean",
+          "decl": "lemma New.grh"
+        },
+        {
+          "path": "src/Main.lean"
+        }
+      ],
+      "goal": "Closing proofs of riemannHypothesis and the GRH theorems."
+    },
+    {
+      "part": 17,
+      "part_group": {
+        "no": "Del VIII — Verifikasjon",
+        "en": "Part VIII — Verification"
+      },
+      "no": "Del VIII — Kjerne og nanoda",
+      "en": "Part VIII — kernel / nanoda",
       "dirs": [],
-      "files": ["Challenge.lean", "comparator.json", "scripts/PrintAxioms.lean"]
+      "files": [],
+      "code": [],
+      "goal": "Kernel and nanoda proof-term checking.",
+      "globs": [
+        "Challenge.lean"
+      ],
+      "seed": {
+        "concepts": {
+          "from_grep": {
+            "file": "scripts/PrintAxioms.lean",
+            "pattern": "#print axioms"
+          }
+        },
+        "supporting": {
+          "from_grep": {
+            "file": "scripts/PrintAxioms.lean",
+            "pattern": "#print axioms"
+          }
+        }
+      }
+    },
+    {
+      "part": 18,
+      "part_group": {
+        "no": "Del VIII — Verifikasjon",
+        "en": "Part VIII — Verification"
+      },
+      "no": "Del VIII — Comparator og aksiomrevisjon",
+      "en": "Part VIII — comparator + axiom audit",
+      "dirs": [],
+      "files": [
+        "comparator.json",
+        "scripts/PrintAxioms.lean"
+      ],
+      "code": [],
+      "goal": "Comparator statement check and standard-axiom audit (propext, Classical.choice, Quot.sound).",
+      "seed": {
+        "concepts": {
+          "from_json": {
+            "file": "comparator.json"
+          }
+        },
+        "supporting": {
+          "from_grep": {
+            "file": "scripts/PrintAxioms.lean",
+            "pattern": "#print axioms"
+          }
+        }
+      }
     }
   ]
 }
