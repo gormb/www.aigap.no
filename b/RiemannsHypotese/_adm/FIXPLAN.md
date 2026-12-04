@@ -1,0 +1,226 @@
+# FIXPLAN — execution plan for the RiemannsHypotese book
+
+Status: **active** · extends plan.md §9–§11, supersedes nothing
+
+This is the execution layer on top of plan.md. It does not restate the
+architecture; it turns the 19-subchapter plan (§6) and the verification
+suite (§9) into checkable tasks. Every task has: ID, description, files
+touched, an **acceptance command** the AI must run, and a status box.
+
+Product assumption: **product B (indexed companion)** — see §2 of the
+gap analysis. If you want product C (the literal 5,000-page Lean dump in
+PDF) instead, STOP before P0-3 and rewrite the plan.
+
+## Ground truth (from plan.md §2, do not re-measure)
+
+    files          794
+    lines       112,827
+    declarations 10,360
+    docstrings    6,177
+    sorry            0
+
+Verify once before starting:
+
+    cd b/RiemannsHypotese/_adm && python ingest.py
+    python -c "import json;d=json.load(open('generated/index.json'));print(d['counts'])"
+
+If any count differs by >1%, the source tree has moved; update this
+section before proceeding.
+
+## Global constraints
+
+- Names, counts, lists, code, dependencies: always `@auto`. Never authored.
+- `@auto` blocks are recomputed by `ingest.py` on every run.
+- `NO:`/`EN:` authored sentences are the only human-editable text.
+- A missing `NO:` is a **warning** in `compose.py`, an **error** in `verify.py`.
+- The PDF `/ID` must be deterministic (see P2-1).
+- `generated/` is git-ignored; `parts/*.md` are inputs, not build products.
+- Fail loudly. `sys.exit(1)` on any plan.md §9 check that fails.
+
+---
+
+## Phase P0 — unblock the pipeline
+
+### [ ] P0-1 · Confirm ingest runs on the real source
+Run `ingest.py` against `grh-compact`, record counts, report any ADVARSEL.
+Acceptance:
+
+    cd b/RiemannsHypotese/_adm
+    python ingest.py 2>&1 | tee /tmp/ingest.log
+    grep -c ADVARSEL /tmp/ingest.log
+
+Files touched: `FIXPLAN.md` (this box), `generated/index.json`, `parts/part-*.md`.
+Note: if ADVARSEL > 0, list every warning text under this task before moving on.
+
+### [ ] P0-2 · Write structure.md (19 subchapters)
+Replace the `76` placeholder with the 19-subchapter table from plan.md §6.
+Acceptance:
+
+    grep -c '^### ' b/RiemannsHypotese/structure.md   # must be 19
+    grep -c '^| '   b/RiemannsHypotese/structure.md   # must be >= 19
+
+Files touched: `structure.md`.
+Format: one `###` per subchapter, followed by a markdown table with columns
+`part | subchapter | sources (globs) | goal`, matching plan.md §6 exactly.
+
+### [ ] P0-3 · Expand parts-map.json to 19 entries
+One JSON entry per subchapter from P0-2. Each entry:
+`{ "part": 1..19, "no": "...", "en": "...", "dirs": [...],
+   "files": [...], "code": [...], "goal": "one sentence" }`
+Keep the 8 original group titles under a `part_group` field so `compose.py`
+can still group them.
+Acceptance:
+
+    python -c "import json;p=json.load(open('parts-map.json'))['parts'];print(len(p))"   # 19
+    python ingest.py 2>&1 | grep -c 'ADVARSEL.*matchet ingen kilder'                     # 0
+
+Files touched: `parts-map.json`, `ingest.py` (may need glob expansion).
+
+### [ ] P0-4 · Write verify.py
+Implement plan.md §9 plus a sixth check (empty `@auto`).
+Acceptance:
+
+    python verify.py && echo CLEAN_OK
+    sed -i 's/star_inequality/star_inequalitX/' generated/book.md
+    python verify.py || echo CORRECTLY_FAILED
+    git checkout generated/book.md
+
+Files touched: `verify.py` (new).
+Checks:
+- V1 no `sorry` in `src/`
+- V2 axiom set == `{propext, Classical.choice, Quot.sound}`
+- V3 `comparator.json` lists the five theorems + the three axioms
+- V4 every module named in `book.md` exists in `index.json`
+- V5 every declaration named in `book.md` exists in `index.json`
+- V6 all 19 subchapters have non-empty `@auto` blocks
+Each check prints one line: `PASS <check>` or `FAIL <check>: <reason>`.
+Exit 0 iff all PASS.
+
+### [ ] P0-5 · Wire verify.py into the build
+Make `makebook.py` fail if `verify.py` fails; add `verify.py` to the CI workflow.
+Acceptance:
+
+    grep -q 'verify' b/RiemannsHypotese/_adm/makebook.py
+    grep -q 'verify.py' .github/workflows/build-riemann.yml
+
+Files touched: `makebook.py`, `.github/workflows/build-riemann.yml`.
+
+**P0 gate:** all five boxes `[x]`, `verify.py` exits 0 on a clean tree.
+
+---
+
+## Phase P1 — make it "read the Lean"
+
+### [ ] P1-1 · Emit module docstrings in @auto blocks
+`ingest.py:auto_blocks()` must emit the module docstring for every file in
+the part, one line per file:
+`<relative/path.lean>  (<lines>L)  <docstring-first-120-chars>`
+Acceptance:
+
+    python ingest.py && grep -c 'L)' generated/parts/part-01.md   # >= number of files in part 1
+
+Files touched: `ingest.py:auto_blocks()`.
+
+### [ ] P1-2 · Raise MAXLIST
+Change `ingest.py:MAXLIST` from 18 to 200 for concepts/supporting/
+intermediate; keep `main` capped.
+Acceptance:
+
+    grep -n 'MAXLIST' ingest.py   # shows a value >= 200
+
+Files touched: `ingest.py`.
+
+### [ ] P1-3 · Add `@auto modules` and `@auto imports` directives
+Extend `compose.py` to understand `@auto modules` (file list from
+`index.json`) and `@auto imports` (import edges resolved to part numbers).
+Acceptance:
+
+    grep -q '@auto modules' b/RiemannsHypotese/_adm/compose.py
+    grep -q '@auto imports' b/RiemannsHypotese/_adm/compose.py
+
+Files touched: `compose.py`.
+
+### [ ] P1-4 · Generate the appendix from index.json
+`compose.py` adds an appendix to `book.md`: every file, every declaration,
+with kind, line count, and first 120 chars of docstring.
+Acceptance:
+
+    python compose.py && grep -c '^| `' generated/book.md   # >= 794
+
+Files touched: `compose.py`.
+
+### [ ] P1-5 · Capture the axiom audit output
+Run `lake env lean scripts/PrintAxioms.lean` (or read the committed
+output), save to `generated/axioms.txt`, surface the list in Part VIII.
+Acceptance:
+
+    test -s generated/axioms.txt && grep -q 'propext' generated/axioms.txt
+
+Files touched: new helper or `makebook.py`.
+
+### [ ] P1-6 · Capture comparator acceptance
+Record the comparator run (or its absence) to `generated/comparator.txt`.
+Surface the PASS/FAIL line in Part VIII.
+Acceptance:
+
+    test -e generated/comparator.txt
+
+Files touched: new helper or `makebook.py`.
+
+### [ ] P1-7 · Cross-reference table
+`compose.py` adds a back-of-book table: theorem/lemma name → page (filled
+in post-layout by `makebook.py`) → `file:line`.
+Acceptance:
+
+    grep -q 'Cross-reference' generated/book.md
+
+Files touched: `compose.py`, `makebook.py`.
+
+**P1 gate:** `verify.py` still exits 0; `book.md` has >= 1000 lines of index content.
+
+---
+
+## Phase P2 — polish
+
+### [ ] P2-1 · Fix PDF /ID
+`makebook.py` sets a deterministic `/ID` on save.
+Acceptance:
+
+    python makebook.py > /dev/null && md5sum RiemannsHypotese.pdf
+    python makebook.py > /dev/null && md5sum RiemannsHypotese.pdf
+
+The two hashes must match.
+
+Files touched: `makebook.py`.
+
+### [ ] P2-2 · Fix the premium paragraph in the code block
+In `makebook.py:content()`, the `paragraph(tier="prem")` after
+`code_block()` folds into the code baseline (visible in
+`RiemannsHypotese_NO_PREM.md` p. 43). Insert a `PGAP` gap.
+Acceptance:
+
+    grep -A1 'Fordypning: de fem teoremene' RiemannsHypotese_NO_PREM.md | head -2
+
+The second line must NOT be raw Lean code.
+
+Files touched: `makebook.py`.
+
+### [ ] P2-3 · Update the plan.md status table
+The "Honest status" table at the top of `plan.md` is now stale. Update
+"not read at all" → "indexed, 794 files / 10,360 declarations" and
+"authored overview" → "generated companion".
+Acceptance:
+
+    grep -q '10,360' plan.md
+
+Files touched: `plan.md`.
+
+**P2 gate:** two `md5sum` runs of the PDF match; `verify.py` still green.
+
+---
+
+## Progress log
+
+Append one line per completed task:
+
+    YYYY-MM-DD · <ID> · <acceptance output snippet> · <commit hash if any>
