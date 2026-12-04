@@ -1019,6 +1019,12 @@ Quan og Quincy trener klokken 21 for …
 Robin og Rei trener klokken 22 for …
 Shannon og Sydney trener klokken 23 for …
 #### p. 208
+### Underpriviligert
+🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
+🎵 [Spotify Playlist](https://aigap.no/mlist)
+Da vannet begynte å renne i dalen Eg som selv er gud skal ikke gi deg nåde Blodfattig er festmat Dyp segregering mellom familiene. Liker ikke segregeres Du spør feil Du hører ikke til Sámmol Ánte var gravalvorlig på norsk.
+Alvorlig på plattformen, er egentlig humoristisk men blir alvorlig på norsk Dyp segregering mellom familiene. Liker ikke segregeres
+#### p. 209
 nødvendig   skrivekurs
 var der da jeg begynte å leve.
 På nytt.
