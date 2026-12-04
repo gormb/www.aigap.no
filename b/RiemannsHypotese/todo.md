@@ -25,3 +25,32 @@ Deler leser i kommentarfeltet, så du kan lese beviset selv på telefonen... lag
 
 
 Lag bilde til artikkelen min, bland med de to vedlagte (husk å beholde tittelen inne i bilde lesbar liten)
+
+
+#output as PDF
+
+Book structure	Lean structure
+Part I — Foundations	Basic definitions, notation, axioms
+Part II — Number Theory	Arithmetic, primes, multiplicative functions
+Part III — Analysis	Complex numbers, holomorphic functions
+Part IV — The Riemann Zeta Function	Zeta definitions and properties
+Part V — Analytic Continuation	Continuation and functional equation
+Part VI — The Critical Strip	Zeros and their properties
+Part VII — The Main Theorem	Riemann Hypothesis formalization
+Part VIII — Verification	Final theorem dependencies and axiom checks
+
+Within each chapter:
+1. Concepts and definitions
+2. Supporting lemmas
+3. Intermediate theorems
+4. Main results
+5. Dependencies on earlier chapters
+
+Also, keep the LEAN there as source (to be able to rebuild the PDF)
+
+#reaction
+where is the script?!! Please add it, and create s ubfolder C:\doc\www.aigap.no\b\RiemannsHypotese\_adm/ with index.html for regeneration of the book (running on git tasks, as usual).
+
+Also, where are the NO EN FREE PREM, the .md files etc for reading in the standard book reader? I get so confused by you!!! 
+
+Did you not understand the instructions _at all_!!!???
