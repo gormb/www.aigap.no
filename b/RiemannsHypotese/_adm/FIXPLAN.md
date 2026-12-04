@@ -91,12 +91,29 @@ Files touched: `FIXPLAN.md` (this box), `ingest.py` (one-line crash fix),
 `generated/index.json`, `parts/part-*.md`.
 Note: if ADVARSEL > 0, list every warning text under this task before moving on.
 
-### [ ] P0-2 · Write structure.md (19 subchapters)
+### [!] P0-2 · Write structure.md (19 subchapters)
+Started: 2026-12-04T16:50+01:00 · Blocked: 2026-12-04T16:55+01:00
 Replace the `76` placeholder with the 19-subchapter table from plan.md §6.
 Acceptance:
 
     grep -c '^### ' b/RiemannsHypotese/structure.md   # must be 19
     grep -c '^| '   b/RiemannsHypotese/structure.md   # must be >= 19
+
+Blocked — the acceptance demands 19 subchapters, but the table it says to copy
+"exactly" contains only 18. Evidence:
+
+    awk '/^## 6\./{f=1;next} /^## 7\./{f=0} f && /^\| /' plan.md
+    # 1 header + 1 separator + 18 data rows
+    # I:2 · II:3 · III:2 · IV:2 · V:2 · VI:3 · VII:2 · VIII:2  = 18
+    grep -c '^### ' structure.md    # 0   (structure.md is still the 76k placeholder table)
+    grep -c '^| '   structure.md    # 21  (header + separator + 18 rows + Total row)
+
+plan.md says "19 subchapters" in §1, §3, §6 and §11 (M2), and FIXPLAN P0-2/P0-3
+repeat it, but every enumeration — plan.md §6 and the existing structure.md table —
+lists **18**; 19 is exactly the 18 data rows plus the "Total" row, so the number
+looks like an off-by-one from counting the summary row. Writing 19 `###` headers
+therefore needs a decision (split a subchapter, add one, or use 18); guessing a split
+would propagate into parts-map.json and every part label. Asked the user; not guessing.
 
 Files touched: `structure.md`.
 Format: one `###` per subchapter, followed by a markdown table with columns
