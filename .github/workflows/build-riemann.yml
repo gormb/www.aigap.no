@@ -1,0 +1,64 @@
+name: Build RiemannsHypotese (md + pdf)
+
+# Bygger bokens spredning, de fire utgavene (NO/EN × FREE/PREM, .md + .pdf) og plakaten
+# fra innholdet i b/<book>/_adm (makebook.py + content.py) og den vendorerte kilden i
+# b/<book>/_adm/upstream. Dispatch fra «Bygg på nytt»-knappen i b/<book>/_adm.
+on:
+  workflow_dispatch:
+    inputs:
+      book:
+        description: 'book (mappe under b/)'
+        required: false
+        default: 'RiemannsHypotese'
+
+concurrency:
+  group: build-riemann-${{ github.event.inputs.book }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout Repo
+        uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Install PyMuPDF, Pillow, fontTools
+        run: pip install --quiet pymupdf pillow fonttools
+
+      - name: Build book, editions and poster
+        run: python3 "b/${{ github.event.inputs.book || 'RiemannsHypotese' }}/_adm/makebook.py"
+
+      - name: Commit & Push if Updated
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          # bare bokens egen mappe – jobben committer aldri noe den ikke har bygget selv
+          git add "b/${{ github.event.inputs.book || 'RiemannsHypotese' }}"
+
+          if git diff --staged --quiet; then
+            echo "No book update."
+            exit 0
+          fi
+
+          git commit -m "Build ${{ github.event.inputs.book || 'RiemannsHypotese' }} (md + pdf)"
+
+          # main deles med utviklerens egne push, så tippen kan flytte seg mellom
+          # commit og push. Rebaser og prøv igjen i stedet for å feile.
+          for attempt in 1 2 3 4 5; do
+            if git push; then
+              echo "Pushed (attempt $attempt)."
+              exit 0
+            fi
+            echo "::warning::push avvist – rebaser på origin/main (attempt $attempt)"
+            git fetch origin main
+            git rebase origin/main
+          done
+
+          echo "::error::kunne ikke pushe til main etter 5 forsøk"
+          exit 1

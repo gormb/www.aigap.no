@@ -1,0 +1,125 @@
+<html>
+<head>
+<meta charset="utf-8">
+<title>RiemannsHypotese — adm</title>
+<link rel="icon" href="../../_r/aigap.webp">
+<script src="https://aigap.no/db.js?v=8"></script>
+<style>
+  body{font:14px/1.5 Georgia,serif;max-width:56em;margin:2em auto;padding:0 1em;color:#111}
+  h1{font-size:1.5em;margin:0 0 .2em}
+  h2{font-size:1.1em;margin:1.6em 0 .4em;border-bottom:1px solid #ddd;padding-bottom:.2em}
+  button{font:inherit;padding:.4em .9em;cursor:pointer}
+  code,pre{font-family:ui-monospace,Consolas,monospace;font-size:.85em}
+  pre{background:#f6f6f6;padding:.7em;overflow:auto;border-radius:4px}
+  .msg{min-height:1.4em;color:#333}
+  .ok{color:#0a6}
+  .err{color:#b00}
+  a{color:#036}
+  table{border-collapse:collapse}
+  td{padding:.15em .5em .15em 0}
+  input{font:inherit;padding:.15em .3em}
+</style>
+</head>
+<body>
+<h1>RiemannsHypotese</h1>
+<p>Beviset for Riemannhypotesen og den generaliserte Riemannhypotesen for Dirichlet-L-funksjoner,
+i Lean 4 — systemstøtte for lesing på telefon. Åtte deler (hovedkapitler), hver med de fem
+analysefeltene som underkapitler. Norsk venstre halvdel, engelsk høyre.</p>
+
+<h2>1 · Bygg boken på nytt</h2>
+<p>Kjører <code>.github/workflows/build-riemann.yml</code>: bygger spredningen, de fire utgavene
+(NO/EN × FREE/PREM, <code>.md</code> + <code>.pdf</code>) og plakaten fra
+<code>_adm/makebook.py</code> + <code>_adm/content.py</code> og kilden i <code>_adm/upstream</code>,
+og committer til <code>main</code>. Innhold endres i <code>content.py</code>; kilden ligger i
+<code>upstream/</code> (eller i din lokale <code>grh-lean</code>-klon om den finnes).</p>
+<p>
+  <button id="buildBtn">Bygg på nytt ⚙️</button>
+  <a href="https://github.com/gormb/www.aigap.no/actions/workflows/build-riemann.yml" target="_blank">se kjøringer ↗</a>
+</p>
+<div id="buildMsg" class="msg"></div>
+
+<h2>2 · Registrer boken</h2>
+<p>Skriver <code>books</code>-raden (uten <code>prod</code>, så Google-synken ikke rører den
+genererte PDF-en) og visningsnavnene i <code>book_versions</code>, så boken dukker opp i
+bokvelgeren i leseren.</p>
+<p>
+  <button id="regBtn">Registrer i Supabase ⤓</button>
+  <a href="https://aigap.no/b/_r/?book=../RiemannsHypotese/RiemannsHypotese.pdf" target="_blank">åpne i leseren ↗</a>
+</p>
+<div id="regMsg" class="msg"></div>
+
+<h2>Referanse: SQL</h2>
+<p>Slik ser radene ut. <code>book_variant</code>/<code>book_chapter</code> er ikke lagt inn:
+de fem underkapitlene har samme navn i alle åtte delene, og variantbyggeren finner et
+underkapittel på navn ( første treff ). Bruk <code>structure.md</code> når variantene skal
+settes opp med unike navn.</p>
+<pre id="sql">-- books: deployed peker på den genererte spredningen; prod står tom
+insert into public.books (book, deployed, prod, "premiumCheckInterval")
+values ('RiemannsHypotese', 'b/RiemannsHypotese/RiemannsHypotese.pdf', '', 600)
+on conflict (book) do update set deployed = excluded.deployed, prod = excluded.prod;
+
+-- book_versions: visningsnavn i bokvelgeren
+insert into public.book_versions (book, version, name, description) values
+ ('RiemannsHypotese', 'NO', 'Riemannhypotesen', 'Systemstøtte for beviset i Lean 4'),
+ ('RiemannsHypotese', 'EN', 'The Riemann Hypothesis', 'System support for the proof in Lean 4')
+on conflict (book, version) do update set name = excluded.name, description = excluded.description;</pre>
+
+<h2>Filer</h2>
+<table>
+  <tr><td><code>RiemannsHypotese.pdf</code></td><td>spredningen leseren åpner (for- og bakside, 8 deler)</td></tr>
+  <tr><td><code>RiemannsHypotese_NO_FREE.md</code></td><td>fri norsk · <code>_NO_PREM.md</code> premium</td></tr>
+  <tr><td><code>RiemannsHypotese_EN_FREE.md</code></td><td>fri engelsk · <code>_EN_PREM.md</code> premium</td></tr>
+  <tr><td><code>*_NO_FREE.pdf</code> …</td><td>de fire utgavene (halvside per språk, tier-filtrert)</td></tr>
+  <tr><td><code>RiemannsHypotese.jpg</code></td><td>plakaten (forsiden, venstre halvdel)</td></tr>
+  <tr><td><code>_adm/makebook.py</code></td><td>generatoren (kjøres lokalt eller i workflowen)</td></tr>
+  <tr><td><code>_adm/content.py</code></td><td>teksten: 8 deler × 5 felt, norsk + engelsk</td></tr>
+  <tr><td><code>_adm/upstream/</code></td><td>kildefilene som siteres (Apache 2.0, Anthropic PBC)</td></tr>
+</table>
+<p><small>Kilde: <a href="https://github.com/lsernau/grh-lean" target="_blank">lsernau/grh-lean</a>
+(<code>grh-compact</code>), Apache 2.0, © 2026 Anthropic, PBC. Beviset er Levent Alpöges, med Claude.</small></p>
+
+<script type="module">
+  const db = () => import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js/+esm')
+    .then(m => m.createClient(SUPABASE.url, SUPABASE.publishableKey));
+  const BOOK = 'RiemannsHypotese';
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const show = (id, h, cls='') => { const e = document.getElementById(id); e.innerHTML = h; e.className = 'msg ' + cls; };
+
+  async function ghtoken() {
+    const { data, error } = await (await db()).from('cfg').select('val').eq('id', 'ghtoken').single();
+    if (error || !(data && data.val)) throw new Error("mangler cfg-rad id=ghtoken (GitHub-token med Actions: write)");
+    return data.val;
+  }
+
+  document.getElementById('buildBtn').onclick = async () => {
+    show('buildMsg', 'dispatcher …');
+    try {
+      const r = await fetch('https://api.github.com/repos/gormb/www.aigap.no/actions/workflows/build-riemann.yml/dispatches', {
+        method: 'POST',
+        headers: { Authorization: 'Bearer ' + await ghtoken(), Accept: 'application/vnd.github+json', 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ref: 'main', inputs: { book: BOOK } })
+      });
+      if (r.status !== 204) throw new Error('github: ' + ((await r.json().catch(() => ({}))).message || r.status));
+      show('buildMsg', 'bygg startet → <a href="https://github.com/gormb/www.aigap.no/actions/workflows/build-riemann.yml" target="_blank">se kjøringen ↗</a>', 'ok');
+    } catch (e) { show('buildMsg', esc(e.message), 'err'); }
+  };
+
+  document.getElementById('regBtn').onclick = async () => {
+    show('regMsg', 'skriver …');
+    try {
+      const c = await db();
+      const rows = [
+        ['books', { book: BOOK, deployed: 'b/RiemannsHypotese/RiemannsHypotese.pdf', prod: '', premiumCheckInterval: 600 }],
+        ['book_versions', { book: BOOK, version: 'NO', name: 'Riemannhypotesen', description: 'Systemstøtte for beviset i Lean 4' }],
+        ['book_versions', { book: BOOK, version: 'EN', name: 'The Riemann Hypothesis', description: 'System support for the proof in Lean 4' }],
+      ];
+      for (const [table, row] of rows) {
+        const { error } = await c.from(table).upsert(row);
+        if (error) throw new Error(table + ': ' + error.message);
+      }
+      show('regMsg', 'registrert: books + book_versions (NO, EN)', 'ok');
+    } catch (e) { show('regMsg', esc(e.message), 'err'); }
+  };
+</script>
+</body>
+</html>
