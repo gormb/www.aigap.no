@@ -41,7 +41,8 @@ section before proceeding.
 
 ## Phase P0 — unblock the pipeline
 
-### [ ] P0-1 · Confirm ingest runs on the real source
+### [x] P0-1 · Confirm ingest runs on the real source
+Started: 2026-12-04T16:25+01:00 · Done: 2026-12-04T16:45+01:00
 Run `ingest.py` against `grh-compact`, record counts, report any ADVARSEL.
 Acceptance:
 
@@ -49,7 +50,45 @@ Acceptance:
     python ingest.py 2>&1 | tee /tmp/ingest.log
     grep -c ADVARSEL /tmp/ingest.log
 
-Files touched: `FIXPLAN.md` (this box), `generated/index.json`, `parts/part-*.md`.
+Acceptance output (run through git-bash, since this Windows shell has no
+`bash`/`grep`/`tee`/`sed`/`md5sum` on PATH; git ships them under `C:\p\Git\usr\bin`).
+`python ingest.py` exit code 0; first line of `/tmp/ingest.log` is the first warning:
+
+```
+  ADVARSEL: del 4 / supporting matchet ingen kilder
+  ADVARSEL: del 4 / intermediate matchet ingen kilder
+  ADVARSEL: del 7 / intermediate matchet ingen kilder
+  ADVARSEL: del 8 / concepts matchet ingen kilder
+  ADVARSEL: del 8 / supporting matchet ingen kilder
+  ADVARSEL: del 8 / intermediate matchet ingen kilder
+ingest: 794 filer · 8789 deklarasjoner · 6 tomme @auto-blokker · skrev 8 parts/*.md
+```
+
+`grep -c ADVARSEL /tmp/ingest.log` → `6` (the six ADVARSEL lines above; the last
+line's `·` renders as `�` only in the Windows console, the log is UTF-8).
+
+Pre-flight fix (without it P0-1's acceptance is unreachable): `ingest.py:_matches()`
+evaluated `entry["rel"]` but `entry` is a parts-map entry that has no `rel` key, so
+`ingest.py` died with `KeyError: 'rel'` before printing anything. Changed to
+`entry.get("rel")` — one line.
+
+Findings:
+- `files` 794 and `lines` 112,827 match plan.md §2 **exactly** → the source tree has
+  not moved.
+- `decls` 8789 vs the documented 10,360 (−15%), past the 1% pre-flight gate. An
+  independent, wider scan of the *same* tree gives 10,965
+  (theorem 19 · lemma 7076 · def 2127 · abbrev 778 · instance 699 · class 96 ·
+  structure 167 · inductive 3), so the documented per-kind numbers are reproducible —
+  only with a wider rule than `ingest.py`'s current `DECL`. The gap is that `DECL`
+  requires the keyword at line start, so it misses `private`/`protected`/
+  `noncomputable`/`unsafe`/`partial` modifiers and anonymous `instance :`
+  (instances 699 → 96). Raising this to plan.md §11 M1 (≥10,000 rows) is an open
+  question (see P0-2).
+- All six ADVARSEL are empty `@auto` slots for parts 4, 7 and 8. P0-3's acceptance
+  (`grep -c 'ADVARSEL.*matchet ingen kilder'` == 0) must resolve them.
+
+Files touched: `FIXPLAN.md` (this box), `ingest.py` (one-line crash fix),
+`generated/index.json`, `parts/part-*.md`.
 Note: if ADVARSEL > 0, list every warning text under this task before moving on.
 
 ### [ ] P0-2 · Write structure.md (19 subchapters)

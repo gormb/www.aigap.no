@@ -35,3 +35,7 @@ __pycache__/
 /b/Ue/Content/Untitled_HLOD0_Instancing.uasset
 /b/Ue/Content/__ExternalActors__/Untitled/
 /b/Ue/Content/__ExternalObjects__/Untitled/
+
+# RiemannsHypotese build products (ingest.py / compose.py output; not inputs)
+/b/RiemannsHypotese/_adm/generated/
+

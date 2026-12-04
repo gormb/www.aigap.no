@@ -106,7 +106,7 @@ def index_tree(src):
 
 
 def _matches(rec, entry):
-    if entry["rel"] == rec["rel"]:
+    if entry.get("rel") == rec["rel"]:
         return True
     for d in entry.get("dirs", []):
         if rec["rel"] == d or rec["dir"] == d or rec["dir"].startswith(d + "/") or rec["rel"].startswith(d + "/"):
