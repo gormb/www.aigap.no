@@ -281,3 +281,4 @@ Append one line per completed task:
     YYYY-MM-DD · <ID> · <acceptance output snippet> · <commit hash if any>
 
 2026-12-04 · P0-1 · ingest 794 filer / 112 827 linjer / 8789 dekl.; grep -c ADVARSEL=6 · 4271663
+2026-12-04 · P0-2 · structure.md 18 subchapters; grep -c '^### '=18, grep -c '^| '=20 · 614e486
