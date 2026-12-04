@@ -66,27 +66,20 @@ window.saveV=async e=>{e.preventDefault();
   await (await db()).from('book_versions').upsert({book:v_book.value.trim(),version:v_version.value.trim(),name:v_name.value.trim(),description:v_desc.value.trim()});
   resetV();gridV()}
 resetV();gridV();
-// === book_variant (varianter per book, gir EN+NO og FREE+PREM) ===
-const gridVrEl=document.getElementById('gridVr');
-const vrUrl=r=>`https://aigap.no/b/_r/?book=../${r.book}/${r.variant}/${r.variant}.pdf`; // leseren ligger i /b/_r/, så ../ = /b/
-const gridVr=async()=>{const{data,error}=await (await db()).from('book_variant').select('*').order('book',{ascending:true}).order('variant',{ascending:true});
-  if(error){gridVrEl.innerHTML=`<p class="exp">${error.message}</p>`;return}
-  gridVrEl.innerHTML=(data||[]).length?`<table><tr><th>book</th><th>variant</th><th>title_no</th><th>title_en</th><th>description</th><th>from</th><th>to</th><th>viewer</th><th></th></tr>`+data.map(r=>
-    `<tr><td>${esc(r.book)}</td><td>${esc(r.variant)}</td><td>${esc(r.title_no)}</td><td>${esc(r.title_en)}</td><td>${esc(r.description)}</td>
-     <td>${(r.dtfrom||'').slice(0,16)}</td><td>${(r.dtto||'').slice(0,16)}</td>
-     <td><a href="${vrUrl(r)}" target="_blank" title="åpne varianten i leseren">View ↗</a></td>
-     <td><button onclick="buildVr('${q(r.book)}','${q(r.variant)}')" title="bygg varianten som md + pdf (GitHub Actions)">Create</button> <button onclick="editVr('${q(r.book)}','${q(r.variant)}')">✎</button> <button onclick="delVr('${q(r.book)}','${q(r.variant)}')">×</button></td></tr>`).join('')+'</table>':'<p>(empty)</p>'}
-window.resetVr=()=>{fVr.reset();vr_dtFrom.value=iso(Date.now());vr_dtTo.value='2099-12-31T23:59'}
+// === book_variant (varianter per book, gir EN+NO og FREE+PREM) – redigeres i skjemaet, vises i treet under ===
+const vrUrl=(b,v)=>`https://aigap.no/b/_r/?book=../${b}/${v}/${v}.pdf`; // leseren ligger i /b/_r/, så ../ = /b/
+window.resetVr=()=>{fVr.reset();vr_dtFrom.value=iso(Date.now());vr_dtTo.value='2099-12-31T23:59'};
 window.editVr=async(b,v)=>{const{data}=await (await db()).from('book_variant').select('*').eq('book',b).eq('variant',v).single();
-  if(data){vr_book.value=data.book;vr_variant.value=data.variant;vr_title_no.value=data.title_no||'';vr_title_en.value=data.title_en||'';vr_desc.value=data.description||'';vr_dtFrom.value=iso(data.dtfrom)||'';vr_dtTo.value=iso(data.dtto)||''}}
-window.delVr=async(b,v)=>{if(confirm(`Delete ${b}/${v}?`)){await (await db()).from('book_variant').delete().eq('book',b).eq('variant',v);gridVr()}}
+  if(data){vr_book.value=data.book;vr_variant.value=data.variant;vr_title_no.value=data.title_no||'';vr_title_en.value=data.title_en||'';vr_desc.value=data.description||'';vr_dtFrom.value=iso(data.dtfrom)||'';vr_dtTo.value=iso(data.dtto)||''}
+  document.getElementById('fVr').scrollIntoView({behavior:'smooth',block:'center'})};
 window.saveVr=async e=>{e.preventDefault();
   await (await db()).from('book_variant').upsert({book:vr_book.value.trim(),variant:vr_variant.value.trim(),title_no:vr_title_no.value.trim(),title_en:vr_title_en.value.trim(),description:vr_desc.value.trim(),dtfrom:utc(vr_dtFrom.value)||new Date().toISOString(),dtto:utc(vr_dtTo.value)||'2099-12-31T23:59:59Z'});
-  resetVr();gridVr()}
+  resetVr();tcLoad();tcMsg('variant lagret')};
 // Create: dispatcher build-variant.yml – den skriver b/<book>/<variant>/<variant>.{md,pdf} og committer
-const vrMsg=h=>{const e=document.getElementById('vrMsg');if(e)e.innerHTML=h};
-window.buildVr=async(b,v)=>{
-  vrMsg(`${esc(v)}: dispatcher …`);
+// Statusen skrives ved knappen (alltid synlig i treet) og i den globale statuslinjen
+window.buildVr=async(btn,b,v)=>{
+  const show=h=>{const e=btn&&btn.closest('.tcVarBody')&&btn.closest('.tcVarBody').querySelector('.tcVarMsg');if(e)e.innerHTML=h;tcMsg(h)};
+  show(`${esc(v)}: dispatcher …`);
   try{
     const{data,error}=await (await db()).from('cfg').select('val').eq('id','ghtoken').single();
     if(error||!(data&&data.val))throw new Error('mangler cfg-rad id=ghtoken (GitHub-token med Actions: write)');
@@ -95,10 +88,78 @@ window.buildVr=async(b,v)=>{
       headers:{Authorization:'Bearer '+data.val,Accept:'application/vnd.github+json','Content-Type':'application/json'},
       body:JSON.stringify({ref:'main',inputs:{book:b,variant:v}})});
     if(r.status!==204)throw new Error('github: '+((await r.json().catch(()=>({}))).message||r.status));
-    vrMsg(`${esc(v)}: bygg startet → <a href="https://github.com/gormb/www.aigap.no/actions/workflows/build-variant.yml" target="_blank">se kjøringen ↗</a> · skriver b/${esc(b)}/${esc(v)}/<b>${esc(v)}</b>.md + .pdf`);
-  }catch(e){vrMsg(`${esc(v)}: ${esc(e.message)}`)}
+    show(`${esc(v)}: bygg startet → <a href="https://github.com/gormb/www.aigap.no/actions/workflows/build-variant.yml" target="_blank">se kjøringen ↗</a> · skriver b/${esc(b)}/${esc(v)}/<b>${esc(v)}</b>.md + .pdf`);
+  }catch(e){show(`${esc(v)}: ${esc(e.message)}`)}
 };
-resetVr();gridVr();
+// === Radio ("Update Music"): per bok og per variant – Spotify-spillelista «<tittel> Radio» + public.redir-raden r<…> ===
+// Knappene «♪ Update Music» sitter på hver bok og hver variant i treet under.
+// Sangene leses fra variantens/bokens egen .md-sidecar (NO_PREM først), løses via redir (Music) til
+// Spotify-spor, og skrives inn i spillelista. Shortlenka https://aigap.no/r<…> peker på spillelista.
+// Spotify-tokenen ligger i cfg-raden id='spotify' (val = access token; kan leses av alle med site-nøkkelen).
+const RADIO_GROUP='Radio', RADIO_SORT=4.5, RADIO_ED=['NO_PREM','NO_FREE','EN_PREM','EN_FREE'];
+const radBookKey=b=>'r'+String(b||'').split(/(?=[A-Z])/).map(w=>w[0]||'').join('').toLowerCase(); // LifeDemandedDeath→rldd
+const radVarKey=v=>'r'+String(v||'').toLowerCase();                                                       // LddInnovKi→rlddinnovki
+const radSidecar=async(book,variant)=>{ // variantens/bokens .md: NO_PREM først, så de andre utgavene
+  const base=variant?`../${book}/${variant}/${variant}`:`../${book}/${book}`;
+  for(const ed of RADIO_ED){try{const r=await fetch(`${base}_${ed}.md`,{cache:'no-store'});if(r.ok)return{text:await r.text(),ed,base}}catch(e){}}
+  return null};
+const radSongs=txt=>{ // 🎵 [tittel; artist](https://aigap.no/m<key>) → [{key,label}]
+  const out=[],re=/^\u{1F3B5}\s*\[([^\]]*)\]\((\S+?)\)/u,key=/(?:aigap\.no\/m|gormb\.github\.io\/_\/?\?m)([A-Za-z0-9]+)/;
+  for(const line of String(txt||'').split(/\r?\n/)){const m=re.exec(line.trim());if(!m)continue;const k=key.exec(m[2]);if(k)out.push({key:k[1],label:m[1].trim()})}
+  return out};
+const radRedirMap=async()=>{ // samme aliaser som music.js: id, m+id, id uten m, uten qr/qra
+  const{data,error}=await(await db()).from('redir').select('id,url').eq('group','Music');
+  if(error)throw new Error('redir: '+error.message);
+  const out={};(data||[]).forEach(r=>{const i=String(r.id||'').trim();if(!i)return;
+    const keys=[i,'m'+i];if(i[0]==='m')keys.push(i.slice(1));if(i.endsWith('qr'))keys.push(i.slice(0,-2));if(i.endsWith('qra'))keys.push(i.slice(0,-3));
+    keys.forEach(k=>{if(out[k]==null)out[k]=r.url})});
+  return out};
+const radUris=async songs=>{const map=await radRedirMap(),uris=[],skip=[];
+  for(const s of songs){const url=map[s.key],m=/open\.spotify\.com\/(track|playlist|album|episode)\/([A-Za-z0-9]+)/.exec(url||'');
+    if(!url)skip.push(`${s.key}: ikke i redir`);else if(m&&m[1]==='track')uris.push('spotify:track:'+m[2]);else skip.push(`${s.key}: ${m?m[1]:'ikke spotify'}`)}
+  return{uris:[...new Set(uris)],skip}};
+const radTitle=async(book,variant)=>{const d=await db();
+  if(variant){const{data}=await d.from('book_variant').select('title_no,title_en').eq('book',book).eq('variant',variant).maybeSingle();
+    return ((data&&(data.title_en||data.title_no))||variant)+' Radio'}
+  const{data}=await d.from('book_versions').select('version,name').eq('book',book);
+  const en=(data||[]).find(x=>x.version==='EN'),no=(data||[]).find(x=>x.version==='NO');
+  return ((en&&en.name)||(no&&no.name)||book)+' Radio'};
+const radToken=async()=>{const{data,error}=await(await db()).from('cfg').select('val').eq('id','spotify').maybeSingle();
+  if(error)throw new Error('cfg: '+error.message);
+  const t=data&&data.val&&String(data.val).trim();if(!t)throw new Error("mangler cfg-rad id='spotify' (Spotify access-token)");
+  return t.replace(/^Bearer\s+/i,'')};
+const spCall=async(tok,path,opt={})=>{const r=await fetch('https://api.spotify.com/v1'+path,
+    {...opt,headers:{Authorization:'Bearer '+tok,'Content-Type':'application/json',...(opt.headers||{})}});
+  if(r.status===204)return null;const j=await r.json().catch(()=>({}));
+  if(!r.ok)throw new Error('spotify: '+((j.error&&j.error.message)||r.status)+(r.status===401?" — sett/oppdater cfg-raden id='spotify' med en gyldig access-token":''));return j};
+window.updateMusic=async(btn,book,variant)=>{ // opprett/oppdater Spotify-spillelista og r-raden i redir
+  const host=btn&&btn.closest('.tcVarBody')
+    ,box=(host&&host.querySelector('.tcVarMsg'))||(btn&&btn.closest('.tcBook')&&btn.closest('.tcBook').querySelector('.tcBookMsg'))||null
+    ,show=h=>{if(box)box.innerHTML=h;tcMsg(`♪ ${esc(book)}${variant?'/'+esc(variant):''}: ${h}`)};
+  if(btn)btn.disabled=true;
+  try{
+    show('leser .md …');
+    const title=await radTitle(book,variant),sc=await radSidecar(book,variant);
+    if(!sc)throw new Error('finner ingen .md-sidecar for '+(variant?`${book}/${variant}`:book));
+    const songs=radSongs(sc.text),{uris,skip}=await radUris(songs);
+    if(!songs.length)throw new Error('ingen 🎵-linjer i '+esc(sc.ed)+'-sidecaren');
+    if(!uris.length)throw new Error('ingen Spotify-spor kunne løses ('+(skip.slice(0,3).join('; ')||'—')+')');
+    show(`.md (${esc(sc.ed)}): ${songs.length} sanger, ${uris.length} spor${skip.length?`, ${skip.length} hoppet over`:''} — spotify …`);
+    const tok=await radToken(),d=await db(),idRad=variant?radVarKey(variant):radBookKey(book);
+    const{data:ex}=await d.from('redir').select('id,url').eq('id',idRad).maybeSingle();
+    let pid=(ex&&/playlist\/([A-Za-z0-9]+)/.exec(ex.url||'')||[])[1],made=false;
+    if(pid)await spCall(tok,`/playlists/${pid}`,{method:'PUT',body:JSON.stringify({name:title})});
+    else{const pl=await spCall(tok,'/me/playlists',{method:'POST',body:JSON.stringify({name:title,public:false,description:'https://aigap.no/'+idRad})});pid=pl.id;made=true}
+    if(uris.length){await spCall(tok,`/playlists/${pid}/tracks`,{method:'PUT',body:JSON.stringify({uris:uris.slice(0,100)})});
+      for(let i=100;i<uris.length;i+=100)await spCall(tok,`/playlists/${pid}/tracks`,{method:'POST',body:JSON.stringify({uris:uris.slice(i,i+100)})})}
+    const url='https://open.spotify.com/playlist/'+pid;
+    const{error}=await d.from('redir').upsert({id:idRad,url,desc:title,group:RADIO_GROUP,sort:RADIO_SORT,present:'none'});
+    if(error)throw new Error('redir: '+error.message);
+    show(`${made?'laget':'oppdatert'} «${esc(title)}» · ${uris.length} spor → <a href="${esc(url)}" target="_blank">spilleliste ↗</a> · <a href="https://aigap.no/${esc(idRad)}" target="_blank">aigap.no/${esc(idRad)} ↗</a>`);
+  }catch(e){show('<span class="exp">'+esc(e.message||e)+'</span>')}
+  finally{if(btn)btn.disabled=false}
+};
+resetVr();
 // === usage (logg) – gruppert (bok → kode) og utvidbar ===
 const gridUEl=document.getElementById('gridU');
 const gridU=async()=>{const{data,error}=await (await db()).from('usage').select('*,codes(code)').order('created_at',{ascending:false}).limit(1000);
@@ -121,12 +182,13 @@ window.bookLog=async b=>{const el=document.getElementById('bLog');
     `<table><tr><th>ts</th><th></th><th>kind</th><th>msg</th></tr>`+
     data.map(r=>`<tr><td>${(r.ts||'').slice(0,16).replace('T',' ')}</td><td class="${r.k==='sync'?'ok':'exp'}">${r.k==='sync'?'✓':'✗'}</td><td>${(r.d&&r.d.kind)||''}</td><td>${(r.d&&r.d.msg)||''}</td></tr>`).join('')+`</table>`);};
 
-// === book_chapter (TOC per variant; drag subchapters between variants, Ctrl/⌘ = copy) ===
-const tcBoardEl=document.getElementById('tcBoard'),tcMsgEl=document.getElementById('tc_msg');
+// === book_chapter (TOC: bok → variant → hovedkapittel → underkapittel; dra = flytt, Ctrl/⌘ = kopi) ===
+const tcBoardEl=document.getElementById('tcBoard');
 const TC_UNPLACED='LddUnplaced';
-let tcBook='LifeDemandedDeath',tcRows=[],tcChapters=[],tcPool=[],tcUnplacedName='Uplassert og ubestemt',tcMods=false,tcReady=false,tcDragging=false;
+let tcVers={},tcChapRows=[],tcBooks=[],tcChapters={},tcMods=false,tcReady=false,tcDragging=false;
 document.addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey)tcMods=true});
 document.addEventListener('keyup',e=>{if(!e.ctrlKey&&!e.metaKey)tcMods=false});
+const tcMsg=h=>{const e=document.getElementById('vrMsg');if(e)e.innerHTML=h};
 const tcNorm=s=>String(s||'').replace(/[\u201c\u201d]/g,'"').replace(/[\u2018\u2019]/g,"'").replace(/\u00a0/g,' ').replace(/\s+/g,' ').trim();
 const tcText=el=>{ // contenteditable → text med CR bevart (textContent mister <br>/blokk-brudd)
   let s='';
@@ -140,9 +202,9 @@ const tcText=el=>{ // contenteditable → text med CR bevart (textContent mister
   return s.replace(/\u00a0/g,' ').replace(/[ \t]+\n/g,'\n').replace(/\n{3,}/g,'\n\n').replace(/^\s+|\s+$/g,'');
 };
 const tcSubs=r=>String(r.subchapters||'').split('|').map(s=>s.trim()).filter(Boolean);
-const tcBookChapters=async()=>{ // the book's own ## / ### headings, read from the book (md)
+const tcBookChapters=async book=>{ // bokens egne ## / ### overskrifter, lest på nytt fra boken (md) hver gang
   for(const ed of ['NO_PREM','NO_FREE','EN_PREM','EN_FREE']){
-    try{const r=await fetch(`../${tcBook}/${tcBook}_${ed}.md`,{cache:'no-store'});if(!r.ok)continue;
+    try{const r=await fetch(`../${book}/${book}_${ed}.md`,{cache:'no-store'});if(!r.ok)continue;
       const ch=[];let cur=null;
       (await r.text()).split('\n').forEach(l=>{const m=l.match(/^(#{2,3})\s+(.*)$/);if(!m)return;
         const t=tcNorm(m[2].replace(/\s*#+\s*$/,''));
@@ -152,56 +214,70 @@ const tcBookChapters=async()=>{ // the book's own ## / ### headings, read from t
   }
   return [];
 };
-const tcPoolFrom=()=>{ // unplaced = every subchapter of the book that is not placed in a variant
-  const placed=new Set(tcRows.filter(r=>r.variant!==TC_UNPLACED).flatMap(tcSubs).map(tcNorm));
-  const up=tcChapters.find(c=>/uplassert|ubestemt/i.test(c.name));
-  if(up)tcUnplacedName=up.name;
-  const out=[];
-  tcChapters.forEach(c=>c.subs.forEach(s=>{if(!placed.has(tcNorm(s))&&!out.includes(s))out.push(s)}));
-  return out;
+const tcTOC=book=>tcChapters[book]||[]; // hele bokens kapittelliste (alle hoved- og underkapitler)
+const tcVarsOf=book=>{ // varianter fra book_variant + ev. varianter som bare finnes i book_chapter
+  const s=new Set(Object.keys(tcVers[book]||{}));
+  tcChapRows.forEach(r=>{if(r.book===book&&r.variant&&r.variant!==TC_UNPLACED)s.add(r.variant)});
+  return [...s].sort((a,b)=>String(a).localeCompare(String(b)));
 };
-const tcMarkDups=()=>{ // sub chapter names that occur in more than one variant are shown in italic
-  const n={};
-  tcBoardEl.querySelectorAll('.tcCol:not([data-unplaced]) .tcSubs .tcName').forEach(el=>{const k=tcNorm(el.textContent);n[k]=(n[k]||0)+1});
-  tcBoardEl.querySelectorAll('.tcSubs .tcName').forEach(el=>el.classList.toggle('tcDup',(n[tcNorm(el.textContent)]||0)>1));
+const tcMarkDups=()=>{ // underkapittel som finnes i mer enn én variant (i samme bok) vises i kursiv
+  tcBoardEl.querySelectorAll('.tcBook').forEach(bk=>{const n={};
+    bk.querySelectorAll('.tcVar:not([data-unplaced]) .tcSubs .tcName').forEach(el=>{const k=tcNorm(el.textContent);n[k]=(n[k]||0)+1});
+    bk.querySelectorAll('.tcSubs .tcName').forEach(el=>el.classList.toggle('tcDup',(n[tcNorm(el.textContent)]||0)>1));
+  });
 };
 const tcChip=s=>`<span class="tcChip"><span class="tcGripS" title="dra · Ctrl = kopi">⠿</span><span class="tcName" contenteditable="true">${esc(s)}</span><button type="button" class="tcBtn" onclick="tcDel(this)" title="fjern">×</button></span>`;
 // mainchapter = «NO tittel|NO undertittel|EN tittel|EN undertittel» – fire felt, engelsk valgfritt
 const tcParts=s=>{const p=String(s||'').split('|').map(x=>x.trim());return [p[0]||'',p[1]||'',p[2]||'',p[3]||'']};
 const tcJoin=p=>{const a=p.map(x=>String(x||'').trim());while(a.length&&!a[a.length-1])a.pop();return a.join('|')};
 const tcVal=el=>el&&(el.tagName==='INPUT'||el.tagName==='TEXTAREA')?el.value:tcText(el); // felt-verdi / contenteditable-tekst
-const tcField=(p,i,ph,rows)=>rows // beskrivelsen er flerlinjet (textarea), tittelen enlinjet (input)
+const tcField=(p,i,ph,rows)=>rows // undertittelen er flerlinjet (textarea), tittelen enlinjet (input)
   ?`<textarea class="tcInp" data-i="${i}" rows="${rows}" placeholder="${ph}" title="${ph}">${esc(p[i])}</textarea>`
   :`<input class="tcInp" type="text" data-i="${i}" placeholder="${ph}" title="${ph}" value="${esc(p[i])}">`;
 const tcCardHTML=(main,subs)=>{const p=tcParts(main);
-  return `<div class="tcMain"><div class="tcHead"><span class="tcGripM" title="dra · Ctrl = kopi">⠿</span><div class="tcFields">${tcField(p,0,'NO tittel')}${tcField(p,2,'EN title')}${tcField(p,1,'NO undertittel',3)}${tcField(p,3,'EN subtitle',3)}</div><button type="button" class="tcBtn tcAddSub" onclick="tcAddSub(this)" title="underkapittel">+</button><button type="button" class="tcBtn tcFold" onclick="tcFoldMain(this)" title="brett sammen/ut">▾</button><button type="button" class="tcBtn" onclick="tcDel(this)" title="slett kapittel">×</button></div><div class="tcChapTitle"></div><div class="tcSubs">${(subs||[]).map(s=>tcChip(s)).join('')}</div></div>`};
-// Uplassert er avledet av boken og lagres aldri – derfor bare en etikett, ikke de fire feltene
-const tcUnplacedHTML=()=>`<div class="tcCol tcUp" data-variant="${TC_UNPLACED}" data-unplaced="1"><div class="tcTitle"><button type="button" class="tcBtn tcFold" onclick="tcFoldCol(this)" title="brett sammen/ut">▾</button>Uplassert <small>· ${tcPool.length} fra boken</small> <button type="button" class="tcBtn" onclick="tcLoad()" title="hent på nytt fra boken">↻</button></div><div class="tcList"><div class="tcMain"><div class="tcHead"><span class="tcName tcChap">${esc(tcUnplacedName)}</span></div><div class="tcSubs">${tcPool.map(s=>tcChip(s)).join('')}</div></div></div></div>`;
-const tcRender=variants=>{
-  const cols=[...variants.filter(v=>v!==TC_UNPLACED).sort((a,b)=>String(a).localeCompare(String(b))),TC_UNPLACED];
-  tcBoardEl.innerHTML=cols.map(v=>{
-    if(v===TC_UNPLACED)return tcUnplacedHTML();
-    const by={},order=[];
-    tcRows.filter(r=>r.variant===v).forEach(r=>{if(!(r.mainchapter in by)){by[r.mainchapter]=order.length;order.push({main:r.mainchapter,subs:tcSubs(r)})}else order[by[r.mainchapter]].subs.push(...tcSubs(r))});
-    return `<div class="tcCol" data-variant="${esc(v)}"><div class="tcTitle"><button type="button" class="tcBtn tcFold" onclick="tcFoldCol(this)" title="brett sammen/ut">▾</button>${esc(v)} <small>· ${order.length}</small> <button type="button" class="tcBtn" onclick="tcAddMain('${q(v)}')" title="nytt kapittel">+</button></div><div class="tcList">${order.map(m=>tcCardHTML(m.main,m.subs)).join('')}</div></div>`;
-  }).join('');
-  tcSort();
-  tcMarkDups();
+  return `<div class="tcMain tcCollapsed"><div class="tcHead"><span class="tcGripM" title="dra · Ctrl = kopi">⠿</span><div class="tcChapTitle">${esc(p[0])||'(uten tittel)'}</div><div class="tcFields">${tcField(p,0,'NO tittel')}${tcField(p,2,'EN title')}${tcField(p,1,'NO undertittel',3)}${tcField(p,3,'EN subtitle',3)}</div><button type="button" class="tcBtn tcAddSub" onclick="tcAddSub(this)" title="nytt underkapittel">+</button><button type="button" class="tcBtn tcFold" onclick="tcFoldMain(this)" title="brett sammen/ut">▸</button><button type="button" class="tcBtn" onclick="tcDel(this)" title="slett kapittel">×</button></div><div class="tcSubs">${(subs||[]).map(tcChip).join('')}</div></div>`};
+const tcVarHTML=(book,vr)=>{ // én variant = ett <details>, sammenbrettet som standard
+  const rows=tcChapRows.filter(r=>r.book===book&&r.variant===vr);const by={},order=[];
+  rows.forEach(r=>{if(!(r.mainchapter in by)){by[r.mainchapter]=order.length;order.push({main:r.mainchapter,subs:tcSubs(r)})}else order[by[r.mainchapter]].subs.push(...tcSubs(r))});
+  const m=(tcVers[book]||{})[vr]||{},t=[m.title_no,m.title_en].filter(Boolean).join(' / ');
+  const span=(m.dtfrom||m.dtto)?`<small>· ${esc((m.dtfrom||'').slice(0,10))} → ${esc((m.dtto||'').slice(0,10))}</small>`:'';
+  return `<details class="tcVar" data-variant="${esc(vr)}"><summary><b>${esc(vr)}</b>${t?` <small>· ${esc(t)}</small>`:''} <small class="tcCapCount">· ${order.length} kap</small></summary><div class="tcVarBody"><div class="tcVarBar"><a href="${esc(vrUrl(book,vr))}" target="_blank" title="åpne varianten i leseren">View ↗</a><button type="button" onclick="buildVr(this,'${q(book)}','${q(vr)}')" title="bygg varianten som md + pdf (GitHub Actions)">Create</button><button type="button" onclick="updateMusic(this,'${q(book)}','${q(vr)}')" title="opprett/oppdater Spotify-spillelista «… Radio» og shortlenka https://aigap.no/r…">♪ Update Music</button><button type="button" onclick="editVr('${q(book)}','${q(vr)}')" title="rediger varianten i skjemaet over">✎</button><button type="button" onclick="tcAddMain(this)" title="nytt hovedkapittel">+ kapittel</button><button type="button" onclick="tcDelVar(this)" title="slett varianten">× variant</button><span class="tcVarMsg"></span>${span}</div><div class="tcList">${order.map(o=>tcCardHTML(o.main,o.subs)).join('')}</div></div></details>`;
 };
-const tcSort=()=>{ // sub- AND main chapters are dragged; Ctrl (⌘) keeps a copy behind in the source
+// Uplassert = ÉN «Uplassert»-hovedkapittel med de underkapitlene i boken som ennå ikke er plassert i en variant
+const tcUpName=book=>{const c=tcTOC(book).find(x=>/uplassert|ubestemt/i.test(x.name));return c?c.name:'Uplassert og ubestemt'};
+const tcUpPool=book=>{ // alle underkapitler i boken som ikke finnes i en variant
+  const placed=new Set();
+  tcChapRows.filter(r=>r.book===book&&r.variant!==TC_UNPLACED).forEach(r=>tcSubs(r).forEach(x=>placed.add(tcNorm(x))));
+  const seen=new Set(),out=[];
+  tcTOC(book).forEach(c=>c.subs.forEach(s=>{const k=tcNorm(s);if(!placed.has(k)&&!seen.has(k)){seen.add(k);out.push(s)}}));
+  return out;
+};
+const tcUpListHTML=book=>`<div class="tcMain"><div class="tcHead"><span class="tcName tcChap">${esc(tcUpName(book))}</span></div><div class="tcSubs">${tcUpPool(book).map(tcChip).join('')}</div></div>`;
+const tcUpVarHTML=book=>`<details class="tcVar tcUp" data-variant="${TC_UNPLACED}" data-unplaced="1"><summary><b>Uplassert</b> <small class="tcUpCount">· ${tcUpPool(book).length} fra boken</small> <button type="button" class="tcBtn" onclick="event.preventDefault();event.stopPropagation();tcLoad(true)" title="les bokens .md på nytt">↻</button></summary><div class="tcVarBody"><div class="tcList">${tcUpListHTML(book)}</div></div></details>`;
+const tcRefreshUps=()=>{ // oppdater listen – den krymper etter hvert som noe plasseres i en variant
+  tcBoardEl.querySelectorAll('.tcBook').forEach(bk=>{const book=bk.dataset.book,up=bk.querySelector('.tcVar[data-unplaced]');if(!up)return;
+    const list=up.querySelector(':scope > .tcVarBody > .tcList');if(list)list.innerHTML=tcUpListHTML(book);
+    const c=up.querySelector('.tcUpCount');if(c)c.textContent='· '+tcUpPool(book).length+' fra boken';
+  });
+};
+const tcBookHTML=book=>{const vars=tcVarsOf(book); // bok = åpen som standard, slik at bok-variant-nivået vises
+  return `<details class="tcBook" data-book="${esc(book)}" open><summary>📕 <b>${esc(book)}</b> <small>· ${vars.length} varianter</small></summary><div class="tcBookBar"><button type="button" onclick="updateMusic(this,'${q(book)}')" title="opprett/oppdater Spotify-spillelista «… Radio» og shortlenka https://aigap.no/r…">♪ Update Music</button><span class="tcBookMsg"></span></div>${vars.map(v=>tcVarHTML(book,v)).join('')}${tcUpVarHTML(book)}</details>`};
+const tcRender=()=>{tcBoardEl.innerHTML=tcBooks.length?tcBooks.map(tcBookHTML).join(''):'<p>(ingen bøker med varianter)</p>';tcSort();tcMarkDups()};
+const sameBook=(to,from)=>{const a=from.el.closest('.tcBook'),b=to.el.closest('.tcBook');return !!a&&!!b&&a.dataset.book===b.dataset.book};
+const tcSort=()=>{ // under- og hovedkapitler dras; Ctrl (⌘) beholder en kopi i kilden
   tcBoardEl.querySelectorAll('.tcSubs').forEach(el=>{if(el._tc)return;el._tc=1;
-    new Sortable(el,{group:{name:'tcSub',pull:true,put:to=>to.el.closest('.tcCol').dataset.unplaced!=='1'&&!to.el.closest('.tcCol').classList.contains('tcCollapsed')},handle:'.tcGripS',animation:150,
+    new Sortable(el,{group:{name:'tcSub',pull:true,put:(to,from)=>sameBook(to,from)&&!to.el.closest('.tcVar').dataset.unplaced},handle:'.tcGripS',animation:150,
     onStart:()=>{tcDragging=true},
     onEnd:evt=>{tcDragging=false;
       if(tcMods&&evt.from){const dup=evt.item.cloneNode(true);evt.from.insertBefore(dup,evt.from.children[evt.oldDraggableIndex]||null)}
       tcSave();
     }});});
-  // main chapters: reorder up/down inside a variant, or drag to another variant (Uplassert takes no drops)
-  tcBoardEl.querySelectorAll('.tcCol:not([data-unplaced]) > .tcList').forEach(el=>{if(el._tcM)return;el._tcM=1;
-    new Sortable(el,{group:{name:'tcMain',pull:true,put:to=>!to.el.closest('.tcCol').classList.contains('tcCollapsed')},handle:'.tcGripM',animation:150,
+  // hovedkapitler: opp/ned i en variant, eller til en annen variant i samme bok
+  tcBoardEl.querySelectorAll('.tcVar:not([data-unplaced]) > .tcVarBody > .tcList').forEach(el=>{if(el._tcM)return;el._tcM=1;
+    new Sortable(el,{group:{name:'tcMain',pull:true,put:(to,from)=>sameBook(to,from)},handle:'.tcGripM',animation:150,
     onStart:()=>{tcDragging=true},
     onEnd:evt=>{tcDragging=false;
-      if(tcMods&&evt.from){ // cloneNode copies input *attributes*, not edited values – copy the live values across
+      if(tcMods&&evt.from){ // cloneNode kopierer input-*attributter*, ikke redigerte verdier – kopier de levende verdiene
         const dup=evt.item.cloneNode(true),src=evt.item.querySelectorAll('.tcInp');
         dup.querySelectorAll('.tcInp').forEach((x,i)=>x.value=src[i].value);
         evt.from.insertBefore(dup,evt.from.children[evt.oldDraggableIndex]||null);
@@ -209,61 +285,71 @@ const tcSort=()=>{ // sub- AND main chapters are dragged; Ctrl (⌘) keeps a cop
       tcSave();
     }});});
 };
-window.tcFoldCol=btn=>{const col=btn.closest('.tcCol');col.classList.toggle('tcCollapsed');btn.textContent=col.classList.contains('tcCollapsed')?'▸':'▾'};
-window.tcFoldMain=btn=>{const m=btn.closest('.tcMain');const t=m.querySelector('.tcChapTitle'),inp=m.querySelector('.tcFields .tcInp[data-i="0"]');
+window.tcFoldMain=btn=>{const m=btn.closest('.tcMain'),t=m.querySelector('.tcChapTitle'),inp=m.querySelector('.tcFields .tcInp[data-i="0"]');
   if(t)t.textContent=(inp?tcVal(inp):'')||'(uten tittel)';
   m.classList.toggle('tcCollapsed');btn.textContent=m.classList.contains('tcCollapsed')?'▸':'▾'};
-window.tcAddMain=v=>{tcBoardEl.querySelector('.tcCol[data-variant="'+v+'"] > .tcList').insertAdjacentHTML('beforeend',tcCardHTML('Nytt kapittel|',[]));tcSort()};
+window.tcAddMain=btn=>{btn.closest('.tcVarBody').querySelector('.tcList').insertAdjacentHTML('beforeend',tcCardHTML('Nytt kapittel|',[]));tcSort()};
 window.tcAddSub=btn=>{btn.closest('.tcMain').querySelector('.tcSubs').insertAdjacentHTML('beforeend',tcChip('Nytt underkapittel'));tcSort()};
 window.tcDel=btn=>{(btn.closest('.tcChip')||btn.closest('.tcMain')).remove();tcSave()};
-window.tcSave=async()=>{ // one row per chapter, subchapters pipe-delimited (Uplassert is derived, never stored)
-  if(tcDragging)return; // en blur-save midt i en dra-operasjon må ikke skrive om bordet
-  if(!tcReady){if(tcMsgEl)tcMsgEl.textContent='vent – bordet lastes';return} // aldri skriv et halvlastet bord (tcSave sletter ellers alle radene og setter inn på nytt)
-  const rows=[];
-  tcBoardEl.querySelectorAll('.tcCol:not([data-unplaced])').forEach(col=>{
-    const variant=col.dataset.variant;
-    col.querySelectorAll(':scope > .tcList > .tcMain').forEach((m,i)=>{
-      const main=tcJoin([0,1,2,3].map(n=>{const el=m.querySelector(`:scope > .tcHead > .tcFields > .tcInp[data-i="${n}"]`);return tcVal(el)}));
-      const subs=[...m.querySelectorAll(':scope > .tcSubs > .tcChip > .tcName')].map(s=>tcText(s).replace(/\s+/g,' ').trim()).filter(Boolean);
-      rows.push({book:tcBook,variant:variant,mainchapter:main,subchapters:subs.join('|'),ord:i});
-    });
-  });
-  // samme variant+tittel er samme primærnøkkel – avbryt før sletting så bordet ikke tømmes ved kollisjon
-  const seen=new Set();
-  for(const r of rows){const k=r.variant+'\u0000'+r.mainchapter;
-    if(seen.has(k)){alert('To hovedkapitler i «'+r.variant+'» har samme tittel – slå dem sammen eller gi dem ulik tittel:\n'+(r.mainchapter||'(uten tittel)').replace(/\|/g,' | '));return}
-    seen.add(k)}
+window.tcDelVar=async btn=>{const vn=btn.closest('.tcVar'),book=vn.closest('.tcBook').dataset.book,variant=vn.dataset.variant;
+  if(!confirm(`Slette varianten ${book}/${variant} – fjerner varianten og alle kapittelnøklene?`))return;
   const d=await db();
-  const del=await d.from('book_chapter').delete().eq('book',tcBook);
-  if(del.error){alert(del.error.message);return}
-  if(rows.length){const{error}=await d.from('book_chapter').insert(rows);if(error){alert(error.message);return}}
-  tcRows=rows;
-  tcPool=tcPoolFrom();
-  const up=tcBoardEl.querySelector('.tcCol[data-unplaced]');
-  const upFolded=up&&up.classList.contains('tcCollapsed');
-  if(up)up.outerHTML=tcUnplacedHTML();
-  if(upFolded){const u=tcBoardEl.querySelector('.tcCol[data-unplaced]');u.classList.add('tcCollapsed');u.querySelector('.tcFold').textContent='▸'}
+  await d.from('book_chapter').delete().eq('book',book).eq('variant',variant);
+  await d.from('book_variant').delete().eq('book',book).eq('variant',variant);
+  tcLoad()};
+window.tcSave=async()=>{ // én rad per kapittel; Uplassert er avledet og lagres aldri
+  if(tcDragging)return; // en blur-save midt i en dra-operasjon må ikke skrive om bordet
+  if(!tcReady){tcMsg('vent – bordet lastes');return}
+  const perBook=[];
+  tcBoardEl.querySelectorAll('.tcBook').forEach(bk=>{const book=bk.dataset.book,rows=[];
+    bk.querySelectorAll(':scope > .tcVar:not([data-unplaced])').forEach(vn=>{const variant=vn.dataset.variant;
+      vn.querySelectorAll(':scope > .tcVarBody > .tcList > .tcMain').forEach((m,i)=>{
+        const main=tcJoin([0,1,2,3].map(n=>tcVal(m.querySelector(`:scope > .tcHead > .tcFields > .tcInp[data-i="${n}"]`))));
+        const subs=[...m.querySelectorAll(':scope > .tcSubs > .tcChip > .tcName')].map(s=>tcText(s).replace(/\s+/g,' ').trim()).filter(Boolean);
+        rows.push({book,variant,mainchapter:main,subchapters:subs.join('|'),ord:i});
+      });});
+    perBook.push([book,rows]);
+  });
+  // samme bok+variant+tittel er samme primærnøkkel – avbryt før sletting så bordet ikke tømmes ved kollisjon
+  const seen=new Set();
+  for(const [book,rows] of perBook)for(const r of rows){const k=book+'\u0000'+r.variant+'\u0000'+r.mainchapter;
+    if(seen.has(k)){alert('To hovedkapitler i «'+book+'/'+r.variant+'» har samme tittel – gi dem ulik tittel:\n'+(r.mainchapter||'(uten tittel)').replace(/\|/g,' | '));return}
+    seen.add(k)};
+  const d=await db();
+  for(const [book,rows] of perBook){
+    const del=await d.from('book_chapter').delete().eq('book',book);
+    if(del.error){alert(del.error.message);return}
+    if(rows.length){const{error}=await d.from('book_chapter').insert(rows);if(error){alert(error.message);return}}
+  }
+  tcChapRows=perBook.flatMap(([,rows])=>rows);
+  tcBoardEl.querySelectorAll('.tcBook').forEach(bk=>{const book=bk.dataset.book;
+    bk.querySelectorAll('.tcVar:not([data-unplaced])').forEach(vn=>{const n=vn.querySelectorAll(':scope > .tcVarBody > .tcList > .tcMain').length;const c=vn.querySelector('.tcCapCount');if(c)c.textContent='· '+n+' kap'});
+  });
+  tcRefreshUps(); // kilden fylles på igjen (den er avledet av boken, ikke av radene)
   tcSort();
   tcMarkDups();
-  if(tcMsgEl)tcMsgEl.textContent='lagret '+new Date().toLocaleTimeString();
+  tcMsg('lagret '+new Date().toLocaleTimeString());
 };
-window.tcLoad=async()=>{
-  tcReady=false; // redigering av et halvlastet bord er av: fjerner alle kort og sperrer lagring til lastingen er ferdig
-  const btn=document.getElementById('tc_load');if(btn)btn.disabled=true;
+window.tcLoad=async fresh=>{
+  tcReady=false;tcDragging=false;
+  const btn=document.getElementById('tc_reload');if(btn)btn.disabled=true;
   tcBoardEl.innerHTML='<p class="soon">laster …</p>';
   try{
-    tcBook=(document.getElementById('tc_book').value||'').trim()||'LifeDemandedDeath';
-    if(tcMsgEl)tcMsgEl.textContent='…';
     const d=await db();
-    const{data,error}=await d.from('book_chapter').select('*').eq('book',tcBook).order('ord',{ascending:true});
-    if(error){tcBoardEl.innerHTML=`<p class="exp">${error.message}</p>`;if(tcMsgEl)tcMsgEl.textContent='';return}
-    tcRows=data||[];
-    const{data:vars}=await d.from('book_variant').select('variant').eq('book',tcBook);
-    tcChapters=await tcBookChapters();
-    tcPool=tcPoolFrom();
-    tcRender([...new Set([...(vars||[]).map(v=>v.variant),...tcRows.map(r=>r.variant)])].filter(Boolean));
-    if(tcMsgEl)tcMsgEl.textContent=tcPool.length+' uplassert · Ctrl-dra = kopi';
-    tcReady=true; // hele bordet er på plass – nå kan det redigeres og lagres
+    const{data:vers,error:ev}=await d.from('book_variant').select('*').order('book',{ascending:true}).order('variant',{ascending:true});
+    if(ev){tcBoardEl.innerHTML=`<p class="exp">${ev.message}</p>`;return}
+    const{data:rows,error:er}=await d.from('book_chapter').select('*').order('book',{ascending:true}).order('ord',{ascending:true});
+    if(er){tcBoardEl.innerHTML=`<p class="exp">${er.message}</p>`;return}
+    const{data:bks}=await d.from('book_versions').select('book'); // alle bøker systemet kjenner – alle får en Uplassert
+    tcVers={};(vers||[]).forEach(v=>{(tcVers[v.book]=tcVers[v.book]||{})[v.variant]=v});
+    tcChapRows=rows||[];
+    tcBooks=[...new Set([...(bks||[]).map(b=>b.book),...(vers||[]).map(v=>v.book),...tcChapRows.map(r=>r.book)].filter(Boolean))].sort((a,b)=>String(a).localeCompare(String(b)));
+    // alltid fersk kapittelliste fra bokens .md (fanger endringer; «↻» og «Reload» gjør det samme)
+    tcChapters={};
+    await Promise.all(tcBooks.map(async b=>{tcChapters[b]=await tcBookChapters(b)}));
+    tcRender();
+    tcMsg(tcChapRows.length+' kapitler · Ctrl-dra = kopi');
+    tcReady=true;
   }finally{if(btn)btn.disabled=false}
 };
 tcBoardEl.addEventListener('blur',e=>{if(e.target.classList&&(e.target.classList.contains('tcName')||e.target.classList.contains('tcInp')))tcSave()},true);
