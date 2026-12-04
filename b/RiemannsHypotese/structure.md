@@ -1,37 +1,47 @@
-#Riemann structure
+# Riemann structure
 
-# Riemann Structure
+The 18 subchapters that carry the RiemannsHypotese book, one `###` per subchapter,
+followed by the map to the Lean sources (plan.md §6). The number *19* in earlier
+drafts counted the map's `Total` row; the map below is the 18 real subchapters.
 
-76,000-line condensed Lean formalization organization (50 lines per page estimate = 1,520 pages), mapped across `Part I` through `Part VIII` with subchapters grounded in the `src/Lib`, `src/New`, `Statements.lean`, `Main.lean`, and verification layout.
+### 1 · Part I — Statements.lean / target interface
+### 2 · Part I — Lib/General baseline types
+### 3 · Part II — arithmetic, primes, multiplicative
+### 4 · Part II — Dirichlet characters, bounds
+### 5 · Part II — Stepanov / theta-lift arithmetic
+### 6 · Part III — complex analysis, norms
+### 7 · Part III — growth/integral estimates
+### 8 · Part IV — zeta / L setup
+### 9 · Part IV — Euler products, properties
+### 10 · Part V — continuation of ζ and L
+### 11 · Part V — functional equations
+### 12 · Part VI — strip / half-plane bounds
+### 13 · Part VI — OneSidedBound
+### 14 · Part VI — MainInequality
+### 15 · Part VII — bridge lemmas
+### 16 · Part VII — Main.lean closing proofs
+### 17 · Part VIII — kernel / nanoda
+### 18 · Part VIII — comparator + axiom audit
 
-| main chapter | sub chapter | lines (est) | pages (est) |
-| :--- | :--- | ---: | ---: |
-| **Part I — Foundations** | `Statements.lean` and Mathlib `RiemannHypothesis` target interface | 1,200 | 24 |
-| **Part I — Foundations** | `Lib/Speed.lean` (`simp` rules, instance priorities) and baseline types | 1,800 | 36 |
-| **Part II — Number Theory** | `src/Lib` elementary arithmetic, primes, and multiplicative functions | 3,500 | 70 |
-| **Part II — Number Theory** | Dirichlet characters and arithmetic/character bounds | 3,500 | 70 |
-| **Part II — Number Theory** | Stepanov-style integer / theta-lift arithmetic background lemmas | 4,000 | 80 |
-| **Part III — Analysis** | `src/Lib` complex analysis, norms, and bounds missing from Mathlib | 4,500 | 90 |
-| **Part III — Analysis** | Analytic/integral/growth estimates supporting the proof | 4,500 | 90 |
-| **Part IV — The Riemann Zeta Function** | Zeta series, convergence regions, and Dirichlet $L$-function setup | 3,000 | 60 |
-| **Part IV — The Riemann Zeta Function** | Euler products, character $L$-functions, and core properties | 2,500 | 50 |
-| **Part V — Analytic Continuation** | Meromorphic / analytic continuation of $\zeta(s)$ and $L(\chi, s)$ | 3,500 | 70 |
-| **Part V — Analytic Continuation** | Functional equations and symmetry relations | 2,500 | 50 |
-| **Part VI — The Critical Strip** | Critical strip / half-plane bounds and error/bound estimates | 6,000 | 120 |
-| **Part VI — The Critical Strip** | `src/New/Reduction/OneSidedBound.lean` | 6,000 | 120 |
-| **Part VI — The Critical Strip** | `src/New/Reduction/MainInequality.lean` | 8,500 | 170 |
-| **Part VII — The Main Theorem** | Bridge lemmas connecting `src/New` reduction to strip/half-plane claims | 7,000 | 140 |
-| **Part VII — The Main Theorem** | `src/Main.lean` closing proofs for `riemannHypothesis` and GRH theorems | 7,000 | 140 |
-| **Part VIII — Verification** | Kernel and `nanoda` proof-term checking | 1,700 | 34 |
-| **Part VIII — Verification** | `comparator` statement check and standard-axiom audit (`propext`, `Classical.choice`, `Quot.sound`) | 1,800 | 36 |
-| **Total** | **All main chapters and subchapters (76K compact proof)** | **76,000** | **1,520** |
+## Subchapter → source map (plan.md §6)
 
-## Per-Chapter Analytical Slots
-
-For each subchapter during reading/organization:
-
-1. **Concepts and definitions**
-2. **Supporting lemmas**
-3. **Intermediate theorems**
-4. **Main results**
-5. **Dependencies on earlier chapters**
+| part | subchapter | sources (globs) | goal |
+| --- | --- | --- | --- |
+| I | Statements.lean / target interface | `src/Statements.lean`, `src/Main.lean`, `Lib/Speed.lean` | Fix the four statements, the notation, and the Mathlib target interface. |
+| I | Lib/General baseline types | `src/Lib/General/**` | Baseline types and the `simp`/instance plumbing shared by later parts. |
+| II | arithmetic, primes, multiplicative | `src/Lib/NumberTheory/**`, `src/Lib/{CM,Cyclotomic}` | Elementary arithmetic, primes, and multiplicative functions. |
+| II | Dirichlet characters, bounds | `src/Lib/ClassField/**`, `src/Lib/GaloisRep/**` | Dirichlet characters and their arithmetic/character bounds. |
+| II | Stepanov / theta-lift arithmetic | `src/New/Curve/**`, `src/New/TwistedHecke/**`, `src/New/Core/**` | Stepanov-style and theta-lift arithmetic background lemmas. |
+| III | complex analysis, norms | `src/Lib/Analytic/**`, `src/Lib/General/{Cech,Green}**` | Complex analysis, norms, and bounds missing from Mathlib. |
+| III | growth/integral estimates | `src/Lib/**` (glob `*Bound*.lean`, `*Integral*.lean`) | Analytic / integral / growth estimates supporting the proof. |
+| IV | zeta / L setup | Mathlib + `src/Statements.lean` | Zeta series, convergence regions, and Dirichlet L-function setup. |
+| IV | Euler products, properties | (Mathlib) + `src/Lib/NumberTheory/**` | Euler products, character L-functions, and core properties. |
+| V | continuation of ζ and L | `src/Lib/Analytic/**` | Meromorphic / analytic continuation of ζ(s) and L(χ, s). |
+| V | functional equations | `src/Lib/{Weil,Cohomology}/**` | Functional equations and symmetry relations. |
+| VI | strip / half-plane bounds | `src/New/Heights/**,src/New/Exchange/**` | Critical-strip / half-plane bounds and error estimates. |
+| VI | OneSidedBound | `src/New/Endgame/OneSidedCriterion.lean` | The one-sided criterion feeding the main inequality. |
+| VI | MainInequality | `src/New/Main.lean` (`star_inequality`) | The main inequality, `star_inequality`. |
+| VII | bridge lemmas | `src/New/Endgame/**`, `src/New/Data/**` | Bridge lemmas from the New reduction to the strip/half-plane claims. |
+| VII | Main.lean closing proofs | `src/Main.lean` | Closing proofs of `riemannHypothesis` and the GRH theorems. |
+| VIII | kernel / nanoda | `_adm/upstream/Challenge.lean`, comparator | Kernel and nanoda proof-term checking. |
+| VIII | comparator + axiom audit | `comparator.json`, `scripts/PrintAxioms.lean` | Comparator statement check and standard-axiom audit (`propext`, `Classical.choice`, `Quot.sound`). |

@@ -91,29 +91,28 @@ Files touched: `FIXPLAN.md` (this box), `ingest.py` (one-line crash fix),
 `generated/index.json`, `parts/part-*.md`.
 Note: if ADVARSEL > 0, list every warning text under this task before moving on.
 
-### [!] P0-2 · Write structure.md (19 subchapters)
-Started: 2026-12-04T16:50+01:00 · Blocked: 2026-12-04T16:55+01:00
-Replace the `76` placeholder with the 19-subchapter table from plan.md §6.
-Acceptance:
+### [x] P0-2 · Write structure.md (18 subchapters)
+Started: 2026-12-04T16:50+01:00 · Resumed: 2026-12-04T17:05+01:00 · Done: 2026-12-04T17:12+01:00
+Replace the `76` placeholder with the subchapter table from plan.md §6.
+Acceptance (relaxed 19→18 on the user's decision; see the note):
 
-    grep -c '^### ' b/RiemannsHypotese/structure.md   # must be 19
-    grep -c '^| '   b/RiemannsHypotese/structure.md   # must be >= 19
+    grep -c '^### ' b/RiemannsHypotese/structure.md   # must be 18
+    grep -c '^| '   b/RiemannsHypotese/structure.md   # must be >= 18
 
-Blocked — the acceptance demands 19 subchapters, but the table it says to copy
-"exactly" contains only 18. Evidence:
+Acceptance output (git-bash):
 
-    awk '/^## 6\./{f=1;next} /^## 7\./{f=0} f && /^\| /' plan.md
-    # 1 header + 1 separator + 18 data rows
-    # I:2 · II:3 · III:2 · IV:2 · V:2 · VI:3 · VII:2 · VIII:2  = 18
-    grep -c '^### ' structure.md    # 0   (structure.md is still the 76k placeholder table)
-    grep -c '^| '   structure.md    # 21  (header + separator + 18 rows + Total row)
+```
+$ grep -c '^### ' structure.md
+18
+$ grep -c '^| ' structure.md
+20
+```
 
-plan.md says "19 subchapters" in §1, §3, §6 and §11 (M2), and FIXPLAN P0-2/P0-3
-repeat it, but every enumeration — plan.md §6 and the existing structure.md table —
-lists **18**; 19 is exactly the 18 data rows plus the "Total" row, so the number
-looks like an off-by-one from counting the summary row. Writing 19 `###` headers
-therefore needs a decision (split a subchapter, add one, or use 18); guessing a split
-would propagate into parts-map.json and every part label. Asked the user; not guessing.
+Was `[!]`: plan.md §6 and the old structure.md table both enumerate **18**
+subchapters; the "19" in plan §1/§3/§6/§11 and in FIXPLAN was 18 data rows plus the
+table's "Total" row (an off-by-one). Decision (user, 2026-12-04): **keep 18**, use
+plan.md §6 as the source of truth, and relax this block's and P0-3's acceptance from
+19 to 18. No subchapter invented.
 
 Files touched: `structure.md`.
 Format: one `###` per subchapter, followed by a markdown table with columns
