@@ -6,12 +6,12 @@ dirs: src/New/Curve, src/New/TwistedHecke, src/New/Core
 ---
 
 ## lede
-NO: Fortsettelsen av ζ og L til hele planet, og funksjonalikningen: symmetrien som knytter s til 1 − s, og som gjør halvplans-utsagnet ekvivalent med utsagnet om nullene.
-EN: The continuation of ζ and L to the whole plane, and the functional equation: the symmetry relating s to 1 − s, which makes the half-plane statement equivalent to the statement about the zeros.
+NO: Dirichlet-karakterer, primtall og multiplikative funksjoner, og bakgrunnsresultatene i src/Lib som mangler i Mathlib: ClassField, Cyclotomic, GaloisRep og CM.
+EN: Dirichlet characters, primes and multiplicative functions, and the background results in src/Lib missing from Mathlib: ClassField, Cyclotomic, GaloisRep and CM.
 
 ## concepts
-NO: Analytisk fortsettelse betyr at en funksjon som er definert på et område, utvides entydig til et større område, så lenge den forblir holomorf. Zeta fortsettes fra Re s > 1 til hele planet, med bare polen i s = 1.
-EN: Analytic continuation means that a function defined on one region is extended uniquely to a larger region, as long as it stays holomorphic. Zeta is continued from Re s > 1 to the whole plane, with only the pole at s = 1.
+NO: Dirichlet-karakterer modulo N, den multiplikative gruppen (Z/NZ)*, primtall og multiplikative funksjoner. En karakter χ løftes til alle moduler som er multipla av N, og en karakter er primitiv når den ikke faktoriserer gjennom en ekte divisor. Disse begrepene er rammen rundt både zeta og L-funksjonene.
+EN: Dirichlet characters modulo N, the multiplicative group (Z/NZ)*, primes and multiplicative functions. A character χ lifts to every modulus that is a multiple of N, and a character is primitive when it does not factor through a proper divisor. These notions frame both zeta and the L-functions.
 AUTO
 moduler: 22 filer · 2939 linjer · deklarasjoner: 158
   def       IndexDvd  — The property that every finite family (Φ_k) in M admits a square matrix m over O with de…
@@ -67,8 +67,8 @@ moduler: 22 filer · 2939 linjer · deklarasjoner: 158
 END
 
 ## supporting
-NO: Støttel-emmaene her er meromorfe fortsettelsesargumenter og de symmetriene som funksjonalikningen bygger på. De krever at man holder styr på hvilke områder funksjonen er definert på, og hvorfor fortsettelsen er entydig.
-EN: The supporting lemmas here are meromorphic continuation arguments and the symmetries the functional equation rests on. They require keeping track of the regions on which the function is defined and of why the continuation is unique.
+NO: src/Lib samler bakgrunnsresultater som mangler i Mathlib, i den formen som trengs her. Det spenner fra klasseteorifelt (ClassField, Cyclotomic, CM) til Galoisrepresentasjoner av egenformer (GaloisRep), og videre til elementær tallteori og multiplikative funksjoner. Lib er selvstendig: det importerer ingenting fra New.
+EN: src/Lib collects background results missing from Mathlib, in the form needed here. It ranges from class field theory (ClassField, Cyclotomic, CM) to Galois representations of eigenforms (GaloisRep), and on to elementary number theory and multiplicative functions. Lib is self-contained: it imports nothing from New.
 AUTO
 lemmaer i denne delen: 105
   lemma     Space.card_classes_le  — If N is a nonzero natural number in the different of E and f is the number of infinite p…
@@ -179,21 +179,21 @@ lemmaer i denne delen: 105
 END
 
 ## intermediate
-NO: Mellomresultatene er funksjonalikningen og de komplette zeta-produktene: en symmetri som knytter s til 1 − s, og som gjør at nullene utenfor den kritiske stripa kan forklares som trivielle.
-EN: The intermediate results are the functional equation and the completed zeta products: a symmetry relating s to 1 − s, which lets the zeros outside the critical strip be accounted for as trivial ones.
+NO: Mellomlaget består av karakterbegrensninger og aritmetiske lemmaer: begrensninger på summer over enheter, på Steinberg-stil theta-løft, og på den aritmetiske oppførselen til modulene som er involvert. De er kjent i litteraturen, men ikke i Mathlib, og må derfor bevises her.
+EN: The intermediate layer consists of character bounds and arithmetic lemmas: bounds on sums over units, on Stepanov-style theta lifts, and on the arithmetic behaviour of the moduli involved. They are known in the literature but not in Mathlib, and so must be proved here.
 AUTO
 teoremer i denne delen: 0
 END
 
 ## main
-NO: Hovedresultatet er at beviset har tilgang til ζ og L overalt hvor det trengs, inkludert symmetrien rundt den kritiske linja. Uten denne symmetrien ville halvplans-utsagnet ikke kunne oversettes til et utsagn om nullene.
-EN: The main result is that the proof has access to ζ and L everywhere it is needed, including the symmetry about the critical line. Without this symmetry the half-plane statement could not be translated into a statement about the zeros.
+NO: Hovedresultatet er at alle moduler N ≥ 1 og alle karakterer dekkes, primitive eller ikke. Beviset skiller ikke ut et spesialtilfelle for å slippe unna: den generelle formen må holdes helt fram til det siste teoremet.
+EN: The main result is that all moduli N ≥ 1 and all characters are covered, primitive or not. The proof does not carve out a special case to avoid work: the general form is kept all the way to the final theorem.
 AUTO
 END
 
 ## deps
-NO: Del IV, og gjennom den Del I til III.
-EN: Part IV, and through it Parts I to III.
+NO: Del I. Alt i denne delen bygger på utsagnene og notasjonen som ble fastsatt der.
+EN: Part I. Everything here builds on the statements and notation fixed there.
 AUTO
 importer fra denne delen: 33 moduler
   New:21

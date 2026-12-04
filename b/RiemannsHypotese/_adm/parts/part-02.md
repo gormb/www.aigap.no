@@ -6,12 +6,12 @@ dirs: src/Lib/General
 ---
 
 ## lede
-NO: Dirichlet-karakterer, primtall og multiplikative funksjoner, og bakgrunnsresultatene i src/Lib som mangler i Mathlib: ClassField, Cyclotomic, GaloisRep og CM.
-EN: Dirichlet characters, primes and multiplicative functions, and the background results in src/Lib missing from Mathlib: ClassField, Cyclotomic, GaloisRep and CM.
+NO: Her legges utsagnene og notasjonen fast: src/Statements.lean og Mathlibs RiemannHypothesis, de tre aksiomene, og grunnlagstypene i Lib/General.
+EN: Here the statements and notation are fixed: src/Statements.lean and Mathlib's RiemannHypothesis, the three axioms, and the base types in Lib/General.
 
 ## concepts
-NO: Dirichlet-karakterer modulo N, den multiplikative gruppen (Z/NZ)*, primtall og multiplikative funksjoner. En karakter χ løftes til alle moduler som er multipla av N, og en karakter er primitiv når den ikke faktoriserer gjennom en ekte divisor. Disse begrepene er rammen rundt både zeta og L-funksjonene.
-EN: Dirichlet characters modulo N, the multiplicative group (Z/NZ)*, primes and multiplicative functions. A character χ lifts to every modulus that is a multiple of N, and a character is primitive when it does not factor through a proper divisor. These notions frame both zeta and the L-functions.
+NO: Beviset er skrevet i Lean 4, et interaktivt bevissystem. Alt innhold er utsagn i Leans typesystem. Fila Statements.lean importerer bare Mathlib og definerer de fire utsagnene som beviset hviler på: RiemannZetaZerosOnLine, DirichletLNonvanishingRightOfHalf, DirichletLZerosOnLine og PrimitiveDirichletLZerosOnLine. Notasjonen er Mathlib sin: riemannZeta s er Riemanns zeta-funksjon, DirichletCharacter.LFunction χ s er Dirichlet-L-funksjonen for karakteren χ modulo N, og s.re er realdelen til det komplekse tallet s.
+EN: The proof is written in Lean 4, an interactive proof assistant. Everything is a statement in Lean's type system. The file Statements.lean imports only Mathlib and defines the four statements the proof rests on: RiemannZetaZerosOnLine, DirichletLNonvanishingRightOfHalf, DirichletLZerosOnLine and PrimitiveDirichletLZerosOnLine. The notation is Mathlib's: riemannZeta s is the Riemann zeta function, DirichletCharacter.LFunction χ s is the Dirichlet L-function of the character χ modulo N, and s.re is the real part of the complex number s.
 AUTO
 moduler: 82 filer · 8382 linjer · deklarasjoner: 1041
   class     IsAIC  — The ring endomorphism x ↦ x^(p^f) of a commutative ring B in which the prime p is zero. …
@@ -281,8 +281,8 @@ moduler: 82 filer · 8382 linjer · deklarasjoner: 1041
 END
 
 ## supporting
-NO: src/Lib samler bakgrunnsresultater som mangler i Mathlib, i den formen som trengs her. Det spenner fra klasseteorifelt (ClassField, Cyclotomic, CM) til Galoisrepresentasjoner av egenformer (GaloisRep), og videre til elementær tallteori og multiplikative funksjoner. Lib er selvstendig: det importerer ingenting fra New.
-EN: src/Lib collects background results missing from Mathlib, in the form needed here. It ranges from class field theory (ClassField, Cyclotomic, CM) to Galois representations of eigenforms (GaloisRep), and on to elementary number theory and multiplicative functions. Lib is self-contained: it imports nothing from New.
+NO: Grunnlaget er tre aksiomer: propext, Classical.choice og Quot.sound. Dette er Leans standardaksiomer for ekstensjonalitet, utvalg og kvotienter — ikke matematiske antakelser om primtall eller zeta-funksjonen. Utover dem bruker beviset bare Mathlibs definisjoner. Filene Lib/Speed.lean og Lib/General/LinearAlgebra/Base.lean setter simp-regler og instansprioriteter som gjelder for hele prosjektet; de legger ikke til noe aksiom.
+EN: The foundation is three axioms: propext, Classical.choice and Quot.sound. These are Lean's standard axioms for extensionality, choice and quotients — not mathematical assumptions about primes or the zeta function. Beyond them the proof uses only Mathlib's definitions. The files Lib/Speed.lean and Lib/General/LinearAlgebra/Base.lean set simp lemmas and instance priorities that hold for the whole project; they add no axiom.
 AUTO
 lemmaer i denne delen: 709
   lemma     isAlgClosed
@@ -995,21 +995,21 @@ lemmaer i denne delen: 709
 END
 
 ## intermediate
-NO: Mellomlaget består av karakterbegrensninger og aritmetiske lemmaer: begrensninger på summer over enheter, på Steinberg-stil theta-løft, og på den aritmetiske oppførselen til modulene som er involvert. De er kjent i litteraturen, men ikke i Mathlib, og må derfor bevises her.
-EN: The intermediate layer consists of character bounds and arithmetic lemmas: bounds on sums over units, on Stepanov-style theta lifts, and on the arithmetic behaviour of the moduli involved. They are known in the literature but not in Mathlib, and so must be proved here.
+NO: Målet er allerede kjent for Lean: Mathlib har definert RiemannHypothesis. Beviset må derfor produsere et ledd av nettopp den typen, ikke en egen variant. De fire definisjonene i Statements.lean eksporterer resultatet i en form som kan sammenlignes maskinelt, uavhengig av hvordan selve beviset er skrevet.
+EN: The goal is already known to Lean: Mathlib has defined RiemannHypothesis. The proof must therefore produce a term of exactly that type, not a private variant. The four definitions in Statements.lean export the result in a form that can be compared mechanically, independently of how the proof itself is written.
 AUTO
 teoremer i denne delen: 0
 END
 
 ## main
-NO: Hovedresultatet er at alle moduler N ≥ 1 og alle karakterer dekkes, primitive eller ikke. Beviset skiller ikke ut et spesialtilfelle for å slippe unna: den generelle formen må holdes helt fram til det siste teoremet.
-EN: The main result is that all moduli N ≥ 1 and all characters are covered, primitive or not. The proof does not carve out a special case to avoid work: the general form is kept all the way to the final theorem.
+NO: Hovedresultatet i grunnlaget er at problemet kan formuleres helt presist på forhånd. Før man beviser noe, ser man nøyaktig hva som skal bevises, og hvilke ord som ikke er tillatt å bruke uten definisjon. Det er denne adskillelsen mellom utsagn og bevis som gjør den senere maskinkontrollen mulig.
+EN: The main result of the foundation is that the problem can be stated with complete precision in advance. Before proving anything, one sees exactly what is to be proved, and which words may not be used without a definition. It is this separation of statement from proof that makes the later machine check possible.
 AUTO
 END
 
 ## deps
-NO: Del I. Alt i denne delen bygger på utsagnene og notasjonen som ble fastsatt der.
-EN: Part I. Everything here builds on the statements and notation fixed there.
+NO: Ingen. Dette er det første laget, og alt annet bygger på det. Mathlib er den eneste eksterne avhengigheten, og den er låst til en bestemt commit slik at bygget er reproduserbart.
+EN: None. This is the first layer, and everything else builds on it. Mathlib is the only external dependency, pinned to a fixed commit so the build is reproducible.
 AUTO
 importer fra denne delen: 90 moduler
   Lib:89

@@ -376,8 +376,10 @@ def main():
         print("ingest: ingen seed fra content.py:", e)
         seed_parts = [{"lede": ("", ""), "slots": {}} for _ in parts]
 
+    groups = {sp.get("no"): sp for sp in seed_parts
+              if isinstance(sp, dict) and sp.get("no")}
     empty = 0
-    for i, part in enumerate(parts):
+    for part in parts:
         blocks = auto_blocks(part, recs, src)
         if not [r for r in recs if _matches(r, part)]:
             empty += 1
@@ -388,9 +390,10 @@ def main():
         for g in part.get("dirs", []) + part.get("files", []) + part.get("globs", []):
             if not any(matches_one(r, g) for r in recs):
                 print(f"  ADVARSEL: del {part['part']}: kilde uten treff: {g}")
-        # content.py still has 8 entries: seed parts 1-8 by index; 9-18 stay empty until
-        # authored (an open gap recorded in FIXPLAN P0-3, which verify.py will flag).
-        sp = seed_parts[i] if i < len(seed_parts) else {"lede": ("", ""), "slots": {}}
+        grp_no = (part.get("part_group") or {}).get("no") or part.get("no")
+        sp = groups.get(grp_no, {"lede": ("", ""), "slots": {}})
+        if grp_no not in groups:
+            print(f"  ADVARSEL: del {part['part']} mangler seed-gruppe: {grp_no}")
         seed = {"lede": sp.get("lede", ("", ""))[:2],
                 "slots": {k: sp["slots"][k][:2] for k in SLOTS if k in sp.get("slots", {})}}
         write_md(os.path.join(PARTS, f"part-{part['part']:02d}.md"), part, seed, blocks)

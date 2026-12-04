@@ -6,12 +6,12 @@ dirs: src/Lib/Analytic
 ---
 
 ## lede
-NO: 
-EN: 
+NO: Fortsettelsen av ζ og L til hele planet, og funksjonalikningen: symmetrien som knytter s til 1 − s, og som gjør halvplans-utsagnet ekvivalent med utsagnet om nullene.
+EN: The continuation of ζ and L to the whole plane, and the functional equation: the symmetry relating s to 1 − s, which makes the half-plane statement equivalent to the statement about the zeros.
 
 ## concepts
-NO: 
-EN: 
+NO: Analytisk fortsettelse betyr at en funksjon som er definert på et område, utvides entydig til et større område, så lenge den forblir holomorf. Zeta fortsettes fra Re s > 1 til hele planet, med bare polen i s = 1.
+EN: Analytic continuation means that a function defined on one region is extended uniquely to a larger region, as long as it stays holomorphic. Zeta is continued from Re s > 1 to the whole plane, with only the pole at s = 1.
 AUTO
 moduler: 5 filer · 702 linjer · deklarasjoner: 38
   def       gaussianTheta  — The function g(x) = x^j e^{−πx²} of a real variable x. noncomputable def gaussianMonomia…
@@ -21,8 +21,8 @@ moduler: 5 filer · 702 linjer · deklarasjoner: 38
 END
 
 ## supporting
-NO: 
-EN: 
+NO: Støttel-emmaene her er meromorfe fortsettelsesargumenter og de symmetriene som funksjonalikningen bygger på. De krever at man holder styr på hvilke områder funksjonen er definert på, og hvorfor fortsettelsen er entydig.
+EN: The supporting lemmas here are meromorphic continuation arguments and the symmetries the functional equation rests on. They require keeping track of the regions on which the function is defined and of why the continuation is unique.
 AUTO
 lemmaer i denne delen: 34
   lemma     mellin_differentiableOn_and_bounded  — If f is measurable and |f(t)| ≤ D e^{−t} for t > 0, then its Mellin transform is holomor…
@@ -62,21 +62,21 @@ lemmaer i denne delen: 34
 END
 
 ## intermediate
-NO: 
-EN: 
+NO: Mellomresultatene er funksjonalikningen og de komplette zeta-produktene: en symmetri som knytter s til 1 − s, og som gjør at nullene utenfor den kritiske stripa kan forklares som trivielle.
+EN: The intermediate results are the functional equation and the completed zeta products: a symmetry relating s to 1 − s, which lets the zeros outside the critical strip be accounted for as trivial ones.
 AUTO
 teoremer i denne delen: 0
 END
 
 ## main
-NO: 
-EN: 
+NO: Hovedresultatet er at beviset har tilgang til ζ og L overalt hvor det trengs, inkludert symmetrien rundt den kritiske linja. Uten denne symmetrien ville halvplans-utsagnet ikke kunne oversettes til et utsagn om nullene.
+EN: The main result is that the proof has access to ζ and L everywhere it is needed, including the symmetry about the critical line. Without this symmetry the half-plane statement could not be translated into a statement about the zeros.
 AUTO
 END
 
 ## deps
-NO: 
-EN: 
+NO: Del IV, og gjennom den Del I til III.
+EN: Part IV, and through it Parts I to III.
 AUTO
 importer fra denne delen: 6 moduler
   Lib:6

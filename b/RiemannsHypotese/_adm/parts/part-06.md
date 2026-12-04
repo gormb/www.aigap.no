@@ -6,12 +6,12 @@ dirs: src/Lib/Analytic, src/Lib/General/Analysis, src/Lib/General/Measure
 ---
 
 ## lede
-NO: Halvplans- og stripeestimater, feilleddet primeError, de tre teoremene A, B og C, og ulikheten (⋆) — hjertet av beviset.
-EN: Half-plane and strip estimates, the error term primeError, the three theorems A, B and C, and the inequality (⋆) — the heart of the proof.
+NO: Komplekse tall, holomorfe funksjoner og de vekst- og avgrensningsestimatene beviset trenger, samlet i src/Lib/Analytic og nabofilene.
+EN: Complex numbers, holomorphic functions and the growth and bound estimates the proof needs, gathered in src/Lib/Analytic and its neighbours.
 
 ## concepts
-NO: Den kritiske stripa er området 0 < Re s < 1. Inne i den ligger de ikke-trivielle nullene, og de trivielle nullene ligger utenfor. Feilleddet primeError måler hvor langt den vektede tellingen av primtall avviker fra det forventede.
-EN: The critical strip is the region 0 < Re s < 1. The non-trivial zeros lie inside it, the trivial ones outside. The error term primeError measures how far the weighted count of primes deviates from its expected value.
+NO: Komplekse tall, holomorfe og meromorfe funksjoner, normer, vekst og avgrensning. Realdelen s.re og imaginærdelen s.im bestemmer hvor i planet man står, og konvergensområdene deles av linja Re s = 1 og den kritiske stripa 0 < Re s < 1.
+EN: Complex numbers, holomorphic and meromorphic functions, norms, growth and bounds. The real part s.re and imaginary part s.im fix a point in the plane, and the regions of convergence are separated by the line Re s = 1 and the critical strip 0 < Re s < 1.
 AUTO
 moduler: 12 filer · 1582 linjer · deklarasjoner: 128
   def       gaussianTheta  — The function g(x) = x^j e^{−πx²} of a real variable x. noncomputable def gaussianMonomia…
@@ -38,8 +38,8 @@ moduler: 12 filer · 1582 linjer · deklarasjoner: 128
 END
 
 ## supporting
-NO: Støttel-emmaene er stripe- og halvplansavgrensninger og estimater for feilleddet. Dataene er gjort tilgjengelige for hver stor x gjennom Data/DataExist, og skalaene er fastsatt slik at feilleddet kan kontrolleres.
-EN: The supporting lemmas are strip and half-plane bounds and estimates for the error term. The data are made available at every large x through Data/DataExist, and the scales are fixed so that the error term can be controlled.
+NO: src/Lib/Analytic og nabofilene samler kompleksanalytiske resultater som Mathlib mangler, i den formen beviset trenger. Det gjelder integrasjon langs konturer, holomorfi på områder, og de eksakte vekstestimatene som senere skal summeres til et feilledd.
+EN: src/Lib/Analytic and its neighbours collect complex-analytic results missing from Mathlib, in the form the proof needs. This covers contour integration, holomorphy on domains, and the exact growth estimates that are later summed into an error term.
 AUTO
 lemmaer i denne delen: 101
   lemma     mellin_differentiableOn_and_bounded  — If f is measurable and |f(t)| ≤ D e^{−t} for t > 0, then its Mellin transform is holomor…
@@ -146,21 +146,21 @@ lemmaer i denne delen: 101
 END
 
 ## intermediate
-NO: Mellomresultatene er de tre hovedteoremene A, B og C: korte former, nok former og integrale former. A og B er korte former i Endgame/ShortAndEnough, C er de lange integrale formene i Endgame/LongForms. Kort og lang viser til normene og kovolumet til theta-løftene.
-EN: The intermediate results are the three main theorems A, B and C: short forms, enough forms, and integral forms. A and B are short forms in Endgame/ShortAndEnough, C is the long integral forms in Endgame/LongForms. Short and long refer to the norms and the covolume of the theta lifts.
+NO: Mellomresultatene er analytiske og integrale vekstestimater som støtter argumentet. De er ikke selvstendige teoremer om zeta, men verktøy: en funksjon som vokser kontrollert kan fortsettes, og et integral som er lite kan ignoreres i grensen.
+EN: The intermediate results are analytic and integral growth estimates supporting the argument. They are not standalone theorems about zeta but tools: a function that grows in a controlled way can be continued, and an integral that is small can be ignored in the limit.
 AUTO
 teoremer i denne delen: 0
 END
 
 ## main
-NO: Hovedresultatet er ulikheten (⋆), star_inequality, som kombinerer A, B og C, og den ensidige grensen eventually_primeError_le_rpow: for 0 < ε < 1/100 er feilleddet høyst x^(8ε − 1/2) for alle store x. Det er her halvplanet Re s > 1/2 vinnes.
-EN: The main result is the inequality (⋆), star_inequality, which combines A, B and C, and the one-sided bound eventually_primeError_le_rpow: for 0 < ε < 1/100 the error term is at most x^(8ε − 1/2) for all large x. This is where the half-plane Re s > 1/2 is won.
+NO: Hovedresultatet er et apparat som gjør vekst og størrelse målbart. Det er dette apparatet som senere gjør det mulig å si at feilleddet er lite nok, uten å regne ut nøyaktige verdier.
+EN: The main result is an apparatus that makes growth and size measurable. It is this apparatus that later makes it possible to say that the error term is small enough, without computing exact values.
 AUTO
 END
 
 ## deps
-NO: Del I til V. De tre teoremene bygger på definisjonene i Del I, tallteorien i Del II, analysen i Del III og fortsettelsen i Del IV og V.
-EN: Parts I to V. The three theorems build on the definitions of Part I, the number theory of Part II, the analysis of Part III and the continuation of Parts IV and V.
+NO: Del I og II. Analysen bruker notasjonen fra Del I og de aritmetiske inngangsverdiene fra Del II.
+EN: Parts I and II. The analysis uses the notation of Part I and the arithmetic inputs of Part II.
 AUTO
 importer fra denne delen: 14 moduler
   Lib:14

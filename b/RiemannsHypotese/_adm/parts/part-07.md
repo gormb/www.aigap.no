@@ -6,12 +6,12 @@ dirs:
 ---
 
 ## lede
-NO: Brolemmaene fra New til Statements, de fem teoremene i Main.lean, og New.grh. Reduksjonen er gjort i New; Main.lean er bare oversettelsen.
-EN: The bridge lemmas from New to Statements, the five theorems of Main.lean, and New.grh. The reduction is done in New; Main.lean is only the translation.
+NO: Komplekse tall, holomorfe funksjoner og de vekst- og avgrensningsestimatene beviset trenger, samlet i src/Lib/Analytic og nabofilene.
+EN: Complex numbers, holomorphic functions and the growth and bound estimates the proof needs, gathered in src/Lib/Analytic and its neighbours.
 
 ## concepts
-NO: Brolemmaene knytter reduksjonen i New til de konkrete utsagnene i Statements: at L ikke er null for Re s > 1/2, og at nullene i stripa ligger på linja Re s = 1/2. Kommentaren øverst i New/Main.lean lister inngangene, hva som kansellerer, skalaene og feilleddene.
-EN: The bridge lemmas connect the reduction in New to the concrete statements of Statements: that L is non-zero for Re s > 1/2, and that the zeros in the strip lie on the line Re s = 1/2. The comment at the top of New/Main.lean lists the inputs, what cancels, the scales and the errors.
+NO: Komplekse tall, holomorfe og meromorfe funksjoner, normer, vekst og avgrensning. Realdelen s.re og imaginærdelen s.im bestemmer hvor i planet man står, og konvergensområdene deles av linja Re s = 1 og den kritiske stripa 0 < Re s < 1.
+EN: Complex numbers, holomorphic and meromorphic functions, norms, growth and bounds. The real part s.re and imaginary part s.im fix a point in the plane, and the regions of convergence are separated by the line Re s = 1 and the critical strip 0 < Re s < 1.
 AUTO
 moduler: 20 filer · 2638 linjer · deklarasjoner: 221
   abbrev    expSubst  — The series exp(a): a substituted into the exponential series over ℂ_p (meaningful when a…
@@ -64,8 +64,8 @@ moduler: 20 filer · 2638 linjer · deklarasjoner: 221
 END
 
 ## supporting
-NO: Støttel-emmaene er de siste hjelperesultatene rundt New.grh og omformingene av karakterer og moduler som gjør at det generelle tilfellet kan leses av halvplansutsagnet.
-EN: The supporting lemmas are the last auxiliary results around New.grh and the transformations of characters and moduli that let the general case be read off the half-plane statement.
+NO: src/Lib/Analytic og nabofilene samler kompleksanalytiske resultater som Mathlib mangler, i den formen beviset trenger. Det gjelder integrasjon langs konturer, holomorfi på områder, og de eksakte vekstestimatene som senere skal summeres til et feilledd.
+EN: src/Lib/Analytic and its neighbours collect complex-analytic results missing from Mathlib, in the form the proof needs. This covers contour integration, holomorphy on domains, and the exact growth estimates that are later summed into an error term.
 AUTO
 lemmaer i denne delen: 163
   lemma     weylGauge_classSum_le_one
@@ -234,21 +234,21 @@ lemmaer i denne delen: 163
 END
 
 ## intermediate
-NO: Mellomresultatene er New.grh, som sier at ingen Dirichlet-L-funksjon forsvinner for Re s > 1/2, med polen s = 1 for den prinsipale karakteren unntatt, samt New.zeros_on_line og New.zeta_zeros_on_line som utleder stripteoremene fra det.
-EN: The intermediate results are New.grh, which says that no Dirichlet L-function vanishes for Re s > 1/2, with the pole s = 1 of the principal character excepted, plus New.zeros_on_line and New.zeta_zeros_on_line which derive the strip theorems from it.
+NO: Mellomresultatene er analytiske og integrale vekstestimater som støtter argumentet. De er ikke selvstendige teoremer om zeta, men verktøy: en funksjon som vokser kontrollert kan fortsettes, og et integral som er lite kan ignoreres i grensen.
+EN: The intermediate results are analytic and integral growth estimates supporting the argument. They are not standalone theorems about zeta but tools: a function that grows in a controlled way can be continued, and an integral that is small can be ignored in the limit.
 AUTO
 teoremer i denne delen: 0
 END
 
 ## main
-NO: Hovedresultatet er de fem teoremene i Main.lean: riemannHypothesis, riemannZeta_eq_zero_re, LFunction_ne_zero_of_half_lt_re, LFunction_eq_zero_re og LFunction_eq_zero_re_of_isPrimitive. Alle moduler og alle karakterer dekkes, primitive eller ikke.
-EN: The main result is the five theorems of Main.lean: riemannHypothesis, riemannZeta_eq_zero_re, LFunction_ne_zero_of_half_lt_re, LFunction_eq_zero_re and LFunction_eq_zero_re_of_isPrimitive. All moduli and all characters are covered, primitive or not.
+NO: Hovedresultatet er et apparat som gjør vekst og størrelse målbart. Det er dette apparatet som senere gjør det mulig å si at feilleddet er lite nok, uten å regne ut nøyaktige verdier.
+EN: The main result is an apparatus that makes growth and size measurable. It is this apparatus that later makes it possible to say that the error term is small enough, without computing exact values.
 AUTO
 END
 
 ## deps
-NO: Del I til VI, og særlig ulikheten (⋆) fra Del VI.
-EN: Parts I to VI, and in particular the inequality (⋆) from Part VI.
+NO: Del I og II. Analysen bruker notasjonen fra Del I og de aritmetiske inngangsverdiene fra Del II.
+EN: Parts I and II. The analysis uses the notation of Part I and the arithmetic inputs of Part II.
 AUTO
 importer fra denne delen: 31 moduler
   Lib:31

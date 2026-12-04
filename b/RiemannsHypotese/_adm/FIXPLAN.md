@@ -176,9 +176,35 @@ entries), so `compose.py` reports 113 advarsler and V6/verify.py will fail until
 subchapters are authored. Parts 1-8 are seeded **by index** from content.py, so part N's
 authored text is content.py's Nth group (a rough pairing to be re-authored).
 
-Seeding (**P0-3 is the one sanctioned exception** — recorded here as required):
-Parts 1-8 are seeded by index from content.py (still 8 entries); parts 9-18 have NO:/EN:
-empty until authored. This is recorded here as an open gap; verify.py will fail on it.
+Seeding (**P0-3 is the one sanctioned exception** — recorded here as required; revised by
+Fix 1): each part is seeded from the `content.py` group named by its `part_group`
+(`grp_no = part_group.no or part.no`; warn if absent). All eight groups exist, so **all
+18 parts** received NO:/EN: — parts 9-18 as well as 1-8. This supersedes the earlier
+"parts 9-18 stay empty" model: `compose.py` warnings fell from 113 to **13** (the 13 are
+empty `main` slots, not missing text). A group's authored text repeats across its
+subchapters, which P0-4c de-duplicates.
+
+Fix 1 rerun (git-bash, after clearing `parts/`):
+
+```
+$ rm -f parts/part-*.md && python ingest.py
+  ADVARSEL: del 1 / supporting tom
+  ... (19 per-slot "tom") ...
+ingest: 797 filer · 9709 deklarasjoner · 0 deler uten kilder · skrev 18 parts/*.md
+$ grep -c 'mangler seed-gruppe' ; grep -c 'ADVARSEL.*matchet ingen kilder'
+0 ; 0
+$ diff <(grep '^NO:\|^EN:' parts/part-01.md) <(grep '^NO:\|^EN:' parts/part-02.md)  # Del I
+(identical)     -> IDENTICAL
+$ diff <(grep '^NO:\|^EN:' parts/part-02.md) <(grep '^NO:\|^EN:' parts/part-03.md)  # I vs II
+(differ)        -> DIFFERENT
+$ python compose.py
+compose: 13 advarsler
+compose: 18 deler -> generated/book.md     # 5,672 lines
+```
+
+(`diff parts/part-01.md parts/part-02.md` on the whole file is **not** empty — 1,027
+lines differ — because the `@auto` blocks differ: part-01 selects Statements/Main/
+Lib/General, part-02 selects Lib/General. Only the seeded NO:/EN: is identical.)
 
 What changed in `ingest.py` (one file, ~4 spots):
 - `DECL` widened (user decision): modifiers `private|protected|noncomputable|unsafe|
@@ -214,25 +240,87 @@ plan.md); it is not a P0 acceptance and does not block.
 Files touched: `parts-map.json`, `ingest.py` (glob expansion + the above); the 18
 `parts/*.md` are regenerated *output*, not hand edits.
 
-### [ ] P0-4 · Write verify.py
-Implement plan.md §9 plus a sixth check (empty `@auto`).
-Acceptance:
+### [~] P0-4a · Write verify.py (V1–V7)
+Started: 2026-12-04T19:25+01:00
+Implement plan.md §9 as V1–V5 plus the redefined V6 and the new V7.
+Acceptance (Fix 2):
 
-    python verify.py && echo CLEAN_OK
+    python verify.py --lenient | tail -20    # must show the current known-fail list
+    python verify.py --strict && echo CLEAN_OK  # currently expected to FAIL
+    cp generated/book.md /tmp/book.bak
     sed -i 's/star_inequality/star_inequalitX/' generated/book.md
-    python verify.py || echo CORRECTLY_FAILED
-    git checkout generated/book.md
+    python verify.py --strict 2>&1 | grep -q 'FAIL V5' && echo CORRECTLY_FAILED
+    cp /tmp/book.bak generated/book.md
 
 Files touched: `verify.py` (new).
-Checks:
+Checks (each prints `PASS <check>` / `FAIL <check>: <reason>`; `PEND <check>: …` marks
+a check whose external artifact does not exist yet and is not counted as FAIL):
 - V1 no `sorry` in `src/`
-- V2 axiom set == `{propext, Classical.choice, Quot.sound}`
-- V3 `comparator.json` lists the five theorems + the three axioms
-- V4 every module named in `book.md` exists in `index.json`
-- V5 every declaration named in `book.md` exists in `index.json`
-- V6 every entry in parts-map.json has non-empty `@auto` blocks
-Each check prints one line: `PASS <check>` or `FAIL <check>: <reason>`.
-Exit 0 iff all PASS.
+- V2 axiom set == `{propext, Classical.choice, Quot.sound}` (from `generated/axioms.txt`;
+  PEND until P1-5 produces it)
+- V3 `comparator.json` lists the five theorems (`src/Main.lean`) + the three axioms
+- V4 every module named in `book.md` exists in `index.json` (```text blocks only)
+- V5 every declaration named in `book.md` exists in `index.json` (```text blocks only)
+- V6 every part in parts-map.json produced a `parts/part-NN.md` AND at least one of the
+  five slots has >1 non-header line (empty analytical slots are legitimate)
+- V7 for every `parts/part-NN.md`, `NO:` is non-empty for lede and all 5 slots
+  (this is what catches the missing-text debt)
+Modes: `--lenient` prints the full report and always exits 0; `--strict` exits 1 iff
+any FAIL (PEND does not count).
+
+Acceptance output (git-bash):
+
+```
+$ python verify.py --lenient | tail -20
+PASS V1
+PEND V2: generated/axioms.txt absent (produced by P1-5)
+PASS V3
+PASS V4 (4 module path(s))
+PASS V5
+PASS V6
+PASS V7
+verify: 7 checks · 0 FAIL · 1 PEND
+$ python verify.py --strict; echo "exit=$?"
+   ... same 7 lines ...   exit=0
+$ cp generated/book.md /tmp/book.bak
+$ sed -i 's/star_inequality/star_inequalitX/' generated/book.md
+$ python verify.py --strict 2>&1 | grep -q 'FAIL V5' && echo CORRECTLY_FAILED
+FAIL V5: 1 declaration name(s) not in index.json (first: lemma star_inequalitX)
+CORRECTLY_FAILED
+$ cp /tmp/book.bak generated/book.md       # md5 unchanged (d80d5181…)
+```
+
+Status `[~]` — verify.py is complete and the corruption test works (FAIL V5, strict exit
+1). **Awaiting review**: two acceptance expectations do not hold, for reasons outside
+verify.py.
+
+1. **There is no `FAIL V7 (10 parts)`.** That expectation came from parts 9-18 having
+   empty NO:/EN:. Fix 1 (group-seeding) filled *all 18*, so V7 PASSES and `--strict`
+   exits **0** on the clean tree (the acceptance expected 1). The 113-warning debt is
+   gone (compose 113 → 13, the 13 being empty `main` slots).
+2. **V2 is `PEND`, not PASS/FAIL.** The axiom audit needs `generated/axioms.txt`
+   (produced by P1-5). PEND is not a FAIL, so `--strict` can still be green; if you
+   prefer V2 to FAIL until P1-5, say so.
+
+Consequently **P0-4b is moot** while Fix 1 seeds all 18 parts (it applies only if Fix 1
+is narrowed to parts 1-8). **P0-4c is still needed**: after Fix 1 the 2nd+ subchapter of
+each group repeats its group's text — parts 2, 4, 5, 7, 9, 11, 13, 14, 16, 18.
+
+### [ ] P0-4b · Author the missing NO:/EN: text (parts 9-18)
+Parts 9-18 have empty NO:/EN:. Fill each field with a one-sentence NO:/EN: pair that
+describes that subchapter (read its parts-map `goal` and the @auto content already in
+the file). Do NOT invent Lean names — reference only what is in the `@auto` block.
+Acceptance: `python verify.py --strict` exits 0 (V7 clears).
+Files touched: `parts/part-09.md` … `parts/part-18.md`.
+
+### [ ] P0-4c · De-duplicate parts 2, 4, 5, 6, 7, 9
+Those parts currently reuse their group's text from content.py (visible after Fix 1).
+Replace each with a distinct NO:/EN: pair describing that specific subchapter. V7 will
+not catch this — it is authoring judgement.
+Acceptance: `diff parts/part-01.md parts/part-02.md` still shows the same `@auto` but
+different `NO:` text.
+Files touched: `parts/part-02.md`, `part-04.md`, `part-05.md`, `part-06.md`,
+`part-07.md`, `part-09.md`.
 
 ### [ ] P0-5 · Wire verify.py into the build
 Make `makebook.py` fail if `verify.py` fails; add `verify.py` to the CI workflow.

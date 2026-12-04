@@ -6,12 +6,12 @@ dirs: src/New/Heights, src/New/Exchange
 ---
 
 ## lede
-NO: 
-EN: 
+NO: Halvplans- og stripeestimater, feilleddet primeError, de tre teoremene A, B og C, og ulikheten (⋆) — hjertet av beviset.
+EN: Half-plane and strip estimates, the error term primeError, the three theorems A, B and C, and the inequality (⋆) — the heart of the proof.
 
 ## concepts
-NO: 
-EN: 
+NO: Den kritiske stripa er området 0 < Re s < 1. Inne i den ligger de ikke-trivielle nullene, og de trivielle nullene ligger utenfor. Feilleddet primeError måler hvor langt den vektede tellingen av primtall avviker fra det forventede.
+EN: The critical strip is the region 0 < Re s < 1. The non-trivial zeros lie inside it, the trivial ones outside. The error term primeError measures how far the weighted count of primes deviates from its expected value.
 AUTO
 moduler: 33 filer · 4484 linjer · deklarasjoner: 299
   def       chosenIndexEmb  — For a non-empty index set n, an embedding of the one-point set into n, chosen once: a ch…
@@ -123,8 +123,8 @@ moduler: 33 filer · 4484 linjer · deklarasjoner: 299
 END
 
 ## supporting
-NO: 
-EN: 
+NO: Støttel-emmaene er stripe- og halvplansavgrensninger og estimater for feilleddet. Dataene er gjort tilgjengelige for hver stor x gjennom Data/DataExist, og skalaene er fastsatt slik at feilleddet kan kontrolleres.
+EN: The supporting lemmas are strip and half-plane bounds and estimates for the error term. The data are made available at every large x through Data/DataExist, and the scales are fixed so that the error term can be controlled.
 AUTO
 lemmaer i denne delen: 182
   lemma     LValueData.map_trivialLift  — Galois action on Ξ. Given n, places S with Q empty and σ ∈ Aut(ℂ/K), there are t, l ≠ 0,…
@@ -312,22 +312,22 @@ lemmaer i denne delen: 182
 END
 
 ## intermediate
-NO: 
-EN: 
+NO: Mellomresultatene er de tre hovedteoremene A, B og C: korte former, nok former og integrale former. A og B er korte former i Endgame/ShortAndEnough, C er de lange integrale formene i Endgame/LongForms. Kort og lang viser til normene og kovolumet til theta-løftene.
+EN: The intermediate results are the three main theorems A, B and C: short forms, enough forms, and integral forms. A and B are short forms in Endgame/ShortAndEnough, C is the long integral forms in Endgame/LongForms. Short and long refer to the norms and the covolume of the theta lifts.
 AUTO
 teoremer i denne delen: 1
   theorem   exists_isTriangle  — For some descents d, the lifts `Data.triLift`, the orders `Data.triangleOrder`, the cost…
 END
 
 ## main
-NO: 
-EN: 
+NO: Hovedresultatet er ulikheten (⋆), star_inequality, som kombinerer A, B og C, og den ensidige grensen eventually_primeError_le_rpow: for 0 < ε < 1/100 er feilleddet høyst x^(8ε − 1/2) for alle store x. Det er her halvplanet Re s > 1/2 vinnes.
+EN: The main result is the inequality (⋆), star_inequality, which combines A, B and C, and the one-sided bound eventually_primeError_le_rpow: for 0 < ε < 1/100 the error term is at most x^(8ε − 1/2) for all large x. This is where the half-plane Re s > 1/2 is won.
 AUTO
 END
 
 ## deps
-NO: 
-EN: 
+NO: Del I til V. De tre teoremene bygger på definisjonene i Del I, tallteorien i Del II, analysen i Del III og fortsettelsen i Del IV og V.
+EN: Parts I to V. The three theorems build on the definitions of Part I, the number theory of Part II, the analysis of Part III and the continuation of Parts IV and V.
 AUTO
 importer fra denne delen: 48 moduler
   New:36
