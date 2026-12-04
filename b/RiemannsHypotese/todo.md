@@ -54,3 +54,11 @@ where is the script?!! Please add it, and create s ubfolder C:\doc\www.aigap.no\
 Also, where are the NO EN FREE PREM, the .md files etc for reading in the standard book reader? I get so confused by you!!! 
 
 Did you not understand the instructions _at all_!!!???
+
+#implement
+wth?! did you just hardcode the results? no LEAN no nothing about the actual proof?!!! where is import of the LEAN, where are.md files to populate descriptions, is this just smoke and mirrors? 
+
+If so, create a plan for (actual) implementation as .md file please
+
+#implement
+UX for handling FREE and PREM under adm

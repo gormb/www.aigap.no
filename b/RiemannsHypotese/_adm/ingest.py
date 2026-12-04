@@ -1,0 +1,299 @@
+# -*- coding: utf-8 -*-
+"""Ingest the Lean source tree and (re)generate the description files that populate the book.
+
+    python ingest.py            # uses $GRH_SRC, else the local clone, else _adm/upstream
+
+Reads every .lean file under <src>/src (plus Challenge.lean, comparator.json,
+scripts/PrintAxioms.lean), indexes its module docstring (/-!), its declarations
+(theorem/lemma/def/abbrev/structure/class/instance/inductive) and their /-- docstrings,
+and writes, per part:
+
+    _adm/parts/part-01.md ... part-08.md     the editable descriptions (NO + EN + @auto)
+    _adm/generated/index.json                the machine index (for verify.py)
+
+The @auto blocks are recomputed from the source on every run; the NO:/EN: lines are
+**preserved** if the file already exists, so hand-written sentences survive. The first
+time a file is written, NO/EN are seeded from content.py so nothing authored is lost.
+"""
+import json
+import os
+import re
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+BOOK = os.path.dirname(HERE)
+PARTS = os.path.join(HERE, "parts")
+GEN = os.path.join(HERE, "generated")
+
+DECL = re.compile(r"^\s*(?:@\[[^\]]*\]\s*)?(theorem|lemma|def|abbrev|structure|class|instance|inductive)\s+([^\s:{(\[]+)")
+MODDOC = re.compile(r"^\s*/-!")
+DOCSTART = re.compile(r"^\s*/--")
+IMPORT = re.compile(r"^\s*import\s+(\S+)")
+SLOTS = ["concepts", "supporting", "intermediate", "main", "deps"]
+SLOT_HEAD = {
+    "concepts": ("Begreper og definisjoner", "Concepts and definitions"),
+    "supporting": ("Støttende lemmaer", "Supporting lemmas"),
+    "intermediate": ("Mellomliggende teoremer", "Intermediate theorems"),
+    "main": ("Hovedresultater", "Main results"),
+    "deps": ("Avhengigheter til tidligere kapitler", "Dependencies on earlier chapters"),
+}
+MAXLIST = 18          # names listed per @auto block
+DOCW = 88             # docstring characters kept per line
+
+
+def _src():
+    for p in (os.environ.get("GRH_SRC"), r"D:\doc\grh-lean\grh-compact",
+              os.path.join(HERE, "upstream")):
+        if p and os.path.isdir(os.path.join(p, "src")):
+            return p
+    if os.path.isdir(os.path.join(HERE, "upstream")):
+        return os.path.join(HERE, "upstream")
+    sys.exit("ingest: fant ingen Lean-kilde (sett GRH_SRC)")
+
+
+def _clean(s):
+    s = re.sub(r"\s+", " ", s).strip()
+    return s[:DOCW] + ("…" if len(s) > DOCW else "")
+
+
+def index_tree(src):
+    """[{rel, dir, lines, moddoc, imports, decls:[{kind,name,doc}]}] for every .lean file."""
+    root = os.path.join(src, "src")
+    recs = []
+    for dp, _, fs in os.walk(root):
+        for f in sorted(fs):
+            if not f.endswith(".lean"):
+                continue
+            path = os.path.join(dp, f)
+            rel = "src/" + os.path.relpath(path, root).replace("\\", "/")
+            moddoc, doc, decls, imports = "", "", [], []
+            with open(path, encoding="utf-8", errors="replace") as fh:
+                in_mod = in_doc = False
+                for ln in fh:
+                    if in_mod:
+                        moddoc += ln.strip().rstrip("-/") + " "
+                        if ln.rstrip().endswith("-/"):
+                            in_mod = False
+                        continue
+                    if in_doc:
+                        doc += " " + ln.strip().rstrip("-/")
+                        if ln.rstrip().endswith("-/"):
+                            in_doc = False
+                        continue
+                    if MODDOC.match(ln):
+                        in_mod = True
+                        moddoc = ln.strip().lstrip("/-!").strip()
+                        continue
+                    m = IMPORT.match(ln)
+                    if m:
+                        imports.append(m.group(1))
+                        continue
+                    if DOCSTART.match(ln):
+                        in_doc, doc = True, ln.strip().lstrip("/-").strip().rstrip("-/")
+                        continue
+                    d = DECL.match(ln)
+                    if d:
+                        decls.append({"kind": d.group(1), "name": d.group(2),
+                                      "doc": _clean(doc)})
+                        doc = ""
+                    elif ln.strip():
+                        doc = ""
+            with open(path, encoding="utf-8", errors="replace") as fh:
+                nlines = sum(1 for _ in fh)
+            recs.append({"rel": rel, "dir": os.path.dirname(rel), "lines": nlines,
+                         "moddoc": _clean(moddoc), "imports": imports, "decls": decls})
+    return recs
+
+
+def _matches(rec, entry):
+    if entry["rel"] == rec["rel"]:
+        return True
+    for d in entry.get("dirs", []):
+        if rec["rel"] == d or rec["dir"] == d or rec["dir"].startswith(d + "/") or rec["rel"].startswith(d + "/"):
+            return True
+    return False
+
+
+def _lines(title, rows, total=None):
+    out = [title + (f"  (totalt {total})" if total is not None else "")]
+    out += [f"  {r}" for r in rows]
+    if total is not None and total > len(rows):
+        out.append(f"  … {total - len(rows)} flere")
+    return out
+
+
+def auto_blocks(part, recs, src):
+    """The five @auto texts for one part, from the real declarations."""
+    sel = [r for r in recs if _matches(r, part)]
+    files = len(sel)
+    lines = sum(r["lines"] for r in sel)
+    decls = [d for r in sel for d in r["decls"]]
+    by_kind = {}
+    for d in decls:
+        by_kind.setdefault(d["kind"], []).append(d)
+
+    def rows(kinds):
+        seen, out = set(), []
+        for r in sel:
+            for d in r["decls"]:
+                if d["kind"] in kinds and d["name"] not in seen:
+                    seen.add(d["name"])
+                    out.append(f"{d['kind']:9s} {d['name']}" + (f"  — {d['doc']}" if d["doc"] else ""))
+        return out
+
+    concepts = _lines(f"moduler: {files} filer · {lines} linjer · deklarasjoner: {len(decls)}",
+                      rows({"def", "structure", "class", "abbrev", "inductive"}))
+    supporting = _lines(f"lemmaer i denne delen: {len(by_kind.get('lemma', []))}",
+                        rows({"lemma"}))
+    intermediate = _lines(f"teoremer i denne delen: {len(by_kind.get('theorem', []))}",
+                          rows({"theorem"}))
+    main = list(code_blocks(part, src))
+    imports = sorted({i for r in sel for i in r["imports"]})
+    roots = {}
+    for i in imports:
+        k = i.split(".")[0]
+        roots[k] = roots.get(k, 0) + 1
+    deps = [f"importer fra denne delen: {len(imports)} moduler"] + \
+           [f"  {k}:{v}" for k, v in sorted(roots.items(), key=lambda kv: -kv[1])]
+    return {"concepts": concepts, "supporting": supporting, "intermediate": intermediate,
+            "main": main, "deps": deps}
+
+
+def code_blocks(part, src):
+    for c in part.get("code", []):
+        p = os.path.join(src, c["path"])
+        if not os.path.isfile(p):
+            yield f"— mangler {c['path']}"
+            continue
+        text = open(p, encoding="utf-8", errors="replace").read().rstrip("\n")
+        if "decl" in c:
+            body = _find_decl(text, c["decl"])
+            yield f"# {c['path']}  ({c['decl']})" if body is None else f"# {c['path']}\n{body}"
+        else:
+            yield f"# {c['path']}\n" + "\n".join(text.split("\n")[:40])
+    for c in part.get("files", []):
+        p = os.path.join(HERE, "upstream", c)
+        if os.path.isfile(p):
+            text = open(p, encoding="utf-8", errors="replace").read().rstrip("\n")
+            yield f"# {c}\n" + "\n".join(text.split("\n")[:40])
+
+
+def _find_decl(text, needle):
+    lines = text.split("\n")
+    for i, ln in enumerate(lines):
+        if needle in ln:
+            out = []
+            for j in range(i, min(len(lines), i + 6)):
+                out.append(lines[j])
+                if ":=" in lines[j] or (j > i and not lines[j].strip()):
+                    break
+            return "\n".join(out)
+    return None
+
+
+def parse_md(path):
+    """Existing file -> {key: {'no','en','auto'}} plus header (part/no/en)."""
+    if not os.path.isfile(path):
+        return None
+    cur, out, head = None, {}, {"no": "", "en": ""}
+    state = None
+    for ln in open(path, encoding="utf-8"):
+        ln = ln.rstrip("\n")
+        if ln.startswith("no: "):
+            head["no"] = ln[4:]
+            continue
+        if ln.startswith("en: "):
+            head["en"] = ln[4:]
+            continue
+        m = re.match(r"^## (\w+)", ln)
+        if m and m.group(1) in SLOTS:
+            cur = m.group(1)
+            out[cur] = {"no": "", "en": "", "auto": []}
+            state = None
+            continue
+        if ln.startswith("lede:"):
+            cur, out["lede"] = "lede", {"no": "", "en": "", "auto": []}
+            continue
+        if cur is None:
+            continue
+        if ln.startswith("NO: "):
+            out[cur]["no"] = ln[4:]
+        elif ln.startswith("EN: "):
+            out[cur]["en"] = ln[4:]
+        elif ln.strip() == "AUTO":
+            state = "auto"
+        elif ln.strip() == "END":
+            state = None
+        elif state == "auto":
+            out[cur]["auto"].append(ln)
+    return {"head": head, "sections": out}
+
+
+def write_md(path, part, seeded, blocks):
+    """Write one part file. Authored NO:/EN: come from the existing file if any, else the seed."""
+    old = parse_md(path)
+    lines = ["---", f"part: {part['part']}", f"no: {part['no']}", f"en: {part['en']}",
+             "dirs: " + ", ".join(part.get("dirs", []) + part.get("files", [])), "---"]
+
+    def authored(key, idx):
+        if old and key in old["sections"] and old["sections"][key]["no"]:
+            s = old["sections"][key]
+            return s["no"], s["en"]
+        if key == "lede":
+            return seeded["lede"]
+        return seeded["slots"].get(key, ("", ""))[:2]
+
+    for key in ["lede"] + SLOTS:
+        no, en = authored(key, None)
+        lines.append("")
+        lines.append("## " + key)
+        lines.append("NO: " + (no or ""))
+        lines.append("EN: " + (en or ""))
+        if key in blocks:
+            lines.append("AUTO")
+            lines += blocks[key]
+            lines.append("END")
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write("\n".join(lines) + "\n")
+
+
+def main():
+    src = _src()
+    parts = json.load(open(os.path.join(HERE, "parts-map.json"), encoding="utf-8"))["parts"]
+    recs = index_tree(src)
+    os.makedirs(PARTS, exist_ok=True)
+    os.makedirs(GEN, exist_ok=True)
+
+    # seed authored text from content.py (so the first ingest loses nothing)
+    try:
+        import content
+        import makebook
+        seed_parts = content.parts(makebook.excerpts())
+    except Exception as e:                       # content.py may already be gone
+        print("ingest: ingen seed fra content.py:", e)
+        seed_parts = [{"lede": ("", ""), "slots": {}} for _ in parts]
+
+    empty = 0
+    for i, part in enumerate(parts):
+        blocks = auto_blocks(part, recs, src)
+        for k in ("concepts", "supporting", "intermediate"):
+            if len(blocks[k]) <= 1:
+                empty += 1
+                print(f"  ADVARSEL: del {part['part']} / {k} matchet ingen kilder")
+        seed = {"lede": seed_parts[i].get("lede", ("", ""))[:2],
+                "slots": {k: seed_parts[i]["slots"][k][:2] for k in SLOTS
+                          if k in seed_parts[i].get("slots", {})}}
+        write_md(os.path.join(PARTS, f"part-{part['part']:02d}.md"), part, seed, blocks)
+
+    idx = {"src": src, "files": [{"path": r["rel"], "lines": r["lines"],
+                                  "decls": [f"{d['kind']}:{d['name']}" for d in r["decls"]]}
+                                 for r in recs],
+           "counts": {"files": len(recs), "lines": sum(r["lines"] for r in recs),
+                      "decls": sum(len(r["decls"]) for r in recs)}}
+    json.dump(idx, open(os.path.join(GEN, "index.json"), "w", encoding="utf-8"))
+    print(f"ingest: {len(recs)} filer · {idx['counts']['decls']} deklarasjoner · "
+          f"{empty} tomme @auto-blokker · skrev {len(parts)} parts/*.md")
+
+
+if __name__ == "__main__":
+    main()

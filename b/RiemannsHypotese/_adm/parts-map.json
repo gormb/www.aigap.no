@@ -1,0 +1,77 @@
+{
+  "_comment": "Maps the 8 main chapters to the Lean sources that feed them (aggregated from structure.md). ingest.py resolves these globs, warns on any that matches nothing, and fills the @auto blocks in parts/*.md.",
+  "parts": [
+    {
+      "part": 1,
+      "no": "Del I — Grunnlaget",
+      "en": "Part I — Foundations",
+      "dirs": ["src/Statements.lean", "src/Main.lean", "src/Lib/General"],
+      "files": []
+    },
+    {
+      "part": 2,
+      "no": "Del II — Tallteori",
+      "en": "Part II — Number Theory",
+      "dirs": ["src/Lib/NumberTheory", "src/Lib/ClassField", "src/Lib/Cyclotomic", "src/Lib/CM",
+               "src/Lib/GaloisRep", "src/Lib/Adelic", "src/Lib/GLn", "src/Lib/LocalGL"],
+      "files": []
+    },
+    {
+      "part": 3,
+      "no": "Del III — Analyse",
+      "en": "Part III — Analysis",
+      "dirs": ["src/Lib/Analytic", "src/Lib/Cohomology", "src/Lib/Shimura", "src/Lib/SiegelWeil"],
+      "files": []
+    },
+    {
+      "part": 4,
+      "no": "Del IV — Riemanns zeta-funksjon",
+      "en": "Part IV — The Riemann Zeta Function",
+      "dirs": ["src/Statements.lean", "src/Lib/NumberTheory"],
+      "files": []
+    },
+    {
+      "part": 5,
+      "no": "Del V — Analytisk fortsettelse",
+      "en": "Part V — Analytic Continuation",
+      "dirs": ["src/Lib/Weil", "src/Lib/Cohomology", "src/Lib/Analytic",
+               "src/Lib/PadicComparison", "src/Lib/PadicHodge", "src/Lib/DiscreteSeries"],
+      "files": []
+    },
+    {
+      "part": 6,
+      "no": "Del VI — Den kritiske stripa",
+      "en": "Part VI — The Critical Strip",
+      "dirs": ["src/New/Endgame", "src/New/Data", "src/New/Heights", "src/New/Exchange",
+               "src/New/Seesaw", "src/New/Rows", "src/New/Selmer", "src/New/Filling",
+               "src/New/RealPlace", "src/New/DiscreteSeries", "src/New/Curve", "src/New/Columns",
+               "src/New/TwistedHecke", "src/New/Core", "src/New/Trace", "src/New/Forms",
+               "src/New/SiegelWeil", "src/New/Weil", "src/New/Lift", "src/New/Patching",
+               "src/New/GaloisRep"],
+      "files": [],
+      "code": [
+        {"path": "src/New/Main.lean", "decl": "lemma star_inequality"},
+        {"path": "src/New/Main.lean", "decl": "lemma eventually_primeError_le_rpow"}
+      ]
+    },
+    {
+      "part": 7,
+      "no": "Del VII — Hovedteoremet",
+      "en": "Part VII — The Main Theorem",
+      "dirs": ["src/New/Main.lean", "src/New/Endgame", "src/New/Data"],
+      "files": [],
+      "code": [
+        {"path": "src/New/Main.lean", "decl": "lemma New.grh"},
+        {"path": "src/Main.lean"},
+        {"path": "src/Statements.lean"}
+      ]
+    },
+    {
+      "part": 8,
+      "no": "Del VIII — Verifikasjon",
+      "en": "Part VIII — Verification",
+      "dirs": [],
+      "files": ["Challenge.lean", "comparator.json", "scripts/PrintAxioms.lean"]
+    }
+  ]
+}

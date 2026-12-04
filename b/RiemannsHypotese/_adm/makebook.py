@@ -18,7 +18,7 @@ import urllib.request
 
 import pymupdf
 
-import content
+import compose
 
 BOOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # b/RiemannsHypotese
 
@@ -318,10 +318,9 @@ def extract(pdf):
 
 
 def main():
-    ex = excerpts()
     b = Builder()
     b.cover()
-    b.content(content.parts(ex))
+    b.content(compose.parts())
     b._flush()
     content_pages = b.doc.page_count - 1
     tpl = pymupdf.open(ABOOK)
