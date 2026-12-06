@@ -30,6 +30,8 @@ jobs:
       - name: Install PyMuPDF, Pillow, fontTools
         run: pip install --quiet pymupdf pillow fonttools
 
+      # makebook.py kjører verify.py --strict først og nekter å bygge hvis den feiler,
+      # så verify.py trenger ingen eget steg her.
       - name: Build book, editions and poster
         run: python3 "b/${{ github.event.inputs.book || 'RiemannsHypotese' }}/_adm/makebook.py"
 

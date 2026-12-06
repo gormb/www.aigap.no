@@ -363,7 +363,7 @@ its sibling (closest pairs are 06/07 "complex analysis, norms" vs "growth/integr
 estimates" and 08/09 "zeta / L setup" vs "Euler products, properties"). All names cited
 are from each part's own `@auto`; nothing invented.
 
-### [ ] P0-5 · Wire verify.py into the build
+### [x] P0-5 · Wire verify.py into the build
 Make `makebook.py` fail if `verify.py` fails; add `verify.py` to the CI workflow.
 Acceptance:
 
@@ -372,7 +372,30 @@ Acceptance:
 
 Files touched: `makebook.py`, `.github/workflows/build-riemann.yml`.
 
-**P0 gate:** all five boxes `[x]`, `verify.py` exits 0 on a clean tree.
+`makebook.py`: `import sys` added; at the top of `main()` it now runs
+`verify.py --strict` via `subprocess.run` and `sys.exit("makebook: verify.py
+failed (…); refusing to build")` on a non-zero exit (`HERE` defined inline,
+since the file had no such constant). `build-riemann.yml`: the build step is
+unchanged (makebook.py already guards internally); a comment above it names
+`verify.py` so CI reviewers see the guard, and no duplicate run was added.
+
+Acceptance output:
+
+    $ grep -q 'verify' b/RiemannsHypotese/_adm/makebook.py && echo OK1
+    OK1
+    $ grep -q 'verify.py' .github/workflows/build-riemann.yml && echo OK2
+    OK2
+    $ cd b/RiemannsHypotese/_adm && python makebook.py 2>&1 | tail -3
+    wrote C:\doc\www.aigap.no\b\RiemannsHypotese\RiemannsHypotese.pdf
+    [RiemannsHypotese.pdf] tekstuttrekk: NO/EN × FREE/PREM .md
+    [RiemannsHypotese.pdf] PDF-versjoner: NO/EN × FREE/PREM .pdf
+    exit=0
+
+Guard does not trigger: `verify.py --strict` exits 0 on the clean tree
+(7 checks · 0 FAIL · 1 PEND). makebook completed; exit 0.
+
+**P0 gate:** all five boxes `[x]`, `verify.py` exits 0 on a clean tree
+(`--strict` exit 0; `--lenient` 7 checks · 0 FAIL · 1 PEND).
 
 ---
 
@@ -498,3 +521,4 @@ Append one line per completed task:
 2026-12-04 · P0-4a · verify.py V1-V7; lenient 0 FAIL/1 PEND; strict exit 0; corruption FAIL V5 + CORRECTLY_FAILED · 7949d62
 2026-12-04 · P0-4b · [!] moot (Fix 1 seeds all 18 parts) · -
 2026-12-04 · P0-4c · 10 parts re-authored; only NO:/EN: changed; all siblings distinct; compose 13 (AUTO-only, unchanged); strict exit 0 · 7949d62
+2026-12-04 · P0-5 · makebook.py guard: verify.py --strict, sys.exit on failure; CI comment in build-riemann.yml; OK1/OK2; makebook exit 0, tail = PDF+tekstuttrekk+PDF-versjoner; strict exit 0 · <pending>

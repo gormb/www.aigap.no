@@ -12,6 +12,7 @@ pages of ABook.pdf are appended as the template block the aigap pipeline looks f
 import os
 import shutil
 import subprocess
+import sys
 import tempfile
 import unicodedata
 import urllib.request
@@ -318,6 +319,12 @@ def extract(pdf):
 
 
 def main():
+    HERE = os.path.dirname(os.path.abspath(__file__))
+    r = subprocess.run([sys.executable, os.path.join(HERE, "verify.py"), "--strict"],
+                       capture_output=True, text=True)
+    if r.returncode != 0:
+        print(r.stdout + r.stderr)
+        sys.exit(f"makebook: verify.py failed ({r.returncode}); refusing to build")
     b = Builder()
     b.cover()
     b.content(compose.parts())
