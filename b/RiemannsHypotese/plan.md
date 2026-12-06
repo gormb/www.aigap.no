@@ -192,11 +192,19 @@ as Norwegian). Optional machine translation is a hook, never authoritative.
 Fail the build unless:
 
 * `0` lines contain `sorry` in `src/`;
-* the five theorems depend on exactly `{propext, Classical.choice, Quot.sound}` (compare to
-  the committed `scripts/PrintAxioms.lean` output recorded in `generated/axioms.txt`);
+* the five theorems depend on exactly `{propext, Classical.choice, Quot.sound}` — compared
+  against the recorded Lean build receipts under `_adm/verified/` (`axioms.txt`, `meta.json`,
+  `comparator.txt`), not the local working tree;
 * `comparator.json` lists the five theorem names and the same three axioms;
 * every module and declaration named in `generated/book.md` exists in `index.json`;
-* all 19 subchapters produced non-empty `@auto` blocks.
+* every entry in `parts-map.json` produced a `parts/part-NN.md`, and every part's lede and
+  slots carry a non-empty `NO:`/`EN:` pair.
+
+The checks are `V1`–`V9`. `verify.py` is **read-only** and has two modes: `--lenient` prints
+the full report and always exits 0; `--strict` exits 1 on any `FAIL`. A check whose receipt
+file is absent (pre-build checkout) reports `PEND`, not `FAIL`, so the tree is buildable
+before Lean has run. `makebook.py` invokes `verify.py --strict` and refuses to build on a
+non-zero exit.
 
 ## 10. Determinism & CI
 
@@ -205,21 +213,32 @@ Fail the build unless:
   workflow only commits when the `.md` or a real content field changed.
 * Fonts: default OFL (EB Garamond + Carlito renamed via fontTools) so local and CI agree;
   `AIGAP_LOCAL=1` opts into Windows Garamond/Calibri.
-* Workflow `build-riemann.yml`: `pip install pymupdf pillow fonttools` →
-  `python b/RiemannsHypotese/_adm/ingest.py && python .../compose.py && python .../makebook.py && python .../verify.py`.
-* `generated/` is git-ignored; the committed products are the `.pdf`/`.md`/`.jpg` and the
-  `parts/*.md` (which are inputs, not build products, because humans edit them).
+* Workflow `build-riemann.yml` (manual `workflow_dispatch` only), in order:
+  1. checkout → `pip install pymupdf pillow fonttools`;
+  2. clone the Lean source: `git clone --depth 1 https://github.com/lsernau/grh-lean.git /tmp/grh-lean`
+     (the Lean project is the `grh-compact/` **subdirectory** — `GRH_SRC=/tmp/grh-lean/grh-compact`);
+  3. install `elan`;
+  4. add swap on `/mnt/extra-swapfile` (never recreate the runner's active `/swapfile`);
+  5. `lake exe cache get` in `GRH_SRC` (non-fatal — the project may not depend on a Mathlib cache);
+  6. `python verify_lean.py --run` (writes `_adm/verified/{build,axioms,comparator}.txt` + `meta.json`);
+  7. `python3 b/<book>/_adm/makebook.py` (runs `verify.py --strict` first, then builds the PDF);
+  8. commit `b/<book>` back to `main` when anything changed (picks up the receipts).
+* Lean is **only** built in CI. Locally the pipeline runs `ingest.py → compose.py →
+  verify.py --strict → makebook.py`; with no receipts present `V2/V8/V9` report `PEND` and
+  the cover carries a "Verifikasjonsrapport mangler" banner instead of claiming a verified build.
+* `generated/` is git-ignored; the committed products are the `.pdf`/`.md`/`.jpg`, the
+  `parts/*.md` (inputs, because humans edit them), and `_adm/verified/*` (the receipts).
 
 ## 11. Milestones & acceptance
 
 | # | milestone | acceptance |
 | --- | --- | --- |
 | M1 | ingest | `index.json` has ≥10,000 rows; every `.lean` file present; 0 parse errors |
-| M2 | parts | 19 `parts/*.md`, each with non-empty `@auto`; every glob resolved |
+| M2 | parts | 18 `parts/*.md` (one per `parts-map.json` entry); every glob resolved |
 | M3 | compose+layout | `book.md` regenerated with real names/counts; spread + 4 editions build |
 | M4 | verify | `verify.py` exits 0; deliberately corrupting a name makes it exit ≠ 0 |
 | M5 | bilingual | every subchapter has `NO:` and `EN:`; build warns on any missing |
-| M6 | CI | one dispatch rebuilds everything; a no-op run commits nothing |
+| M6 | CI | one dispatch builds the Lean source, writes the receipts, rebuilds the PDF, and commits them |
 | M7 | scale | parts VI–VII list the real `New` modules (Endgame, Data, Heights, …) |
 
 ## 12. Risks / non-goals

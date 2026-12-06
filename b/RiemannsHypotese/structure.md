@@ -43,5 +43,5 @@ drafts counted the map's `Total` row; the map below is the 18 real subchapters.
 | VI | MainInequality | `src/New/Main.lean` (`star_inequality`) | The main inequality, `star_inequality`. |
 | VII | bridge lemmas | `src/New/Endgame/**`, `src/New/Data/**` | Bridge lemmas from the New reduction to the strip/half-plane claims. |
 | VII | Main.lean closing proofs | `src/Main.lean` | Closing proofs of `riemannHypothesis` and the GRH theorems. |
-| VIII | kernel / nanoda | `_adm/upstream/Challenge.lean`, comparator | Kernel and nanoda proof-term checking. |
-| VIII | comparator + axiom audit | `comparator.json`, `scripts/PrintAxioms.lean` | Comparator statement check and standard-axiom audit (`propext`, `Classical.choice`, `Quot.sound`). |
+| VIII | kernel / nanoda | `_adm/upstream/Challenge.lean`, comparator, `_adm/verified/{meta.json,build.txt}` | Kernel and nanoda proof-term checking; the recorded build receipt (`meta.json`, `build.txt`). |
+| VIII | comparator + axiom audit | `comparator.json`, `scripts/PrintAxioms.lean`, `_adm/verified/{axioms.txt,comparator.txt}` | Comparator statement check and standard-axiom audit (`propext`, `Classical.choice`, `Quot.sound`); the recorded audit receipt. |

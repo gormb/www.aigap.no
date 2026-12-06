@@ -397,7 +397,8 @@ Acceptance output:
 Guard does not trigger: `verify.py --strict` exits 0 on the clean tree
 (7 checks · 0 FAIL · 1 PEND). makebook completed; exit 0.
 
-### [ ] P0-6a · Detect the Lean toolchain (fast)
+### [x] P0-6a · Detect the Lean toolchain (fast)
+Started: 2026-12-06
 New script `_adm/verify_lean.py`, mode `--detect` (see Global constraint:
 the pipeline invokes Lean at P0-6b). Runs five checks in order, one line
 each:
@@ -418,13 +419,67 @@ Acceptance:
     python _adm/verify_lean.py --detect
     cat _adm/verified/meta.json
 
+Acceptance output (exit 0):
+
+    verify_lean --detect · SRC = D:\doc\grh-lean\grh-compact
+    1. toolchain      : OK   (lake --version) Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+    2. lakefile       : OK   (lakefile.toml)
+    3. prebuilt cache : MISS (0 .olean under .lake/build/lib/lean/)
+    4. comparator     : MISS (-)
+    5. estimate       : 796 .lean files, 112854 lines
+    wrote C:\doc\www.aigap.no\b\RiemannsHypotese\_adm\verified\meta.json
+
+    meta.json written:
+    {
+      "run_at": null,
+      "success": null,
+      "reason": "P0-6b not yet run",
+      "lean_version": "Lake version 5.0.0-src+611c117 (Lean version 4.36.0)",
+      "duration_s": null,
+      "cache_prebuilt": false,
+      "comparator_available": false,
+      "estimated_lines": 112854,
+      "estimated_files": 796,
+      "src": "D:\\doc\\grh-lean\\grh-compact",
+      "detected_at": "2026-12-06T17:43:24"
+    }
+
+Note: Lean 4.36.0 / Lake 5.0.0 is installed via elan at `%USERPROFILE%\.elan\bin`
+(not on PATH); `verify_lean.py` resolves it in-process, so no install step was
+needed. First-run duration estimate (from the local grh-compact README, not
+guessed): cache is MISS ⇒ `lake exe cache get` then a full `lake build` of
+Mathlib from source ≈85 min on 12 cores; 1–2 h and ~24 GB RAM for a full build.
+The comparator needs ~64 GB and hours, and is MISS here.
+
 ### [~] P0-6b · Run `lake build` and the axiom audit (slow)
 Started: 2026-12-06 — CI-only. Corrected: builds happen in GitHub Actions,
 never on the developer's machine. `verify_lean.py --run` resolves `SRC` from
-`$GRH_SRC` on CI, runs `lake exe cache get` first (best-effort), and the cold
-cache gate (`--i-know-it-is-slow`) now applies only off-CI. `build-riemann.yml`
-clones grh-compact, installs elan, then runs `verify_lean.py --run` with
-`GRH_SRC=/tmp/grh-compact` and a 240-minute budget.
+`$GRH_SRC` on CI (never the `D:\doc\...` fallback on Linux), runs
+`lake exe cache get` first (best-effort), and the cold-cache gate
+(`--i-know-it-is-slow`) now applies only off-CI. `build-riemann.yml` clones the
+upstream repo to `/tmp/grh-lean`, installs elan, then runs `verify_lean.py --run`
+with `GRH_SRC=/tmp/grh-lean/grh-compact` and a 240-minute budget.
+
+Correction (2026-12-06): the earlier text here said `GRH_SRC=/tmp/grh-compact`.
+That was wrong — upstream `lsernau/grh-lean` root holds only LICENSE, README.md,
+`grh-compact/` and `grh/`; the Lean project (`lakefile.toml`, `src/`,
+`comparator.json`, `scripts/`) lives in the `grh-compact/` subdirectory. Fixed by
+cloning to `/tmp/grh-lean` and setting `GRH_SRC=/tmp/grh-lean/grh-compact`
+(commit `5046aee`).
+
+Correction (2026-12-06): the swap step originally recreated `/swapfile`, which
+ubuntu-latest already has active, so `fallocate` failed with ETXTBSY and, under
+`bash -e`, aborted the job and skipped every later step. The step now creates a
+fresh `/mnt/extra-swapfile` (8 G), activates it non-fatally, and never touches the
+runner's live `/swapfile`; the standalone Fetch Mathlib Cache step is likewise
+non-fatal (commit `e3d83c6`).
+
+Status: CI has **not yet** produced receipts. Every run since the fixes either
+died at the swap step before the fix landed, or is still in flight
+(run `47681308292` on `e3d83c6`, in progress at last check). No
+`_adm/verified/{build,axioms,comparator}.txt` exists yet, so V2/V8/V9 stay PEND
+and the PDF still carries the "⚠ Verifikasjonsrapport mangler" banner. P0-6b
+stays `[~]` until a green CI run commits those receipts.
 
 `verify_lean.py`, mode `--run`. Refuses to run if `meta.json` says
 `cache_prebuilt` is false AND `--i-know-it-is-slow` is not passed AND not on
@@ -532,11 +587,12 @@ Acceptance output:
 
 Files touched: `makebook.py`.
 
-**P0 gate:** all ten boxes `[x]` (P0-1…P0-5, P0-6a/6b, P0-7…P0-10),
-`verify.py` exits 0 on a clean tree (`--strict` exit 0 — currently via
-3 PEND: V2/V8/V9), and `_adm/verified/meta.json` reports
-`success == true` **after the P0-6b CI run**; until then the banner shows and
-V2/V8/V9 correctly PEND.
+**P0 gate:** nine of ten boxes `[x]` (P0-1…P0-5, P0-6a, P0-7…P0-10);
+P0-6b stays `[~]` until a green CI run commits the receipts, because Lean is
+never run locally. `verify.py` exits 0 on a clean tree (`--strict` exit 0 —
+currently via 3 PEND: V2/V8/V9). `_adm/verified/meta.json` will report
+`success == true` **after the P0-6b CI run** (`build-riemann.yml`); until then
+the PDF banner shows and V2/V8/V9 correctly PEND.
 
 ---
 
@@ -706,3 +762,6 @@ Append one line per completed task:
 2026-12-06 · P1-1 · ingest.py auto_blocks(): modlines prepended to concepts/supporting/intermediate; parts/part-07.md L) count = 61; part-01 = 0 (its 2 files have empty moddoc, correctly skipped) · -
 2026-12-06 · P1-4 · compose.py appendix() + ingest.py index "docs"; book.md = 19971 lines; 11743 appendix rows; heading "## Vedlegg — The Lean index" · -
 2026-12-06 · (fix) · ingest.py _index_file(): single-line docstring no longer opens a capture block, so declarations after it are indexed; index 9709 -> 10946 decls; FAIL V5 (LocProd) cleared · -
+2026-12-06 · (CI) · build-riemann.yml clone/GRH_SRC -> /tmp/grh-lean/grh-compact (upstream root holds grh-compact/ subdir, not the Lean project) · 5046aee
+2026-12-06 · (CI) · swap step -> fresh /mnt/extra-swapfile, non-fatal swapon (ubuntu-latest /swapfile is active; fallocate ETXTBSY aborted the job under bash -e); Fetch Mathlib Cache non-fatal · e3d83c6
+2026-12-06 · P0-6a · verify_lean.py --detect exit 0: lake OK (Lean 4.36.0), lakefile.toml OK, cache MISS, comparator MISS, 796 files/112854 lines; meta.json written (success:null) · -
