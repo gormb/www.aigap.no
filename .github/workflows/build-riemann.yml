@@ -24,12 +24,41 @@ jobs:
           ref: main
           fetch-depth: 0
 
+      - name: Free Disk Space
+        run: |
+          # The checkout is fetch-depth 0 and the Lean job additionally writes a
+          # multi-GB Mathlib build, so reclaim the large toolchains this job
+          # never uses. Deliberately does NOT remove $AGENT_TOOLSDIRECTORY: the
+          # book step resolves python3/pip from there.
+          sudo rm -rf /usr/share/dotnet
+          sudo rm -rf /opt/ghc
+          sudo rm -rf /usr/local/share/boost
+          df -h
+
       - name: Install PyMuPDF, Pillow, fontTools
         run: pip install --quiet pymupdf pillow fonttools
 
       - name: Clone grh-lean source
-        run: git clone --depth 1 https://github.com/lsernau/grh-lean.git /tmp/grh-lean
-        # The Lean project lives in the grh-compact/ subdirectory of the repo.
+        run: |
+          # The Lean project lives in the grh-compact/ subdirectory of the repo.
+          git clone --depth 1 https://github.com/lsernau/grh-lean.git /tmp/grh-lean
+          # hashFiles() only sees paths inside GITHUB_WORKSPACE, so copy the
+          # dependency lockfile in to key the Lean cache on it.
+          cp /tmp/grh-lean/grh-compact/lake-manifest.json .lean-manifest.json
+
+      - name: Cache Lean toolchain and build
+        uses: actions/cache@v4
+        with:
+          # Only the per-package build dirs (Lake's layout) plus the toolchain:
+          # caching all of .lake would also pull in the whole Mathlib source
+          # checkout and its .git, which would blow the 10 GB per-cache limit.
+          path: |
+            ~/.elan
+            /tmp/grh-lean/grh-compact/.lake/build
+            /tmp/grh-lean/grh-compact/.lake/packages/mathlib/.lake/build
+          key: lean-${{ runner.os }}-${{ hashFiles('.lean-manifest.json') }}
+          restore-keys: |
+            lean-${{ runner.os }}-
 
       - name: Install elan (Lean toolchain)
         run: |
