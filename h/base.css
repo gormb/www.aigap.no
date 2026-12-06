@@ -1,0 +1,98 @@
+/* Aigap — shared design system. Tokens and components mirror bldd/bldd.css */
+
+:root{
+  --ink:#17140e;
+  --ink-2:#413a30;
+  --ink-3:#6d6657;
+  --paper:#f5f1e9;
+  --card:#fffdf8;
+  --line:#e5dece;
+  --line-2:#d3c8b2;
+  --bronze:#8a6a1d;
+  --bronze-2:#b5902f;
+  --signal:#9a1f24;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua","URW Palladio L",Georgia,serif;
+  --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --max:1080px;
+  --r:14px;
+  --r-sm:9px;
+  --shadow-sm:0 1px 2px rgba(23,20,14,.05),0 8px 18px -12px rgba(23,20,14,.22);
+}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font:16px/1.65 var(--sans);
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+img{max-width:100%;height:auto}
+a{color:inherit}
+
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.12;letter-spacing:-.01em;margin:0 0 .5em}
+h1{font-size:clamp(2.2rem,5.2vw,3.5rem)}
+h2{font-size:clamp(1.6rem,3.2vw,2.3rem)}
+h3{font-size:1.26rem;margin-bottom:.35em}
+p{margin:0 0 1em;max-width:66ch}
+hr{border:0;border-top:1px solid var(--line);margin:14px 0}
+
+.lead{font-size:clamp(1.04rem,1.6vw,1.26rem);color:var(--ink-2);max-width:62ch}
+.muted{color:var(--ink-3)}
+.small{font-size:.86rem}
+
+/* ---- sections ---- */
+.sec{padding:clamp(36px,6vw,72px) 0;border-top:1px solid var(--line)}
+.sec:first-of-type{border-top:0}
+
+.masthead{padding:clamp(36px,6vw,72px) 0 clamp(16px,2.6vw,30px)}
+.masthead h1{margin-bottom:.25em}
+
+/* ---- buttons ---- */
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+.btn{
+  display:inline-flex;align-items:center;gap:.5em;text-decoration:none;cursor:pointer;
+  font:600 .95rem/1 var(--sans);padding:.86em 1.25em;border-radius:999px;
+  border:1px solid transparent;
+  transition:transform .12s ease,box-shadow .18s ease,background .18s ease,color .18s ease
+}
+.btn:hover{transform:translateY(-1px)}
+.btn-p{background:var(--ink);color:#fff9ec;box-shadow:var(--shadow-sm)}
+.btn-p:hover{background:#000}
+.btn-s{background:var(--card);color:var(--ink);border-color:var(--line-2)}
+.btn-s:hover{border-color:var(--bronze);color:var(--bronze)}
+.btn-t{background:transparent;color:var(--ink-2);padding:.7em .4em;border-radius:var(--r-sm)}
+.btn-t:hover{color:var(--bronze)}
+
+/* ---- card ---- */
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+  padding:clamp(18px,2.6vw,26px);box-shadow:var(--shadow-sm);margin:1.4rem 0 0
+}
+.card p:last-child{margin-bottom:0}
+
+/* ---- callout ---- */
+.callout{
+  border:1px solid var(--line-2);border-left:3px solid var(--bronze);
+  background:linear-gradient(180deg,#fffdf8,#fbf7ee);border-radius:var(--r);
+  padding:clamp(18px,2.6vw,28px)
+}
+.callout p:last-child{margin-bottom:0}
+
+/* ---- link rows ---- */
+.links{display:grid;gap:.55rem;margin:0;padding:0;list-style:none}
+.links a{
+  display:flex;justify-content:space-between;gap:1rem;align-items:baseline;
+  text-decoration:none;padding:.8em 0;border-bottom:1px solid var(--line)
+}
+.links a:hover{color:var(--bronze)}
+.links a span:last-child{color:var(--ink-3);font-size:.85rem;white-space:nowrap}
+
+/* ---- print ---- */
+@media print{
+  body{background:#fff;font-size:11pt}
+  .sec{padding:14px 0;break-inside:avoid}
+  .callout{box-shadow:none}
+  .actions{display:none}
+  a{text-decoration:none}
+}
