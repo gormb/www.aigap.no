@@ -14,6 +14,7 @@ The composer never invents content: a missing @auto block or a missing NO:/EN: i
 warning, so the book cannot quietly become empty.
 """
 import glob
+import json
 import os
 import sys
 
@@ -106,11 +107,39 @@ def book_md(ps):
     return "\n".join(lines) + "\n"
 
 
+def appendix():
+    """Markdown appendix: every indexed file and declaration (kind, name, docstring)."""
+    path = os.path.join(GEN, "index.json")
+    if not os.path.exists(path):
+        print(f"  ADVARSEL: mangler {path} — hopper over vedlegg")
+        return []
+    idx = json.load(open(path, encoding="utf-8"))
+    lines = ["## Vedlegg — The Lean index", "",
+             f"{idx['counts']['files']} filer · {idx['counts']['lines']} linjer · "
+             f"{idx['counts']['decls']} deklarasjoner.", "",
+             "| fil | linjer | deklarasjoner |", "| --- | --- | --- |"]
+    for f in idx["files"]:
+        lines.append(f"| `{f['path']}` | {f['lines']} | {len(f['decls'])} |")
+    lines += ["", "| fil | kind | navn | doc |", "| --- | --- | --- | --- |"]
+    for f in idx["files"]:
+        docs = f.get("docs") or []
+        for i, d in enumerate(f["decls"]):
+            kind, _, name = d.partition(":")
+            doc = (docs[i] if i < len(docs) else "") or ""
+            doc = doc[:120].replace("|", "\\|").replace("\n", " ")
+            lines.append(f"| `{f['path']}` | {kind} | {name.replace('|', '/')} | {doc} |")
+    return lines
+
+
 def main():
     ps = parts()
     os.makedirs(GEN, exist_ok=True)
+    md = book_md(ps)
+    app = appendix()
+    if app:
+        md += "\n".join(app) + "\n"
     with open(os.path.join(GEN, "book.md"), "w", encoding="utf-8") as fh:
-        fh.write(book_md(ps))
+        fh.write(md)
     print(f"compose: {len(ps)} deler -> generated/book.md")
 
 

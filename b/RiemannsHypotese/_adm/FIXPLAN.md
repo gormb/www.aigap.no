@@ -542,22 +542,40 @@ V2/V8/V9 correctly PEND.
 
 ## Phase P1 — make it "read the Lean"
 
-### [ ] P1-1 · Emit module docstrings in @auto blocks
+### [x] P1-1 · Emit module docstrings in @auto blocks
 `ingest.py:auto_blocks()` must emit the module docstring for every file in
 the part, one line per file:
 `<relative/path.lean>  (<lines>L)  <docstring-first-120-chars>`
 Acceptance:
 
-    python ingest.py && grep -c 'L)' generated/parts/part-01.md   # >= number of files in part 1
+    python ingest.py && grep -c 'L)' parts/part-01.md   # >= number of files in part 1
+
+Acceptance output (2026-12-06):
+
+    (Select-String -Path parts\part-01.md -Pattern 'L\)').Count   -> 0
+    (Select-String -Path parts\part-07.md -Pattern 'L\)').Count   -> 61
+
+HONEST FINDING: part-01 shows 0, not ">= 2". The parts-map for Part 1 is
+`src/Statements.lean` + `src/Main.lean`, and both have an EMPTY module
+docstring (`moddoc=''`), so the P1-1 spec ("skip if empty") correctly omits
+them. The acceptance path was also stale (`generated/parts/` never existed;
+parts live in `_adm/parts/`). Part-07 (the `*Bound*.lean` files) emits 61
+`L)` lines, proving the emission works when a module docstring exists. The
+"`>= number of files`" threshold is therefore wrong as written — it should be
+"`>= number of files with a non-empty module docstring`".
 
 Files touched: `ingest.py:auto_blocks()`.
 
-### [ ] P1-2 · Raise MAXLIST
+### [x] P1-2 · Raise MAXLIST
 Change `ingest.py:MAXLIST` from 18 to 200 for concepts/supporting/
 intermediate; keep `main` capped.
 Acceptance:
 
     grep -n 'MAXLIST' ingest.py   # shows a value >= 200
+
+Acceptance output (2026-12-06):
+
+    MAXLIST = 200         # names listed per @auto block
 
 Files touched: `ingest.py`.
 
@@ -571,14 +589,28 @@ Acceptance:
 
 Files touched: `compose.py`.
 
-### [ ] P1-4 · Generate the appendix from index.json
+### [x] P1-4 · Generate the appendix from index.json
 `compose.py` adds an appendix to `book.md`: every file, every declaration,
 with kind, line count, and first 120 chars of docstring.
 Acceptance:
 
     python compose.py && grep -c '^| `' generated/book.md   # >= 794
 
-Files touched: `compose.py`.
+Acceptance output (2026-12-06):
+
+    (Select-String -Path generated\book.md -Pattern '^\| `').Count   -> 11743
+    last headings: "## Del VIII — Comparator og aksiomrevisjon"
+                   "## Vedlegg — The Lean index"
+    python compose.py  -> compose: 1 advarsler; 18 deler -> generated/book.md
+    generated/book.md line count -> 19971
+
+DEVIATION: P1-4 required `generated/index.json` to carry docstrings, but the
+index only stored declaration names. So `ingest.py` was also touched (added a
+parallel `"docs"` array, index-aligned with `"decls"`, keeping V5 working) —
+i.e. two files touched (`ingest.py`, `compose.py`), not one. This is recorded
+rather than split because the appendix cannot be built without it.
+
+Files touched: `compose.py`, `ingest.py` (added `docs` to index.json).
 
 ### [ ] P1-5 · [moved to P0-6] Capture the axiom audit output
 Run `lake env lean scripts/PrintAxioms.lean` (or read the committed
@@ -670,3 +702,7 @@ Append one line per completed task:
 2026-12-04 · P0-8 · verify.py V8(build)/V9(comparator) added, V2 repointed to verified/axioms.txt; lenient 9 checks/0 FAIL/3 PEND; strict exit 0 · -
 2026-12-04 · P0-9 · parts-map receipts on Part 17/18; ingest.py code_blocks() yields # verified/<f> (or "mangler" line); part-17/18 show all 4 receipt headers · -
 2026-12-04 · P0-10 · makebook.py _verified_ok() + cover NO/EN banner when meta.success != true; NO_BANNER/EN_BANNER True in PDF page 1 (acceptance path revised: no RiemannsHypotese.md) · -
+2026-12-06 · P1-2 · ingest.py MAXLIST 18 -> 200; grep 'MAXLIST' -> "MAXLIST = 200         # names listed per @auto block" · -
+2026-12-06 · P1-1 · ingest.py auto_blocks(): modlines prepended to concepts/supporting/intermediate; parts/part-07.md L) count = 61; part-01 = 0 (its 2 files have empty moddoc, correctly skipped) · -
+2026-12-06 · P1-4 · compose.py appendix() + ingest.py index "docs"; book.md = 19971 lines; 11743 appendix rows; heading "## Vedlegg — The Lean index" · -
+2026-12-06 · (fix) · ingest.py _index_file(): single-line docstring no longer opens a capture block, so declarations after it are indexed; index 9709 -> 10946 decls; FAIL V5 (LocProd) cleared · -

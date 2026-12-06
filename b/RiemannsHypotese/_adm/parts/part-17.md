@@ -13,30 +13,23 @@ EN: The kernel, nanoda, Comparator and the axiom audit: PrintAxioms.lean, Challe
 NO: Verifikasjon betyr her tre ting: at hver fil kompilerer med den låste Lean- og Mathlib-versjonen uten feil og uten sorry, at hvert bevis er spilt gjennom Leans kjerne, og at de fem teoremene bare avhenger av de tre aksiomene.
 EN: Verification here means three things: that every file compiles with the pinned Lean and Mathlib versions without errors and without sorry, that every proof is replayed through Lean's kernel, and that the five theorems depend only on the three axioms.
 AUTO
+src/Challenge.lean  (20L)  The five theorems of `src/Main.lean`, with `sorry` in place of their proofs, for the too…
 moduler: 1 filer · 20 linjer · deklarasjoner: 5
-  #print axioms riemannHypothesis
-  #print axioms riemannZeta_eq_zero_re
-  #print axioms LFunction_ne_zero_of_half_lt_re
-  #print axioms LFunction_eq_zero_re
-  #print axioms LFunction_eq_zero_re_of_isPrimitive
 END
 
 ## supporting
 NO: Støttel-emmaene er de kjørbare kontrollene. Challenge.lean uttrykker de fem teoremene med sorry i stedet for bevis, og comparator.json setter opp verktøyet Comparator, som sammenlikner dem med Main.lean og kontrollerer bevisene på nytt. Ingenting importerer Challenge.lean.
 EN: The supporting lemmas are the executable checks. Challenge.lean states the five theorems with sorry in place of proofs, and comparator.json sets up the tool Comparator, which compares them with Main.lean and checks the proofs again. Nothing imports Challenge.lean.
 AUTO
+src/Challenge.lean  (20L)  The five theorems of `src/Main.lean`, with `sorry` in place of their proofs, for the too…
 lemmaer i denne delen: 0
-  #print axioms riemannHypothesis
-  #print axioms riemannZeta_eq_zero_re
-  #print axioms LFunction_ne_zero_of_half_lt_re
-  #print axioms LFunction_eq_zero_re
-  #print axioms LFunction_eq_zero_re_of_isPrimitive
 END
 
 ## intermediate
 NO: Mellomresultatet er aksiomrevisjonen. Skriptet scripts/PrintAxioms.lean skriver ut hvilke aksiomer hvert av de fem teoremene avhenger av. Det første svaret er at riemannHypothesis avhenger av propext, Classical.choice og Quot.sound.
 EN: The intermediate result is the axiom audit. The script scripts/PrintAxioms.lean prints which axioms each of the five theorems depends on. The first answer is that riemannHypothesis depends on propext, Classical.choice and Quot.sound.
 AUTO
+src/Challenge.lean  (20L)  The five theorems of `src/Main.lean`, with `sorry` in place of their proofs, for the too…
 teoremer i denne delen: 5
   theorem   riemannHypothesis
   theorem   riemannZeta_eq_zero_re

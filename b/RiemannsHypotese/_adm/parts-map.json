@@ -67,7 +67,11 @@
         "src/Lib/General"
       ],
       "files": [],
-      "code": [],
+      "code": [
+        {
+          "path": "src/Lib/General/LinearAlgebra/Base.lean"
+        }
+      ],
       "goal": "Baseline types and the simp/instance plumbing shared by later parts."
     },
     {
@@ -84,7 +88,11 @@
         "src/Lib/Cyclotomic"
       ],
       "files": [],
-      "code": [],
+      "code": [
+        {
+          "path": "src/Lib/General/NumberTheory/QuadField.lean"
+        }
+      ],
       "goal": "Elementary arithmetic, primes, and multiplicative functions."
     },
     {
@@ -100,7 +108,11 @@
         "src/Lib/GaloisRep"
       ],
       "files": [],
-      "code": [],
+      "code": [
+        {
+          "path": "src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean"
+        }
+      ],
       "goal": "Dirichlet characters and their arithmetic/character bounds."
     },
     {
@@ -117,7 +129,11 @@
         "src/New/Core"
       ],
       "files": [],
-      "code": [],
+      "code": [
+        {
+          "path": "src/New/Curve/FormalParameter.lean"
+        }
+      ],
       "goal": "Stepanov-style and theta-lift arithmetic background lemmas."
     },
     {
@@ -134,7 +150,11 @@
         "src/Lib/General/Measure"
       ],
       "files": [],
-      "code": [],
+      "code": [
+        {
+          "path": "src/Lib/Analytic/QuadraticTwist/ZeroFreeTwist.lean"
+        }
+      ],
       "goal": "Complex analysis, norms, and bounds missing from Mathlib."
     },
     {
@@ -185,7 +205,11 @@
         "src/Lib/General/NumberTheory"
       ],
       "files": [],
-      "code": [],
+      "code": [
+        {
+          "path": "src/Lib/General/NumberTheory/LocalProduct.lean"
+        }
+      ],
       "goal": "Euler products, character L-functions, and core properties."
     },
     {
@@ -200,7 +224,11 @@
         "src/Lib/Analytic"
       ],
       "files": [],
-      "code": [],
+      "code": [
+        {
+          "path": "src/Lib/Analytic/Landau/PolarLandau.lean"
+        }
+      ],
       "goal": "Meromorphic / analytic continuation of ζ(s) and L(χ, s)."
     },
     {
@@ -216,7 +244,11 @@
         "src/Lib/Cohomology"
       ],
       "files": [],
-      "code": [],
+      "code": [
+        {
+          "path": "src/Lib/Weil/MixedModel/ZeroTerm.lean"
+        }
+      ],
       "goal": "Functional equations and symmetry relations."
     },
     {
@@ -232,7 +264,11 @@
         "src/New/Exchange"
       ],
       "files": [],
-      "code": [],
+      "code": [
+        {
+          "path": "src/New/Heights/OneDeterminant.lean"
+        }
+      ],
       "goal": "Critical-strip / half-plane bounds and error estimates."
     },
     {
@@ -247,7 +283,11 @@
         "src/New/Endgame/OneSidedCriterion.lean"
       ],
       "files": [],
-      "code": [],
+      "code": [
+        {
+          "path": "src/New/Endgame/OneSidedCriterion.lean"
+        }
+      ],
       "goal": "The one-sided criterion feeding the main inequality."
     },
     {
@@ -287,7 +327,11 @@
         "src/New/Data"
       ],
       "files": [],
-      "code": [],
+      "code": [
+        {
+          "path": "src/New/Endgame/ShortAndEnough.lean"
+        }
+      ],
       "goal": "Bridge lemmas from the New reduction to the strip/half-plane claims."
     },
     {

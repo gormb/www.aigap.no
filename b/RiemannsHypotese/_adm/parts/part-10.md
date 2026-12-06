@@ -13,8 +13,14 @@ EN: The continuation of ζ and L to the whole plane, and the functional equation
 NO: Analytisk fortsettelse betyr at en funksjon som er definert på et område, utvides entydig til et større område, så lenge den forblir holomorf. Zeta fortsettes fra Re s > 1 til hele planet, med bare polen i s = 1.
 EN: Analytic continuation means that a function defined on one region is extended uniquely to a larger region, as long as it stays holomorphic. Zeta is continued from Re s > 1 to the whole plane, with only the pole at s = 1.
 AUTO
-moduler: 5 filer · 702 linjer · deklarasjoner: 38
-  def       gaussianTheta  — The function g(x) = x^j e^{−πx²} of a real variable x. noncomputable def gaussianMonomia…
+src/Lib/Analytic/DirichletTheta/MellinTheta.lean  (178L)  Known result: the transformation formula and the Mellin transform of the theta series of…
+src/Lib/Analytic/Landau/PolarLandau.lean  (136L)  Known result: Landau's lemma on Dirichlet integrals of one sign. The form here allows re…
+src/Lib/Analytic/PolyaVinogradov/PolyaVinogradov.lean  (63L)  Known result: the Pólya–Vinogradov inequality for sums of a non-principal Dirichlet char…
+src/Lib/Analytic/Primes/AuxiliaryPrimes.lean  (119L)  Known result: A prime in a long window (weak form of the Siegel-Walfisz theorem). From a…
+src/Lib/Analytic/QuadraticTwist/ZeroFreeTwist.lean  (206L)  Known result: Zero density for quadratic twists by mean values over real characters. Thi…
+moduler: 5 filer · 702 linjer · deklarasjoner: 41
+  def       gaussianMonomial  — The function g(x) = x^j e^{−πx²} of a real variable x.
+  def       gaussianTheta  — The theta series ∑_{n ≥ 1} c(n) g(nt) with coefficients c, where g(x) = x^j e^{−πx²}.
   abbrev    thetaTailIntegral  — The integral ∫_r^∞ |θ(t)| dt/√t, where θ(t) = ∑_{n ≥ 1} c(n) g(nt), g(x) = x^j e^{−πx²},…
   def       gaussianMellin  — The gamma factor Γ_j(s) = ∫_0^∞ g(t) t^{s−1} dt, the Mellin transform of g(t) = t^j e^{−…
   def       IsPolar  — E is measurable, O(e^v) on v ≥ 0; ∫₀^∞ E(v)e^{(1−s)v} dv continues from re s > 2 to a me…
@@ -24,11 +30,17 @@ END
 NO: Støttel-emmaene her er meromorfe fortsettelsesargumenter og de symmetriene som funksjonalikningen bygger på. De krever at man holder styr på hvilke områder funksjonen er definert på, og hvorfor fortsettelsen er entydig.
 EN: The supporting lemmas here are meromorphic continuation arguments and the symmetries the functional equation rests on. They require keeping track of the regions on which the function is defined and of why the continuation is unique.
 AUTO
-lemmaer i denne delen: 34
+src/Lib/Analytic/DirichletTheta/MellinTheta.lean  (178L)  Known result: the transformation formula and the Mellin transform of the theta series of…
+src/Lib/Analytic/Landau/PolarLandau.lean  (136L)  Known result: Landau's lemma on Dirichlet integrals of one sign. The form here allows re…
+src/Lib/Analytic/PolyaVinogradov/PolyaVinogradov.lean  (63L)  Known result: the Pólya–Vinogradov inequality for sums of a non-principal Dirichlet char…
+src/Lib/Analytic/Primes/AuxiliaryPrimes.lean  (119L)  Known result: A prime in a long window (weak form of the Siegel-Walfisz theorem). From a…
+src/Lib/Analytic/QuadraticTwist/ZeroFreeTwist.lean  (206L)  Known result: Zero density for quadratic twists by mean values over real characters. Thi…
+lemmaer i denne delen: 36
   lemma     mellin_differentiableOn_and_bounded  — If f is measurable and |f(t)| ≤ D e^{−t} for t > 0, then its Mellin transform is holomor…
   lemma     norm_gaussianMonomial_le
   lemma     summable_and_norm_gaussianTheta_le  — The trivial bound: for j ∈ {0, 1}, |c(n)| ≤ 1 and t > 0, the series ∑_{n ≥ 1} c(n) g(nt)…
-  lemma     mellin_gaussianTheta  — For Re s > 0, Γ_j(s) = ½ π^{−(s+j)/2} Γ((s+j)/2). lemma gaussianMellin_eq (hs : 0 < s.re…
+  lemma     gaussianMellin_eq  — For Re s > 0, Γ_j(s) = ½ π^{−(s+j)/2} Γ((s+j)/2).
+  lemma     mellin_gaussianTheta  — Riemann's formula: if |c| ≤ 1 and Re s > 1, the Mellin transform at s of t ↦ ∑_{n ≥ 1} c…
   lemma     two_mul_gaussianTheta  — If Φ on ℤ/q satisfies Φ(−x) = (−1)^j Φ(x) and Φ(0) = 0, and ∑_{n ∈ ℤ} Φ(n) g(nt) converg…
   lemma     poisson_summation_gaussianMonomial  — Poisson summation for g = `gaussianMonomial` j, j ≤ 1: for real a and t > 0, ∑_{n ∈ ℤ} g…
   lemma     gaussianMellin_differentiableOn_and_bdd
@@ -48,7 +60,8 @@ lemmaer i denne delen: 34
   lemma     tendsto_sub_mul_logDeriv_entireL
   lemma     summable_taylor_of_removable  — Removable singularity: if s ↦ (s − a)Ψ(s), with value 0 at a, is analytic on the disc of…
   lemma     IsPolar.landau  — Landau's lemma. Let E satisfy `IsPolar` with residues r, and let β > 0. If re r(x) ≥ 0 f…
-  lemma     polya_vinogradov  — The Gauss sum of a primitive character mod q has absolute value √q. lemma norm_gaussSum_…
+  lemma     norm_gaussSum_of_isPrimitive  — The Gauss sum of a primitive character mod q has absolute value √q.
+  lemma     polya_vinogradov  — Pólya–Vinogradov inequality for a non-principal character χ mod q: |∑_{1 ≤ v ≤ X} χ(v)| …
   lemma     exists_norm_LFunction_le  — For 0 < r < 1/9 there is C ≥ 0 with |L(s, χ)| ≤ C q^(2r) on the disc |s − 1| ≤ r, for ev…
   lemma     eventually_mul_norm_deriv_entireL_lt  — Let M > 0 be a multiple of 4 and A natural. For small η > 0, all k ≥ 2 with M^k ≤ η^{−A}…
   lemma     exists_prime_modEq_one_log_mem  — Let M > 0 be a multiple of 4 and A natural. For large W, all k ≥ 2 with M^k ≤ W^A and al…
@@ -65,6 +78,11 @@ END
 NO: Mellomresultatene er funksjonalikningen og de komplette zeta-produktene: en symmetri som knytter s til 1 − s, og som gjør at nullene utenfor den kritiske stripa kan forklares som trivielle.
 EN: The intermediate results are the functional equation and the completed zeta products: a symmetry relating s to 1 − s, which lets the zeros outside the critical strip be accounted for as trivial ones.
 AUTO
+src/Lib/Analytic/DirichletTheta/MellinTheta.lean  (178L)  Known result: the transformation formula and the Mellin transform of the theta series of…
+src/Lib/Analytic/Landau/PolarLandau.lean  (136L)  Known result: Landau's lemma on Dirichlet integrals of one sign. The form here allows re…
+src/Lib/Analytic/PolyaVinogradov/PolyaVinogradov.lean  (63L)  Known result: the Pólya–Vinogradov inequality for sums of a non-principal Dirichlet char…
+src/Lib/Analytic/Primes/AuxiliaryPrimes.lean  (119L)  Known result: A prime in a long window (weak form of the Siegel-Walfisz theorem). From a…
+src/Lib/Analytic/QuadraticTwist/ZeroFreeTwist.lean  (206L)  Known result: Zero density for quadratic twists by mean values over real characters. Thi…
 teoremer i denne delen: 0
 END
 
@@ -72,6 +90,47 @@ END
 NO: Hovedresultatet er at beviset har tilgang til ζ og L overalt hvor det trengs, inkludert symmetrien rundt den kritiske linja. Uten denne symmetrien ville halvplans-utsagnet ikke kunne oversettes til et utsagn om nullene.
 EN: The main result is that the proof has access to ζ and L everywhere it is needed, including the symmetry about the critical line. Without this symmetry the half-plane statement could not be translated into a statement about the zeros.
 AUTO
+# src/Lib/Analytic/Landau/PolarLandau.lean
+import Lib.General.NumberTheory.QuadFieldSplitting
+
+/-! Known result: Landau's lemma on Dirichlet integrals of one sign. The form here allows real
+simple poles of non-negative residue. It concludes that no pole lies right of the exponent of the
+one-sided bound. Source: Montgomery and Vaughan, Multiplicative Number Theory I, 2007, Lemma 15.1
+(Widder, The Laplace Transform, 1941, II Thm 5b).
+
+This file: Landau's lemma for one-sided bounds; Laplace transforms of
+powers; logarithmic derivatives of
+L-functions. -/
+
+open ArithmeticFunction DirichletCharacter Complex Set Filter MeasureTheory Metric ProbabilityTheory
+  Nat Topology ComplexOrder AnalyticOnNhd Real Calc
+
+
+variable {N} (χ : DirichletCharacter ℂ N) (d : ℕ) [Fact d.Prime]
+
+/-- For a Dirichlet character χ mod N, a prime d and every integer n, the character `quadTwist` χ d
+mod Nd takes at n the value χ(n)·(n/d), where (n/d) is the Legendre symbol. -/
+lemma quadTwist_apply (n : ℤ) : quadTwist χ d n = χ n * legendreSym d n :=
+  show _ = _ * (chiK d).ringHomComp (algebraMap ..) n by  grind [quadTwist, MulChar.mul_apply,
+  changeLevel_eq_cast_of_dvd', apply_eq_zero_iff, IsCoprime.mul_right]
+
+/-- For a Dirichlet character χ mod N and an odd prime d coprime to N, the twist of χ by the
+Legendre symbol (·/d), a character mod Nd, is not principal. -/
+lemma quadTwist_ne_one (hd : d ≠ 2) (h : N.Coprime d) : quadTwist χ d ≠ 1 :=
+  (quadraticChar_exists_neg_one (ZMod.ringChar_zmod_n d ▸ hd)).elim fun a _ e ↦ (chineseRemainder
+  h 1 a.val).rec fun n _ ↦ by obtain := quadTwist_apply χ d n, (quadTwist χ d).mul_apply 1 n
+                              simp_all [legendreSym, ← ZMod.natCast_eq_natCast_iff, neg_eq_self]
+
+/-- E is measurable, O(e^v) on v ≥ 0; ∫₀^∞ E(v)e^{(1−s)v} dv continues from re s > 2 to a
+meromorphic Φ with (s − 1)Φ(s) analytic on re s ≥ 1 and at most simple poles, of residue r(ρ), in re
+ρ > 0. As (s − 1)Φ(s) takes the value 0 at s = 1, this allows no pole of Φ at 1. -/
+def IsPolar (E : ℝ → ℝ) (r : ℂ → ℂ) := Measurable E ∧ ∃ C Φ, Meromorphic Φ ∧ (∀ v ≥ 0, |E v| ≤ C *
+  v.exp) ∧ (∀ s, 2 < re s → Φ s = ∫ v in Ioi 0, E v * ((1 - s) * v).exp) ∧ AnalyticOnNhd ℂ (fun s ↦
+  (s - 1) * Φ s) {s | 1 ≤ s.re} ∧ ∀ ρ, 0 < ρ.re → (𝓝[≠] ρ).Tendsto (fun z ↦ (z - ρ) * Φ z) (𝓝 (r ρ))
+
+variable {E : ℝ → ℝ} [NeZero N] {s : ℂ}
+
+lemma integrableOn_laplace_of_abs_le {C} (m : Measurable E) (h : ∀ v ≥ 0, |E v| ≤ C * v.exp) (hs :
 END
 
 ## deps

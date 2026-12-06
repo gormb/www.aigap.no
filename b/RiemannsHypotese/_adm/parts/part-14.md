@@ -13,6 +13,7 @@ EN: Half-plane and strip estimates, the error term primeError, the three theorem
 NO: Underdelen er én fil (204 linjer, 5 deklarasjoner) uten egne definisjoner i @auto; innholdet er ulikhetene, ikke nye grunnbegreper.
 EN: The subchapter is a single file (204 lines, 5 declarations) with no definitions of its own in @auto; the content is the inequalities, not new base notions.
 AUTO
+src/New/Main.lean  (204L)  The inequality (⋆), an upper bound for weighted non-split primes. For admissible data wi…
 moduler: 1 filer · 204 linjer · deklarasjoner: 5
 END
 
@@ -20,6 +21,7 @@ END
 NO: Støttel-emmaene er fem lemmaer, blant dem star_inequality selv, den ensidige grensen eventually_primeError_le_rpow og New.grh.
 EN: The supporting lemmas are five lemmas, among them star_inequality itself, the one-sided bound eventually_primeError_le_rpow and New.grh.
 AUTO
+src/New/Main.lean  (204L)  The inequality (⋆), an upper bound for weighted non-split primes. For admissible data wi…
 lemmaer i denne delen: 5
   lemma     star_inequality  — The main inequality for admissible data D: m·rem ≤ (log b)²·𝓑, where rem is the remainde…
   lemma     eventually_primeError_le_rpow  — One-sided bound: for parameters N₀, d as in `Parameters` and 0 < ε < 1/100, the remainde…
@@ -32,6 +34,7 @@ END
 NO: Ingen egne teoremer (0 teoremer): hovedulikheten står som et lemma, ikke som et teorem.
 EN: No theorems of its own (0 theorems): the main inequality stands as a lemma, not a theorem.
 AUTO
+src/New/Main.lean  (204L)  The inequality (⋆), an upper bound for weighted non-split primes. For admissible data wi…
 teoremer i denne delen: 0
 END
 

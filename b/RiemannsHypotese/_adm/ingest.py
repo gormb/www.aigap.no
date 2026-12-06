@@ -41,7 +41,7 @@ SLOT_HEAD = {
     "main": ("Hovedresultater", "Main results"),
     "deps": ("Avhengigheter til tidligere kapitler", "Dependencies on earlier chapters"),
 }
-MAXLIST = 18          # names listed per @auto block
+MAXLIST = 200         # names listed per @auto block
 DOCW = 88             # docstring characters kept per line
 
 
@@ -77,15 +77,22 @@ def _index_file(path, rel):
                     in_doc = False
                 continue
             if MODDOC.match(ln):
-                in_mod = True
-                moddoc = ln.strip().lstrip("/-!").strip()
+                body = ln.strip().lstrip("/-!").strip()
+                if body.endswith("-/"):
+                    moddoc = body[:-2].strip() + " "
+                else:
+                    in_mod, moddoc = True, body.rstrip("-/")
                 continue
             m = IMPORT.match(ln)
             if m:
                 imports.append(m.group(1))
                 continue
             if DOCSTART.match(ln):
-                in_doc, doc = True, ln.strip().lstrip("/-").strip().rstrip("-/")
+                body = ln.strip().lstrip("/-").strip()
+                if body.endswith("-/"):
+                    doc = body[:-2].strip()
+                else:
+                    in_doc, doc = True, body.rstrip("-/")
                 continue
             d = DECL.match(ln)
             if d:
@@ -238,12 +245,17 @@ def auto_blocks(part, recs, src):
                     out.append(f"{d['kind']:9s} {d['name']}" + (f"  — {d['doc']}" if d["doc"] else ""))
         return out
 
-    concepts = _lines(f"moduler: {files} filer · {lines} linjer · deklarasjoner: {len(decls)}",
-                      rows({"def", "structure", "class", "abbrev", "inductive"}))
-    supporting = _lines(f"lemmaer i denne delen: {len(by_kind.get('lemma', []))}",
-                        rows({"lemma"}))
-    intermediate = _lines(f"teoremer i denne delen: {len(by_kind.get('theorem', []))}",
-                          rows({"theorem"}))
+    # One line per source module, before the declaration list, so the reader
+    # sees which files this subchapter draws on before their contents.
+    modlines = [f"{r['rel']}  ({r['lines']}L)  {r['moddoc'][:120]}"
+                for r in sel if r.get("moddoc")]
+
+    concepts = modlines + _lines(f"moduler: {files} filer · {lines} linjer · deklarasjoner: {len(decls)}",
+                                 rows({"def", "structure", "class", "abbrev", "inductive"}))
+    supporting = modlines + _lines(f"lemmaer i denne delen: {len(by_kind.get('lemma', []))}",
+                                   rows({"lemma"}))
+    intermediate = modlines + _lines(f"teoremer i denne delen: {len(by_kind.get('theorem', []))}",
+                                     rows({"theorem"}))
     main = list(code_blocks(part, src))
     imports = sorted({i for r in sel for i in r["imports"]})
     roots = {}
@@ -406,7 +418,8 @@ def main():
         write_md(os.path.join(PARTS, f"part-{part['part']:02d}.md"), part, seed, blocks)
 
     idx = {"src": src, "files": [{"path": r["rel"], "lines": r["lines"],
-                                  "decls": [f"{d['kind']}:{d['name']}" for d in r["decls"]]}
+                                  "decls": [f"{d['kind']}:{d['name']}" for d in r["decls"]],
+                                  "docs": [d["doc"] for d in r["decls"]]}
                                  for r in recs],
            "counts": {"files": len(recs), "lines": sum(r["lines"] for r in recs),
                       "decls": sum(len(r["decls"]) for r in recs)}}
