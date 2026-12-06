@@ -30,6 +30,24 @@ jobs:
       - name: Install PyMuPDF, Pillow, fontTools
         run: pip install --quiet pymupdf pillow fonttools
 
+      # Lean-bygget skjer her og bare her: en runner med timer, ikke utviklerens maskin.
+      - name: Clone grh-compact
+        run: git clone --depth 1 --branch grh-compact https://github.com/lsernau/grh-lean.git /tmp/grh-compact
+
+      - name: Install elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+            | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+
+      - name: Lean build + axiom audit
+        env:
+          GRH_SRC: /tmp/grh-compact
+        timeout-minutes: 240
+        run: |
+          cd b/${{ github.event.inputs.book || 'RiemannsHypotese' }}/_adm
+          python verify_lean.py --run
+
       # makebook.py kjører verify.py --strict først og nekter å bygge hvis den feiler,
       # så verify.py trenger ingen eget steg her.
       - name: Build book, editions and poster

@@ -29,6 +29,9 @@ section before proceeding.
 
 ## Global constraints
 
+- The pipeline invokes Lean at P0-6b. Before that, `verify.py` PENDs V2/V8/V9
+  and the PDF carries a banner saying so. After that, the PDF carries the
+  actual build log.
 - Names, counts, lists, code, dependencies: always `@auto`. Never authored.
 - `@auto` blocks are recomputed by `ingest.py` on every run.
 - `NO:`/`EN:` authored sentences are the only human-editable text.
@@ -394,8 +397,107 @@ Acceptance output:
 Guard does not trigger: `verify.py --strict` exits 0 on the clean tree
 (7 checks · 0 FAIL · 1 PEND). makebook completed; exit 0.
 
-**P0 gate:** all five boxes `[x]`, `verify.py` exits 0 on a clean tree
-(`--strict` exit 0; `--lenient` 7 checks · 0 FAIL · 1 PEND).
+### [ ] P0-6a · Detect the Lean toolchain (fast)
+New script `_adm/verify_lean.py`, mode `--detect` (see Global constraint:
+the pipeline invokes Lean at P0-6b). Runs five checks in order, one line
+each:
+
+1. `lake --version` (or `elan run lean --version`) — capture stdout + exit code
+2. lakefile presence: `SRC/lakefile.lean` OR `SRC/lakefile.toml`
+3. pre-built cache: any `.olean` under `SRC/.lake/build/lib/lean/`
+4. `comparator --version` (or `which comparator`) — presence only
+5. rough estimate: number of `.lean` files under `SRC`, sum of lines
+
+Writes `_adm/verified/meta.json` with `lean_version`, `comparator_available`,
+`cache_prebuilt` (bool), `estimated_lines`. `success` stays `null`.
+Exit 0 iff checks (1) and (2) pass; exit 1 otherwise with a clear message.
+
+Files touched: `_adm/verify_lean.py`, `_adm/verified/meta.json`.
+Acceptance:
+
+    python _adm/verify_lean.py --detect
+    cat _adm/verified/meta.json
+
+### [~] P0-6b · Run `lake build` and the axiom audit (slow)
+Started: 2026-12-06 — CI-only. Corrected: builds happen in GitHub Actions,
+never on the developer's machine. `verify_lean.py --run` resolves `SRC` from
+`$GRH_SRC` on CI, runs `lake exe cache get` first (best-effort), and the cold
+cache gate (`--i-know-it-is-slow`) now applies only off-CI. `build-riemann.yml`
+clones grh-compact, installs elan, then runs `verify_lean.py --run` with
+`GRH_SRC=/tmp/grh-compact` and a 240-minute budget.
+
+`verify_lean.py`, mode `--run`. Refuses to run if `meta.json` says
+`cache_prebuilt` is false AND `--i-know-it-is-slow` is not passed AND not on
+CI; prints the expected duration. Steps:
+
+a. record start time; run `lake exe cache get` in `SRC` (best-effort, recorded
+   but not fatal); then run `lake build` in `SRC` (cwd=`SRC`), capture
+   stdout+stderr to `_adm/verified/build.txt`, truncated to the last 500 lines
+b. if exit != 0: write `meta.json { success: false, reason: "lake build
+   failed", duration_s }`, exit 1 (build.txt is the evidence)
+c. run `lake env lean scripts/PrintAxioms.lean > _adm/verified/axioms.txt 2>&1`;
+   if exit != 0, record but do not fail (the book shows the error)
+d. if `comparator_available`: run the comparator (per the repo README, likely
+   `lake exe comparator` with `comparator.json`) to `_adm/verified/comparator.txt 2>&1`;
+   record the exit code. Else write that file with the literal line
+   `comparator not available in this environment`
+e. write `meta.json { success, run_at, lean_version, duration_s, cache_prebuilt }`
+
+Exit 0 iff `success == true`.
+
+Files touched: `_adm/verify_lean.py`, `_adm/verified/*.txt`, `_adm/verified/meta.json`.
+Acceptance:
+
+    python _adm/verify_lean.py --run
+    test -s _adm/verified/build.txt && echo BUILD_LOG_OK
+    python -c "import json;m=json.load(open('_adm/verified/meta.json'));assert m['success'] is True"
+
+### [ ] P0-7 · Comparator acceptance (from P1-6)
+Record the comparator run (or its absence) via `verify_lean.py --run` step (d)
+to `_adm/verified/comparator.txt`; surface the PASS/FAIL line in Part VIII.
+Acceptance:
+
+    test -e _adm/verified/comparator.txt
+
+Files touched: `_adm/verify_lean.py` (with P0-6b).
+
+### [ ] P0-8 · verify.py gains V8 (lake build) and V9 (comparator)
+Add V8: `_adm/verified/build.txt` exists and `meta.json.success == true`;
+V9: `_adm/verified/comparator.txt` exists (its content may be the
+"not available" literal). Flip **V2** from PEND to PASS/FAIL once
+`_adm/verified/axioms.txt` exists (it currently PENDs on `generated/axioms.txt`).
+Before P0-6b runs, V2/V8/V9 PEND (meta.json `success == null`).
+Acceptance:
+
+    python verify.py --lenient | tail -20
+    python verify.py --strict; echo "exit=$?"
+
+Files touched: `_adm/verify.py`.
+
+### [ ] P0-9 · Part VIII shows the receipts
+`parts-map.json` Part 17/18 sources include `_adm/verified/*.txt`;
+`ingest.py:auto_blocks()` surfaces them so the rendered book contains the
+actual build log, axiom audit, and comparator output.
+Acceptance:
+
+    python ingest.py && grep -q 'build.txt' generated/parts/part-17.md
+    python compose.py && grep -q 'lake' generated/book.md
+
+Files touched: `parts-map.json`, `ingest.py`.
+
+### [ ] P0-10 · makebook.py cover banner
+The cover shows a banner stating whether Lean was actually built, unless
+`_adm/verified/meta.json` exists, `success == true`, AND V2/V8/V9 all PASS —
+in which case the banner is omitted (the receipts speak for themselves).
+Acceptance:
+
+    python makebook.py > /dev/null && grep -q 'Lake' RiemannsHypotese.md
+
+Files touched: `makebook.py`.
+
+**P0 gate:** all ten boxes `[x]` (P0-1…P0-5, P0-6a/6b, P0-7…P0-10),
+`verify.py` exits 0 on a clean tree (`--strict` exit 0), and
+`_adm/verified/meta.json` reports `success == true`.
 
 ---
 
@@ -439,7 +541,7 @@ Acceptance:
 
 Files touched: `compose.py`.
 
-### [ ] P1-5 · Capture the axiom audit output
+### [ ] P1-5 · [moved to P0-6] Capture the axiom audit output
 Run `lake env lean scripts/PrintAxioms.lean` (or read the committed
 output), save to `generated/axioms.txt`, surface the list in Part VIII.
 Acceptance:
@@ -447,8 +549,10 @@ Acceptance:
     test -s generated/axioms.txt && grep -q 'propext' generated/axioms.txt
 
 Files touched: new helper or `makebook.py`.
+_This task moved to **P0-6** (see the P0 phase); this box is retained only
+for traceability and is not executed._
 
-### [ ] P1-6 · Capture comparator acceptance
+### [ ] P1-6 · [moved to P0-7] Capture comparator acceptance
 Record the comparator run (or its absence) to `generated/comparator.txt`.
 Surface the PASS/FAIL line in Part VIII.
 Acceptance:
@@ -456,6 +560,8 @@ Acceptance:
     test -e generated/comparator.txt
 
 Files touched: new helper or `makebook.py`.
+_This task moved to **P0-7** (see the P0 phase); this box is retained only
+for traceability and is not executed._
 
 ### [ ] P1-7 · Cross-reference table
 `compose.py` adds a back-of-book table: theorem/lemma name → page (filled

@@ -1,0 +1,13 @@
+{
+  "run_at": null,
+  "success": null,
+  "reason": "P0-6b not yet run",
+  "lean_version": "Lake version 5.0.0-src+611c117 (Lean version 4.36.0)",
+  "duration_s": null,
+  "cache_prebuilt": false,
+  "comparator_available": false,
+  "estimated_lines": 112854,
+  "estimated_files": 796,
+  "src": "D:\\doc\\grh-lean\\grh-compact",
+  "detected_at": "2026-12-06T17:43:24"
+}
