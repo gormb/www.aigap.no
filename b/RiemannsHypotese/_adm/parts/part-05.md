@@ -6,12 +6,12 @@ dirs: src/New/Curve, src/New/TwistedHecke, src/New/Core
 ---
 
 ## lede
-NO: Dirichlet-karakterer, primtall og multiplikative funksjoner, og bakgrunnsresultatene i src/Lib som mangler i Mathlib: ClassField, Cyclotomic, GaloisRep og CM.
-EN: Dirichlet characters, primes and multiplicative functions, and the background results in src/Lib missing from Mathlib: ClassField, Cyclotomic, GaloisRep and CM.
+NO: Den aritmetiske bakgrunnen i New: Stepanov-stil og theta-løft, samlet i Curve, TwistedHecke og Core.
+EN: The arithmetic background in New: Stepanov-style arguments and theta lifts, gathered in Curve, TwistedHecke and Core.
 
 ## concepts
-NO: Dirichlet-karakterer modulo N, den multiplikative gruppen (Z/NZ)*, primtall og multiplikative funksjoner. En karakter χ løftes til alle moduler som er multipla av N, og en karakter er primitiv når den ikke faktoriserer gjennom en ekte divisor. Disse begrepene er rammen rundt både zeta og L-funksjonene.
-EN: Dirichlet characters modulo N, the multiplicative group (Z/NZ)*, primes and multiplicative functions. A character χ lifts to every modulus that is a multiple of N, and a character is primitive when it does not factor through a proper divisor. These notions frame both zeta and the L-functions.
+NO: Underdelen definerer det aritmetiske maskineriet for theta-løftene: IndexDvd, HasType og Kernel.raises. 22 filer, 2939 linjer, 158 deklarasjoner.
+EN: The subchapter defines the arithmetic machinery for the theta lifts: IndexDvd, HasType and Kernel.raises. 22 files, 2939 lines, 158 declarations.
 AUTO
 moduler: 22 filer · 2939 linjer · deklarasjoner: 158
   def       IndexDvd  — The property that every finite family (Φ_k) in M admits a square matrix m over O with de…
@@ -67,8 +67,8 @@ moduler: 22 filer · 2939 linjer · deklarasjoner: 158
 END
 
 ## supporting
-NO: src/Lib samler bakgrunnsresultater som mangler i Mathlib, i den formen som trengs her. Det spenner fra klasseteorifelt (ClassField, Cyclotomic, CM) til Galoisrepresentasjoner av egenformer (GaloisRep), og videre til elementær tallteori og multiplikative funksjoner. Lib er selvstendig: det importerer ingenting fra New.
-EN: src/Lib collects background results missing from Mathlib, in the form needed here. It ranges from class field theory (ClassField, Cyclotomic, CM) to Galois representations of eigenforms (GaloisRep), and on to elementary number theory and multiplicative functions. Lib is self-contained: it imports nothing from New.
+NO: Støttel-emmaene er 105 lemmaer om indekser og klasser, blant dem Space.card_classes_le, IndexDvd.comap og IndexDvd.trans. De viser at indeksbetingelsene arves og komponeres.
+EN: The supporting lemmas are 105 lemmas about indices and classes, among them Space.card_classes_le, IndexDvd.comap and IndexDvd.trans. They show that the index conditions pull back and compose.
 AUTO
 lemmaer i denne delen: 105
   lemma     Space.card_classes_le  — If N is a nonzero natural number in the different of E and f is the number of infinite p…
@@ -179,21 +179,21 @@ lemmaer i denne delen: 105
 END
 
 ## intermediate
-NO: Mellomlaget består av karakterbegrensninger og aritmetiske lemmaer: begrensninger på summer over enheter, på Steinberg-stil theta-løft, og på den aritmetiske oppførselen til modulene som er involvert. De er kjent i litteraturen, men ikke i Mathlib, og må derfor bevises her.
-EN: The intermediate layer consists of character bounds and arithmetic lemmas: bounds on sums over units, on Stepanov-style theta lifts, and on the arithmetic behaviour of the moduli involved. They are known in the literature but not in Mathlib, and so must be proved here.
+NO: Ingen egne teoremer (0 teoremer) — dette er bakgrunnslemmaer som senere deler bruker, ikke et selvstendig resultat.
+EN: No theorems of its own (0 theorems) — these are background lemmas used by later parts, not a standalone result.
 AUTO
 teoremer i denne delen: 0
 END
 
 ## main
-NO: Hovedresultatet er at alle moduler N ≥ 1 og alle karakterer dekkes, primitive eller ikke. Beviset skiller ikke ut et spesialtilfelle for å slippe unna: den generelle formen må holdes helt fram til det siste teoremet.
-EN: The main result is that all moduli N ≥ 1 and all characters are covered, primitive or not. The proof does not carve out a special case to avoid work: the general form is kept all the way to the final theorem.
+NO: Hovedresultatet er at theta-løft-aritmetikken er tilgjengelig i den formen reduksjonen i New trenger.
+EN: The main result is that the theta-lift arithmetic is available in the form the New reduction needs.
 AUTO
 END
 
 ## deps
-NO: Del I. Alt i denne delen bygger på utsagnene og notasjonen som ble fastsatt der.
-EN: Part I. Everything here builds on the statements and notation fixed there.
+NO: Del I, og aritmetikken bygger dels på New selv (21 moduler) og dels på Lib (12 moduler).
+EN: Part I; the arithmetic builds partly on New itself (21 modules) and partly on Lib (12 modules).
 AUTO
 importer fra denne delen: 33 moduler
   New:21

@@ -6,12 +6,12 @@ dirs:
 ---
 
 ## lede
-NO: Komplekse tall, holomorfe funksjoner og de vekst- og avgrensningsestimatene beviset trenger, samlet i src/Lib/Analytic og nabofilene.
-EN: Complex numbers, holomorphic functions and the growth and bound estimates the proof needs, gathered in src/Lib/Analytic and its neighbours.
+NO: Vekst- og integralestimatene: de analytiske verktøyene som gjør størrelse målbart, samlet i Lib/Analytic og nabofilene.
+EN: The growth and integral estimates: the analytic tools that make size measurable, gathered in Lib/Analytic and its neighbours.
 
 ## concepts
-NO: Komplekse tall, holomorfe og meromorfe funksjoner, normer, vekst og avgrensning. Realdelen s.re og imaginærdelen s.im bestemmer hvor i planet man står, og konvergensområdene deles av linja Re s = 1 og den kritiske stripa 0 < Re s < 1.
-EN: Complex numbers, holomorphic and meromorphic functions, norms, growth and bounds. The real part s.re and imaginary part s.im fix a point in the plane, and the regions of convergence are separated by the line Re s = 1 and the critical strip 0 < Re s < 1.
+NO: Underdelen definerer hjelpeobjektene for rekkeutvikling og p-adisk høyde, blant dem expSubst, CMLattice.naiveHeight og IsSeriesGenerator. 20 filer, 2638 linjer, 221 deklarasjoner.
+EN: The subchapter defines the auxiliary objects for series expansion and p-adic height, among them expSubst, CMLattice.naiveHeight and IsSeriesGenerator. 20 files, 2638 lines, 221 declarations.
 AUTO
 moduler: 20 filer · 2638 linjer · deklarasjoner: 221
   abbrev    expSubst  — The series exp(a): a substituted into the exponential series over ℂ_p (meaningful when a…
@@ -64,8 +64,8 @@ moduler: 20 filer · 2638 linjer · deklarasjoner: 221
 END
 
 ## supporting
-NO: src/Lib/Analytic og nabofilene samler kompleksanalytiske resultater som Mathlib mangler, i den formen beviset trenger. Det gjelder integrasjon langs konturer, holomorfi på områder, og de eksakte vekstestimatene som senere skal summeres til et feilledd.
-EN: src/Lib/Analytic and its neighbours collect complex-analytic results missing from Mathlib, in the form the proof needs. This covers contour integration, holomorphy on domains, and the exact growth estimates that are later summed into an error term.
+NO: Støttel-emmaene er 163 vekst- og normestimater, blant dem weylGauge_classSum_le_one, sqrt_weylNormSq_classSum_le og constantCoeff_subst_mv. De gir de eksakte grensene som senere summeres til et feilledd.
+EN: The supporting lemmas are 163 growth and norm estimates, among them weylGauge_classSum_le_one, sqrt_weylNormSq_classSum_le and constantCoeff_subst_mv. They give the exact bounds later summed into an error term.
 AUTO
 lemmaer i denne delen: 163
   lemma     weylGauge_classSum_le_one
@@ -234,21 +234,21 @@ lemmaer i denne delen: 163
 END
 
 ## intermediate
-NO: Mellomresultatene er analytiske og integrale vekstestimater som støtter argumentet. De er ikke selvstendige teoremer om zeta, men verktøy: en funksjon som vokser kontrollert kan fortsettes, og et integral som er lite kan ignoreres i grensen.
-EN: The intermediate results are analytic and integral growth estimates supporting the argument. They are not standalone theorems about zeta but tools: a function that grows in a controlled way can be continued, and an integral that is small can be ignored in the limit.
+NO: Ingen egne teoremer (0 teoremer). Estimatene her er verktøy, ikke teoremer om zeta: en funksjon som vokser kontrollert kan fortsettes, og et lite integral kan ignoreres i grensen.
+EN: No theorems of its own (0 theorems). The estimates here are tools, not theorems about zeta: a function that grows in a controlled way can be continued, and a small integral can be ignored in the limit.
 AUTO
 teoremer i denne delen: 0
 END
 
 ## main
-NO: Hovedresultatet er et apparat som gjør vekst og størrelse målbart. Det er dette apparatet som senere gjør det mulig å si at feilleddet er lite nok, uten å regne ut nøyaktige verdier.
-EN: The main result is an apparatus that makes growth and size measurable. It is this apparatus that later makes it possible to say that the error term is small enough, without computing exact values.
+NO: Hovedresultatet er at vekst og størrelse er blitt målbart, slik at et lite nok feilledd senere kan påvises uten å regne ut nøyaktige verdier.
+EN: The main result is that growth and size have become measurable, so that a small enough error term can be shown later without computing exact values.
 AUTO
 END
 
 ## deps
-NO: Del I og II. Analysen bruker notasjonen fra Del I og de aritmetiske inngangsverdiene fra Del II.
-EN: Parts I and II. The analysis uses the notation of Part I and the arithmetic inputs of Part II.
+NO: Del I og II: notasjonen fra Del I og de aritmetiske inngangsverdiene fra Del II (31 avhengigheter i Lib).
+EN: Parts I and II: the notation of Part I and the arithmetic inputs of Part II (31 dependencies in Lib).
 AUTO
 importer fra denne delen: 31 moduler
   Lib:31

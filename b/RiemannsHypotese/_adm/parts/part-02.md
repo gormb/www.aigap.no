@@ -6,12 +6,12 @@ dirs: src/Lib/General
 ---
 
 ## lede
-NO: Her legges utsagnene og notasjonen fast: src/Statements.lean og Mathlibs RiemannHypothesis, de tre aksiomene, og grunnlagstypene i Lib/General.
-EN: Here the statements and notation are fixed: src/Statements.lean and Mathlib's RiemannHypothesis, the three axioms, and the base types in Lib/General.
+NO: Den delte grunnmuren: basistypene og instansene i Lib/General som alle senere deler importerer.
+EN: The shared foundation: the base types and instances in Lib/General that every later part imports.
 
 ## concepts
-NO: Beviset er skrevet i Lean 4, et interaktivt bevissystem. Alt innhold er utsagn i Leans typesystem. Fila Statements.lean importerer bare Mathlib og definerer de fire utsagnene som beviset hviler på: RiemannZetaZerosOnLine, DirichletLNonvanishingRightOfHalf, DirichletLZerosOnLine og PrimitiveDirichletLZerosOnLine. Notasjonen er Mathlib sin: riemannZeta s er Riemanns zeta-funksjon, DirichletCharacter.LFunction χ s er Dirichlet-L-funksjonen for karakteren χ modulo N, og s.re er realdelen til det komplekse tallet s.
-EN: The proof is written in Lean 4, an interactive proof assistant. Everything is a statement in Lean's type system. The file Statements.lean imports only Mathlib and defines the four statements the proof rests on: RiemannZetaZerosOnLine, DirichletLNonvanishingRightOfHalf, DirichletLZerosOnLine and PrimitiveDirichletLZerosOnLine. The notation is Mathlib's: riemannZeta s is the Riemann zeta function, DirichletCharacter.LFunction χ s is the Dirichlet L-function of the character χ modulo N, and s.re is the real part of the complex number s.
+NO: Her ligger de grunnleggende strukturene og klassene i Lib/General — blant dem IsAIC, PadicField og PadicPlace — som fastsetter typene resten av beviset regner i. Underdelen rommer 82 filer med 1041 deklarasjoner.
+EN: Here are the basic structures and classes of Lib/General — among them IsAIC, PadicField and PadicPlace — fixing the types the rest of the proof computes in. The subchapter holds 82 files with 1041 declarations.
 AUTO
 moduler: 82 filer · 8382 linjer · deklarasjoner: 1041
   class     IsAIC  — The ring endomorphism x ↦ x^(p^f) of a commutative ring B in which the prime p is zero. …
@@ -281,8 +281,8 @@ moduler: 82 filer · 8382 linjer · deklarasjoner: 1041
 END
 
 ## supporting
-NO: Grunnlaget er tre aksiomer: propext, Classical.choice og Quot.sound. Dette er Leans standardaksiomer for ekstensjonalitet, utvalg og kvotienter — ikke matematiske antakelser om primtall eller zeta-funksjonen. Utover dem bruker beviset bare Mathlibs definisjoner. Filene Lib/Speed.lean og Lib/General/LinearAlgebra/Base.lean setter simp-regler og instansprioriteter som gjelder for hele prosjektet; de legger ikke til noe aksiom.
-EN: The foundation is three axioms: propext, Classical.choice and Quot.sound. These are Lean's standard axioms for extensionality, choice and quotients — not mathematical assumptions about primes or the zeta function. Beyond them the proof uses only Mathlib's definitions. The files Lib/Speed.lean and Lib/General/LinearAlgebra/Base.lean set simp lemmas and instance priorities that hold for the whole project; they add no axiom.
+NO: Støttel-emmaene er de elementære lemmaene i Lib/General, 709 i alt, fra isAlgClosed og of_isIntegrallyClosedIn. De er det felles laget som gjør at senere deler kan importere én gang i stedet for å gjenta.
+EN: The supporting lemmas are the elementary lemmas of Lib/General, 709 in all, from isAlgClosed and of_isIntegrallyClosedIn. They are the shared layer that lets later parts import once instead of repeating.
 AUTO
 lemmaer i denne delen: 709
   lemma     isAlgClosed
@@ -995,21 +995,21 @@ lemmaer i denne delen: 709
 END
 
 ## intermediate
-NO: Målet er allerede kjent for Lean: Mathlib har definert RiemannHypothesis. Beviset må derfor produsere et ledd av nettopp den typen, ikke en egen variant. De fire definisjonene i Statements.lean eksporterer resultatet i en form som kan sammenlignes maskinelt, uavhengig av hvordan selve beviset er skrevet.
-EN: The goal is already known to Lean: Mathlib has defined RiemannHypothesis. The proof must therefore produce a term of exactly that type, not a private variant. The four definitions in Statements.lean export the result in a form that can be compared mechanically, independently of how the proof itself is written.
+NO: Denne underdelen har ingen teoremer av sine egne (0 teoremer). Arbeidet er typer og lemmaer; det mellomliggende nivået er tomt fordi ingenting her er et selvstendig resultat.
+EN: This subchapter has no theorems of its own (0 theorems). The work is types and lemmas; the intermediate level is empty because nothing here is a standalone result.
 AUTO
 teoremer i denne delen: 0
 END
 
 ## main
-NO: Hovedresultatet i grunnlaget er at problemet kan formuleres helt presist på forhånd. Før man beviser noe, ser man nøyaktig hva som skal bevises, og hvilke ord som ikke er tillatt å bruke uten definisjon. Det er denne adskillelsen mellom utsagn og bevis som gjør den senere maskinkontrollen mulig.
-EN: The main result of the foundation is that the problem can be stated with complete precision in advance. Before proving anything, one sees exactly what is to be proved, and which words may not be used without a definition. It is this separation of statement from proof that makes the later machine check possible.
+NO: Hovedresultatet er at basistypene og instansene står ferdig: en felles basis, med bare Lib selv (89 moduler) og Mathlib (1 modul) som avhengigheter.
+EN: The main result is that the base types and instances are in place: a shared foundation, with only Lib itself (89 modules) and Mathlib (1 module) as dependencies.
 AUTO
 END
 
 ## deps
-NO: Ingen. Dette er det første laget, og alt annet bygger på det. Mathlib er den eneste eksterne avhengigheten, og den er låst til en bestemt commit slik at bygget er reproduserbart.
-EN: None. This is the first layer, and everything else builds on it. Mathlib is the only external dependency, pinned to a fixed commit so the build is reproducible.
+NO: Ingen. Dette er det første laget i Lib, og alt annet bygger på det.
+EN: None. This is the first layer of Lib, and everything else builds on it.
 AUTO
 importer fra denne delen: 90 moduler
   Lib:89

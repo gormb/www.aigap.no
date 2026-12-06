@@ -6,19 +6,19 @@ dirs: src/New/Main.lean
 ---
 
 ## lede
-NO: Halvplans- og stripeestimater, feilleddet primeError, de tre teoremene A, B og C, og ulikheten (⋆) — hjertet av beviset.
-EN: Half-plane and strip estimates, the error term primeError, the three theorems A, B and C, and the inequality (⋆) — the heart of the proof.
+NO: Hovedulikheten (⋆), star_inequality, i fila New/Main.lean — der halvplanet Re s > 1/2 vinnes.
+EN: The main inequality (⋆), star_inequality, in the file New/Main.lean — where the half-plane Re s > 1/2 is won.
 
 ## concepts
-NO: Den kritiske stripa er området 0 < Re s < 1. Inne i den ligger de ikke-trivielle nullene, og de trivielle nullene ligger utenfor. Feilleddet primeError måler hvor langt den vektede tellingen av primtall avviker fra det forventede.
-EN: The critical strip is the region 0 < Re s < 1. The non-trivial zeros lie inside it, the trivial ones outside. The error term primeError measures how far the weighted count of primes deviates from its expected value.
+NO: Underdelen er én fil (204 linjer, 5 deklarasjoner) uten egne definisjoner i @auto; innholdet er ulikhetene, ikke nye grunnbegreper.
+EN: The subchapter is a single file (204 lines, 5 declarations) with no definitions of its own in @auto; the content is the inequalities, not new base notions.
 AUTO
 moduler: 1 filer · 204 linjer · deklarasjoner: 5
 END
 
 ## supporting
-NO: Støttel-emmaene er stripe- og halvplansavgrensninger og estimater for feilleddet. Dataene er gjort tilgjengelige for hver stor x gjennom Data/DataExist, og skalaene er fastsatt slik at feilleddet kan kontrolleres.
-EN: The supporting lemmas are strip and half-plane bounds and estimates for the error term. The data are made available at every large x through Data/DataExist, and the scales are fixed so that the error term can be controlled.
+NO: Støttel-emmaene er fem lemmaer, blant dem star_inequality selv, den ensidige grensen eventually_primeError_le_rpow og New.grh.
+EN: The supporting lemmas are five lemmas, among them star_inequality itself, the one-sided bound eventually_primeError_le_rpow and New.grh.
 AUTO
 lemmaer i denne delen: 5
   lemma     star_inequality  — The main inequality for admissible data D: m·rem ≤ (log b)²·𝓑, where rem is the remainde…
@@ -29,15 +29,15 @@ lemmaer i denne delen: 5
 END
 
 ## intermediate
-NO: Mellomresultatene er de tre hovedteoremene A, B og C: korte former, nok former og integrale former. A og B er korte former i Endgame/ShortAndEnough, C er de lange integrale formene i Endgame/LongForms. Kort og lang viser til normene og kovolumet til theta-løftene.
-EN: The intermediate results are the three main theorems A, B and C: short forms, enough forms, and integral forms. A and B are short forms in Endgame/ShortAndEnough, C is the long integral forms in Endgame/LongForms. Short and long refer to the norms and the covolume of the theta lifts.
+NO: Ingen egne teoremer (0 teoremer): hovedulikheten står som et lemma, ikke som et teorem.
+EN: No theorems of its own (0 theorems): the main inequality stands as a lemma, not a theorem.
 AUTO
 teoremer i denne delen: 0
 END
 
 ## main
-NO: Hovedresultatet er ulikheten (⋆), star_inequality, som kombinerer A, B og C, og den ensidige grensen eventually_primeError_le_rpow: for 0 < ε < 1/100 er feilleddet høyst x^(8ε − 1/2) for alle store x. Det er her halvplanet Re s > 1/2 vinnes.
-EN: The main result is the inequality (⋆), star_inequality, which combines A, B and C, and the one-sided bound eventually_primeError_le_rpow: for 0 < ε < 1/100 the error term is at most x^(8ε − 1/2) for all large x. This is where the half-plane Re s > 1/2 is won.
+NO: Hovedresultatet er de siterte utdragene: star_inequality, ulikheten D.m * D.remainder ≤ D.logB ^ 2 * D.budget for tillatte data D, og den ensidige grensen eventually_primeError_le_rpow.
+EN: The main result is the quoted excerpts: star_inequality, the inequality D.m * D.remainder ≤ D.logB ^ 2 * D.budget for admissible data D, and the one-sided bound eventually_primeError_le_rpow.
 AUTO
 # src/New/Main.lean
 lemma star_inequality {P} {D : Data P} : D.m * D.remainder ≤ D.logB ^ 2 * D.budget :=
@@ -47,8 +47,8 @@ lemma eventually_primeError_le_rpow (P : Parameters) {ε : ℝ} (h : 0 < ε / 6 
 END
 
 ## deps
-NO: Del I til V. De tre teoremene bygger på definisjonene i Del I, tallteorien i Del II, analysen i Del III og fortsettelsen i Del IV og V.
-EN: Parts I to V. The three theorems build on the definitions of Part I, the number theory of Part II, the analysis of Part III and the continuation of Parts IV and V.
+NO: Del I til V. Tre avhengigheter: to moduler i New og én i Statements.
+EN: Parts I to V. Three dependencies: two modules in New and one in Statements.
 AUTO
 importer fra denne delen: 3 moduler
   New:2

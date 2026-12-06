@@ -6,12 +6,12 @@ dirs: src/Lib/ClassField, src/Lib/GaloisRep
 ---
 
 ## lede
-NO: Dirichlet-karakterer, primtall og multiplikative funksjoner, og bakgrunnsresultatene i src/Lib som mangler i Mathlib: ClassField, Cyclotomic, GaloisRep og CM.
-EN: Dirichlet characters, primes and multiplicative functions, and the background results in src/Lib missing from Mathlib: ClassField, Cyclotomic, GaloisRep and CM.
+NO: Dirichlet-karakterer og grensene for dem: rammeverket i ClassField og GaloisRep som omformer karakter- og Frobenius-data til tall.
+EN: Dirichlet characters and the bounds on them: the ClassField and GaloisRep framework that turns character and Frobenius data into numbers.
 
 ## concepts
-NO: Dirichlet-karakterer modulo N, den multiplikative gruppen (Z/NZ)*, primtall og multiplikative funksjoner. En karakter χ løftes til alle moduler som er multipla av N, og en karakter er primitiv når den ikke faktoriserer gjennom en ekte divisor. Disse begrepene er rammen rundt både zeta og L-funksjonene.
-EN: Dirichlet characters modulo N, the multiplicative group (Z/NZ)*, primes and multiplicative functions. A character χ lifts to every modulus that is a multiple of N, and a character is primitive when it does not factor through a proper divisor. These notions frame both zeta and the L-functions.
+NO: Underdelen bygger på karakter- og Frobenius-objektene i ClassField og GaloisRep: strukturen FrobeniusDatum, filtrene mostFrobenii og mostFrobeniiAt, og karakterene som løftes mellom moduler. 87 filer og 858 deklarasjoner.
+EN: The subchapter builds on the character and Frobenius objects of ClassField and GaloisRep: the structure FrobeniusDatum, the filters mostFrobenii and mostFrobeniiAt, and the characters lifted between moduli. 87 files and 858 declarations.
 AUTO
 moduler: 87 filer · 11034 linjer · deklarasjoner: 858
   structure FrobeniusDatum  — A finite place w of E of prime norm, a valuation subring A of Ω above w, and a geometric…
@@ -218,8 +218,8 @@ moduler: 87 filer · 11034 linjer · deklarasjoner: 858
 END
 
 ## supporting
-NO: src/Lib samler bakgrunnsresultater som mangler i Mathlib, i den formen som trengs her. Det spenner fra klasseteorifelt (ClassField, Cyclotomic, CM) til Galoisrepresentasjoner av egenformer (GaloisRep), og videre til elementær tallteori og multiplikative funksjoner. Lib er selvstendig: det importerer ingenting fra New.
-EN: src/Lib collects background results missing from Mathlib, in the form needed here. It ranges from class field theory (ClassField, Cyclotomic, CM) to Galois representations of eigenforms (GaloisRep), and on to elementary number theory and multiplicative functions. Lib is self-contained: it imports nothing from New.
+NO: Støttel-emmaene er de 614 lemmaene som bærer grenseargumentene, blant dem chebotarev og tendsto_mostFrobeniiAt. De gir fordelingen av Frobenius-elementer og de summerte grensene karakterene trenger.
+EN: The supporting lemmas are the 614 lemmas carrying the density arguments, among them chebotarev and tendsto_mostFrobeniiAt. They give the distribution of Frobenius elements and the summed bounds the characters need.
 AUTO
 lemmaer i denne delen: 614
   lemma     chebotarev  — Chebotarev: for a non-empty open W ⊂ Γ = Gal(K̄/K) and a finite set S of primes, there i…
@@ -839,22 +839,22 @@ lemmaer i denne delen: 614
 END
 
 ## intermediate
-NO: Mellomlaget består av karakterbegrensninger og aritmetiske lemmaer: begrensninger på summer over enheter, på Steinberg-stil theta-løft, og på den aritmetiske oppførselen til modulene som er involvert. De er kjent i litteraturen, men ikke i Mathlib, og må derfor bevises her.
-EN: The intermediate layer consists of character bounds and arithmetic lemmas: bounds on sums over units, on Stepanov-style theta lifts, and on the arithmetic behaviour of the moduli involved. They are known in the literature but not in Mathlib, and so must be proved here.
+NO: Det ene mellomliggende teoremet er card_mul_pow_le, en grense på kardinaliteten til en modul som er uramifisert utenfor primtallene som deler N og fiksert av kompleks konjugasjon.
+EN: The single intermediate theorem is card_mul_pow_le, a bound on the cardinality of a module unramified outside the primes dividing N and fixed by complex conjugation.
 AUTO
 teoremer i denne delen: 1
   theorem   card_mul_pow_le  — Let M be finite, unramified outside S (primes dividing N), fixed by complex conjugations…
 END
 
 ## main
-NO: Hovedresultatet er at alle moduler N ≥ 1 og alle karakterer dekkes, primitive eller ikke. Beviset skiller ikke ut et spesialtilfelle for å slippe unna: den generelle formen må holdes helt fram til det siste teoremet.
-EN: The main result is that all moduli N ≥ 1 and all characters are covered, primitive or not. The proof does not carve out a special case to avoid work: the general form is kept all the way to the final theorem.
+NO: Hovedresultatet er at karaktergrensene holdes for alle moduler og alle karakterer, primitive eller ikke — det generelle tilfellet, ikke et spesialtilfelle.
+EN: The main result is that the character bounds hold for all moduli and all characters, primitive or not — the general case, not a special one.
 AUTO
 END
 
 ## deps
-NO: Del I. Alt i denne delen bygger på utsagnene og notasjonen som ble fastsatt der.
-EN: Part I. Everything here builds on the statements and notation fixed there.
+NO: Del I. Alt her bygger på utsagnene og notasjonen som ble fastsatt der (138 avhengigheter, alle i Lib).
+EN: Part I. Everything here builds on the statements and notation fixed there (138 dependencies, all in Lib).
 AUTO
 importer fra denne delen: 138 moduler
   Lib:138

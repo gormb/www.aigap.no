@@ -6,12 +6,12 @@ dirs: comparator.json, scripts/PrintAxioms.lean
 ---
 
 ## lede
-NO: Kjernen, nanoda, Comparator og aksiomrevisjonen: PrintAxioms.lean, Challenge.lean og comparator.json. Det nærmeste man kommer en kvittering.
-EN: The kernel, nanoda, Comparator and the axiom audit: PrintAxioms.lean, Challenge.lean and comparator.json. The closest thing to a receipt.
+NO: Comparator og aksiomrevisjonen: PrintAxioms.lean, Challenge.lean og comparator.json — det nærmeste man kommer en kvittering.
+EN: Comparator and the axiom audit: PrintAxioms.lean, Challenge.lean and comparator.json — the closest thing to a receipt.
 
 ## concepts
-NO: Verifikasjon betyr her tre ting: at hver fil kompilerer med den låste Lean- og Mathlib-versjonen uten feil og uten sorry, at hvert bevis er spilt gjennom Leans kjerne, og at de fem teoremene bare avhenger av de tre aksiomene.
-EN: Verification here means three things: that every file compiles with the pinned Lean and Mathlib versions without errors and without sorry, that every proof is replayed through Lean's kernel, and that the five theorems depend only on the three axioms.
+NO: Underdelen er to filer (25 linjer, 0 deklarasjoner) og leser nøklene i comparator.json: challenge_module Challenge, solution_module Main, de fem theorem_names, permitted_axioms og enable_nanoda.
+EN: The subchapter is two files (25 lines, 0 declarations) and reads the keys of comparator.json: challenge_module Challenge, solution_module Main, the five theorem_names, permitted_axioms and enable_nanoda.
 AUTO
 moduler: 2 filer · 25 linjer · deklarasjoner: 0
   challenge_module: Challenge
@@ -23,8 +23,8 @@ moduler: 2 filer · 25 linjer · deklarasjoner: 0
 END
 
 ## supporting
-NO: Støttel-emmaene er de kjørbare kontrollene. Challenge.lean uttrykker de fem teoremene med sorry i stedet for bevis, og comparator.json setter opp verktøyet Comparator, som sammenlikner dem med Main.lean og kontrollerer bevisene på nytt. Ingenting importerer Challenge.lean.
-EN: The supporting lemmas are the executable checks. Challenge.lean states the five theorems with sorry in place of proofs, and comparator.json sets up the tool Comparator, which compares them with Main.lean and checks the proofs again. Nothing imports Challenge.lean.
+NO: Støttel-emmaene er de kjørbare kontrollene: linjene #print axioms for hvert av de fem teoremene i scripts/PrintAxioms.lean, som skriver ut hvilke aksiomer de avhenger av.
+EN: The supporting lemmas are the executable checks: the #print axioms lines for each of the five theorems in scripts/PrintAxioms.lean, which print the axioms they depend on.
 AUTO
 lemmaer i denne delen: 0
   #print axioms riemannHypothesis
@@ -35,15 +35,15 @@ lemmaer i denne delen: 0
 END
 
 ## intermediate
-NO: Mellomresultatet er aksiomrevisjonen. Skriptet scripts/PrintAxioms.lean skriver ut hvilke aksiomer hvert av de fem teoremene avhenger av. Det første svaret er at riemannHypothesis avhenger av propext, Classical.choice og Quot.sound.
-EN: The intermediate result is the axiom audit. The script scripts/PrintAxioms.lean prints which axioms each of the five theorems depends on. The first answer is that riemannHypothesis depends on propext, Classical.choice and Quot.sound.
+NO: Ingen egne teoremer (0 teoremer): aksiomrevisjonen er et verktøykall, ikke et teorem. comparator.json tillater bare propext, Classical.choice og Quot.sound.
+EN: No theorems of its own (0 theorems): the axiom audit is a tool invocation, not a theorem. comparator.json permits only propext, Classical.choice and Quot.sound.
 AUTO
 teoremer i denne delen: 0
 END
 
 ## main
-NO: Hovedresultatet er at maskinen, ikke en matematiker, har kontrollert beviset. Det er både styrken og begrensningen: en kjerne kan ikke overses, men den leser ingen kommentarer og ingen guide. Comparatorgodkjenningen og aksiomlista er det nærmeste man kommer en kvittering.
-EN: The main result is that a machine, not a mathematician, has checked the proof. That is both the strength and the limitation: a kernel cannot be fooled, but it reads no comments and no guide. The Comparator acceptance and the axiom list are the closest thing to a receipt.
+NO: Hovedresultatet er det siterte comparator.json og de kjørbare kontrollene: maskinen, ikke en matematiker, har kontrollert beviset. Det er både styrken og begrensningen — kjernen leser ingen kommentarer.
+EN: The main result is the quoted comparator.json and the executable checks: a machine, not a mathematician, has checked the proof. That is both the strength and the limitation — the kernel reads no comments.
 AUTO
 # comparator.json
 {
@@ -75,8 +75,8 @@ import Main
 END
 
 ## deps
-NO: Alle tidligere deler. Verifikasjonen er meningsløs uten beviset den kontrollerer.
-EN: All earlier parts. Verification is meaningless without the proof it checks.
+NO: Alle tidligere deler, og konkret Main (én avhengighet). Verifikasjonen er meningsløs uten beviset den kontrollerer.
+EN: All earlier parts, and concretely Main (one dependency). Verification is meaningless without the proof it checks.
 AUTO
 importer fra denne delen: 1 moduler
   Main:1

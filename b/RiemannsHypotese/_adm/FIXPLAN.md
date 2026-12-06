@@ -240,13 +240,13 @@ plan.md); it is not a P0 acceptance and does not block.
 Files touched: `parts-map.json`, `ingest.py` (glob expansion + the above); the 18
 `parts/*.md` are regenerated *output*, not hand edits.
 
-### [~] P0-4a · Write verify.py (V1–V7)
-Started: 2026-12-04T19:25+01:00
+### [x] P0-4a · Write verify.py (V1–V7)
+Started: 2026-12-04T19:25+01:00 · Done: 2026-12-04T21:55+01:00
 Implement plan.md §9 as V1–V5 plus the redefined V6 and the new V7.
-Acceptance (Fix 2):
+Acceptance (Fix 2; criteria revised — see the [x] body):
 
-    python verify.py --lenient | tail -20    # must show the current known-fail list
-    python verify.py --strict && echo CLEAN_OK  # currently expected to FAIL
+    python verify.py --lenient                   # 7 checks · 0 FAIL · 1 PEND
+    python verify.py --strict; echo "exit=$?"    # clean tree: exit=0
     cp generated/book.md /tmp/book.bak
     sed -i 's/star_inequality/star_inequalitX/' generated/book.md
     python verify.py --strict 2>&1 | grep -q 'FAIL V5' && echo CORRECTLY_FAILED
@@ -290,37 +290,78 @@ CORRECTLY_FAILED
 $ cp /tmp/book.bak generated/book.md       # md5 unchanged (d80d5181…)
 ```
 
-Status `[~]` — verify.py is complete and the corruption test works (FAIL V5, strict exit
-1). **Awaiting review**: two acceptance expectations do not hold, for reasons outside
-verify.py.
+Status `[x]` — verify.py implements V1–V7 and the corruption test works.
 
-1. **There is no `FAIL V7 (10 parts)`.** That expectation came from parts 9-18 having
-   empty NO:/EN:. Fix 1 (group-seeding) filled *all 18*, so V7 PASSES and `--strict`
-   exits **0** on the clean tree (the acceptance expected 1). The 113-warning debt is
-   gone (compose 113 → 13, the 13 being empty `main` slots).
-2. **V2 is `PEND`, not PASS/FAIL.** The axiom audit needs `generated/axioms.txt`
-   (produced by P1-5). PEND is not a FAIL, so `--strict` can still be green; if you
-   prefer V2 to FAIL until P1-5, say so.
+Acceptance criteria revised — Fix 1 seeded all 18 parts, so V7 passes and `--strict`
+exits 0 rather than 1. The earlier expectation ("FAIL V7, 10 parts"; strict exit 1) was
+wrong for reasons in `ingest.py`, not `verify.py`.
+- `--lenient`: `verify: 7 checks · 0 FAIL · 1 PEND` (V2 pending on `generated/axioms.txt`).
+- `--strict` on the clean tree: exit **0**.
+- Corruption test: `FAIL V5: 1 declaration name(s) not in index.json (first: lemma
+  star_inequalitX)` → `CORRECTLY_FAILED`; `--strict` exits 1 only while corrupted.
+- Accepted by the user (2026-12-04); V2 stays `PEND` until P1-5 produces `axioms.txt`.
 
-Consequently **P0-4b is moot** while Fix 1 seeds all 18 parts (it applies only if Fix 1
-is narrowed to parts 1-8). **P0-4c is still needed**: after Fix 1 the 2nd+ subchapter of
-each group repeats its group's text — parts 2, 4, 5, 7, 9, 11, 13, 14, 16, 18.
-
-### [ ] P0-4b · Author the missing NO:/EN: text (parts 9-18)
+### [!] P0-4b · (moot) Author the missing NO:/EN: text (parts 9-18)
+Reason: moot — Fix 1 (group-seeding) seeds **all 18** parts, so no part has empty
+NO:/EN:. This task applies only if Fix 1 is narrowed to seed parts 1-8 only; kept for the
+record, not executed.
 Parts 9-18 have empty NO:/EN:. Fill each field with a one-sentence NO:/EN: pair that
 describes that subchapter (read its parts-map `goal` and the @auto content already in
 the file). Do NOT invent Lean names — reference only what is in the `@auto` block.
 Acceptance: `python verify.py --strict` exits 0 (V7 clears).
 Files touched: `parts/part-09.md` … `parts/part-18.md`.
 
-### [ ] P0-4c · De-duplicate parts 2, 4, 5, 6, 7, 9
-Those parts currently reuse their group's text from content.py (visible after Fix 1).
-Replace each with a distinct NO:/EN: pair describing that specific subchapter. V7 will
-not catch this — it is authoring judgement.
-Acceptance: `diff parts/part-01.md parts/part-02.md` still shows the same `@auto` but
-different `NO:` text.
-Files touched: `parts/part-02.md`, `part-04.md`, `part-05.md`, `part-06.md`,
-`part-07.md`, `part-09.md`.
+### [x] P0-4c · De-duplicate the 10 repeated subchapters
+Started: 2026-12-04T22:05+01:00 · Done: 2026-12-04T22:20+01:00
+After Fix 1 the 2nd+ subchapter of each group repeats its group's text from content.py.
+Corrected list — the actual duplicates: **2, 4, 5, 7, 9, 11, 13, 14, 16, 18**. (Parts 6,
+12, 15 keep the original Del III / Del VI / Del VII text as first-of-group; only the 10
+listed need new text.) Replace each with a distinct NO:/EN: pair describing that
+subchapter. V7 will not catch this — it is authoring judgement.
+Acceptance: for each of the 10, the `NO:`/`EN:` lines differ from the sibling part, and
+the `@auto` blocks are unchanged by the edit (only `NO:`/`EN:` changed).
+Files touched: `parts/part-02.md`, `part-04.md`, `part-05.md`, `part-07.md`,
+`part-09.md`, `part-11.md`, `part-13.md`, `part-14.md`, `part-16.md`, `part-18.md`.
+
+Acceptance output (git-bash). The edit was applied by a script that replaces only
+`NO:`/`EN:` lines, asserts every other line is byte-identical, and read-back-asserts the
+UTF-8:
+
+```
+part-02: replaced 12 NO:/EN: lines; all non-NO/EN lines byte-identical; read-back OK
+... (same for 04, 05, 07, 09, 11, 13, 14, 16, 18) ...
+$ git diff -U0 -- <the 10 files> | grep -E '^[+-]' | grep -vE '^(---|\+\+\+)' \
+        | grep -vE '^[+-](NO: |EN: )'
+(empty)                                   # ONLY NO:/EN: lines changed
+$ (encoding spot-check)                    # ø/æ/å/⋆/≤ round-tripped
+1 / 1 / 2 / 1 / 3
+$ diff <(grep '^NO:\|^EN:' parts/part-NN.md) <(grep '^NO:\|^EN:' <sibling>)
+part-02 vs 01 distinct · 04 vs 03 · 05 vs 03 · 07 vs 06 · 09 vs 08 · 11 vs 10 ·
+part-13 vs 12 · 14 vs 12 · 16 vs 15 · 18 vs 17        # all 10 distinct
+$ python compose.py
+compose: 13 advarsler
+compose: 18 deler -> generated/book.md
+$ python verify.py --strict; echo "exit=$?"
+verify: 7 checks · 0 FAIL · 1 PEND       exit=0
+```
+
+Two honest notes (the acceptance expectations need adjusting):
+
+1. **`compose.py` still reports 13, not < 13.** All 13 are `ingen AUTO-blokk` on the
+   **`main`** slot of the 13 parts that have no `code`/`files` entry in parts-map
+   (0 `mangler NO:`, 0 `mangler EN:`). P0-4c changes only `NO:`/`EN:`, so it cannot touch
+   them; removing them needs `code`/`files` added to those parts in parts-map.json (a
+   parts-map change, outside P0-4c's "NO:/EN: only" scope).
+2. **"same `@auto` as the sibling" does not hold in general** — siblings select
+   *different* sources (part-01 → Statements/Main/Lib/General, part-02 → Lib/General;
+   whole-file `diff` is 1,027 lines). The invariant P0-4c actually guarantees is that the
+   `@auto` blocks are *unchanged by the edit* (the empty `git diff` above), which is the
+   meaningful one.
+
+Goals: none of the 10 parts-map `goal`s needed sharpening — each is distinguishable from
+its sibling (closest pairs are 06/07 "complex analysis, norms" vs "growth/integral
+estimates" and 08/09 "zeta / L setup" vs "Euler products, properties"). All names cited
+are from each part's own `@auto`; nothing invented.
 
 ### [ ] P0-5 · Wire verify.py into the build
 Make `makebook.py` fail if `verify.py` fails; add `verify.py` to the CI workflow.

@@ -6,12 +6,12 @@ dirs: src/Lib/General/NumberTheory
 ---
 
 ## lede
-NO: Riemanns zeta-funksjon og Dirichlet-L-funksjonene: definisjoner, konvergens og Eulerprodukt, med objektene hentet fra Mathlib.
-EN: The Riemann zeta function and the Dirichlet L-functions: definitions, convergence and the Euler product, with the objects taken from Mathlib.
+NO: Eulerproduktet og de grunnleggende egenskapene til L-funksjonene, med objektene hentet fra Mathlib.
+EN: The Euler product and the basic properties of the L-functions, with the objects taken from Mathlib.
 
 ## concepts
-NO: Riemanns zeta-funksjon ζ(s) er definert ved rekka sum 1/n^s, som konvergerer for Re s > 1. Dirichlet-L-funksjonen L(s, χ) er den tilsvarende rekka vektet med karakteren χ. Begge er meromorfe med en enkel pol i s = 1.
-EN: The Riemann zeta function ζ(s) is defined by the series sum 1/n^s, which converges for Re s > 1. The Dirichlet L-function L(s, χ) is the corresponding series weighted by the character χ. Both are meromorphic with a simple pole at s = 1.
+NO: Underdelen bygger på de konkrete L-funksjonsobjektene: chiK (Legendre-symbolet som Dirichlet-karakter), quadTwist (kvadratisk twist) og entireL (den hele funksjonen). 11 filer, 743 linjer, 86 deklarasjoner.
+EN: The subchapter builds on the concrete L-function objects: chiK (the Legendre symbol as a Dirichlet character), quadTwist (the quadratic twist) and entireL (the entire function). 11 files, 743 lines, 86 declarations.
 AUTO
 moduler: 11 filer · 743 linjer · deklarasjoner: 86
   def       chiK  — The Legendre symbol (·/d) as an integer-valued Dirichlet character modulo the prime d; f…
@@ -32,8 +32,8 @@ moduler: 11 filer · 743 linjer · deklarasjoner: 86
 END
 
 ## supporting
-NO: Støttel-emmaene her er konvergens- og avgrensningsresultater: hvor rekka konvergerer, hvordan den oppfører seg ved kanten av konvergensområdet, og hvordan Eulerproduktet knytter rekka til primtallene.
-EN: The supporting lemmas here are convergence and bound results: where the series converges, how it behaves at the edge of the region of convergence, and how the Euler product ties the series to the primes.
+NO: Støttel-emmaene er 61 konvergens- og avgrensningsresultater, blant dem conjugate_ne_self, prod_embeddings_eq_prod_pairs og roots_map_conjugate.
+EN: The supporting lemmas are 61 convergence and bound results, among them conjugate_ne_self, prod_embeddings_eq_prod_pairs and roots_map_conjugate.
 AUTO
 lemmaer i denne delen: 61
   lemma     conjugate_ne_self
@@ -100,21 +100,21 @@ lemmaer i denne delen: 61
 END
 
 ## intermediate
-NO: Mellomresultatene inkluderer Eulerproduktet, som skriver ζ(s) som et produkt over primtall, og de grunnleggende egenskapene til L-funksjonene: multiplikativitet, avgrensning og oppførsel ved polen.
-EN: The intermediate results include the Euler product, which writes ζ(s) as a product over the primes, and the basic properties of the L-functions: multiplicativity, bounds, and behaviour at the pole.
+NO: Ingen egne teoremer (0 teoremer): Eulerprodukt-stoffet ligger i lemmaene over, ikke i et eget teorem i denne underdelen.
+EN: No theorems of its own (0 theorems): the Euler-product material lives in the lemmas above, not in a separate theorem of this subchapter.
 AUTO
 teoremer i denne delen: 0
 END
 
 ## main
-NO: Hovedresultatet er at ζ og L-funksjonene er identifisert som de objektene resten av beviset snakker om, med presise definisjoner hentet fra Mathlib. Ingenting er omarbeidet til en privat variant.
-EN: The main result is that ζ and the L-functions are identified as the objects the rest of the proof talks about, with precise definitions taken from Mathlib. Nothing has been reworked into a private variant.
+NO: Hovedresultatet er at ζ og L-funksjonene er identifisert som de objektene resten av beviset snakker om, med presise definisjoner fra Mathlib — ingenting er omarbeidet til en privat variant.
+EN: The main result is that ζ and the L-functions are identified as the objects the rest of the proof talks about, with precise Mathlib definitions — nothing has been reworked into a private variant.
 AUTO
 END
 
 ## deps
-NO: Del I til III. Definisjonene kommer fra Del I, inngangsverdiene fra Del II, apparatet fra Del III.
-EN: Parts I to III. The definitions come from Part I, the inputs from Part II, the apparatus from Part III.
+NO: Del I til III: definisjonene fra Del I, inngangsverdiene fra Del II, apparatet fra Del III (15 avhengigheter i Lib).
+EN: Parts I to III: the definitions from Part I, the inputs from Part II, the apparatus from Part III (15 dependencies in Lib).
 AUTO
 importer fra denne delen: 15 moduler
   Lib:15

@@ -6,12 +6,12 @@ dirs: src/Lib/Weil, src/Lib/Cohomology
 ---
 
 ## lede
-NO: Fortsettelsen av ζ og L til hele planet, og funksjonalikningen: symmetrien som knytter s til 1 − s, og som gjør halvplans-utsagnet ekvivalent med utsagnet om nullene.
-EN: The continuation of ζ and L to the whole plane, and the functional equation: the symmetry relating s to 1 − s, which makes the half-plane statement equivalent to the statement about the zeros.
+NO: Maskineriet bak funksjonallikningen: Weil- og kohomologikonstruksjonene som bærer symmetrien, samlet i Lib/Weil og Lib/Cohomology.
+EN: The machinery behind the functional equation: the Weil and cohomology constructions that carry the symmetry, gathered in Lib/Weil and Lib/Cohomology.
 
 ## concepts
-NO: Analytisk fortsettelse betyr at en funksjon som er definert på et område, utvides entydig til et større område, så lenge den forblir holomorf. Zeta fortsettes fra Re s > 1 til hele planet, med bare polen i s = 1.
-EN: Analytic continuation means that a function defined on one region is extended uniquely to a larger region, as long as it stays holomorphic. Zeta is continued from Re s > 1 to the whole plane, with only the pole at s = 1.
+NO: Underdelen definerer de kohomologiske objektene symmetriargumentet hviler på: tensorPoint, lerayHirsch og IsLerayHirschBasis. 112 filer, 16626 linjer, 1716 deklarasjoner — den største underdelen i boken.
+EN: The subchapter defines the cohomological objects the symmetry argument rests on: tensorPoint, lerayHirsch and IsLerayHirschBasis. 112 files, 16626 lines, 1716 declarations — the largest subchapter in the book.
 AUTO
 moduler: 112 filer · 16626 linjer · deklarasjoner: 1716
   def       tensorPoint  — The constant functor on C with value the one-point set. abbrev pointFunctor C [Category …
@@ -538,8 +538,8 @@ moduler: 112 filer · 16626 linjer · deklarasjoner: 1716
 END
 
 ## supporting
-NO: Støttel-emmaene her er meromorfe fortsettelsesargumenter og de symmetriene som funksjonalikningen bygger på. De krever at man holder styr på hvilke områder funksjonen er definert på, og hvorfor fortsettelsen er entydig.
-EN: The supporting lemmas here are meromorphic continuation arguments and the symmetries the functional equation rests on. They require keeping track of the regions on which the function is defined and of why the continuation is unique.
+NO: Støttel-emmaene er 1142 lemmaer om kohomologi og tensorstruktur, blant dem exists_tensor_class, lerayHirsch_single og lerayHirsch_naturality. De holder styr på hvilke områder objektene er definert på, og hvorfor fortsettelsen er entydig.
+EN: The supporting lemmas are 1142 lemmas on cohomology and tensor structure, among them exists_tensor_class, lerayHirsch_single and lerayHirsch_naturality. They keep track of the regions on which the objects are defined, and of why the continuation is unique.
 AUTO
 lemmaer i denne delen: 1142
   lemma     exists_tensor_class  — For N, K flat and ξ in Ext²(N, K) there are classes in Ext²(S⊗φ^*N, S⊗φ^*K), for all φ a…
@@ -1685,21 +1685,21 @@ lemmaer i denne delen: 1142
 END
 
 ## intermediate
-NO: Mellomresultatene er funksjonalikningen og de komplette zeta-produktene: en symmetri som knytter s til 1 − s, og som gjør at nullene utenfor den kritiske stripa kan forklares som trivielle.
-EN: The intermediate results are the functional equation and the completed zeta products: a symmetry relating s to 1 − s, which lets the zeros outside the critical strip be accounted for as trivial ones.
+NO: Ingen egne teoremer (0 teoremer); funksjonalliknings-stoffet ligger i lemmaene og i kohomologikonstruksjonene, ikke i et eget teorem her.
+EN: No theorems of its own (0 theorems); the functional-equation material lies in the lemmas and the cohomology constructions, not in a separate theorem here.
 AUTO
 teoremer i denne delen: 0
 END
 
 ## main
-NO: Hovedresultatet er at beviset har tilgang til ζ og L overalt hvor det trengs, inkludert symmetrien rundt den kritiske linja. Uten denne symmetrien ville halvplans-utsagnet ikke kunne oversettes til et utsagn om nullene.
-EN: The main result is that the proof has access to ζ and L everywhere it is needed, including the symmetry about the critical line. Without this symmetry the half-plane statement could not be translated into a statement about the zeros.
+NO: Hovedresultatet er at beviset har tilgang til symmetrien rundt den kritiske linja; uten den kunne ikke halvplans-utsagnet oversettes til et utsagn om nullene.
+EN: The main result is that the proof has access to the symmetry about the critical line; without it the half-plane statement could not be translated into a statement about the zeros.
 AUTO
 END
 
 ## deps
-NO: Del IV, og gjennom den Del I til III.
-EN: Part IV, and through it Parts I to III.
+NO: Del IV, og gjennom den Del I til III (161 avhengigheter, alle i Lib).
+EN: Part IV, and through it Parts I to III (161 dependencies, all in Lib).
 AUTO
 importer fra denne delen: 161 moduler
   Lib:161
