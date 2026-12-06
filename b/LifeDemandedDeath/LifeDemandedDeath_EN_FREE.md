@@ -1007,6 +1007,12 @@ Shannon and Sydney train at 23 o'clock for …
 🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
 "Garamond" After the book, you remember the feeling it gave you, not what it was about. Written in the font "Garamond". This is the standard typeface used for the free text. It represents the open and accessible content of the book, and is characterized by a clean, modern, and standardized expression with good readability.
 #### p. 209
+### Subchapter Title
+🎵 [Video Killed the Radio Star;The Buggles](https://aigap.no/mvkr)
+"Garamond" After the book, you remember the feeling it gave you, not what it was about. Written in the font "Garamond". This is the standard typeface used for the free text. It represents the open and accessible content of the book, and is characterized by a clean, modern, and standardized expression with good readability.
+#### p. 210
+"Garamond" After the book, you remember the feeling it gave you, not what it was about. Written in the font "Garamond". This is the standard typeface used for the free text. It represents the open and accessible content of the book, and is characterized by a clean, modern, and standardized expression with good readability. Freemium “Calibri” (Buy the whole text in menu)
+#### p. 211
 Thank you Jorunn Greiff Solli and Gro Dahle for Thank you Harald Ellefsen necessary   writing course. for clothes that gave comfort, and SPECTRAVIDEO 328 which gave career
 Thanks to she who was there when I began to live.
 Anew.
