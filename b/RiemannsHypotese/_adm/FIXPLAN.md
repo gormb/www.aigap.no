@@ -521,4 +521,4 @@ Append one line per completed task:
 2026-12-04 · P0-4a · verify.py V1-V7; lenient 0 FAIL/1 PEND; strict exit 0; corruption FAIL V5 + CORRECTLY_FAILED · 7949d62
 2026-12-04 · P0-4b · [!] moot (Fix 1 seeds all 18 parts) · -
 2026-12-04 · P0-4c · 10 parts re-authored; only NO:/EN: changed; all siblings distinct; compose 13 (AUTO-only, unchanged); strict exit 0 · 7949d62
-2026-12-04 · P0-5 · makebook.py guard: verify.py --strict, sys.exit on failure; CI comment in build-riemann.yml; OK1/OK2; makebook exit 0, tail = PDF+tekstuttrekk+PDF-versjoner; strict exit 0 · <pending>
+2026-12-04 · P0-5 · makebook.py guard: verify.py --strict, sys.exit on failure; CI comment in build-riemann.yml; OK1/OK2; makebook exit 0, tail = PDF+tekstuttrekk+PDF-versjoner; strict exit 0 · c30eed4
