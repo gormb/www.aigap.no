@@ -495,3 +495,6 @@ Append one line per completed task:
 2026-12-04 · P0-1 · ingest 794 filer / 112 827 linjer / 8789 dekl.; grep -c ADVARSEL=6 · 4271663
 2026-12-04 · P0-2 · structure.md 18 subchapters; grep -c '^### '=18, grep -c '^| '=20 · 614e486
 2026-12-04 · P0-3 · 18 parts; ingest 797 filer/9709 dekl./0 uten kilder; ADVARSEL=19 (per-slot tom); matchet ingen kilder=0; compose book.md 5672 linjer · 2950e17
+2026-12-04 · P0-4a · verify.py V1-V7; lenient 0 FAIL/1 PEND; strict exit 0; corruption FAIL V5 + CORRECTLY_FAILED · 7949d62
+2026-12-04 · P0-4b · [!] moot (Fix 1 seeds all 18 parts) · -
+2026-12-04 · P0-4c · 10 parts re-authored; only NO:/EN: changed; all siblings distinct; compose 13 (AUTO-only, unchanged); strict exit 0 · 7949d62
