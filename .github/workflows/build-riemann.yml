@@ -28,7 +28,8 @@ jobs:
         run: pip install --quiet pymupdf pillow fonttools
 
       - name: Clone grh-lean source
-        run: git clone --depth 1 https://github.com/lsernau/grh-lean.git /tmp/grh-compact
+        run: git clone --depth 1 https://github.com/lsernau/grh-lean.git /tmp/grh-lean
+        # The Lean project lives in the grh-compact/ subdirectory of the repo.
 
       - name: Install elan (Lean toolchain)
         run: |
@@ -45,12 +46,12 @@ jobs:
 
       - name: Fetch Mathlib Cache
         run: |
-          cd /tmp/grh-compact
+          cd /tmp/grh-lean/grh-compact
           lake exe cache get
 
       - name: Lean build + axiom audit
         env:
-          GRH_SRC: /tmp/grh-compact
+          GRH_SRC: /tmp/grh-lean/grh-compact
         timeout-minutes: 240
         run: |
           cd b/${{ github.event.inputs.book || 'RiemannsHypotese' }}/_adm
