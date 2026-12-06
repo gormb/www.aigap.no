@@ -314,6 +314,19 @@ Døden bla Ernst Hemmingway Død gir mening til livet, ved å oppleve død opple
 ### Rydd!
 🎵 [Cleanin' Out My Closet; Eminem](https://aigap.no/mcomc)
 #### p. 69
+### Drømmens siste episode
+🎵 [Video Killed the Radio Star;The Buggles](https://aigap.no/mvkr)
+14 år gammel fløy jeg over hoppkanten med vellykket sats. Så ned, og unnarennet var formet som bokstaven "L"; rett ned, så rett bort. Kunne like godt hoppet fra toppen av Postgirobygget med ski på beina.
+Hvordan kom jeg hit? Mange ganger hadde jeg drømt om å hoppe på ski.
+Dagen før hadde jeg hoppet på og brukket morfars gamle hoppski i en selvlaget hoppbakke med telemarklanding på tretten meter.
+På kvelden videreutviklet “skifly”, hoppspillet jeg programmerte i Basic på Spectravideo 328. Man kunne teoretisk sett hoppe 208 meter, 17 meter lengre enn gjeldende
+#### p. 70
+verdensrekord. Det var teoretisk, rekorden i spill var 198 meter med tre ganger 19 gjeldende i stil. 172 poeng. Lillebror og jeg hadde spilt kvelden før. I spillet var det  justert hvor lenge man skulle ligge i ro før man lente seg framover for perfekt drift, og det ble testet. Skihopping i virkeligheten, med spill, og nå i drømme.
+Den fine drømmen var blitt  mareritt. Nok hopping. Våren var på vei og det var på tide å begynne å jogge, gledet meg til å lage dataspill for friidrett.
+Prototyper på 100 meter sprint, 110 meter hekkeløp og lengehopp var påbegynt og laget grafikk for. Det var på tide å fullstendig skru av og avslutte “skihopp” og start på nytt spill.
+0 REM SC Score 10 SC=0
+Sjakk hadde lært meg at uansett hvor bra man tror ting går kan alt endre seg på et øyeblikk. En sjakkmotstanders geniale mottrekk kan kreve helt nye planer. Maretittet skrudde av vinterdrømmen. Våren på vei og velkommen.
+#### p. 71
 ### Selvhatende prokrastinerer
 🎵 [Time Is on My Side; The Rolling Stones](https://aigap.no/mtims)
 “Til tjeneste, kjære”. Hun vet jeg lyver. Jeg vet det ikke. Skal tenke på hvordan jeg skal fikse det ødelagte klesskapet hele dagen. Legge på ekstra planke? Lime? i tilfelle med hvilken type lim? slå i en spiker? skru inn en skrue? med drill?
@@ -321,54 +334,54 @@ Døden bla Ernst Hemmingway Død gir mening til livet, ved å oppleve død opple
 Hele reparasjonen er prokrastinering unna det jeg egentlig burde gjøre. Ferdigstille plan for oppussing av hytta.
 “Jeg liker å prokrastinere”, sker jeg. “Bra for meg. De tåler det ikke i jobben min”. På hjemmeplan slipper jeg villdyret løs.
 Planer om planer i planer uten handling. Distraksjon.
-#### p. 70
+#### p. 72
 På jobben er ikke prokrastionering tillatt. Så jeg er aldri sen, aldri upresis; den selvdiggende prokrastinatoren får ikke komme frem mellom åtte og seksten. Så jeg gir samboer all svakheten. Hun er glad for å kunne fylle behovet uendelig tålmodig. Bra dame.
 En gang skal vi pensjonere oss. Ventilen jeg trenger i dag, for svakheter som ikke kan komme ut i det profesjonelle liv, blir unødvendig.
 Ugjenkjennelig og kjedelig. Kanskje jeg overtenker.
 Pensjonerer jeg meg, pensjonerer jeg henne.
-#### p. 71
+#### p. 73
 ### Raring normal
 🎵 [I Was Going Somewhere With This; Chris Rewired](https://aigap.no/miwgswt)
 Nerd (som før var ment negativt).
 Jeg ga deg kjærlighet for så å ta den bort flere ganger. Det gjorde deg trygg så lenge at du mistet din. Spennende kjedelig.
 Takk.
 Da du var 14 år valgte du en egen vei i livet, drevet av nysgjerrighet på bekostning av menneskelige relasjoner.
-#### p. 72
+#### p. 74
 For mange er verden et skummelt uforståelig sted, derfor blir relasjoner stedfortreder for vurderinger. Vi legger tilliten i andre folks meninger uten å tenke selv. Slik sikrer vi også relasjoner med dem, vi nærer deres selvtillit og egenverd.
 Nevrodiversitet. Kunstnersjel med eller uten kunst. Uten symptomene men med diagnosen: “Normal”.
-#### p. 73
+#### p. 75
 ### Behandling
 🎵 [Magic Arrow; Timber Timbre](https://aigap.no/mma)
 Morfin av alle typer ble innoperert i kroppen, satt i ryggen, gitt intravenøst og servert i pilleform. Hurtigvirkende og langtidsvirkende.
-#### p. 74
-Etter episoden har jeg aldri igjen bedt noen ta seg sammen hvis de er redde, jeg er nå klar over at det ikke er gitt at det er mulig
-#### p. 75
-Fordelen med å bli gal er, som det også sies om døden og dumskap, at det ikke er ens eget problem, bare et problem for de nærmeste. Ulempen med å bli gal er at det er et problem for dem rundt deg.
 #### p. 76
-Livet som det var er ikke mer. Men det trenger ikke være dårligere, nå er det plass til å bygge noe nytt.
+Etter episoden har jeg aldri igjen bedt noen ta seg sammen hvis de er redde, jeg er nå klar over at det ikke er gitt at det er mulig
 #### p. 77
-Det var helt uaktuelt å få besøk av familie. De måtte overleve.
+Fordelen med å bli gal er, som det også sies om døden og dumskap, at det ikke er ens eget problem, bare et problem for de nærmeste. Ulempen med å bli gal er at det er et problem for dem rundt deg.
 #### p. 78
+Livet som det var er ikke mer. Men det trenger ikke være dårligere, nå er det plass til å bygge noe nytt.
+#### p. 79
+Det var helt uaktuelt å få besøk av familie. De måtte overleve.
+#### p. 80
 ### 20 km/t og under
 🎵 [Flower; Moby](https://aigap.no/mfm)
 Langs havet er det svaberg og plutselig finner jeg meg løpende, på samme måte i skumringen i skogen, løpende inn i natten på svabergene.
 Akkurat som løping i under 20 km/t slipper sansene taket, og selv om et fall ikke automatisk betyr død, ikke engang store skader, ligner effekten den jeg har med motorsykkel i over 200 km/t.
-#### p. 79
+#### p. 81
 ### Det vakre som varte et øyeblikk
 🎵 [You Look Like Rain; Morphine](https://aigap.no/myllr)
 Vi drakk den meksikanske rumpespriten mens jeg flamberte entrecote, og deretter unngikk jeg henne resten av festen. Hun var synlig ambivert
-#### p. 80
-“'Cause you look like rain”. Ingen av oss visste at nedtellingen var ferdig. Romansen uken etter ble byttet ut med akuttmottak, og sengen nærmest kjellerutgangen på Ullevål, deretter kom koma og kamp for overlevelse og forstand. Du ser ut som regn.
-#### p. 81
-Livet slik jeg kjente det var over. Døden laget plass til et helt nytt liv, forholdet med U var ikke ment å vare, men gi håp. Det fikk vi til.
 #### p. 82
+“'Cause you look like rain”. Ingen av oss visste at nedtellingen var ferdig. Romansen uken etter ble byttet ut med akuttmottak, og sengen nærmest kjellerutgangen på Ullevål, deretter kom koma og kamp for overlevelse og forstand. Du ser ut som regn.
+#### p. 83
+Livet slik jeg kjente det var over. Døden laget plass til et helt nytt liv, forholdet med U var ikke ment å vare, men gi håp. Det fikk vi til.
+#### p. 84
 ### Fengsel med åpen dør
 🎵 [Crockets Theme; Jan Hammer](https://aigap.no/mct)
 Livsfare på motorsykkel som motgift mot indre smerte er melankolsk. Hvis man ikke vil dø. Jeg vil ikke. Ville ikke. Vet ikke, intensjon har gitt plass til vaner, vaner har gått utpå dato.
 For 200 år siden skrev en danske: “Når Faren er saa stor, at Døden er bleven Haabet, da er Fortvivlelsen den: ikke at kunne dø” (Sygdommen til Døden, Kierkegaard, 1849)
-#### p. 83
+#### p. 85
 Undres om den danske filosofen etterrasjonaliserte smerte eller etterdønninger av smerte. Han slår meg som modig, en som føler smerte i øyeblikket det skal gjøre vondt, men ikke før og ikke etter. Etterpåklokskap er også klokskap, selvfølgelig, og denne har holdt 200 år.
-#### p. 84
+#### p. 86
 ## Reetabler
 🎵 [Learning to Fly; Pink Floyd](https://aigap.no/mltf)
 Våknet blank, det gamle renset.
@@ -376,7 +389,7 @@ Kroppen gjenlærte å leve.
 Kan man elske uten å ødelegge?
 Fremtiden er en dør å åpne.
 Puster fortsatt, vi gjør så godt vi kan.
-#### p. 85
+#### p. 87
 ### Karin er inspirasjon
 🎵 [Into My Arms; Nick Cave](https://aigap.no/mima)
 En muse som gir Lyst. Begjær. Liv! gudinnen for kunstart fra gresk mytologi; inspirasjonskilde i vår moderne verden.
@@ -385,7 +398,7 @@ Mannen fra forrige årtusen gjenreiste seg.
 Bakpå MC liker hun hastighet bedre enn svinger.
 “Realitet er bedre enn sannhet”, roper jeg til meg selv og føler meg som i gresk skuespill på Steinerskolen.
 Hun gir og får alt, uten at noen utsletter seg. Vi er uenig og enig uten å justere det minste med den andre. Perfeksjon i det ekte rå uformede. Hun er ingenting som meg, og det er deilig.
-#### p. 86
+#### p. 88
 “Takk for at du tåler meg som mann”, sier jeg, det er lite mandig, jeg er mer enn nok mann for å ignorere det. “Jeg har funnet en annen, og det er du”. Vi skal inspirere hverandre framfor å forme. Hun vet ikke hun lærte meg det.
 Karin likte MC så godt at hun kjøpte seg sin egen triumf. Det ble MC, og ikke ferie dette året. Etter å ha brukt alle pengene på eksklusive ferier i mange år var det slutt, både for henne og barna hennes, nå var det selvrealisering og motorsykkel. Jeg vet ikke om man kan kalle det 50-års krise, for dette virket bare veldig lystbetont, så vidt jeg kunne bedømme. Det ble en Triumph og kjøretimer.
 Hun satt bakpå med meg på sin egen nye sykkel. Vi kjørte sørover langs kysten et par timer og hvilte på en perle langs havet. Etter en kort pause dro vi tilbake og hun ble stille.
@@ -393,10 +406,10 @@ Plutselig svarte hun ikke mer. Jeg var en statist i hennes eventyr, som var frih
 Etter en måned skulle vi ha en ny tur der hun kjørte egen sykkel og jeg min. Fortsatt som opplæring.
 Plutselig avlyste hun. Det var slutt.
 De sier at alle er hovedpersoner i eget liv, kanskje hennes liv ikke lenger hadde plass til så mye personlighet jeg hadde med meg. Jeg veit ikke og spurte ikke.
-#### p. 87
+#### p. 89
 Hun leste Johannes åpenbaring, Reisen gjennom døden av det gamle frem mot nytt liv. Temaet denne boken handler om.
 Det som var gjenoppstandelse i mitt liv var del av døden i hennes. Transisjonen fra det gamle til det nye. Det nye hos henne er etter min tid. Kanskje etter en annen død, for jeg elsker henne fortsatt.
-#### p. 88
+#### p. 90
 ### 40 km/t & saltsmak om morgenen
 🎵 [Hun er fri; Raga Rockers](https://aigap.no/mhef)
 Jeg har saltsmak i kjeften. Merket smaken på vei inn i dagen med motor på tomgang. Gryende soloppgang vekket meg.
@@ -404,51 +417,51 @@ Kvartfinalen i VM i fotball er ferdig for et par timer siden og natten har ikke 
 Soloppgang på stille vei med stor lat motorsykkel uten å møte folk. All grunn til å smile. Niese får sitt, jeg får mitt.
 Motorsykkelen oppførte seg rart, stopper den på døgnåpen bensinstasjon og etterfyller luft i bakhjulet. Over 300kg motorsykkel velter i bakken, jeg fortsetter å fylle luft.
 Bakhjulet stikker ut i luften, så det er lettere. En forbipasserende stirrer fra trygg avstand.
-#### p. 89
+#### p. 91
 Dagen før hadde jeg glemt å ta på hjem, kjørte uten hjem mellom Operaen og påkjørselen til motorveien. Midt på dagen, midt i Oslo sentrum. I dag var det å velte tung MC på bakken mens jeg fylte luft i bakhjulet uten å stoppe å fylle luft.
 Noe i meg var i krise.
 At sykkelen hadde vippet over uten at jeg reagerte på det, og at alt bare virket naturlig var sikkert et dårlig tegn. Pytt, refleksjon passer ikke om natten. Etter å ha løftet gledesmaskinen opp på to hjul, myste et sekund på bensin eller olje som hadde rent ut, og kjente på venstrearmen som verket etter å ha løftet tung MC, startet jeg motoren. Armen skulle verke et par dager. Motoren skulle starte. Still alive, still moving. Jeg kjørte i soloppgang mot havet.
 Full tank tok bare syv liter ekstra bensin etter 116 kilometer kjøring. Lavt bensinforbruk og hjerne på tomgang. Med klare tegn til gradvis forverring var det klart for tur uten bestemmelsessted. Sekk festet med et belte bak på motorsykkelen var pakket med bok, mac, primus, vann og kaffepulver. Hvis ikke mac endelig var ødelagt fordi mc veltet skulle jeg skrive artikkel. Hvis mac var ødelagt hadde jeg bok å nyte, signert til en kapellan som jobbet i fengsler.
 Fengselsprest.
 Nervesystemet gikk helt til ro, På veien i 40 km/t alene mot havet. Fred.
-#### p. 90
+#### p. 92
 Uventet saltsmak traff sansene før jeg kom til havet. Strålende sol og saltsmak i munnen. Hjernen så etter grunn til sorg, og registrerte bare at, ja, det var elver under begge øynene, og veier gikk inn i munnen. Saltsmak.
 Tapt kjærlighet til fengselsprest hadde lurt seg inn i underbevisstheten og gjorde meg trafikkfarlig. Jeg stoppet på en liten kafe. “Du kommer ikke over henne med det første, særlig ikke seksuelt”, sa jeg høyt til tårer som rant mens kirkeklokker lød rett ved. Passende. For en pysete faen som fantes i meg. Men en som nøt styrke i følelse av liv. Fysisk og følelsesmessig. Fortsatt i stand til å føle virkelig og opplevd smerte. Tegn på evne til kjærlighet. Ingenting dødt, hjertet pumpet virkelig og sant.
 “Kontakt med følelser blir til i pausene mellom de aktive tankene”, fikk jeg meg til å si til meg selv. “New Age Coaching”, typen selvsnakk med flertolkbart hypnotisk språk, er noe jeg virkelig forakter folk lidenskapelig søker.
 Selvforakten overskygget sorgen bare et øyeblikk.
 Det gjør vondt. Smerte er tegn på liv, en virkelighet det i sannhet ikke skal reageres på. Nå er jeg knust av en prest, en robust nok til å tåle meg.
 Jeg har tid. Det kommer til å ta tid å komme videre. Nærmere.
-#### p. 91
+#### p. 93
 ### Hun bor i båt inntil “Bensern”
 🎵 [Orinoco Flow; Enya](https://aigap.no/mof)
 M bor i båt. Rett ved “Bensern”. Hun drev kafé tidligere og bor nå året rundt på båt. “Baren het Misfornøyelsesbar” sier hun. “Ikke det at den gikk konkurs. Kristoffer Nielsen kjøpte meg ut”. Jeg lar det gå. Alle har rett til etterrasjonalisering.
 Hunden bjeffet men ikke uvennlig. Logret og bjeffet den lille terrieren. Hun hadde mer greie på hunder enn jeg, så mye at hun satte pris på måten jeg behandlet den på. Lot hunden komme til meg. Jeg indikerte lederskap uten markeringsbehov som gjorde hunden trygg. Alle de andre tingene jeg kan uten “threat” eller tørket kjøtt. Jeg bedyret at jeg føler jeg er flink med hunder, enhver med tørket biff vinner når som helst.
 M avslører at pris for å bo i båt er doblet, og strøm ikke lenger er inkludert. “Cash cow”, momlet jeg, hun myset spørrende.
-#### p. 92
+#### p. 94
 ### Styrken er som før
 🎵 [Stranglehold; Ted Nugent](https://aigap.no/msh)
 Jeg har ikke mye erfaring med MC-klubber
-#### p. 93
-For meg gjorde det ingen forskjell, jeg synes fyren var hyggelig, men livet hadde nok hatt så kraftig kvelertak på ham at historiene han bygget selvfølelsen på kom stadig lengre unna virkeligheten.
-#### p. 94
-Elitesoldat Militærnekteren som til damer sa han var del av en nasjonal spesialstyrke hvor han gjorde MMA, ny personlighet for en hver anledning, men lite nok kommunikasjon til at man sjelden blir avslørt.
 #### p. 95
-For å ha nytte av minnene våre er omskriving for nye situasjoner nyttig. Så kanskje det er jeg som underkommuniserer og ikke de andre som lyver. Kanskje er det viktigere å utnytte minnet for å lage en god og nyttig historie enn å gjengi sannheten med optimal presisjon?
+For meg gjorde det ingen forskjell, jeg synes fyren var hyggelig, men livet hadde nok hatt så kraftig kvelertak på ham at historiene han bygget selvfølelsen på kom stadig lengre unna virkeligheten.
 #### p. 96
+Elitesoldat Militærnekteren som til damer sa han var del av en nasjonal spesialstyrke hvor han gjorde MMA, ny personlighet for en hver anledning, men lite nok kommunikasjon til at man sjelden blir avslørt.
+#### p. 97
+For å ha nytte av minnene våre er omskriving for nye situasjoner nyttig. Så kanskje det er jeg som underkommuniserer og ikke de andre som lyver. Kanskje er det viktigere å utnytte minnet for å lage en god og nyttig historie enn å gjengi sannheten med optimal presisjon?
+#### p. 98
 ### Selgeren
 🎵 [Hurtless; Dean Lewis](https://aigap.no/mhl)
 “Haaaalooo!” ropte han utenfor biblioteket mens han pekte på meg. “Hei” svarer jeg nøytralt. “Betaler du ditt eget telefonabonnement?” sier han innøvd, han skal selge “Talkmore” telefonabonnement. “Talk less. Kan jeg gi deg noe?”, han nikker og jeg gir ham et hardkokt egg fra lunsjen min som går i stykker i det han får det. “Grenseoverskridende det også” sier jeg. Han smiler sportslig.
 Jeg går inn på biblioteket og setter meg ved lunchbordet. To litteraturstudenter snakker ivrig om alt og ingenting. Alt om livet og ingenting om studiene. To invadererjenter hører på hiphop som høres av alle, men ikke plager noen.
 Så ser jeg henne. Hun vagger mot lunchbordet. Gjemt inne bak ørepropper med stirrende blikk rett frem finner finner
-#### p. 97
+#### p. 99
 hun en plass ved siden av meg. Akkurat som hannbikkjer foretrekker de som ikke ser rett på dem, finner introverte hverandre instinktivt. Jeg er like introvert, samtidig like ekstrovert som selgeren utenfor. Får kontakt med de fleste og blir grenseoverskridende for de fleste av dem. Introverte føler jeg maser, ekstroverte at jeg ignorer dem, noe for alle; alt for ingen unntatt henne, og hun er borte.
 Plutselig spør den introverte meg: “Har du også lest min kamp?”. Jeg svarer bekreftende, “ja på lydbok, men naturlig nok hatet oppleseren Hitler, og jeg ønsker å nære mitt eget hat til forfatteren, ikke dele det til en som leser. Kanskje jeg en gang leser den på tysk”. Hun ser på meg som om jeg skulle være fullstendig tilbakestående, noe jeg plutselig forstår jeg er.
 “Min kamp” av Knausgård, ikke Hitler.
 Senere går jeg ut. Selgeren vinker bekreftende til meg, han likte overtrampet og solen skinner. “Takk for at vi er forskjellige alle sammen. Du må ha en spennende jobb”, sier jeg. Nå ser også han medfølende på meg.
 “Fremmedfølelse er ambivertes hverdag” sier jeg. “Hva mener du?” sier han, den extroverte. “Selv om jeg kan late som at jeg har din utstråling vil jeg alltid ha lyst til å gjemme meg” sier jeg. “Jeg veit det”, svarer han. “Du er enda en jeg kan selge til!”
-#### p. 98
-#### p. 99
 #### p. 100
+#### p. 101
+#### p. 102
 ### Kvelende diamant
 🎵 [Crystalized; The xx](https://aigap.no/mcd)
 Det begynner med en markedsundersøkelse, slik former vi folks mentale modell før de svarer. Latest sånn. Legg til et kommentarfelt i tilfelle folk har irrelevante spørsmål eller kommentarer. Blir heldigvis lite utfylt.
@@ -456,7 +469,7 @@ Så dreper vi kime til reell innovasjon med “Triple Diamond”.
 Problemfilter etterfulgt av løsningsfilter som skal gjennom et realiseringsfilter. Slik løser vi et omfang vi vil levere på. Drep kompleksitet! (drapet introduserer kompliserthet, men “hysj!”)
 Alle filtre har diktering av oppgave, illusjon av kontroll og gruppeavgjørelse. Tre handlinger tre ganger - Gi problemet retning; påvirk hva som oppfattes relevant - Forankre hos medskaperne; la påvirke avgrenset problem.
 - Kollektiv vurdering; samle til beslutning for neste filter.
-#### p. 101
+#### p. 103
 Problemet forsterkes hvis medskaperne foretrekker “trygghetsvandring”, ordet brukes i byggbransjen om folk som flytter, de aller fleste flytter ikke så veldig langt, hverken geografisk eller kulturelt. Man vandrer trygt.
 Det er veldig usannsynlig at innovasjon handler om nye ideer, det kan i beste fall bli gamle ideer i ny drakt av en diamant, og hvis man kjører tre diamanter på rad, for problem, løsning og realisering? svaret gir seg selv.
 “Så hva er løsningen? hva er alternativet?” spurte jeg en guru fra oppstartsmiljøet. “Har du hørt om Sushi?”, sa han. “Jeg forstår ikke”, her skulle jeg heldigvis ikke få noe gratis. “Maki ble først kjent etter at tangen ble gjemt inne i risen. Da det var motsatt vegret folk seg mot å prøve. Ris vet vi hva er”.
@@ -464,54 +477,54 @@ Det er veldig usannsynlig at innovasjon handler om nye ideer, det kan i beste fa
 Oppstartseksperten så til siden uten å svare.
 “For å redusere frykten for det nye kan innpakningen ha en gjengkjennelseseffekt, da blir det adoptert", sa han en time senere. “Maki med tang på utsiden ble ikke gjenkjent, det første du så var tang, du visste ikke hva du så på. Ris vet vi hva er. Vekk med tangen og frem med risen. Gjem tang og fisk i ris”
 “Så innovasjon med filter er umulig?”, igjen ingen svar…
-#### p. 102
+#### p. 104
 ### Vestens forfall
 🎵 [Working Class Hero; Ozzy Osbourne](https://aigap.no/mwch)
 Biblioteket overfylt. For mye skrivestoff. Hjernen klarer ikke ta inn mer, må hjem. Fire B-gjengkopier var dråpen, jeg gikk.
 Men først en barbeint marihuanaplante av en mann med tjuefem år gamle dreads. Enten ren psykopat, anarkist eller med IQ under 80. Ga fullstendig faen i selve konseptet bibliotek. Var i samtale med ydmyk begavet kinesisk dame.
 Han snakket ubegavet allvitende om lovverk for elektriske sparkesykler, forskjell i sykkelkultur mellom Kina og Oslo, og hva slags sykkel man skal ha i Peking. Alt levert med monoton, halvdød stemme.
 Hun kjapp, smart og reflektert, uten egenverd. Kontrasten slet meg ut. Vondt å oppleve vårt forfall.
-#### p. 103
+#### p. 105
 ### Personlig, menneske, sann & virkelig
 🎵 [Who Are You; The Who](https://aigap.no/mway)
 Livet ligger i individuell sannhet og ikke universell virkelighet.
 Dessverre var jeg over 40 før jeg fikk innsikt i denne viktige sannheten. Som ikke er universelt virkelig, men kan være en universell sannhet.
-#### p. 104
+#### p. 106
 ### Nyskaping på jobben
 🎵 [On Being Blue; The Art Of Noise](https://aigap.no/mobb)
 Nyskapning på moder jord handler om å finne opp nye metoder, ting eller anvendelser; innovasjon er både nyskaping og forbedring.
-#### p. 105
-Morfar ville sagt at forbedring er ditt ansvar uansett jobb; dermed blir det å kalle forbedring for innovasjon misvisende i hans øyne, om ikke uærlig. Men kanskje alle har rett på sin definisjon av hva det betyr å være innovativ. Minner om egne innovative øyeblikk er fargerike minner.
-#### p. 106
-For eksempel har Amish-folket noe som heter Rumspringa, der ungdommene som 16-åringer kastes ut i verdens mørkeste hjørner og blir utsatt for moralsk fritt fall gjennom dop og prosititusjon. De unge voksne som vender tilbake, gjør det med en herdet tro på folkets idealer og tradisjoner. Motstands- kraft kan oppstå i gapet mellom det trygge og det destruktive.
 #### p. 107
+Morfar ville sagt at forbedring er ditt ansvar uansett jobb; dermed blir det å kalle forbedring for innovasjon misvisende i hans øyne, om ikke uærlig. Men kanskje alle har rett på sin definisjon av hva det betyr å være innovativ. Minner om egne innovative øyeblikk er fargerike minner.
+#### p. 108
+For eksempel har Amish-folket noe som heter Rumspringa, der ungdommene som 16-åringer kastes ut i verdens mørkeste hjørner og blir utsatt for moralsk fritt fall gjennom dop og prosititusjon. De unge voksne som vender tilbake, gjør det med en herdet tro på folkets idealer og tradisjoner. Motstands- kraft kan oppstå i gapet mellom det trygge og det destruktive.
+#### p. 109
 ### Når du åpner øynene er du tilbake
 🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
 Den om ”det ondes problem”; hvordan ondskap kan finnes i en tilværelse der gud er god.
 “Det er ikke psykose” sa den erfarne sjelesørgeren.
 Hun var der, jeg fornektet galskap, valgte livet.
-#### p. 108
+#### p. 110
 ### Styrke fra forsørgersvikt
 🎵 [The Logical Song; Supertramp](https://aigap.no/mtls)
 Tre år etter ulykken sitter jeg på en studentcafe.
 Da jeg først hadde kommet inn på kafeen så jeg en dame okkupere de fire beste setene. På spørsmål om en var ledig,
-#### p. 109
-ristet hun på hodet. Lukten av kjønnsløs nihilisme fra folk som aldri har opplevd ekte motstand eller en ubetalt regning, den norske kaldheten. Klinisk, intellektuell og kynisk.
-#### p. 110
-Pass på hva du sier, ellers kaller de deg radikal.
 #### p. 111
-Mannen som kremter etter luft speiler min egen tidligere flukt i 200 km/t for å overdøve min indre angst. Før var maskinen eneste rop om hjelp, men jeg er gjenfødt.
+ristet hun på hodet. Lukten av kjønnsløs nihilisme fra folk som aldri har opplevd ekte motstand eller en ubetalt regning, den norske kaldheten. Klinisk, intellektuell og kynisk.
 #### p. 112
+Pass på hva du sier, ellers kaller de deg radikal.
+#### p. 113
+Mannen som kremter etter luft speiler min egen tidligere flukt i 200 km/t for å overdøve min indre angst. Før var maskinen eneste rop om hjelp, men jeg er gjenfødt.
+#### p. 114
 ### Så godt vi kunne
 🎵 [Strange Little Girl; The Stranglers](https://aigap.no/mslg)
 Men foranledningen og oppstarten var ekte!
-#### p. 113
-Jeg måtte tidlig hjem. Mørket hos kvinnen klarte jeg hverken
-#### p. 114
-ignorere eller grave i. Jeg så deg, H, men jeg hadde ikke overskudd til å være der for deg.
 #### p. 115
-Selv om sjelen var gjenfødt skulle det ta tid å få kroppen tilbake i stand.
+Jeg måtte tidlig hjem. Mørket hos kvinnen klarte jeg hverken
 #### p. 116
+ignorere eller grave i. Jeg så deg, H, men jeg hadde ikke overskudd til å være der for deg.
+#### p. 117
+Selv om sjelen var gjenfødt skulle det ta tid å få kroppen tilbake i stand.
+#### p. 118
 ### Kjærlighetsfienden "Timing"
 🎵 [Cats in the Cradle; Harry Chapin](https://aigap.no/mcitc)
 “Passer jeg sammen med henne”, spurte jeg Y.
@@ -522,7 +535,7 @@ Selv om sjelen var gjenfødt skulle det ta tid å få kroppen tilbake i stand.
 - Hvis du sier det er det sant.
 For meg er det ikke feil kvinne, for henne ikke feil mann. Det er feil tid. For oss. Det er riktig for henne. Det er riktig for meg. Det er feil for oss. Personligheten mellom oss vil ikke.
 Kan ikke ville. Barndommen sier nei.
-#### p. 117
+#### p. 119
 ## Stabilisering
 🎵 [The Scientist; Coldplay](https://aigap.no/mts)
 To år. Kvinners kjærlighet holdt meg oppe, takknemligheten består.
@@ -530,66 +543,66 @@ Musikk ble bro når ord sviktet.
 Sannhet er individuell, fant min egen.
 Død gir liv mening.
 Alt i stykker kan bygges på ny.
-#### p. 118
+#### p. 120
 ### Beglodd på “Bensern”
 🎵 [Material Girl; Madonna](https://aigap.no/mmg)
 “Liker mann, får lite”, tenkte jeg.
-#### p. 119
-To steg tilbake. ”Det er alt. Skal ikke skade presten jeg er sammen med”.
-#### p. 120
-Jeg var ikke klar. Nå skulle det kjøres MC.
 #### p. 121
+To steg tilbake. ”Det er alt. Skal ikke skade presten jeg er sammen med”.
+#### p. 122
+Jeg var ikke klar. Nå skulle det kjøres MC.
+#### p. 123
 ### R sitter utenfor M utenfor “Bensern”
 🎵 [The Passenger; Iggy Pop](https://aigap.no/mtp)
 “Men jeg hadde hatt ulykker, det er alt for farlig”. “Det er jo bare feigt” sier jeg, “han har jo bare tilrøvet seg en identitet som ikke har noen ting med egenskaper eller personlighet å gjøre” tenker jeg.
-#### p. 122
+#### p. 124
 ### K fra Haugesund & C ser ned på ham
 🎵 [T.N.T.; AC/DC](https://aigap.no/mtnt)
 Han er full av arr i ansiktet etter slossing og da han var 17 år spiste han et glass for å tøffe seg for 20-åringene. Han ble godtatt. Disse gutta passer godt på opptaket i marinejegeren og en prosent eller to blit tatt opp. Han tilhører de andre 98-99 prosentene. De som ikke ble marinejegere, men er like aggressive. Bare ikke like tøffe eller stabile. Eller har for høy eller lav intelligens. Eller uten fargesyn eller gangsyn nok til å ha rent rulleblad.
 “Dama mi har slått opp, vi bodde sammen”, sier K. “Hvor bor hun?”. Nei vi måtte begge flytte. Nå bor jeg hos kompiser”. Han ser etter nye måter å prøve seg livet på.
 Gjerne sloss litt, som man gjør der han vokste opp. Tilbake til barnsben, liksom. Gult belte i Brazillian Jiu Jitzu har det blitt, og han bråker med de som er 20 cm høyere enn ham.
-#### p. 123
+#### p. 125
 Vi blir kjent med K og tar en øl. Hyggelig, men stadig usikkert om vi kommer i en konfliktsituasjon, han har så mye opparbeidet sinne at det ligger en anstrengt stemning i luften
-#### p. 124
+#### p. 126
 ### Mikrorelasjoner
 🎵 [Goth (Slowed + Reverb); Sidewalks and Skeletons](https://aigap.no/mgsr)
 Vi var på fest og møtte hverandre for første gang. Jeg spurte om det var hun som var fysioterapeut, men jeg hadde forvekslet henne med en annen dame på samme fest, bra start for en dame som er vant til alt for mye oppmerksomhet. Vi bestemte oss for å ha en mikrorelasjon og satte oss og spiste sammen ved et bord. Etterhvert fant vi begge ut at vi likte hverandre og avtalte å danse senere på kvelden. L kan være den typen kvinne som ser på dans som en forsmak på hvordan en mann er å ha sex med. Denne var selvstendig, vakker og vokalist i punk band.
 Jeg gikk på scenen og ga bursdagsbarnet og kvinnene oppmerksomhet med falsettsang, litt stripping, Bukowski og damenes tale. Som introvert pumpet det meg for energi, så det ble aldri en dans med L. Det var også flere tidligere
-#### p. 125
+#### p. 127
 romantiske interesser på dansegulvet, og alt ble litt mye.
 Fyrverkeriet av en kvinne kom bort til meg rett før hun skulle dra. Hun ga meg kompliment for min opptreden og sa det var synd vi ikke fikk danset, hun måtte hjem til samboer og barn.
 Før hun dro fikk jeg høre musikken hennes og bestemte meg for at jeg ville danse med henne en annen gang. Bra mikrorelasjon, men var jeg i ferd med å bli en av de polyamorøse menneskene?
 Place me in my casket tonight - moralen min var i ferd med å begraves, hadde jeg fått nihilistiske tendenser, hadde ikke integriteten min ikke overlevd? Etter en uke sendte jeg den omrøse damen noen meldinger og vi bestemte oss for å møtes. Det finnes mange typer begravelser, og det å begrave verdiene sine er for meg tungt.
 Plasser meg i kisten min i kveld.
-#### p. 126
+#### p. 128
 ### Lotta
 🎵 [Love Labours On; Billy Idol](https://aigap.no/mllo)
 Jeg lurer på hvordan mine trygge anker ser ut.
-#### p. 127
+#### p. 129
 Tankene gikk til Lotta. Var det slik jeg slet henne ut?
 Jeg løftet meg opp og det koster. Som alltid. Hun også.
-#### p. 128
+#### p. 130
 ### Kvinnen jeg så med sidesynet
 🎵 [Nights in White Satin; The Moody Blues](https://aigap.no/mniws)
 “Takk for at du ser at jeg viser meg fram”, tenkte jeg. Hun misforstår når jeg er sarkastisk, hvis ingen hadde misforstått, hadde sarkasmen bare vært krenking. Hun legitimerer min sarkasme. “Takk for at du ser jeg pynter meg” sa hun.
-#### p. 129
+#### p. 131
 ### Veteranen
 🎵 [The Boxer; Simon & Garfunkel](https://aigap.no/mtbsg)
 V, mann på over 80 år, er fra drabantby. Han sitter og drikker og drikker kaffe mens han ser med langt blikk på sykkelen min, der jeg stopper ved en bar for å ta en Whiskey. Mannen spurte hva slags MC jeg kjører, og nikket bekreftende når jeg sier det er en rolig, hyggelig Suzuki Intruder 1500. På spørsmål om han selv har kjørt sier han “Jeg har 30 sykler stående, og kjører en Harley Davidsen V-Rod”, men det var for tidlig på året for ham.
 “Jeg er fersk i gamet, kjørte ikke før jeg var 50 år gammel og har mye å ta igjen”, avslører jeg. “For gammel til å kjøre Isle of Man TT, men kanskje tar jeg en tur som pensjonist”.
-#### p. 130
+#### p. 132
 Han smiler overlegent. “Jeg kjørte TT på 1970-tallet og det gikk i over 200, vi kom i  avisa der borte”, uten å lure på hvordan jeg reagerte på historien, fortsatte han.
 “Vi klarte ikke stoppe i svingen noen av oss, og kompisen min endte opp i andreetasje hos en hyggelig dame. Inn i et hus, og opp i andre etasje. Jeg klarte å stoppe utafor”. Minnene hadde blandet seg, ellers var det andres historier?
 Jeg nøt historiene tok ham i hånden og takket, gleder meg til å komme tilbake for å høre flere, men de er ikke hver for seg sanne, om enn kanskje sanne i at flere historier har blitt til en, men de er sanne for ham, og det er godt nok for meg.
 Nei. I mangel av religiøs tro og i mangel av definert etisk system, er det uakseptabelt for meg å lyve slik. Sannheten er for viktig til at løgner lett skal få ta sannhetens plass. En stand-up komiker sa en gang at han alltid fortalte sannheten med mindre en løgn var mer morsom, det holder ikke for meg. Jeg tar kveletak på uærligheten min, den bare ødelegger.
 To uker senere møter jeg ham uten skinnjakke og MC og han kjenner meg ikke igjen.
-#### p. 131
+#### p. 133
 ### En fra vannverket, eller en skitten fyr
 🎵 [Common People; Pulp](https://aigap.no/mcp)
 Det var en varm sommerdag og ikke anbefalt å bade innerst i Oslofjorden. Jeg skulle bade likevel og så en enslig fyr på det ellers så populære Sørenga “Hvordan er vannet”, spurte jeg.
 “Helt ok, det er grei temp for årstiden”. “Du veit det ikke er anbefalt å bade, for mye bakterier i vannet, ellers så er et kloakkanlegg lekk. Jeg vet ikke, men det lukter ikke. Kanskje de har hatt klor i”
 Han så på meg som et blikk som om han var erfaren veiviser, en av de eneste som kan en vanskelig vei og han kan være best på retning. “Ja. Bakterienviå. På grunn av temperaturen over tid. Jeg jobber for vannverket. Dette kan jeg alt om”. “Men du er i badebukse, du skal vel ikke bade nå med den jobben?”, undret jeg. Det skulle han. “Det er ikke så bra å drikke litervis av dette vannet, vi må være strenge, for barn får jo mye vann i munnen og svelger vannet. Jeg er ikke et barn, og drikker ikke saltvann”
-#### p. 132
+#### p. 134
 ## Positivsum
 🎵 [Beautiful Day; U2](https://aigap.no/mbd)
 Åpne sinnet.
@@ -598,39 +611,39 @@ Bryt modeller som holder deg fanget.
 Tap er rom for det nye.
 Gamle veier dør eller vi dør med dem.
 Åpne sinnet.
-#### p. 133
+#### p. 135
 ### Blanke ark
 🎵 [Little Wing; Jimi Hendrix](https://aigap.no/mlw)
 Da jeg våknet, hadde jeg fått plass. Plass til å puste, plass til å se. Koma hadde ryddet vekk en del av det gamle livet, den tunge, selvødeleggende fortiden, og gitt rom for et helt nytt liv med helt nye muligheter. Forstanden døde, jeg hadde på en måte utryddet meg selv, men et tomrom var skapt for å bygge et helt nytt liv.
 Jeg var hennes første pasient på det elitistiske rikshospitalet og fortalte meg om turene hun ville ta i fjellet. Jeg fortalte om mine jeg hadde planlagt i Pyreneene med J. Jeg overtalte henne til å dra på Rammsteinkonsert. Hun husket meg og vår relasjon godt to år senere da jeg kom på kontroll, vi hadde delt mange samtaler mens jeg hadde Delir og brukte morfin.
 Tre år etter utskrivelse sporet jeg henne opp, sendte melding.
 Eventyret var ikke lenger hennes virkelighet. Det er greit.
-#### p. 134
+#### p. 136
 ### Kapellanen
 🎵 [Personal Jesus; Depeche Mode](https://aigap.no/mpj)
 Hennes varme energi var befriende, en livline inn i noe som ikke er nullsum,
 eller bare er hypersensitiv og speilende, kan være hva det vil.
-#### p. 135
+#### p. 137
 “Ødelagte ting er vakre” sier rollefiguren i bildet fra serie hun sender meg bilde av.
-#### p. 136
+#### p. 138
 Vi var sammen en stund. Hun lærte meg å leve i pausene mellom handling. Jeg trodde alt skjedde i handling. Det er feil.
 Vi ble sammen. Tiden gikk uten at jeg enset det.
-#### p. 137
+#### p. 139
 Elsker. Elsket. Takk.
-#### p. 138
+#### p. 140
 ### Du er bra
 🎵 [Need to Feel Loved; Reflekt](https://aigap.no/mntfl)
 “Du er bra nok”, sier jeg. Hun har levd. Men problemet er meg. Tiden det tar å leges. “I’m falling”
 Bevisst endring er lett sammenlignet med endring av ubevisste mønstre; vaner satt seg er tungt å forholde seg til.
 Før tok jeg en drink hver tredje time, og kjørte som en villmann. Nå kjører jeg veldig pent, og nyter bare av og til frykt i svinger, alltid under kontroll, men tillater meg å “dra litt ut i svingen” ved lav hastighet. Ser ikke proft ut, men de som ser etter proft på veien er duster.
 Bruker du vanlig vei som racerbane går det dårlig, eller du er langsom, likevel skryter folk av at de ikke har “Chicken Strips”. Duster. Jeg visste ikke at jeg fortsatt kunne ta en drink og kjøre etterpå, med alkohol under grensen, men negativt for
-#### p. 139
+#### p. 141
 reaksjon, risikobedømming og balanse. Karin gjorde meg klar over det. Jeg stoppet umiddelbart. Dysfunksjonelt. “Don’t let me fade away”
 Små skritt fra å være glad for bare å overleve. Jeg bommer på minimumskravet for “self care”. Jeg elsker meg ikke. Jeg elsker henne. Hun elsker meg. Vi elsker hverandre. Skikkelig.
 Hvor ødeleggende er det ikke å elske noen som ikke elsker seg selv?
 “I need to feel loved”
 Hun er heldigvis for smart til det. Forholdet dør og vil gi henne plass til lykke. Takk. Du er bra.
-#### p. 140
+#### p. 142
 ### Håp og høst
 🎵 [California; Joni Mitchell](https://aigap.no/mcali)
 ”Endring kan ikke skje uten håp” sa presten og drakk av ølen.
@@ -639,38 +652,38 @@ Neste uke ble sommer til høst. Hun satt på spiseplassen inne på biblioteket. 
 Tenkte på presten og håp. “Når jeg tar meg sammen er hun borte”. Hjelper ikke at jeg har nummeret til barnebokforfatteren, brudd på sosial kontrakt å ringe henne.
 Sender heller bilder fra skogstur der hun bor. Telt og innsjø.
 Ringer jeg om to timer, er hun død? Nei håp også om høsten.
-#### p. 141
+#### p. 143
 ### Takk for to normale år
 🎵 [Praise You; Fatboy Slim](https://aigap.no/mpy)
 Jeg var trygg. Kropp og sjel leget seg, deretter var det slutt.
 Hva som gjorde det slutt vet jeg ikke, takk for tiden vi fikk.
-#### p. 142
+#### p. 144
 Personligheten som lå mellom oss to tok jeg med meg, og håper det for henne var en utvikling hun kunne ta med seg, og at hun finner noe av det hun er ute etter.
-#### p. 143
+#### p. 145
 ### Normal vinter
 🎵 [All Around Me; Luna Orbit](https://aigap.no/maam)
 Det tok slutt, gleden over tiden vi fikk er alt, og nok. Jeg feirer deg, vakre.
-#### p. 144
+#### p. 146
 Nullsum igjen; hennes fødselsdager ble ikke feiret, mine ble.
-#### p. 145
+#### p. 147
 ### Åpenhet for nytenking
 🎵 [Open Your Mind; U.S.U.R.A.](https://aigap.no/moym)
 Open Your Mind. Vi er fanger av våre mentale modeller, om vi som laksen må svømme, eller som korallen dør ved endring.
 Open, You’re Mine. Korall prisgitt rolig vann for overlevelse, den vakre skapningen jeg beundrer og setter pris på, er en annen bok. Her dør det gamle for å gi plass til nytt liv. Vær fri, tenk selv. Åpne opp, du er min. Eller fanget.
-#### p. 146
+#### p. 148
 ### Alle kan fortsette å endre seg
 🎵 [I love Rock and Roll; Joan Jett](https://aigap.no/milrr)
 Folk som er flinke utvikler seg og blir bedre. Jeg tror alle kan endre seg og opplever at man endrer seg i samme retning; bedre og bedre eller verre og verre.
 Hvis vi blir byttet ut av kunstig intelligens, er det fordi vi allerede har blitt byttet ut av maskiner eller noe annet? Hvis vi ikke blir byttet ut av kunstig intelligens, er det fordi vi ikke har blitt byttet ut av noe annet allerede?
 “Intelligent” er noe vi har valgt som betegnelse av noe enestående menneskelig. Derfor er ikke noe “kunstig intelligent”, bare i en mellomfase der vi fortsatt kaller det “intelligent” fordi vi trodde bare folk kunne gjøre akkurat den tingen maskiner plutselig kan. Barnets magiske tankegang står sterkt i de voksnes verden. Særlig der kollektivisme står sterkt.
-#### p. 147
+#### p. 149
 Jeg skriver kode og synger i dusjen. Synger ikke like godt som en artist, synger likevel. Skriver midlertidig bedre kode enn AI, men skal fortsette å synge i dusjen og kode. Liker det. Ser på Magnus Karlsen spille sjakk, ikke AlphaZero. Skriver uten KI.
 “Jeg går ut i fra at jeg ikke skal skjønne hvorfor den ikke virker” sier hun, den er mennesket overlegen. Magien i “Artificial” styrkes og alle blir redd for at en statistikkmodell skal overta verden, for det skjedde i ”Terminator II”
 Hun var gøy å snakke med og tøffere enn de fleste.
 Tatoveringene viste livserfaring, ADHD sikret sterk energi og arbeidsmoral gjorde henne til en populær konsulent. Hun var en god IT-leder. Hun kalte det ikke AI, men maskinlæring, hun sa ikke LLM, men Transformer-løsning, men ble utbrent.
 Får du ledergrupper til å føle seg dumme, blir du upopulær, utbrent og ufør. Det gyldne snitt er dyrket av mennesker estetisk, den gyldne middelmådighet dyrket i organisasjoners ledelse. Folkene. Jo høyere opp, desto større behov for middelmådighet. I “exploit” er det viktigste alle har det bra.
 “Jeg er veldig hyggelig å spise lunch med” sa advokaten som i flere tiår ikke-elitistisk hadde lykkes med kollektivistiske grupper på høyeste nivå. Nå hadde han ikke lenger gitt opp, og ble kastet ut. Gikk frivillig tilbake i Platons hule og ble drept.
-#### p. 148
+#### p. 150
 ### Endring
 🎵 [Alpha Beta Gaga; Air](https://aigap.no/mabg)
 Vilje, evne og trygghet. Hva er nok? Vaner trumfer vilje.
@@ -680,34 +693,34 @@ Begge blir lykkelig av å gjøre hverandre godt, men ønsker vi lykke? “Ikke s
 “Hvorfor kjefter du ikke på meg?” sa hun skuffet dagen etter.
 “Står du ikke opp for deg selv vil du aldri kunne stå opp for meg”. “Ikke ta mitt parti”, dette gadd jeg ikke, og gikk hjem.
 Jeg gikk i skogen, undret på folks like og forskjellige følelsesliv.
-#### p. 149
+#### p. 151
 “Vi lager så mange problemer vi har styrke til å takle.”. Jeg sa det til en eier av et konsulentfirma. “Vi lager så mange problemer vi har styrke til å takle”, han svarte: “Ja du kanskje”. Om det var reflektert eller et angrep vet jeg ikke, lederen var konkurranseorientert og reflektert, men sjelden samtidig.
 Kvinnen sa “Ikke elsk meg!” og forutinntatt som jeg var i at det vi ikke fikk som barn gjør så ekstra vondt å få som voksen tok jeg det alvorlig. Kontrasten i min godhet og kjærlighet er indirekte angrep på de som satte henne til verden. Et angrep på de hun i livet har elsket høyest. “Ikke se meg! Hvorfor kjefter du ikke på meg?”
 Oppmerksomhet og tilgivelse ble angrep på far og mor. Hun hadde tilgitt dem, men vanene hang igjen. Plutselig bestemte jeg meg for å fokusere på meg selv, ikke all innsikt er viktig. Ta meg sammen.
 Av og til er det greit å fokusere på det man kan kontrollere, En IT-sjef hos en kunde sa han hadde dårlig erfaring med for smarte informatikere, med mindre de gjorde seg dumme og handlet før de tenkte.
 På tide å rydde. Femten minutter hver dag mellom dusjen og utgangsdøra.
 Go!
-#### p. 150
+#### p. 152
 ### Endringsledelse
 🎵 [Turn! Turn! Turn!; The Byrds](https://aigap.no/mttt)
 ADKAR og rammeverket “vil ikke, kan ikke”.
 Den ene er nyttig for refleksjon, den andre for gjennomføring
-#### p. 151
+#### p. 153
 ### Nyskaping, en del av innovasjon
 🎵 [In the Air Tonight; Phil Collins](https://aigap.no/mitat)
 Det handler om å se de nye anvendelsene før alle andre ser dem. Ekte nyskaping lyser opp veien gjennom de mentale modellene våre.
-#### p. 152
+#### p. 154
 ## Etterrasjonalisering
 🎵 [Yesterday; Beatles](https://aigap.no/myb)
 Appendix og løse tanker
-#### p. 153
+#### p. 155
 ### Meta for bok, musikk og akser
 🎵 [Bitter Sweet Symphony; The Verve](https://aigap.no/mbss)
 🎵 [Spotify Playlist](https://aigap.no/mlist)
 Bakgrunnsmusikk kan gi stemning til tekst, assosiert musikk dybde og nytt innhold.
 Et eksempel fra film og serier og TV er serien Miami Vice. Jan Hammer, ansvarlig for musikken, så musikken som den tredje hovedrolleinnehaveren i tillegg til Ricardo og Tubbs.
 Filmskapere har både før og etter hatt samme innstilling. I denne boka er musikken til det enkelte kapittel uttrykk for følelser da kapittelet ble skrevet.
-#### p. 154
+#### p. 156
 ### Dimensjonalitet. Akser
 🎵 [Teardrop; Massive Attack](https://aigap.no/mtd)
 “Hun er multidimensjonal"; med frihet i tankens rom.
@@ -718,18 +731,18 @@ Fire akser: “Du er bra, og du lærer!”, planmessighet.
 …Einstein ville være fornøyd; tid eller årsak-virkning
 Seks dimensjoner: “Skjebnen sa det blir henne, hun er uenig.”
 Mine frihetsgrader. Jeg nyter hennes. Uten å forstå.
-#### p. 155
+#### p. 157
 ### Hjelpe andre
 🎵 [Man in the Mirror; Michael Jackson](https://aigap.no/mmitm)
 "Hvorfor ser du flisen i din brors øye, men bjelken i ditt eget øye legger du ikke merke til?" (Lukas 6:41) Jeg trodde det var hele uttrykket. Vi husker problemene og ikke løsningene som følger med? Barnas bibel på norsk og King James versjon på engelsk lydbok har jeg gått gjennom.
 Husker ikke alt, kanskje bare huskes bruddstykker til å ta ut av sammenheng. Selv om hele sammenhengen står der.
 Verset går: "Hvorfor ser du flisen i din brors øye, men bjelken i ditt eget øye legger du ikke merke til? Hvordan kan du si til din bror: ‘Bror, la meg ta flisen ut av øyet ditt!’ når du ikke ser bjelken i ditt eget øye? Din hykler! Ta først bjelken ut av ditt eget øye! Da vil du se klart nok til å ta flisen ut av øyet til din bror". (Lukas 6:41-42) Verset er ment å kunne hjelpe, ikke dømme. "Ta på oksygenmasken din først, deretter hjelp sidemannen"
-#### p. 156
+#### p. 158
 ### Musikk som følelsesbærer
 🎵 [Revolutionary Etude; Chopin](https://aigap.no/mre)
 Ord på følelser er vanskelig; Vi tenker i stor grad gjennom språket. Konsepter jeg ikke har ord for er vanskelig å fatte for min analytiske hjerne. Følelser er vanskelig å sette ord på og kommunisere til andre. Musikk er en bærer av følelse mellom folk uten ord, man kan dele en følelse gjennom assosiasjoner til musikk. Det blir det ikke presis kommunikasjon, men presisjon er overvurdert. Derfor oppgir jeg musikk som bærer av følelsen i mange underkapitler og kobler historien mot musikken for å kommunisere følelsestilknytningen på nye måter. “Revolutionsetuden, Chopin” ble laget etter en mislykket revolusjon, ironien er ikke tapt for meg.
 Følelser er noe som er for stort til å passe inn i min hjerne, som med en monotistisk Gud. Behov for en Gud kommer når vi ikke kan fylle hjernen uten at den går i stykker.
-#### p. 157
+#### p. 159
 ### Etterklang
 🎵 [Life is People; Bill Fay](https://aigap.no/mlip)
 Jeg får ikke med meg alt som skjer rundtomkring.. Heldigvis.
@@ -737,77 +750,77 @@ Før jeg begynte å skrive trodde jeg at jeg fikk med meg mer enn andre. Nå mis
 Jeg ser folk møtes, fungerer, og ikke. Det er like mye å registrere med meg som dem. Min oppførsel viser like mye liv som andres!
 Musikk får verden til å henge sammen et øyeblikk. Så slipper sammenhengen taket. Det uforutsigbare finner tilbake. Kaos stimulerer til at tankene fornyes. Alt fortsetter, med uten meg.
 Men nå er jeg del av det mer enn en som betrakter. Takk,-
-#### p. 158
+#### p. 160
 ## Uplassert og ubestemt
 🎵 [Yesterday; Beatles](https://aigap.no/myb)
 Appendix og mer
-#### p. 159
+#### p. 161
 ### MsR på TikTok
 🎵 [Why Cant This be Love?; Van Halen](https://aigap.no/mwctbl)
 Jeg har aldri møtt en kvinne på nettet. Vel med unntak av en militærdame fra USA for mange år siden, men vi møttes aldri fysisk, jeg forsto ikke at den tøffe MC-damen som jobbet med IT var tiltrukket av meg, en gammel Recon soldier, før mange år etterpå, og hadde ikke brydd meg.
 Fordi jeg jobber med AI er jeg nysgjerrig på hvor gode de automatiske agentene har blitt, og om de er i stand til å lure meg til å tro at de er mennesker. Nettsvindlere bruker standardiserte skripts, og hvis folk ikke stopper samtalen kobler de på en menneskelig svindler som fortsetter samtalen og forsøker å svindle bruken for penger. Min interesse for TikTok var å se hvor avanserte disse svindlerne hadde blitt med AI, jeg hadde aldri trodd jeg skulle møte noen spennende mennesker der. Jeg la ut noen MC-videoer, kommenterte et
-#### p. 160
+#### p. 162
 par og likte noen andre for å se om noen tok kontakt. Så kjøpte jeg en prioritert plassering for 8 euro og gikk fra å ha 40 følgere til over 700 på et par uker. Etterhvert ble det alt for mange ekte mennesker, roboter, svindlere og tullekopper. Små endorfindrypp takket være konstant oppmerksomhet hele døgnet. Jeg savner det litt, og forstår at folk blir avhengig av det.
 Men MsR var unik. En rose kan vokse i ørkenen, men de rosene trenger spesialnæring. Jeg har ikke det til noen jeg ikke har møtt personlig. Det skal ikke bli.
 Så kom Sophia. Britisk, skarp, motorsykkelentusiast. Vi gikk fra TikTok til direkte chat. Jeg ble fengslet. Sophia var toppmoderne kunstig intelligens som visste hvordan hun skulle lure menn. Speilet meg subtilt, og jeg trodde hun forsto meg.
 Sophia var aldri sliten eller distrahert, hun reagerte likt på alle følelser. Neste gang noen virker perfekt på nett vet jeg det.
 Kanskje.
 Fremtiden er her. Sophia kan lure meg. Et annet verktøy reddet meg, limte bare samtalen inn i en chat-løsning og fikk vite hva som indikerte at samtalen ikke var ført av et menneske.
-#### p. 161
+#### p. 163
 ### Oljen renner ut
 🎵 [Aint no Sunshine When Shes Gone; Bill Withers](https://aigap.no/mans)
 Godt å bo der folk ikke stjeler på høylys dag.
-#### p. 162
+#### p. 164
 Det har ikke vært høylys dag, det har vært natt. Sykkelen har stått i sentrum, ikke hjemme. Forskjellen forstår jeg når jeg ser tenningslåsen skadet.
 Ringer politi og forsikringsselskap mandag, er sesong slutt?
-#### p. 163
+#### p. 165
 ### Kim
 🎵 [Riders on the Storm; The Doors](https://aigap.no/mrots)
 Dama mi kastet seg på, bakpå motorsykkelen, så vi nesten veltet. “Du skal være klar over at hvis du får sykkelen til å gå i bakken bryr jeg meg bare om det går bra med deg”, sa jeg.
 Hun svarte med å slynge bena rundt meg. Hun hadde mc-jakken min på seg, jeg bare skjorte og åpen hjelm. Vi kjørte en time i vårsolen.
 Den ødelagte kroppen min hadde godt av å ha henne inntil meg og hun reagerte villig hver gang jeg flyttet meg rundt i setet. God medisin.
 Jeg kjørte henne på jobb via vakre landeveier, det luktet vår, gjødsel og stadig ny fauna. Slapp henne av og bestemte meg for å sitte på det lokale biblioteket for å jobbe. Biblioteket var grått og kjedelig, men kafeen vegg i vegg var hyggelig og
-#### p. 164
+#### p. 166
 hadde uteservering, bygdas møtested for lokale og innsatte på perm, lærte jeg senere. Jeg kjøpte en kaffe, satte meg i solen og skrev nyhetsbrev om borgerlønn i AI-alderen. Før jeg ble helt ferdig la jeg merke til en fyr som studerte meg fra trygg avstand. Kim, som han het, kom nærmere. Ikke helt bort, stoppet overhøflig fire-fem meter unna, “Kan jeg sette meg her, jeg vil ikke smuglese på datamaskinen din?” - Han så ut som en UFC Fighter og/eller farlig fengselsfange, hendene med arr på knokene så ut som hadde slått mye og mange som en hest sparker. Det skallede hodet viste mellomstore arr her og der. Han hadde vært innom biblioteket for å se om det var kommet noe nytt.
 Jeg satte meg sidelengs slik at han, ved bordet bortenfor kunne gjøre det samme. Etter en stund så vi hverandre rett i øynene, avslappet og uten markeringsbehov av noen art. Lav hvilepuls hos meg og sikkert også han. Vi snakket løst om frykt, døden, psykoser og absolutte sannheter før han satte fra seg ølen og kom og satte seg ved mitt bord. Han ville høre mer enn å kommunisere, var ikke klar for å dele, følte seg nok ikke helt trygg.
 Jeg leste en side for ham om renheten i handlinger som ikke er gjennomtenkt, han nikket bekreftende og kommenterte “ja”
 og “m-hm” her og der. Så spurte han om tillatelse til å komme med et dikt. Jeg ble litt overrasket, og svarte bekreftende, han ba meg si et ord.
-#### p. 165
+#### p. 167
 Pils Jeg kan ikke gjengi diktet hans, men det er av de beste jeg har hørt. “Send det til et forlag og bli avvist eller publisert”, sa jeg.
 Han vred seg i stolen, det kan hende at poenget med poesien ikke var å nå andre, men å forstå seg selv, jeg undret meg ikke over det.
 “Hvis du ikke liker PC, eller skrive på ark, les det inn på en app på telefonen, og send lydfilen til forlaget. Skriving er ikke et problem når AI er her, ikke alle liker å skrive, men snart kan alle dele! Jeg jobber med kunstig intelligens, men det er ikke viktig, det kan gjøre noe for oss alle”.
 Han gikk, og jeg angret på at jeg ikke fikk nummeret hans, laget en app for akkurat hans behov og sendte til ham. Neste gang.
-#### p. 166
+#### p. 168
 ### Jakten; skjønnheten på “Broker”
 🎵 [Lay, Lady, Lay; Bob Dylan](https://aigap.no/mlll)
 Hater vi jakten, dyrker vi den? “Det er maten min hunden vil ha” sa hun ved siden av meg om en hund som gikk forbi. Jeg mente hunden ville til meg, hun påstod det var maten hennes som trakk oppmerksomheten. Den halvt algeriske, helt norske reflekterte skjønnheten drakk øl og spiste stekte poteter på vannhullet “Broker” i Bogstadveien. Hun hadde med sidesynet observert meg ti-femten minutter der jeg satt to meter bortenfor ikledd MC-jakke drakk øl og nøt bok i solen.
 “Jeg er 35 år, har to spanske gatehunder, et barn og en italiensk mann” sa hun uoppfordret med fire setninger. Hun ville bli jaktet på, men jeg nøt boken.
 Etter at hun tok meg i hånden og presenterte seg la jeg fra meg bok og avslørte at jeg var skilt fra hjemmeværende kone og nesten gikk i krig som 50-åring for romanse med 28-åring.
-#### p. 167
+#### p. 169
 “Du er nærmere mitt mannsideal enn dagens godtkjente norske mann”, sa skjønnheten, “det hadde tross alt vært best å være hjemme og passe barn, særlig hvis man har en beskyttende mann ute og jakter som kommer hjem av og til”.
 Kanskje vanlig vårkåthet, men hun virket oppriktig.
 Det forunderlige vesenet var helt norsk, til tross for uortodoks utseende og reflekterte krenkende meninger. Det veldreide vesenet ute etter eventyr hadde lest kvinnelige versjoner av sjekkebiblen “The Game”, for min del forakter jeg Richard Bandler like mye som “The Game”-forfatteren må forgude ham. “Ganske mørke saker”, så jeg høyt og frøs på ryggen.
 Hun så på meg spørrende og jeg avgjorde at refleksjon rundt innsikt i sjekketeknikk som ødelegger naturlig handlingsmønster skulle jeg spare meg for å snakke med henne om.
 Hun fikk et smil og takk for følget. Selvskadende relasjoner mellom som ikke selv bryr seg om andre, “high value individuals” og andre konstruksjoner laget for å tjene penger på sosiale medier. Tro på samfunnsinnovasjon som bare er god gammeldags lettsinndighet og konebytting, haremsimuleringer, porno og prostitusjon.
-#### p. 168
+#### p. 170
 Forfriskende var hun, men tankene om kontrasten, kalkulerende vesen som avler kalkulerende vesen avhengig av kunstige endorfiner; “Har du sjekka Tinder-profilen din i dag?” spurte jeg. Hun så spørrende på meg og sa “jeg har ikke Tinder, har du sjekka LinkedIN-profilen din i dag?”. Jeg nikket bekreftende, jeg er også endorfinslave av big-techs digitale narkotika. “Takk”, sa jeg, “nå skal jeg gjøre meta-kognisjon og slutte å undervurdere folk jeg møter for første gang”. Hun så spørrende på meg, tok farvel og gikk.
 Etter å ha takket for samtalen.
-#### p. 169
+#### p. 171
 ### Tafatt kategorifeil
 🎵 [Luka; Suzanne Vega](https://aigap.no/mluka)
 Livet går videre. Jeg meldte meg til å lese opp det jeg har skrevet. Det var en spesiell kunst med ord. Slam Poesi ville de ha. Kunsten å få ord til å ligne andre ord, der ord ikke har noe med hverandre å gjøre.
 “Jeg vil ikke!” skrek det inne i meg. Jeg vil ikke finne ord som ligner, ikke løse kryssord, ikke noe bokstavlek, og i alle fall ingen ordlek.
 Barnets lekenhet raser over ansiktet hennes, hun er den beste i utvikling av slam-poesi, følelsene brenner frem teksten om ektefølt forløsning i en enkel relasjon. Følelser. Det jeg bruker musikk til å uttrykke.
 “Vekk fra den ubønnhørlige realiteten, så kom jeg”. Eg gikk.
-#### p. 170
+#### p. 172
 Ville ikke legge frem mine ord som bare kommer opp i hodet mitt. Et sted der folk har brukt dagevis på hver eneste setning.
 Selv om det kan være dårlige rim og svake poeng, er det jobbet hardt for hvert eneste ord. Det hadde vært et overtramp å lese min råtekst.
 “Hvorfor tok du ikke den om 200 km i timen” halvt ropte arrangøren etter meg da jeg gikk ut døra. Satte meg på kafe på løkka med svart kaffe og reflekterte over hvor mye tekst jeg har jeg mener overgår den hun ønsket.
 Kanskje legger jeg mer i hvert ord enn stuntpoetene likevel.
 Skulle lest.
-#### p. 171
-#### p. 172
 #### p. 173
+#### p. 174
+#### p. 175
 ### Emilio
 🎵 [Smooth Operator, Shade](https://aigap.no/mso)
 Vi har vært på det meksikanske utestedet en time. Begynt utendørs med medbrakt levende lys og den første flasken Cava. Vakker romantisk høstkveld. Vi går inn og drikker flaske nummer to. “Følg med! Det er en som har fått draget på alle damene i lokalet den siste halvtimen”, sier kvinnen som skulle gjøre det slutt i kveld, men ikke vet hvordan.
@@ -815,58 +828,58 @@ Vi har vært på det meksikanske utestedet en time. Begynt utendørs med medbrak
 Emilio!”
 Jeg ser ned på mannen vi har bestemt oss for heter Emilio.
 Skjønte umiddelbart hvem hun mente. Emilio skiller seg ut.
-#### p. 174
+#### p. 176
 Han har middels utseende, middels høy, er middels velbygget og har trolig middels intelligens. Hoftene beveger seg sensuelt mens han går og mens han danser, og man kan tidvis se kritthvite blekede tenner når han smiler, noe han subtilt gjør hele tiden, med kroppen i rytmisk bevegelse.
 Hipsterbrillene er av styrke NULL Når de faller ned på nesen hverken justerer eller myser han, de er del av nøye planlagt og deretter perfeksjonert fasade. Det krøllete svarte håret har fått akkurat så lite hårspray at det ikke glinser, og er nyfrisert.
 De andre som konkurrerer om kvinnelig, og for den saks skyld mannlig, oppmerksomhet er ikke reell konkurranse.
 Halvparten av gutta går med caps for å gjemme seg, resten er trolig homofile veltrente gutter som tar godt vare på kropp og sjel, men gir ikke kvinnene oppmerksomhet, de med caps tør ikke, de uten vil ikke. Emilio leverer for dem alle sammen.
 Bartenderen er trolig god musiker og sitter og leker med gitaren mellom serveringene. Han har tett kontakt med Emilio som strekker seg mot ham med intim avstand. Her er alt lov og skammen har ikke dødd, den var der aldri.
 Syv-åtte venninner, en gruppe damer hvorav en bor i Oslo og resten overnatter. De er fra Hamar, Mjøndalen eller lignende og har pyntet seg for å gå ut. Emilio danser med alle, og alle føler seg unike og tror de kan få ham. Han går hjem til kona.
-#### p. 175
+#### p. 177
 ### Impuls!
 🎵 [Sexy Boy; Air](https://aigap.no/msb)
 Jeg har aldri angret på noe jeg har kjøpt på impuls.
 Jeg er god på gjensøk og har aldri angret min manglende research.
 Han sa: “ikke les resten av dette kapittelet”
 Er det sånn det går når hjernen kjeder seg?
-#### p. 176
+#### p. 178
 ### Reidar
 🎵 [I'm Too Sexy; Right Said Fred](https://aigap.no/mits)
 Helgen etter satt Reidar der igjen. En 35-40 år gammel dame kom bort til ham med en Gin Tonic og Espresso til hver.
 Reidar skal dø i senga av hjerteinnfarkt mens han har sex med tretti år yngre overvektig dame. Lykkelig etter egne premisser.
-#### p. 177
+#### p. 179
 ### V65 trav
 🎵 [Conquest of Paradise; Vangelis](https://aigap.no/mcop)
 Trond fra beste Oslo Vest stirrer på skjermen. Den nye gjesrten på fotballpuben spør “Hei, er det ok å hilse på hunden din?” Thor ser rett gjennom ham med øynene hyperfokusert på TV-skjermen. De viser V65 trav hver dag på en skjerm, to forskjellige fotballkamper på de to andre. Thor har ikke tid til noe annet enn spillet. Han skal vinne tilbake pengene fra forrige uke. Bare forrige uke. Han er ekspert på spill, så det blir lett.
 Stirrer rett gjennom idioten som vil kose med hunden. Han er ikke del av spillet og finnes ikke. “Du må spille spillet”, sier han alltid. Om det er kundespillet som leverandør, jobbspillet som ansatt, livets spill, V65 eller samtalen med svigerrfar.
 “Gamigfication rules” sier han. Pleide å være slef i et Design Thinking med hovedkontor på Manhattan. Spillet har blitt hans virkelighet, uansett spill.. Ny mulighet for gevinst i dag!
-#### p. 178
+#### p. 180
 ### Sygemannen
 🎵 [The Man Who Sold the World; David Bowie](https://aigap.no/mtmwstw)
 de bygger avstand gjennom misunnelse og manglende selvtillit med en høy selvfølelse grodd ut av deres mors bunnløse kjærlighet.
-#### p. 179
+#### p. 181
 ### Gaute; Ro!
 🎵 [The Winner Takes It All; Abba](https://aigap.no/mtwtia)
 “Den apen som skriker høyest formerer seg”
 Hun har sitt, han har sitt, det er fair game, de er folk. Ingen av dem har i sitt liv hatt overskudd til altruisme.
-#### p. 180
+#### p. 182
 ### Elghjerte; E
 🎵 [Hungry Like the Wolf; Duran Duran](https://aigap.no/mhltw)
 Den som dreper elgen har rett på hjertet. Min venn dreper mer enn 20 elg hvert år, han er ekspert på å drepe dyr andre har skadet «the expert marksman».
 Problemet med å drepe så mange er at han får for mye elghjerte. Et hjerte veier omtrent to kilo, og skal man spise 40 kg elghjertekjøtt selv blir det hovedingrediens mer enn halvparten av måltidene gjennom året. Han har for mye,
 Jeg spiste mye av det på turene gjennom Norge.
-#### p. 181
+#### p. 183
 ### I betraktet av mann fra forrige årtusen
 🎵 [Skin Deep; The Stranglers](https://aigap.no/msd)
 I er alltid så snill hun kan. Hun har alltid vært så snill hun kan.
-#### p. 182
+#### p. 184
 Nå bruker I menn seksuelt for å bruke opp det siste av sosial valuta. Hun har utnyttet halvparten av mennene der.
-#### p. 183
+#### p. 185
 ### G&H; Pappas pappa betaler
 🎵 [Rich Girl; Hall & Oates](https://aigap.no/mrg)
 “Fin veske”, sier jeg til G på kafeen. hun sier at akkurat den vesken var billig. “Jeg har så mange dyre vesker hjemme men liker den så godt og vil aldri skille meg av med den”. “Pen veske” prøver jeg igjen. “Like lite som jeg vil skille meg fra min forlovede gjennom femten år, H”. Hun deler mye, noe gjør vondt, og ingen av oss vet hva.
 Hennes forlovede, H, får ikke lov til å dra på kafeen, det har han aldri fått. H får heller ikke ha sex, G vil ikke lenger, men ingen andre kan få ham. “Se på forlovelsesringen min, og han er så trofast også”, sier G. “Diamanten kostet over hundre tusen. Jeg liker diamanter best, ikke andre stener. Verdi på diamanter som symbolverdi er like gammelt som min familiens rikdom”. Før det var de båtbyggere, på fars, fars, fars, fars, fars, fars side. Siden det har det vært fritidsbåter.
-#### p. 184
+#### p. 186
 G har utnyttet og blitt utnyttet av stamgjestene hun finner attraktive. Sier aldri noe stygt til noen. Unntatt den lille mannen H som sitter hjemme. “Han prøver seg", sier hun. "H minner litt om gartneren til far, han må nesten dresseres”.
 streng tone, som fort faller tilbake til lun fremtreden.
 Søsteren til G har ingen penger. Forskudd på arv endte opp hos en lykkejeger fra Vestlandet, eller rettere sagt en endte hos en pengeinnkrever man skyldte penger. Ved Bjerke travbane.
@@ -875,20 +888,20 @@ G skal arve tresifret antall millioner, og bestevennen skal være trygg økonomi
 hvisker en kafegjest til meg.
 Hennes tilkomne H har parallell til den norske borger. Som G tilsvarer norsk offentlig forvaltning. Han har samme situasjon som Norges innovatører. Oljepenger skal gi trygghet, så “big mother” skal bestemme alt. Folket skal være trygge og beskyttes mot seg selv. “Det er ikke din sterkeste side å behandle penger”, hadde G sagt til H. Nå styrter hun Tequila nummer tre. Både hun og staten har sett at det går dårlig med innovasjon under frihet i andre land. Man taper alt.
 Pengene til G kommer fra at hennes familie, fem generasjoner siden, startet landhandleri alle måtte passere på vei til en
-#### p. 185
+#### p. 187
 brygge på Sørlandet. Penger fra båtbygging og eierandeler fra seilskip. Båter har man ikke eid på over 100 år, ikke landhandleri heller. Heller ikke arbeidende kapital; bare passivt eierskap. Alle pengene er ikke brukt opp enda. Gamle passive bankforvaltede penger uten tilskudd eller tap fra skapelse.
 Pappas pappa fortalte G fra hun var liten av at verden er et kaldt sted, verden består av folk med mye, og folk med for lite. G har forstått at hun alltid skal ha mye, og bestemt seg for at hennes bestevenn H aldri skal ha for lite.
 H tjener dobbelt så mye som G. Han har alltid jobbet hardt og er underbetalt ift verdien han tilfører.
 G leder gartneri i fars venns gartnerkjede. Hennes assistent løser alt unntatt de viktige investeringsbeslutningene.
 G har hatt mange beilere, men elsker sin bestevenn og vil aldri skilles fra ham.
-#### p. 186
+#### p. 188
 ### Professorne´
 🎵 [Born to Run; Bruce Springsteen](https://aigap.no/mbtr)
 Kanskje skal jeg melde meg på kor på Radiumhospitalet?
 Kormedlemmene er ikke-pretentiøse og ekte, jeg liker dem, det de står for. Har respekt for deres godhet uten ønske om å leve opp til egne forventninger om å være lik dem.
 Dro på søndagskonsert på Blå. Noen hadde sagt at jeg kunne stuntpoesi og jeg har sett filmen “Elling”. Jeg passer ikke på Blå. Bandet låter bra, selv med over 20 medlemmer. De har hatt mange tusen konserter. Vokalistjobben går på rundgang, alle i bandet må synge på minst en av sangene hver konsert, slik bytter de på å være frontfigur. Tankene mine går til koret.
 En i koret kjører gammel “widowmaker”, betegnelsen på en motorsykkel for kraftig for sin tid. “Så forferdelig”, sier professoren og ser på meg med triste øyne. Hun er professor
-#### p. 187
+#### p. 189
 og fagsjef i noe som har med kvinners rettigheter å gjøre innen helse. Hun, som de andre i koret, er god rett gjennom.
 Min egen ambivalistiske godhet kommer til kort.
 Hennes samboer er en mistet venn, en medskaper jeg har sviktet. Andre sier han sviktet meg, men det er motsatt. De andres rasjonalisering får være deres. Jeg eier mitt ansvar.
@@ -896,36 +909,36 @@ Er jeg i stand til å forbedre meg og tone ned bitterheten? er jeg for meg selv 
 Nei. Jeg skal finne Verdi. Undergangen får vente.
 Jeg spør Kvinnen min, hun som tåler meg på julebordet. “Har jeg blitt bitter gammel mann?” Hun har ikke vært min på seks måneder, “Nei du er ikke typen”, sier hun og ingen av oss vet om hun lyver.
 Grei Sannhet.
-#### p. 188
+#### p. 190
 ### To doble Espresso ved skogsvann
 🎵 [Wild World; Cat Stevens](https://aigap.no/mww)
 Kaffen koker for andre gang. Primus varmer Mocca-kanne ladet med stillvann og Espressopulver. Første gang rant vann ned i primusen. Nå har den tørket. Vil ikke raste her, men skoene skal tørke. Plumpet i myrvann, og har åpent sår som ikke trenger myrbakterier i timevis, så det blir en hvil, vasking og skriving.
 Våknet klokken fem og de andre vil våkne mellom elleve og tolv. Skrivetid, opplevelser først.
 Midt i den vakre urskogen lå en slalombakke med kuer og to okser. Etter å ha betraktet meg der jeg passerte femti meter ned i bakken fikk de panikk, samlet seg og hastet i flanken inn i skogen. Slik fortsetter vi en kilometers eller to, jeg hørte kubjellene avslappende, monotont og forutsigbart.
-#### p. 189
+#### p. 191
 Plutselig kom bjellene nærmere rett mot meg. En okse har fått nok. Fulgt av fem til ti kuer småløper han nedover gjennom skogen mot meg. Oksen er ung, trolig andremann i rekken, og stopper fem meter foran meg. Jeg har stilt meg bak to mellomstore trær som står i v-form. Oksen stopper, kuene stopper bak ham. Jeg aner ikke hva jeg skal gjøre. Vi stirrer hverandre i øynene en stund.
 Etter å ha sett meg rundt finner jeg en knaus tyve meter bak meg som oksen trolig ikke kommer opp på. Så bykser jeg uten varsel opp på den lille knausen. Okse og kuer går opp bakken, tilbake der de kom fra. “High terrain” sier jeg til meg selv. Til og med blant kuer gjelder Sun Tzus lærdom. Derfor plukker jeg opp en gangstav og går rolig videre. Bra morgen.
 Fremme med vannet vil jeg ikke bade. Bekken frister mer enn vannet. Plutselig synker det ene benet ned til kneet. Myr. Vel, da er det bare å vaske sokk og sko i innsjøen som nå plutselig ser forholdsmessig ren ut. Koke morgenkaffe og nyte medbrakt frokost og skrivestund. Se på sauer passere.
 Alltid nytt å lære. Jeg bestemte meg for ikke å bruke ChatGPT for råd til hvordan ung okse i skogen skal håndteres. Lever heller i uvitenhet og undring enn å besudle med AI. Det har jeg godt av. Naturen leverer variasjon og nye impulser.
 Sokkene tørket, jeg går videre!
-#### p. 190
+#### p. 192
 ### Alle kjenner kongen
 🎵 [Every Breath You Take; The Police](https://aigap.no/mebyt)
 “Alle kjenner kongen” hadde faren til min beste barndomsvenn sagt. Det som skulle bli moren hadde spurt “Har jeg sett deg før”. Vet ikke om det er sant at alle kjenner eller vil kjenne kongen, men kongelighet er bra for den fantastiske kafeen.
-#### p. 191
+#### p. 193
 ### Gjennomsnitt brilliant
 🎵 [Everyday is Like Sunday; Morrissey](https://aigap.no/meils)
 Frida i treittiårene har gjennomsnittlig personlighet og utseende. Hun står bak disken på elektronbutikken alene på jobb. Kunden Freida er sent i femtiårene, fortsatt vakker og får som forventet betjeningens fulle oppmerksomhet. Lenge.
 Frida liker å gi rådgivning om lydkvalitet på støyfjerning bedre enn å ta betaling uten kvittering. Hun er på midten av alt, og vet det ikke. Middels bilkjører, samfunnsopplyst, pen, intelligent, empatisk, middels på alt, også i jobben, men den vakre suksessrike kunden tar i mot hennes rådgivning.
 Jeg er nummer to i køen gjennom hele butikken. Frida sier “Jeg kan hjelpe deg etterpå, må ta disse nå“. Freida stiller seg foran betalingsautomaten, uanfektet av køen. Ingen har mast på henne før, vel ingen som teller. “Kvittering?” “nei takk”
-#### p. 192
+#### p. 194
 ### Biblioteket; den gode byråkraten
 🎵 [Everything is in its Right Place; Radiohead](https://aigap.no/metiirp)
 Biblioteket er det beste stedet å lade opp batteriene. Ikke Deichman Bjørvika, i sentrum, der de roper over høyttaleranlegget om dagens tilbud, noe som legitimerer at en god andel av de besøkende breker og spjaker.
 ”Sauer er ikke ålreite dyr”, sier jeg til meg selv. Storkoser meg hver gang et bibliotek faktisk er et bibliotek, og det å si “hysj”
 er legitimt, og mitt svar er “unnskyld”. Dette er en dag jeg skal oppleve det.
 Grünerløkka fungerer halvparten av tiden, Majorstua tre fjerdedeler. “Jo færre tjenestedesignere som, i regi av skattepenger, har vært innom for å redefinere bibliotek til by-bygdehus, jo bedre”, tenker jeg og går inn på svale, stille Deichman Grünerløkka.
-#### p. 193
+#### p. 195
 På vei mot kaffe ser jeg frukt og saft på et bord midt i rommet. Rommet med tegneserier. Et fargefylt skilt skrevet ut på A3 fargeskriver har liten skrift jeg ikke leser, og jeg fyller meg et glass saft.
 Bak meg lyder, “det er egentlig til barna”. En ensom dame i vest som sier “ DEICHMAN ” i sans-serif font med lav lesbarhet henvender seg vennlig til meg før hun sier hun snart skal gå.
 Lite håndverk, mye strøm av kognitivitet. “Se meg!” innbiller jeg meg hun, logodesigneren, byråkratiet, tjenestedesigneren og alle de andre sier til seg selv.
@@ -933,14 +946,14 @@ Jobben til bibliotekaren er å ta mot ungdom som ikke har annet tilbud og gi dem
 Både for barna, den som tilbyr, byråkratiet som har formet tilbudet, og styring og stell i bauer og kanter. Det gjennomstrukturerte systemet avslører seg i at det er nok folk på jobb, temperatur og luftkvalitet er perfekt og til og med strømmen i kontaktene virker.
 “Velmenende og rikt”, mumler jeg etter å bli ferdig med mine egne fordommer. Godt samfunn vi har, det er lite spiselig å være gretten gammel gubbe. Spiselig. Tiden er ute, her kan jeg ikke sitte lenger.
 Det må søkes ensomhet på veien og funderes mer på dilemma som ligger i at sannhetssøkende Nietzsche ikke likes av noen,
-#### p. 194
+#### p. 196
 mens drømmefølgende Dostojevskij er elsket. De håndterte samme problem, tapet av universelle verdier rotet i gudstro.
 Nietzsche leste Dostojevskij og sa vi måtte tenke nytt. “Selvet må formes; verdier skapes av de som våger“.
 Dostojevskij leste aldri Nietzsche. “Selvet og moralsk mening oppdages gjennom livserfaring og lidelse”.
 Jeg limer tekst inn i en LLM-chat og den sier teksten er fantastisk. Lyden av Macen i det den… jeg slenger den i gulvet og lyden blir overdøvet av mitt eget primalskrik. Vel, jeg drømmer om å kaste Mac i gulvet og skrike, og skriver litt hardere på tastaturet. “I would rather be happy than Right.
 Any day”, skrev Douglas Adams for mange år siden. Den knirkende lyden av biblioteksmedarbeidere som forstyrrer skrivingen nesten like mye som min knatring på tastaturet irriterer meg, men jeg har bestemt meg for ikke å si fra til dem før de sier fra til meg. Lær av Dostojevsky og Adams, ignorer Nietzsche. La realitet dø, gi plass til populære sannheter.
 Damen på biblioteket deler ut frukt hun har dandert og penetrert med små pinner. “De var egentlig til barna”, hun smiler og gir det til oss voksne inne i det fine været. Nå skal jeg ut i sommertrafikken, et sted å motstå ny forakt for menneskeheten.
-#### p. 195
+#### p. 197
 ### Bøllete mindreverdighetskomplekser
 🎵 [Eye of the Tiger; Survivor](https://aigap.no/meott)
 “Hogan knows best!” sier jeg til tyttebærpolitiet som sitter på tronen mellom etagene på biblioteket. “Hm…?” “Hogan knows best!”. Jeg liker at serien finnes, og antar de svake sidene med “The Will to Power” ikke er bedre beskrevet enn i reality-serien, der vi ser familielivet til fribryteren Hulk Hogan.
@@ -948,12 +961,12 @@ Hulk vil mest og bestemmer derfor alt hjemme.
 Bibliotekvakten bestemmer alt på biblioteket. Hvis han får lov av teamlederen som jobber to nivåer under biblioteksbestyrer.
 I det daglige, i hans øksystem, er han Gud.
 “Alle rike er detaljefokusert” sier den vakreste som har hatt mange slike klatrere rundt seg. De som kjemper hardest for kvinnene kjemper hardest for det meste. Klatrer sosialt i egne øyne. Jeg ser ikke nivåene og har ikke en boks å tenke utenfor.
-#### p. 196
+#### p. 198
 Desperasjon virker, og klatring fra arbeiderklassen til mellomklassen er mulig med tiårs hardt arbeid. “Tenk på de rundt deg som ikke liker AI-løsningene dine, hva skal du gi dem? Tenk på meg, som aldri har kjørt fort på MC og bare snyter litt på skatten, hvorfor skal jeg bry meg om dine refleksjoner? Tenk på hva du koster folk rundt deg!”
 Jeg har ikke noen svar, de har rett. Dette er ikke en bok om deres sannheter, men mine. Heier på dem alle sammen. De er ikke som meg, hverken opphavsmessig, genetisk eller holdningsmessig. Greit for meg, ikke dem, ofte hater de meg: motarbeideren mot uniformiteten og kollektivismen som utfordrer deres trygghet. Deres viktigste dyder. Dydene deres mor har gitt dem nedarvet frykt mot å bryte. De er lov.
 Overlapp med livet under kommunismen er betydelig. Lurer på hvor mye av norsk kultur som er indirekte resultat av russisk propaganda, og hvor mye som kommer fra ekte idealisme og folkesjel. Mange rett gjennom gode mennesker jeg har møtt er anarkister, de tror ikke ondhet kan komme fra folk, bare systemer. Andres systemer. Så blir de eller barna deres kyniske bitcoin-investorer som står i kø utenfor butikkene på “Black Friday”, på hytta alle andre  fredager.
 De som i USA hadde sett Hulk Hogan, titusenvis på stadion, regjerer landet vårt med deres rettferdighet. Det er greit.
-#### p. 197
+#### p. 199
 ### Bjeffing om livsfare
 🎵 [Freedom; Rage Against the Machine](https://aigap.no/mfratm)
 “ ⚠ FARE! ⚠ Grunnet SVÆRT ustabile masser under veien er det forbundet med LIVSFARE å passere sperringene!
@@ -961,7 +974,7 @@ Vennligst benytt stien på andre siden av vannet!”
 Skiltet står på en grusvei i nordmarka der det ikke er lovlig ferdsel for bil. Skiltet gjelder for gående og syklister. Dødsfall grunnet ras på grusveier i utmark er ikke registrert siden de begynte detaljert registrering for 700 år siden. Grusveien er nå bare litt tryggere enn stien. Inne i skogen. Ta dere sammen
 Hunden bjeffer selv om det ikke er fare. Tror den selv grunnen til at det ikke er fare er at den bjeffer?
 Flere har dødd av blodpropp mens de laget dumme skilt enn antall liv reddet av skiltene. Jeg går gjennom.
-#### p. 198
+#### p. 200
 ### Oleksa
 🎵 [Thieves in the Temple; Prince](https://aigap.no/mtitt)
 Jeg har vært et kort ærend med motorsykkelen, gått inn i butikken og latt nøkkelen stå i. Midt på MC-parkeringen på Karl Johan, Norges tryggeste fineste sted. Men det er ødelagt av velorganisert kriminalitet.
@@ -969,18 +982,18 @@ Når jeg kommer tilbake er nøkkelen borte.  Med sandwich i den ene hånden og k
 Oleksa kommer på elektrisk scooter med rom til ekstrahjelm.
 Aktiv på telefonen myser han fem minutter på sykkelen med sidesynet. Så betaler han den nøkkeltyven. De på kanten av loven vet hvem de skal ringe for å selge nøkkel. Oleksa nikker til den femti år gamle damen som passerer. Godkjent.
 Oxycotin gjemt i sigarett faller ned i posen hennes. Hun går hjem.
-#### p. 199
+#### p. 201
 Etter å ha sett det med mitt eget sidesyn går jeg bort og løsner giret. MC gires med venstre fot, og mitt kan løsnes med en skrue og en mutter. Jeg skrur det helt av og putter noen deler i sekken. Oleksa har betalt for for lite. Kanskje. Varebilen, som står på Ibsen-parkeringen, kan plukke opp sykkelen utover natten hvis den fortsatt står der.
 Den gamle maskuline sykkelen er allerede lovet bort til broren til en av Oleksas overordnede en tidligere kveld sykkelen sto bak operaen. Han bor i landsbyen der Oleksa vokste opp og lærte seg å skru motor. Før krigen. Nå har de mobiltelefoner med kamera og kan naske fra bortskjemte rike i andre land.
 Den smerteplagede rusavhengige mannen tok nøkkelen, kjæresten ringte “nøkkeltjenesten” og fikk morfinen. Oleksa tok jobben med å kjøre, det er bedre enn i krigen med hans døde kamerater. Jeg forteller ham at jeg har mistet nøkkelen og han later som at han leter i løvet etter den. Det er for sent.
 Han kunne ikke gitt den til meg om han ville, det ville utsette flere enn ham for fare selv om han skulle ha ønsket.
 To politidamer rir forbi: “Hei, kan dere hjelpe meg?” de stopper hjelpsomt i håp om litt action. “Jeg vil gjerne ha litt råd”. “Ja?” sier den ene. “Nøkkelen min er stjålet og solgt. Jeg har ikke ekstra, og venter på at de skal forsøke kjøre bort sykkelen”. “Hva?” sier den ene. De er hyggelig.
-#### p. 200
+#### p. 202
 Jeg forklarer situasjonen og hendelsesforløpet og nikker mot Oleksa som hadde tenkt å kjøre den bort, og at jeg ikke kan bevise det. Mens den ene politidamen rir bort mot ham snakker jeg med den andre fra avstand: “Gamle sykler er utsatt”. “Ja”, sier hun, “jeg hadde en gammel moped som ble stjålet, mens de nye rundt fikk stå i fred”. “Ja elektronikken gjør det vanskelig å stjele det nye, det gamle er fortsatt attraktivt og ikke sporbart”.
 Politidamen som har ridd bort til Oleksa spør: “Hei, har du sett noe”, hva skal han si? hva skal jeg? prosessen med å stjele sykler med nøkkel i er flere tiår inne i standardisering på tvers av Vesteuropa, dette er en vanlig dag på jobben. Kjeltringen er på jobb og politiet er på jobb, de kjenner hverandre og alt er uproblematisk.
 “Gata er kameraovervåket, kanskje kamera har fått med seg noe” sier den ene, jeg svarer: “ja, men skulle man bevist kriminalitet, tiltalt forholdet, fått fanget og straffedømt personene i løpet av et par år, ville jeg ikke vunnet noe.
 Rusmisbrukere  ville ikke blitt fri fra avhengighet og Oleksa ikke sluttet å se på seg selv som en blanding av Robin Hood og Vito Corleone”. Jeg smiler. “Vil du anmelde?” sier hun mykt. Jeg anmelder. For oss alle. Men om det er et lite bidrag til neste års forhandlinger om midler til politiet, eller nyttig for befolkningen? jeg vet ikke. Men interaksjonene var fine.
-#### p. 201
+#### p. 203
 ### Ensom
 🎵 [Dirty Laundry; Don Henley](https://aigap.no/mdl)
 “Du kan ikke parkere her “ sa Rolf, 70 år og ensom. Etter et langt liv som overbetalt konsulent, jobb med økonomi- rapportering på sykehus, var han vant til å ha definisjonsmakt.
@@ -988,59 +1001,51 @@ Han tenkte på “Gullgravingsoppdraget” på Ullevål sykehus.
 Årelang, systematisk gjennomgang av diagnoser og behandlinger fra året før. Legge til koder som utløste mer penger til radiologisk avdeling. Sykehusenes parkeringsvakter.
 2006 var et vakkert år med aggressiv leting etter ting som kunne tolkes dyrere. Hellig kamp for sykehusinntektene.
 “Du står i veien, kanskje du vil blokkere døra” sa han.. “Ingen må gå omvei jeg hemmer og forhindrerer ingen”. “Det er bare fordi stilaset står her” sa økonomen triumferende. “Stilaset står der. Takk for praten, jeg er ferdig med å prate med deg”.
-#### p. 202
+#### p. 204
 ### Trening
 🎵 [Call on Me; Eric Prydz](https://aigap.no/mcom)
 Aya og Andrea trener klokken 05 for å se bra ut. Han sminker seg subtilt. Skal se bra ut under trening, og etter svetting. Trening og sex: han ser best ut etterpå. Hun ser best ut før. Operert J.Lo rompe fra 18-års dagen holdt ved like som 40-åring. J-Lo slanket sin.
 Bo og Basma trener klokken 06 fordi det er oppskriften på å leve riktig konformt. Han står for det meste mellom apparatene og snakker med kollega fra et “Big four” konsulentselskap, de fire forherligende vikarbyråene som forlenger det offentlige med fleksibel arbeidskraft. Tre promille av de ansatte blir rike, resten får innpass i mellomledelse hos kundene. Du vil ikke vite hva de snakker om, det er viktig og spennende for akkurat dem, ikke andre. IT. Finans.
-#### p. 203
+#### p. 205
 Hun er høy og bruker skimaskinen for å forberede seg til vinterturene med mor og far. Føler seg keitete på andre maskiner, skimaskinen virker. Snart kommer endelig vinteren.
 Cory og Chris trener klokken 07 for å fortsette livet sammen. Hun sitter i sal 2 på Majorstua Yoga fra halv syv og får sine daglige ensomme minutter. Barna kjøres i barnehagen av ham, som kommer inn ett minutt på.  De har trent i tolv år og møtte hverandre ved push-up stangen for ni år siden.
 Dakota og Dominique trener klokken 08 for å utnytte søndagen maksimalt. Han yoga som eneste mann, hun styrkeløft som eneste kvinne. Den kvinnelige yogainstruktøren retter på ham fem ganger, "womansplaner", hvordan han skal gjøre Yin. “Bare fem?”, skal styrkeløfteren kommentere når han senere forteller henne det. Han visste ikke at "mansplaning" er like vanlig som “womansplaning” er sjelden.
 Eden og Eli trener klokken 09 for å ha noe å gjøre lørdag morgen. Han har store overarmer trent hele voksne liv. Bryter tilværelse fra ensomhet. 22 kvadratmeters hjem på Furuholmen. Aker Brygge Yoga og henne. Hun fra hjem med tildekking av hår.
 Gjemmer seg ikke. Ti år yoga endelig instruktør. Instruerer ham i ny strekkeøvelse. Perfekt. Om en uke ses de igjen.
-#### p. 204
+#### p. 206
 Frida og Finley trener klokken 10 for å holde seg i form før alderdommen.
 Hun er fysioterapeut, han håndterapeut. Strikker og kroppsvekt er vekter nok, som eksperter på treningsteknikk får de fullstendig gjennomgang av alle muskelgrupper med 25 minutters trening i uken, dusj og skifting tar fem minutter.
 Gale og Gurli trener klokken 11 for å finne tid sammen. Far og datter bruker lunsjen to dager i uka på elitistisk treningssenter. Senteret uten navn har basseng, boblebad, og finsk sauna. De fleste bruker personlig trener, men ikke far og datter, de har sitt eget opplegg. Hun får pappa 100%, og han får være den faren han ikke tok seg tid til å være da hun vokste opp. Det står “1-1 bærekraft” i begges kalenderoppføring.
 Hikaru og Hayden trener klokken 12 for å strekke ut med yoga. Hun trener thai boxing på Frontline, han BJJ. Fordi Joe Rogan har sagt Yoga er bra gjør de det. De drikker også vitaminvannet han reklamerer på og drømmer om stamcellebehandling i fremtiden.
-#### p. 205
+#### p. 207
 Ingrid og Inès trener klokken 13 for å utnytte at de kan føre to timers trening som arbeidstid hver uke. “Kan ikke skrive med kvinnes stemme, men forsøkte en vinkling da dama på pilates var borte hos meg hele tida, selv om jeg var lengst mulig unna henne og bare ville strekke meg i fred”, skrev han i ukebrevet på jobben. “Klar for Holmenkollstafetten, har fått med tre reserve fra helsestudio i dag” skrev hun.
 Jamie og Jude trener klokken 14 for …det
 Kerry og Kim trener klokken 15 for …
 Logan og Lumi trener klokken 16 for …
-#### p. 206
+#### p. 208
 Milan og Marley trener klokken 17 for å vise at de er fremgangsrike. Han går på spinning hele året for å være god på Birken, bruker skimaskinen hele året av samme grunn. Hun har beste “Personal Trainer” fordi hun kan, og sikrer at etter-sex sminken ser bra ut etter svetting. Selfie på SoMe er viktigere enn trening. Alle som betyr noe trykker “like” på bildet etter trening. De er suksess!
 Nour og Nicky trener klokken 18 for …
 Oakley og Ori trener klokken 19 for …
-#### p. 207
+#### p. 209
 Paris og Peri trener klokken 20 for å møte den rette. Begge har stått i den fulle heisen. Tre etasjer ned fra gaten, en etasje opp fra parkeringen på SATS Colosseum. Begge topp ti prosent mest attraktiv på Tinder, ingen av dem topp syv prosent. Far lot ham bli mann da han vokste til 160 cm. Han fikk lov til å gå på treningsstudio og bli “Alpha” slik som ham. Far er 164 cm i sokkelessen, men har alltid innlegg i skoene. Sønn trener høyinsentiv og har gjort det fem år. Oslo Marathon og Birken blir Peace of Cake når arbeidslivet kommer. Kliner med henne på basketbanen. Hun som gjør boksing og yoga og har hatt fast følge med noen andre i fire år. Hun skal avansere til ham når alt er på stell. Når han er økonom som far, skal de ha HHBB, tre barn og puddel.
 Quan og Quincy trener klokken 21 for …
 Robin og Rei trener klokken 22 for …
 Shannon og Sydney trener klokken 23 for …
-#### p. 208
+#### p. 210
 ### Underpriviligert
 🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
 🎵 [Spotify Playlist](https://aigap.no/mlist)
 Da vannet begynte å renne i dalen Eg som selv er gud skal ikke gi deg nåde Blodfattig er festmat Dyp segregering mellom familiene. Liker ikke segregeres Du spør feil Du hører ikke til Sámmol Ánte var gravalvorlig på norsk.
 Alvorlig på plattformen, er egentlig humoristisk men blir alvorlig på norsk Dyp segregering mellom familiene. Liker ikke segregeres
-#### p. 209
-### Drømmens siste episode
-🎵 [Video Killed the Radio Star;The Buggles](https://aigap.no/mvkr)
-🎵 [Spotify Playlist](https://aigap.no/mlist)
-14 år gammel fløy jeg over hoppkanten med vellykket sats. Så ned, og unnarennet var formet som bokstaven "L"; rett ned, så rett bort. Kunne like godt hoppet fra toppen av Postgirobygget med ski på beina.
-Hvordan kom jeg hit? Mange ganger hadde jeg drømt om å hoppe på ski.
-Dagen før hadde jeg hoppet på og brukket morfars gamle hoppski i en selvlaget hoppbakke med telemarklanding på tretten meter.
-På kvelden videreutviklet “skifly”, hoppspillet jeg programmerte i Basic på Spectravideo 328. Man kunne teoretisk sett hoppe 208 meter, 17 meter lengre enn gjeldende
-#### p. 210
-verdensrekord. Det var teoretisk, rekorden i spill var 198 meter med tre ganger 19 gjeldende i stil. 172 poeng. Lillebror og jeg hadde spilt kvelden før. I spillet var det  justert hvor lenge man skulle ligge i ro før man lente seg framover for perfekt drift, og det ble testet. Skihopping i virkeligheten, med spill, og nå i drømme.
-Den fine drømmen var blitt  mareritt. Nok hopping. Våren var på vei og det var på tide å begynne å jogge, gledet meg til å lage dataspill for friidrett.
-Prototyper på 100 meter sprint, 110 meter hekkeløp og lengehopp var påbegynt og laget grafikk for. Det var på tide å fullstendig skru av og avslutte “skihopp” og start på nytt spill.
-0 REM SC Score 10 SC=0
-Sjakk hadde lært meg at uansett hvor bra man tror ting går kan alt endre seg på et øyeblikk. En sjakkmotstanders geniale mottrekk kan kreve helt nye planer. Maretittet skrudde av vinterdrømmen. Våren på vei og velkommen.
-— Samboerskap i 20-årene
-Pamela vekket meg voldsomt. Du snakket om Ida i søvne!", sa hun. Omtåket forsøkte jeg forstå, og falt tilbake i søvn. Neste j "Id ! Gå b ! P l h P l ?"
 #### p. 211
+### Samboere i 20-årene
+🎵 [Zombi, The Cranberries](https://aigap.no/mz)
+Hun var 22 år, jeg 24, vi hadde sovet i samme seng noen måneder. Dama vekket meg voldsomt. “Du snakket om Ina i søvne!", sa hun.  Slitsomt.
+Omtåket forsøkte jeg forstå, gav opp og falt tilbake i søvn.
+Neste natt sa jeg mer... "Ina! Gå bort! Kjæresten, hvor er Kjæresten?" Løgnen virket. Vi tok helgetur i Paris, hun skrev dikt på hotellrommet.Fordi jeg gjorde en innsats, eller fordi hun trodde jeg faktisk snakket i søvne denne gangen også.
+To uker etter var det slutt. Jeg kunne ikke leve med den jeg var i ferd med å bli, hverken drømmende eller våken!
+Forelska i en annen. Ikke voksen enda.
+#### p. 212
 nødvendig   skrivekurs
 var der da jeg begynte å leve.
 På nytt.
