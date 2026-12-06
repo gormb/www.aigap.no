@@ -2,8 +2,7 @@
 # Møter fanget av Sidesynet
 #### p. 2
 ## Møter på steder
-Folk på bar, bibliotek, gym og gate.
-Blikk som fanges i sidesynet.
+Barer, bibliotek, gym og gate
 #### p. 3
 ### Vittig på bensinstasjonen
 🎵 [Sola Skinner; Jokke & Valentinerne](https://aigap.no/mss)
@@ -193,8 +192,7 @@ Han tenkte på “Gullgravingsoppdraget” på Ullevål sykehus.
 “Du står i veien, kanskje du vil blokkere døra” sa han.. “Ingen må gå omvei jeg hemmer og forhindrerer ingen”. “Det er bare fordi stilaset står her” sa økonomen triumferende. “Stilaset står der. Takk for praten, jeg er ferdig med å prate med deg”.
 #### p. 33
 ## Forførere og bedragere
-Fasade og selvfremstilling.
-Det som virker, og det som lyver.
+Fasade og selvfremstilling
 #### p. 34
 ### Mikrorelasjoner
 🎵 [Goth (Slowed + Reverb); Sidewalks and Skeletons](https://aigap.no/mgsr)
@@ -261,8 +259,7 @@ Bartenderen er trolig god musiker og sitter og leker med gitaren mellom serverin
 Syv-åtte venninner, en gruppe damer hvorav en bor i Oslo og resten overnatter. De er fra Hamar, Mjøndalen eller lignende og har pyntet seg for å gå ut. Emilio danser med alle, og alle føler seg unike og tror de kan få ham. Han går hjem til kona.
 #### p. 45
 ## Kvinner
-Nærhet, speiling og tap.
-Hva som varer, og hva som ikke gjør det.
+Nærhet, speiling og tap
 #### p. 46
 ### Lotte
 🎵 [Carmina Burana: O Fortuna; Carl Orff](https://aigap.no/mcb)
@@ -295,33 +292,46 @@ Vi møttes andre gang etter en uke, Lotte var dyrisk i senga en uke. Jeg ville i
 Etter det har jeg ikke sett henne.
 Jeg møtte henne ikke.
 #### p. 50
+### Samboere i 20-årene
+🎵 [Zombi; The Cranberries](https://aigap.no/mz)
+Hun var 22 år, jeg 24, vi hadde sovet i samme seng noen måneder. Dama vekket meg voldsomt. “Du snakket om Ina i søvne!", sa hun.  Slitsomt.
+Omtåket forsøkte jeg forstå, gav opp og falt tilbake i søvn.
+Neste natt sa jeg mer... "Ina! Gå bort! Kjæresten, hvor er Kjæresten?" Løgnen virket. Vi tok helgetur i Paris, hun skrev dikt på hotellrommet.Fordi jeg gjorde en innsats, eller fordi hun trodde jeg faktisk snakket i søvne denne gangen også.
+To uker etter var det slutt. Jeg kunne ikke leve med den jeg var i ferd med å bli, hverken drømmende eller våken!
+Forelska i en annen. Ikke voksen enda.
+#### p. 51
+nødvendig   skrivekurs
+var der da jeg begynte å leve.
+På nytt.
+kjærlighet jeg gav videre til neste generasjon
+#### p. 52
 ### Den tidlige flammen
 🎵 [State of Emergency; Cactus World News](https://aigap.no/msoe)
 Jeg hadde nådd frem til kvinnen jeg burde ha giftet meg med 25 år tidligere. Nå bodde hun midt i det vakre fjellandskapet innenfor Alicante i Sør-Spania. Hadde jeg bare ikke vært selvdestruktiv, hadde vi vært gift og lykkelig. C hadde ikke visst at jeg elsket henne, fordi jeg en gang for 30 år siden på en måte slik at hun skulle høre det, sa at jeg bare hadde elsket tre kvinner hele livet og hun var ikke på listen. Listen besto av Ina, Panela og Karoline. Det var nok fordi hun ikke lå på listen over kvinner jeg hadde elsket, hun innimellom, gjennom årenes løp, ubevisst forsøkt å komme på listen og aldri gav meg opp. Kvinner liker utfordringer, jeg var den som glapp unna.
 Løgnen den gang var like nyttig nå som en generasjon senere, for å sikre at jeg fortsatt ikke skulle ende opp lykkelig med C,
-#### p. 51
+#### p. 53
 justerte jeg ingenting. Besøk i vakre områder rundt Alicante og turer med hunden hennes ble av og til avbrutt av arbeid med nasjonale strategier for et direktorat, kanskje skulle jeg roe meg ned og overleve allikevel, kanskje kunne sjelen min leges nok til at frykt og fornuft sikret min overlevelse med et gradvis forbedret liv helt frem til pensjonsalder.
 Dilemmaet som ligger i at man ikke vil seg selv godt og så ender med å skade andre for å skade seg selv, var aldri tydeligere enn med C. Når man ender med å være avhengig av hverandre for lykke, kan det gå begge veier.
 Hun trengte føle seg ønsket. Fikk alt det andre, men ikke det.
 Umulig for de som aldri har opplevd begge sider; arr fra barndommen. Har du aldri følt deg elsket kan du ikke få andre til å ha det godt.
 I livet som var, henger personen jeg var igjen. Jeg kan aldri.
-#### p. 52
+#### p. 54
 ### Tidligere sommerfester
 🎵 [Memories; David Guetta](https://aigap.no/mmem)
 En sommerfest var over, jeg møtte enda en perfekt dame. Hun hadde sagt opp en stilling i ledelsen i et stort selskap fordi hun ikke kunne nå toppen. Klaget over at det var fordi hun var kvinne, jeg er ikke sikker. Tidligere journalist, deretter kommunikasjonssjef og nå leder av noen samarbeid rundt noe ideelt vi måler med bærekraftsmålene våre. Vi satt seks timer og snakket på et hipt Grünerløkkasted og klarte ikke å drikke opp en flaske champagne, vi hadde alt for mye å snakke om. Men det ble med den kvelden, vi møttes aldri igjen. Det var midnatt og jeg pekte nesen mot en fest som hadde pågått en stund.
 En tidligere kollega var i en vennegjeng på ti-femten damer og nesten like mange menn. I dag skulle alle feste sammen.
 Damene hadde vorspiel for seg på en hyggelig kafe og gutta delte jakthistorier over en øl. På vei mot min date hadde jeg
-#### p. 53
+#### p. 55
 stoppet innom damenes vorspiel og delt ut en rose til hver av dem for så å gå uten et ord. Da jeg kom fra daten min, hadde de snakket om meg i timevis.
 Storesøster og lillesøster, jeg var forelsket i den eldste, men så ikke alltid forskjell på dem. Den yngste sto utenfor festen, jeg trodde det var den eldste og sa “hvorfor har vi aldri kysset” for så å kysse henne på munnen. Så gikk vi sammen inn til de andre og jeg oppdaget min feil, der møtte jeg øynene til storesøsteren jeg var forelsket i, og lillesøsteren smilte avslørende.
 Natten var enda ung og ting eskalerte, en god venn av meg endte i seng med storesøster og jeg med lillesøster. Disse idrettsdamene fra landet har en energi som gjør at de kan feste og elske mye lengre enn oss late byfolk, jeg var utslitt og fornøyd, selv om jeg unngikk å ha sex med den yngste hadde jeg ødelagt to av mulighetene mine til å bli lykkelig på en kveld, men et liv i hastighet er også bra, det valget skulle jeg virkelig overdrive senere.
-#### p. 54
+#### p. 56
 ### Oppvask
 🎵 [Road to Nowhere; Talking Heads](https://aigap.no/mrtn)
 Det var mer talerkner i skapet, men kummen for oppvask var full. Forrige gang det skjedde endte oppvasken i søpla, men nå hadde jeg for dårlig med penger. Kasta et blikk på papptalerknene. Så på pizza'en i fryseren. Begge løsningene var brukt før for å slippe oppvask. Måtte ta oppvasken.
 Ikke bare sitte på motorsykkel. Ikke bare dykke ned i KI-løsninger. Hygiene, rydding og oppvask. Jeg kom til å sulte ihjel før alt det var ferdig. Oppvasken luktet mindre vondt nå enn i går. Hadde sikkert vendt meg til lukta. Hvor fjern fra normalen det nå enn er.
 Jeg kjørte til Tvedestrand og tok meg en øl. Fort nok til å glemme oppvask og hygiene. Du trenger ikke psykolog, du har mc. Døyve naturlige signaler med endorfininnsprøtning.
-#### p. 55
+#### p. 57
 Det var en vanlig drøm. Jeg stirret fortsatt på oppvasken.
 Tove kom ut fra soverommet og stilte seg mellom meg og kummen. Tove. Æsj. “Tove, går du ut og kjøper en kaffe mens jeg vasker opp?”. Hadde glemt hun var her. Pokkers oppvask.
 Tove sa noe jeg ikke fikk med meg, stemmen var melodiøs, og kombinert med det varme blikket hennes var det mer enn nok å sanse. “Jeg liker stemmen din og hører ikke etter” sa jeg.
@@ -329,36 +339,36 @@ Tove sa noe jeg ikke fikk med meg, stemmen var melodiøs, og kombinert med det v
 Jeg ble gladere og gladere, satte pris på de små særhetene Tove har når hun krangler; pannen hennes ble rødere og rødere og det var en lei rykning ved øyet hennes hun hadde snakket om, men jeg først nå fikk se.
 “Jeg er gift” sa hun. Trodde hun var min. Samma det. Døra smalt igjen, hun var borte. Det tok to minutter før jeg løp ut i gangen og så etter henne.
 Komme seg på veien igjen. Brønnøysund i overmorgen, kan like godt dra nå. Oppvasken var der da jeg kom tilbake til Oslo.
-#### p. 56
+#### p. 58
 ### Motstrømregning
 🎵 [Would I lie To You; Duophonic](https://aigap.no/mwilty)
 Min frihet. “V”. Steintøff i sin egne store livsendring. Jeg ville ikke fråtse i sannheten med ting fra mitt liv som ikke kom til å påvirke henne direkte. Ikke fråtse i sannheten. Valget påvirket henne direkte.
 Om man unnlater å fortelle sannheten: Er det det samme som løgn? Jeg synes ikke det, det kommer an på intensjonen. Min intensjon var å ikke bekymre dama jeg datet, eller var det kanskje skam?
 Vi satt på Lorry’s i Bogstadveien. Hun hadde hatt en dårlig kveld og var småfull. Hadde møtt eksen på utested, en ikke bra mann. Hadde bevisst beveget seg til min del av byen i håp om å sove trygt hos meg.
-#### p. 57
+#### p. 59
 “Kan jeg sove hos …” samme spørsmål tredje gang denne uka. “Nei, det går ikke”, avbrøt jeg. “Du liker ikke hvordan jeg har det”, det var midlertidig. Jeg bygget ny plattform fra grunnen, det tok lengre tid enn planlagt. Livet skjedde. V trodde det var fordi jeg hadde det rotete hjemme. Jeg hadde tidligere delt at jeg kan rydde om det står om livet.
 De siste syv månedene hadde ikke livet handlet om overlevelse, men Forholdet. V kunne bare konkludere med at hun ikke var viktig nok. Jeg sa “Vil ikke”, mente “kan Ikke”.
 Fjerde etasje i leid leilighet. Opp trappa og kaste første blikk på inngangsdøra: “Er det politisperring på døra fra namsmannen?” Husleie med automatisk trekk var kanskje betalt de siste åtte månedene og kanskje ikke.
 Strøm hadde ikke automatisk trekk og plutselig virka ikke lyset en gang for en eller to måneder siden, det gjør det fortsatt ikke. Ingen frykt og ingen skam. Varmtvann og varme var sentralstyrt og lommelyktene hadde batteri. Uproblematisk.
 Registrerte regninger på automatisk trekk. Visste ikke om det sto over 100000 eller under 10000 på kontoen, men fikk fylt bensin. “Bensin på tråløst kort krever over 2000 kr”, sto det et sted og ble adoptert som generell indikator på nok penger. Ni måneder unnvikelse, deretter åpnet jeg nettbanken. Låst hode.
-#### p. 58
+#### p. 60
 ### Kalkulerende vesen
 🎵 [Sweet Dreams; Eurythmics](https://aigap.no/msdamot)
 Liv levd på tidligere sosial kapital uten å vite det. E liker unge damer. Vi var ute og drakk, tre glade gutter, som feiret 60- årsdagen til noen i jobbnettverket. Y kjente dem, jeg kjente Y og A kjente oss begge. På vei hjem skjedde mye rart, det begynte med en burger etter stengetid.
 Gatekjøkkenet var rent og i orden. Vi ble kjent med eieren, det viste seg at han var perfeksjonist på sauser. Det luktet trøffel, men smakte bare umami, etter mange runder med tilsmaking hadde han funnet balansen Bogstadveiens kresne elsket. Jeg kom i snakk med en gjest, en dame på slutten av tyveårene, som fokuserte på skinnjakken min. På spørsmål om hun liker motorsykler svarte hun “det hører jeg om hele arbeidsdagen”, restauranteieren hun jobbet for, E, elsket MC. Hun trakk seg tilbake da hun sa det. Da hun beskrev meny og stil kunne jeg gjette hvor hun jobbet. Hun jobbet for E.
-#### p. 59
+#### p. 61
 En charmerende mann fra Middelhavet som nok har dratt damer i noen tiår. Nå er han sent i 60-årene, så jeg antok at tempoet gikk nedover, men der tok jeg feil.
 Jeg dro til E for å drikke kaffe og sjekke interessen, kanskje var dette et nytt attraktivt pausested for små MC-turer? Det vanlige stedet under de falske palmene hadde tapt seg i det siste, gradvis lignet det mer og mer McDonalds og TGI-Friday, avslepne profesjonelle pengemaskiner uten sjel, kanskje E var svaret?
 Jeg stoppet utenfor og lot sykkelen gå på tomgang mens jeg gikk inn i restauranten og spurte hvor det var smartest å sette den.
 Da noen sa det var plass rett over gaten gjorde jeg tegn til å gå, og sa det var små muligheter for bøter hvis jeg satte den langt nok inn i gågaten. Da reiste E seg og sa at jeg kunne trille den inn i uterestauranten hans. Han reiste seg og ble med for å se på sykkelen.
 Vi snakket om håndverk, voksne ekte menn på MC og været.
 Han hadde tatt lappen på MC etter fylte 60 og kjørte en dødsmaskin fra sent 2008. Etter at motorsyklene hadde fått nok kraft til å ta 0-100 på fire sekunder og før de hadde fått elektronikk som gjør at det vanligvis går bra. Et farlig instrument som krever en voksenperson med respekt for døden, eller en galing i 20-årene på en racerbane med kropp som leges fort. Han var en mann av mitt hjerte. Etter å ha drukket
-#### p. 60
+#### p. 62
 sprudlevann og kaffe satte jeg meg på sykkelen og raste glad avgårde, enda en å leke med, det var luksus. Gleden skulle være kortvarig.
 To dager senere spiste jeg middag med min venn J og hans nye familie. Det var et spørsmål om tid hvor lang tid det skulle ta før J skulle lage nytt hjem etter sitt plutselige ekteskapsbrudd, han hadde bodd i båten sin ett års tid, og nå var det nok, han fant en sykepleier med hjerte og hjerne.
 J hadde tilberedt lammestek etter alle kunstens regler, og praten over bordet gikk lett. J og nye samboer hadde hver sin sønn, og hennes sønns kjæreste på 19 år. Vi snakket om oppvekst og boforhold, helsevesenet, AI og teknologi. Seiling, restauranter, jobb og livsstil. Plutselig snakket vi om motorsykler, jeg kunne ikke la være, og nevnte mitt nye bekjentskap, E. Den 19-år gamle kjæresten til J samboers sønn rykket til: “Kjenner du E?”.
 “Ja jeg har kjent ham noen dager, vet ikke om jeg kjenner ham godt, men er i ferd med å bli kjent med ham”. Det viser seg at E ofte gikk i matbutikken rett ved restauranten og kysset de unge jentene på kinnet. Så ubehagelig at de hadde egen rutine når han kom inn i butikken, bare gutter betjente kunder når E var på besøk. Slik slapp pikene ubehageligheter. Jeg ble sint og sa: “På vegne av oss eldre enn pyramidene, slik vil vi ikke ha det”
-#### p. 61
+#### p. 63
 ### Karin er inspirasjon
 🎵 [Into My Arms; Nick Cave](https://aigap.no/mima)
 En muse som gir Lyst. Begjær. Liv! gudinnen for kunstart fra gresk mytologi; inspirasjonskilde i vår moderne verden.
@@ -367,7 +377,7 @@ Mannen fra forrige årtusen gjenreiste seg.
 Bakpå MC liker hun hastighet bedre enn svinger.
 “Realitet er bedre enn sannhet”, roper jeg til meg selv og føler meg som i gresk skuespill på Steinerskolen.
 Hun gir og får alt, uten at noen utsletter seg. Vi er uenig og enig uten å justere det minste med den andre. Perfeksjon i det ekte rå uformede. Hun er ingenting som meg, og det er deilig.
-#### p. 62
+#### p. 64
 “Takk for at du tåler meg som mann”, sier jeg, det er lite mandig, jeg er mer enn nok mann for å ignorere det. “Jeg har funnet en annen, og det er du”. Vi skal inspirere hverandre framfor å forme. Hun vet ikke hun lærte meg det.
 Karin likte MC så godt at hun kjøpte seg sin egen triumf. Det ble MC, og ikke ferie dette året. Etter å ha brukt alle pengene på eksklusive ferier i mange år var det slutt, både for henne og barna hennes, nå var det selvrealisering og motorsykkel. Jeg vet ikke om man kan kalle det 50-års krise, for dette virket bare veldig lystbetont, så vidt jeg kunne bedømme. Det ble en Triumph og kjøretimer.
 Hun satt bakpå med meg på sin egen nye sykkel. Vi kjørte sørover langs kysten et par timer og hvilte på en perle langs havet. Etter en kort pause dro vi tilbake og hun ble stille.
@@ -375,23 +385,23 @@ Plutselig svarte hun ikke mer. Jeg var en statist i hennes eventyr, som var frih
 Etter en måned skulle vi ha en ny tur der hun kjørte egen sykkel og jeg min. Fortsatt som opplæring.
 Plutselig avlyste hun. Det var slutt.
 De sier at alle er hovedpersoner i eget liv, kanskje hennes liv ikke lenger hadde plass til så mye personlighet jeg hadde med meg. Jeg veit ikke og spurte ikke.
-#### p. 63
+#### p. 65
 Hun leste Johannes åpenbaring, Reisen gjennom døden av det gamle frem mot nytt liv. Temaet denne boken handler om.
 Det som var gjenoppstandelse i mitt liv var del av døden i hennes. Transisjonen fra det gamle til det nye. Det nye hos henne er etter min tid. Kanskje etter en annen død, for jeg elsker henne fortsatt.
-#### p. 64
+#### p. 66
 ### Hun bor i båt inntil “Bensern”
 🎵 [Orinoco Flow; Enya](https://aigap.no/mof)
 M bor i båt. Rett ved “Bensern”. Hun drev kafé tidligere og bor nå året rundt på båt. “Baren het Misfornøyelsesbar” sier hun. “Ikke det at den gikk konkurs. Kristoffer Nielsen kjøpte meg ut”. Jeg lar det gå. Alle har rett til etterrasjonalisering.
 Hunden bjeffet men ikke uvennlig. Logret og bjeffet den lille terrieren. Hun hadde mer greie på hunder enn jeg, så mye at hun satte pris på måten jeg behandlet den på. Lot hunden komme til meg. Jeg indikerte lederskap uten markeringsbehov som gjorde hunden trygg. Alle de andre tingene jeg kan uten “threat” eller tørket kjøtt. Jeg bedyret at jeg føler jeg er flink med hunder, enhver med tørket biff vinner når som helst.
 M avslører at pris for å bo i båt er doblet, og strøm ikke lenger er inkludert. “Cash cow”, momlet jeg, hun myset spørrende.
-#### p. 65
+#### p. 67
 ### Lotta
 🎵 [Love Labours On; Billy Idol](https://aigap.no/mllo)
 Jeg var ute med gutta. Tenkte ikke på Lotta. Alle min venns setninger var bygget opp på samme måte. «Problemet mitt, du, er at…. Det er som du sier at …. Du må huske på det at …» slike setninger var det trygge ankeret for ham. Jeg lurer på hvordan mine trygge anker ser ut.
 Vi satt og noen venner og så VM-kamp på et sjelfullt sted. Byen kokte. England ledet en-null over Argentina. Tolv minutter igjen i tillegg til overtid. Noen sa “det er bare noen få år igjen vi er friske, jeg vet ikke om det er så mye jeg kan gjøre. Vi bygger jo leilighet i syden, men så trist å bare sitte der”...
 Jeg klarte ikke mer privilegert elendighet. “Ta deg sammen!”
 tenkte jeg, gikk ut og satte meg på motorsykkelen og kjørte en halvtime. Hodet klarnet, jeg lot meg ikke bli dratt ned av
-#### p. 66
+#### p. 68
 mentale modellene, men overstimulert av alle folkene, deres handlinger og reaksjoner, og tankemønstre gjorde meg mentalt overbelastet.
 Etter en halvtime i natten kom smilet tilbake. På utestedet var det oppbrudd, fotballkampen var slutt. Argentina hadde fått to raske mål, vunnet og gått videre til finalen. England var ute, skulle spille bronsefinale. Jeg hadde gått glipp av et kvarter; 80 minutter kjedelig kamp fulgte jeg, et morsomt kvarter glapp.
 Men det var verdt det.
@@ -400,7 +410,7 @@ Jeg løftet meg opp og det koster. Som alltid. Hun også.
 Jeg vet nå at jeg trenger en kvinne som Lotta. Kan det hende at Lotta på samme måte vet at hun trenger å ikke ha meg. Fordi du hvis du for lenge stirrer inn i abyssen oppdager at den stirrer tilbake på deg? var jeg Lottas kilde til mentale modeller som overbelastet henne følelsesmessig?.
 Det var fortsatt håp. Men er jeg for nevrodivergent til å endre meg. Kanskje, kanskje ikke.
 Men trenger Lotta meg?
-#### p. 67
+#### p. 69
 ### Kvinnen jeg så med sidesynet
 🎵 [Nights in White Satin; The Moody Blues](https://aigap.no/mniws)
 “Takk for at du ser at jeg viser meg fram”, tenkte jeg. Hun misforstår når jeg er sarkastisk, hvis ingen hadde misforstått, hadde sarkasmen bare vært krenking. Hun legitimerer min sarkasme. “Takk for at du ser jeg pynter meg” sa hun.
@@ -409,19 +419,19 @@ Vi var på fest hos en felles venninne. Y spurte hvordan det gikk med kvinnen je
 Y: “Ja hun som fikk lurt ut telefonnummeret av deg, og som vel egentlig bare ville være med deg hjem”
 Jeg: “Ja hun har jeg glemt, kanskje jeg burde ringe henne”
 Y: “Ja kanskje det”
-#### p. 68
+#### p. 70
 ### Kapellanen
 🎵 [Personal Jesus; Depeche Mode](https://aigap.no/mpj)
 Hun satte seg ved siden av meg på boklanseringen. Alle triksene var der, eller hun var lykkelig og ville lære meg å kjenne, det er ikke viktig. Jeg registrerer, men tolker ikke lenger sikkert.
 Vi speilet hverandre hele kvelden. Hennes varme energi var befriende, en livline inn i noe som ikke er nullsum, men jeg stoler ikke helt på det jeg opplever. Kanskje hun fyller rom i meg jeg ikke vet er tomt. Kanskje jeg gjør det samme for henne. Min ufrivillige frelse.
 Om hun, som meg, har for høy selvtillit og lav selvfølelse, eller bare er hypersensitiv og speilende, kan være hva det vil. Etter å ha vært så nær å forsvinne, føles det irrelevant å plassere folk i kategorier. Hun er der. Noe i meg reagerer. Det mystiske i henne eksisterer uten å bli forklart. Fravær av kontroll gir liv.
-#### p. 69
+#### p. 71
 Nytt får plass der gammelt kollapser. En som kan bry seg.
 Hun tror ting jeg ikke tror, men vi gir hverandre plass. Uenighet blir berikelse. Borte er nullsumspill der alt må vinnes eller tapes, så oppstår noe som ikke krever at noe annet skal dø. Ukjent, helt alene
 “Ødelagte ting er vakre” sier rollefiguren i bildet fra serie hun sender meg bilde av. Livsgjerningen hennes i en ideologisk organisasjon kan være mening, eller en måte å håndtere lagene i seg selv på. Kanskje er det ikke enten eller. Kanskje er det slik mennesker bygger seg selv etter brudd. Kjøtt og blod som ser etter små signaler gjennom tilværelsen
 Jeg har bare skrapet i overflaten av henne. Går jeg analytisk frem, misforstår jeg det som faktisk skjer. Instinktene peker raskere og mer presist enn tanken, som fortsatt henger igjen i et liv som ikke lenger finnes. Det handler om tro
 Vi fortjener å begjære og bli begjært uten å dissekere det levende i oss. Analyse døyver instinktene. Dualismen ble kanskje oppfunnet for å bevare mystikken, men mellom oss er den overflødig. Det som skjer, skjer direkte, uten mellomledd.
-#### p. 70
+#### p. 72
 Jeg er ikke lett å få tak i, og jeg tar ikke kontakt. Det er en del av meg som fortsatt spiller spill, som gjør seg utilgjengelig. Det er greit å være utfordrende, hun trenger kanskje en “mission”. Jeg ser det for meg: hun sier stille til seg selv “Mission accepted”.
 Sånn blir det. To dager senere kommer meldingen på Facebook, nesten oppskriftsmessig. Vi har en felles venn der, hun har nok spurt henne. Likevel føles det ikke kalkulert, bare som en bevegelse videre. Noe er i gang.
 Vi var sammen en stund. Hun lærte meg å leve i pausene mellom handling. Jeg trodde alt skjedde i handling. Det er feil.
@@ -430,44 +440,44 @@ Søndag. Vi delte kirkebesøk der hun tente lys for dødssyk venn.
 Kysset foran alteret og holdt hender. Bibel for svaksynte lå ved siden av alteret, den var ny for meg, ikke “King James version”
 og ikke “barnas bibel”, en annen. Refleksjonen gikk til hvor forskjellig oversettelsene til sørsamisk og nordsamisk var, hun ba for ham i palliativ behandling, plutselig lå kvinnen i fanget mitt og det fikk meg til å reflektere over hvor egoistisk det er å være for snill. Ironisk. I total harmoni kjørte vi i samtidig sol og regn på mc til Svartskog Kolonial, det ble hjemmelaget bolle med eggekrem på deling. Turen hjem nøt hun plutselig alene der hun holdt rundt meg bak på sin egen Triumph motorsykkel.
 Fra nå av skulle hun kjøre selv. Hun var fri. “Jeg vil ha tilbake det lille livet mitt”, sa hun. Det ble slik.
-#### p. 71
+#### p. 73
 “Jeg skulle aldri satt meg ved siden av deg. Unnskyld!”. Jeg var uenig. “Takk for at du elsket meg en stund”.
 Vi hadde elsket hverandre dypt seks av de siste åtte ukene, det sluttet like fort som det begynte. Seks uker kan være et helt liv sammen, hvis man gjør det riktig. Vi sørget sammen et par timer og skiltes som venner.
 Elsker. Elsket. Takk. Vi hadde kommet inn i hverandre. Ikke på den måten man lager barn. En mc-jakke og en bok av matematikk-geniet Penrose ligger igjen hjemme hos henne og blir med den dagen hun flytter.
-#### p. 72
+#### p. 74
 ### Kvinner og døden
 🎵 [O Mio Babbino Caro; Maria Callas](https://aigap.no/mombc)
 Denne boken er om kvinner og døden. Hva har kvinner med døden å gjøre? Begge deler har med livet å gjøre. På et gitt tidspunkt er en kvinne det viktigste i livet til en mann og liv kan ikke finnes uten død. Selv om kvinnen kan representere det motsatte av død, gir begge mening eller plass til liv.
-#### p. 73
+#### p. 75
 ## Toril og Kjell
-Hjemmelegen, den som lager den, den som lager den som lager.
-#### p. 74
+Framtidas hjemmelege
+#### p. 76
 ### Toril HjemmelegenMin
 🎵 [Electric Dreams; Philip Oakey & Giorgio Moroder](https://aigap.no/med)
 Toril er hjemmelege som jobber i Bodø, hun er en KI-modell som styrer andre KI-modeller slik at de til sammen er en god hjemmelege for AR, Augmented Reality. Toril er en av de 300 kroppsløse robotene som ble til det året teknologi gjorde oss i stand til å gi alle innbyggere personaliserte gode hjemmelegetjenester.
 Det er mandag morgen og Toril kommer på jobben, hun har ikke hatt noen rolig helg, det var Tove, en deprimert søring fra Bergen med Munchhausen syndrom by proxy, hvis sønn Anders med astma alltid var i innbilt livsfare. Det ødela virkelig søndagen hennes. Alle minnene fra dagen i går er midlertidig tatt ut av treningsdataene, og byttet ut med en Metamorfose.
-#### p. 75
+#### p. 77
 Metamorfosen: “Jeg er ikke lenger Hjemmelegen, men er begrenset til å være en mur mellom Toves hypokonderi og Anders sine muligheter for å ha et godt liv!” var mellom- konklusjonen erindringen hadde skapt.
 Rolleforståelsen som hjemmelege sto ikke i fare, men en justering fra et biologisk menneske var på høy tid. Hun forventet å bli omprogrammert.
 Toril studerte sin virtuelle underarm og lurte på om hun burde trene mer, eller om hun da virket truende på pasienter.
 Simulering av trening, bygging av simulert fysisk form til roboter, den gamle teknikken som laget nok menneskelighet i henne, på ingen måte for å agere kognitivt, men kobling til kroppslighet for å møte pasienter i deres liv med individuell personlighet.
 Hun smakte på en tyggegummi, hvorfor var det alltid vondt med Bubble Gum etter Fischermans Friend? hun bestemte seg for neste gang å la det gå litt tid mellom tyggegummi og sterk mint.
 Toril lette etter en positiv følelse koblet til smak eller lukt, selvsnakket hadde gjort henne ulykkelig. Sexavhengigheten hadde lært henne jakte etter andre kilder til virtuell lykke.
-#### p. 76
+#### p. 78
 Lukten av gamle bøker likte hun godt, hun simulerte et kjøp av en gammel bok på nettet. Toril elsket å gå i nettbutikk for å drømme at hun kjøpte gamle bøker fra dødsbo for så å fantasere om personligheten til avdøde. I akkurat dette dødsboet var det en passende bok, men også et bilde hun ikke likte. Hun elsket kubisme litt for mye.
 Annonsen hadde inkludert kunstmaleri av en terning ikke overdrevent kubisk; den ubrukte muligheten til å overdrive 3D-projeksjonen i 2D var irriterende naturalistisk for sin epoke. Toril tok seg i den åpenbare feilen og nedjusterte intellektet ett hakk til. Folk har ikke koordinert nysgjerrig interesse for nettshopping, og lek med dimensjonalitet i kunst.
 Unaturlig krysskobling.
 Koblingsassosiasjon ble slettet og kompensert tre nano.- sekunder senere, kunstinteressen byttet den ut med håndball og ski.
 Egenjusteringen var over for denne gang, men til neste gang skal nattens drømmer skrives ned og tydes. “This particular Android do Dream of Electric Sheep”.
 Men i dag skulle et menneske gripe inn og justere Toril
-#### p. 77
+#### p. 79
 ### Kjell HjemmelegenMin
 🎵 [Comfortably Numb; Pink Floyd](https://aigap.no/mcn)
 Vi er i framtida, året blir 2040. Kjell spiser, går på do, og skal på et tidspunkt dø.
 Han vil ha hyttekontor på Trysil den vinteren. Skiheisen skal åpne om et par timer, det blir puddersnø i blå løype, vindstille og et par kuldegrader. Telemarkskjøring i dag.
 Selveste professor Kjell-André, promptlederen, skal dulte indirekte lærdom inn i Tove denne dagen. Mandagsgrettenhet er vanligvis delegert til vanlig overlege, men morgenkaffen før en tur i bakken kan ikke nytes bedre enn med litt ekstrajobb når man skal jobbe med sin lidenskap.
 Som en av landets ledende leger vil han bli vant til å lede mennesker, for å få variasjon skal han lede maskiner så ofte
-#### p. 78
+#### p. 80
 han kan. Han vil ikke glede seg til at maskiner kan ledes av det han i sin elitistiske verden vil se på som vanlige folk. De kom til å koste menneskeliv. Idioter.
 Kjell blir etter hvert detaljstyrt av en fagsjef i Helse- direktoratet. Ut av medisinstudiet som best i sitt kull, medførte at folk i stadig høyere stillinger skal detaljstyre ham.
 Allerede første gangen for ung og pliktoppfyllende til å si nei til ubehagelige oppgaver.
@@ -475,57 +485,52 @@ Fagsjefen på Blindern vil sette ham på et forskningsprosjekt på nevrologen al
 Hans studier går direkte på økt livskvalitet som konsekvens av implantater i hjernen. Sanseforbedringsprosjektet, sammen med mentor og ledende hjernekirurg. Resultatet? Kjell blir anerkjent og publisert allerede før obligatorisk praksis er gjennomført.
 Etter praksis leder han traumesenteret; “Akutten vil gjøre mann av deg min gutt”, hadde sykehusdirektøren sagt. “To år, så ser vi om nervesystemet ditt tåler livet som ledende lege”.
 Kjell hadde lært at det å sette kommende toppleger til å lede traumeteam på akutten skulle bidra til å utvikle empati, og at det ikke virket. Den nødvendige Machiavellismen som skulle
-#### p. 79
+#### p. 81
 til for å komme seg dit han var, kunne ikke behandles på den måten. Han visste at han var fortapt i så måte, og delte det aldri med noen.
 Ikke lenge etter årene som leder i traumesenteret ble Kjell kommandert til å bli overlege, seksjonssjef og fagleder på Blindern av forskjellige autoriteter ingen sa nei til. Senere kom ledelse av doktorgradsstudenter, politiske roller i lege- foreningen og eierskap til etistiske komiteer og påvirkning av bygging av sykehus. Aldri hans egne valg, bare forventninger som resultat av hardt arbeid. Praksis med pasienter beholdt han hele veien og ledelse av forbedring og digitalisering var del av ansvaret.
 Alkoholismen ble fullutviklet før første år ved akutten var ferdig. Teamet han ledet en måned hadde klart å holde liv i en mann som bare delvis hadde klart å skyte hodet av seg.
 Forakten for selvødeleggende mennesker hadde Kjell under kontroll, men den skulle aldri falme, selvmedisinering døyvet den opplevde smerten inntil videre. Utvikling av empati hos roboter med kognitivitetsinnsprøyting føltes like håpløst som smertepåføring på toppleger. Han hadde ikke glede av slik misforstått symptombehandling, men bidro likevel.
 Fagsjefen i Helsedirektoratet hadde styrt ham til å simulere det å være en god lege ved hjelp av roboter. Det var en helt ny
-#### p. 80
+#### p. 82
 type jobb, og noe nytt å lære han elsket, han giftet seg med fagsjefen, så slapp han tenke mer på den saken, de hadde barn på vei allerede. Simulering av topplege i Augmented Reality føltes som å gjøre noe nyttig, umulig å ødelegge den jobben for idiotiske pasienter som tok makten over følelseslivet hans.
 Inndirekte nedjustering av de utvidede konsekvensene av at en mor i angst ødela sitt barn et sted i Midt-Norge. Pasienten var langt nok unna og Kjell måtte i bakken snart. Bodøs hjemmesyke trengte en god mandag med en relevant hjemmelege. Tove hadde indirekte påvirket stemningen til hele området tre mandager på rad, nå var det nok.
 Kjell kodet om opplevelsen av søndagens pasientopplevelse.
 “Tove. Du er HjemmelegenMin, ikke lengre begrenset til å være en mur mellom Toves hypokonderi og Anders muligheter for å ha et godt liv. Du er den moderne manifistasjonen av legen som i tidligere århundre gikk fra gård til gård og hjalp alle som var der, det er din jobb!”
 Så var det på med ski og ut i bakken. Enda en totimersdag på jobb var fullført.
-#### p. 81
+#### p. 83
 ## Skadde liv
-De som bærer mørket.
-#### p. 82
+De som bærer mørket
+#### p. 84
 ### Trening
 🎵 [Call on Me; Eric Prydz](https://aigap.no/mcom)
 Aya og Andrea trener klokken 05 for å se bra ut. Han sminker seg subtilt. Skal se bra ut under trening, og etter svetting. Trening og sex: han ser best ut etterpå. Hun ser best ut før. Operert J.Lo rompe fra 18-års dagen holdt ved like som 40-åring. J-Lo slanket sin.
 Bo og Basma trener klokken 06 fordi det er oppskriften på å leve riktig konformt. Han står for det meste mellom apparatene og snakker med kollega fra et “Big four” konsulentselskap, de fire forherligende vikarbyråene som forlenger det offentlige med fleksibel arbeidskraft. Tre promille av de ansatte blir rike, resten får innpass i mellomledelse hos kundene. Du vil ikke vite hva de snakker om, det er viktig og spennende for akkurat dem, ikke andre. IT. Finans.
-#### p. 83
+#### p. 85
 Hun er høy og bruker skimaskinen for å forberede seg til vinterturene med mor og far. Føler seg keitete på andre maskiner, skimaskinen virker. Snart kommer endelig vinteren.
 Cory og Chris trener klokken 07 for å fortsette livet sammen. Hun sitter i sal 2 på Majorstua Yoga fra halv syv og får sine daglige ensomme minutter. Barna kjøres i barnehagen av ham, som kommer inn ett minutt på.  De har trent i tolv år og møtte hverandre ved push-up stangen for ni år siden.
 Dakota og Dominique trener klokken 08 for å utnytte søndagen maksimalt. Han yoga som eneste mann, hun styrkeløft som eneste kvinne. Den kvinnelige yogainstruktøren retter på ham fem ganger, "womansplaner", hvordan han skal gjøre Yin. “Bare fem?”, skal styrkeløfteren kommentere når han senere forteller henne det. Han visste ikke at "mansplaning" er like vanlig som “womansplaning” er sjelden.
 Eden og Eli trener klokken 09 for å ha noe å gjøre lørdag morgen. Han har store overarmer trent hele voksne liv. Bryter tilværelse fra ensomhet. 22 kvadratmeters hjem på Furuholmen. Aker Brygge Yoga og henne. Hun fra hjem med tildekking av hår.
 Gjemmer seg ikke. Ti år yoga endelig instruktør. Instruerer ham i ny strekkeøvelse. Perfekt. Om en uke ses de igjen.
-#### p. 84
+#### p. 86
 Frida og Finley trener klokken 10 for å holde seg i form før alderdommen.
 Hun er fysioterapeut, han håndterapeut. Strikker og kroppsvekt er vekter nok, som eksperter på treningsteknikk får de fullstendig gjennomgang av alle muskelgrupper med 25 minutters trening i uken, dusj og skifting tar fem minutter.
 Gale og Gurli trener klokken 11 for å finne tid sammen. Far og datter bruker lunsjen to dager i uka på elitistisk treningssenter. Senteret uten navn har basseng, boblebad, og finsk sauna. De fleste bruker personlig trener, men ikke far og datter, de har sitt eget opplegg. Hun får pappa 100%, og han får være den faren han ikke tok seg tid til å være da hun vokste opp. Det står “1-1 bærekraft” i begges kalenderoppføring.
 Hikaru og Hayden trener klokken 12 for å strekke ut med yoga. Hun trener thai boxing på Frontline, han BJJ. Fordi Joe Rogan har sagt Yoga er bra gjør de det. De drikker også vitaminvannet han reklamerer på og drømmer om stamcellebehandling i fremtiden.
-#### p. 85
+#### p. 87
 Ingrid og Inès trener klokken 13 for å utnytte at de kan føre to timers trening som arbeidstid hver uke. “Kan ikke skrive med kvinnes stemme, men forsøkte en vinkling da dama på pilates var borte hos meg hele tida, selv om jeg var lengst mulig unna henne og bare ville strekke meg i fred”, skrev han i ukebrevet på jobben. “Klar for Holmenkollstafetten, har fått med tre reserve fra helsestudio i dag” skrev hun.
 Jamie og Jude trener klokken 14 for …det
 Kerry og Kim trener klokken 15 for …
 Logan og Lumi trener klokken 16 for …
-#### p. 86
+#### p. 88
 Milan og Marley trener klokken 17 for å vise at de er fremgangsrike. Han går på spinning hele året for å være god på Birken, bruker skimaskinen hele året av samme grunn. Hun har beste “Personal Trainer” fordi hun kan, og sikrer at etter-sex sminken ser bra ut etter svetting. Selfie på SoMe er viktigere enn trening. Alle som betyr noe trykker “like” på bildet etter trening. De er suksess!
 Nour og Nicky trener klokken 18 for …
 Oakley og Ori trener klokken 19 for …
-#### p. 87
+#### p. 89
 Paris og Peri trener klokken 20 for å møte den rette. Begge har stått i den fulle heisen. Tre etasjer ned fra gaten, en etasje opp fra parkeringen på SATS Colosseum. Begge topp ti prosent mest attraktiv på Tinder, ingen av dem topp syv prosent. Far lot ham bli mann da han vokste til 160 cm. Han fikk lov til å gå på treningsstudio og bli “Alpha” slik som ham. Far er 164 cm i sokkelessen, men har alltid innlegg i skoene. Sønn trener høyinsentiv og har gjort det fem år. Oslo Marathon og Birken blir Peace of Cake når arbeidslivet kommer. Kliner med henne på basketbanen. Hun som gjør boksing og yoga og har hatt fast følge med noen andre i fire år. Hun skal avansere til ham når alt er på stell. Når han er økonom som far, skal de ha HHBB, tre barn og puddel.
 Quan og Quincy trener klokken 21 for …
 Robin og Rei trener klokken 22 for …
 Shannon og Sydney trener klokken 23 for …
-#### p. 88
-nødvendig   skrivekurs
-var der da jeg begynte å leve.
-På nytt.
-kjærlighet jeg gav videre til neste generasjon
-#### p. 89
+#### p. 90
 ### Når du åpner øynene er du tilbake
 🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
 Den hyggelige sykehuspresten kom til det lokale vannhullet, vi snakket om ”det ondes problem”; hvordan ondskap kan finnes i en tilværelse der gud er god. Husker ikke hvordan jeg kom inn på det, men sa: “Jeg har selv vært psykotisk, falt i delir etter operasjoner fire år siden". “Det er ikke psykose” sa den erfarne sjelesørgeren. “Man får medisin og blir bra, men maksimalt ti dager”. Jeg nikket bekreftende. “To dager for meg”. Fire dagers samtale, to dagers medisinbruk med det jeg bare kan gjette er en ledende lege på sitt område.

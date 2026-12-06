@@ -2,8 +2,7 @@
 # LddPortrett
 #### p. 2
 ## Encounters in Public Places
-People in bars, libraries, gyms and on the street.
-Glances caught in peripheral vision.
+Bars, libraries, gym and street
 #### p. 3
 ### Funny at the gas station
 🎵 [Harder Than You Think; Public Enemy](https://aigap.no/mhtyt)
@@ -174,8 +173,7 @@ He remembers the "Gold Digging Mission" at Ullevål hospital. Where he systemati
 "The scaffolding is standing there. Thanks for talk; I'm done with you".
 #### p. 33
 ## Seducers and Deceivers
-Facade and self-presentation.
-What works, and what lies.
+Facade and self-presentation
 #### p. 34
 ### Micro-relationships
 🎵 [Goth (Slowed + Reverb); Sidewalks and Skeletons](https://aigap.no/mgsr)
@@ -237,8 +235,7 @@ The bartender is probably a good musician and sits playing with the guitar betwe
 Seven or eight girlfriends, a group of women where one lives in Oslo and the rest are staying over, they are from Hamar, Mjøndalen, or similar, and have dressed up to go out. Emilio dances with all of them, and each and every one feels unique and believes they can have him. He goes home to his wife.
 #### p. 45
 ## Women
-Closeness, mirroring and loss.
-What lasts, and what doesn't.
+Closeness, mirroring and loss
 #### p. 46
 ### Lotte
 🎵 [Carmina Burana: O Fortuna; Carl Orff](https://aigap.no/mcb)
@@ -268,24 +265,38 @@ We went home to her and didn't go out again for days.
 After that, I haven't seen her.
 I didn't meet her.
 #### p. 50
+### Cohabitants in Their Twenties
+🎵 [Zombi; The Cranberries](https://aigap.no/mz)
+She was 22, I was 24; we had slept in the same bed for a few months.
+The woman woke me violently. "You were talking about Ina in your sleep!" she said. Exhausting.
+Dazed, I tried to understand, gave up, and fell back asleep.
+The next night I said more… "Ina! Go away! Girlfriend, where is Girlfriend?" The lie worked. We took a weekend trip to Paris; she wrote poems in the hotel room. Because I made an effort, or because she believed I was actually talking in my sleep this time too.
+Two weeks later it was over. I couldn't live with the person I was becoming, neither dreaming nor awake!
+In love with another. Not grown up yet.
+#### p. 51
+Thank you Jorunn Greiff Solli and Gro Dahle for Thank you Harald Ellefsen necessary   writing course. for clothes that gave comfort, and SPECTRAVIDEO 328 which gave career
+Thanks to she who was there when I began to live.
+Anew.
+Thanks to grandparents for love I gave the next generation
+#### p. 52
 ### The early flame
 🎵 [State of Emergency; Cactus World News](https://aigap.no/msoe)
 I had reached the woman I should have married 25 years earlier. Now she lived in the beautiful mountain landscape just inland from Alicante in Southern Spain. If only I hadn't been self-destructive, we would have been married and happy. C didn't know that I loved her, because once, 30 years ago, in a way so she would hear it, I said that I had only loved three women in my entire life, and she was not on the list. The list consisted of Ina, Panela, and Karoline. It was probably because she wasn't on the list of women I had loved that she, in between, over the years, had unconsciously tried to get on the list and never gave up on me.
 Women like challenges; I was the one who slipped away.
 The lie back then was just as useful now, a generation later, to ensure I still wouldn't end up happy with C.
-#### p. 51
+#### p. 53
 I adjusted nothing. Visits to beautiful areas around Alicante and walks with her dog were occasionally interrupted by work on national strategies for a directorate. Maybe I should calm down and survive after all; maybe my soul could heal enough so that fear and reason secured my survival with a gradually improved life all the way to retirement age.
 The dilemma of not wishing yourself well and then ending up hurting others to hurt yourself was never clearer than with C. When you end up depending on each other for happiness, it can go both ways.
 She needed to feel wanted. Got everything else, but not that. Impossible for those who have never experienced both sides; scars from childhood. If you have never felt loved, you can't make others feel good.
 In the life that was, the person I was still lingers. I can never.
-#### p. 52
+#### p. 54
 ### Earlier summer parties
 🎵 [Memories; David Guetta](https://aigap.no/mmem)
 We sat for six hours talking at a hip Grünerløkka place and couldn't finish a bottle of champagne; we had far too much to talk about. But it ended with that evening; we never met again.
-#### p. 53
+#### p. 55
 The night was still young and things escalated;
 that choice I would really overdo later.
-#### p. 54
+#### p. 56
 ### Dishes
 🎵 [Road to Nowhere; Talking Heads](https://aigap.no/mrtn)
 There was more tableware in the cupboard, but the sink for washing dishes was full. The last time this happened, I had thrown the dishes in the trash, but now I was short on money. Glanced at the paper plates.
@@ -293,7 +304,7 @@ Looked at the pizza in the freezer. Both solutions I had used too much.
 Had to do the dishes. Couldn't just sit on the motorcycle. Couldn't just geek out on AI solutions. First hygiene, tidying up, dishes. I was going to starve to death. It smelled less of the dishes now. I had gotten used to it and wondered how far from normal I had become.
 Time to wash the dishes. I drove to Tvedestrand and had a beer. Fast enough to forget the dishes.
 You don't need a psychologist if you have an MC, but is it really so good to numb all natural signals and find an easy way out for everything?
-#### p. 55
+#### p. 57
 It was a regular dream. I was still staring at the dishes.
 The woman came out of the bedroom and stood between me and the sink.
 Ugh. "Tove, will you go out and buy a coffee while I wash the dishes?"
@@ -302,37 +313,37 @@ Tove said something I didn't catch; her voice was melodic and combined with her 
 I became happier and happier, appreciating the little quirks Tove has when she argues; her forehead grew redder and redder, and there was that annoying twitch by her eye she had talked about but I had never gotten to see.
 "I'm married," she said. I thought she was mine; doesn't matter. The door slammed shut; she was gone. It took two minutes before I ran out into the hallway and looked for her; I haven't seen her since.
 Time to hit the road again. Brønnøysund the day after tomorrow; might as well leave now. The dishes were still there two weeks later when I came home to Oslo.
-#### p. 56
+#### p. 58
 ### Counter-current bill
 🎵 [Would I lie To You; Duophonic](https://aigap.no/mwilty)
 My freedom. "V". Rock hard in her own big life change. I didn't want to gorge on the truth with things from my life that weren't going to affect her directly. Not gorge on the truth. The choice affected her directly.
 If one omits telling the truth: Is that the same as a lie? I don't think so; it depends on the intention. My intention was not to worry the woman I was dating, or was it perhaps shame?
 We sat at Lorry's in Bogstadveien. She had had a bad evening and was tipsy. She had met "meksen" at a bar, not a good man. She had deliberately moved to my part of town in hopes of sleeping at my place.
-#### p. 57
-#### p. 58
+#### p. 59
+#### p. 60
 ### Calculating being
 🎵 [Sweet Dreams; Eurythmics](https://aigap.no/msdamot)
 When asked if she liked motorcycles, she replied, "I hear about that all my working day";
-#### p. 59
-A charming man from the Mediterranean who has probably been pulling women for some decades. Now he is in his late 60s, so I assumed the pace was slowing down, but there I was wrong.
-#### p. 60
-I got angry and said: "On behalf of us older than the pyramids, we don't want it like that".
 #### p. 61
+A charming man from the Mediterranean who has probably been pulling women for some decades. Now he is in his late 60s, so I assumed the pace was slowing down, but there I was wrong.
+#### p. 62
+I got angry and said: "On behalf of us older than the pyramids, we don't want it like that".
+#### p. 63
 ### Karin is inspiration
 🎵 [Into My Arms; Nick Cave](https://aigap.no/mima)
 A muse that gives Desire. Lust. Life! The goddess of artistic form from Greek mythology; a source of inspiration in our modern world. The writing took off again. I bathe in the icy water every sunrise to grow back the manhood she speaks of. The man from the previous millennium resurrected.
 On the back of the MC, she likes speed better than curves.
 "Reality is better than truth", I shout to myself and feel like I'm in a Greek play at the Steiner School.
 She gives and receives everything, without anyone erasing themselves. We disagree and agree without adjusting the slightest for the other. Perfection in the real, raw, unformed. She is nothing like me, and that is delicious.
-#### p. 62
+#### p. 64
 "Thank you for speaking to me as a man", I say; it's not very manly, I am man enough to ignore it. "I have found another, and that is you". We shall inspire each other rather than shape each other. She doesn't know she taught me that.
 Karin liked MCs so much that she bought her own Triumph. It became MC, and not a holiday, this year. After spending all the money on exclusive holidays for many years, it was over, both for her and her children; now it was self-realization and motorcycles. I don't know if you can call it a midlife crisis, because this just seemed very pleasurable, as far as I could judge. It became a Triumph and driving lessons.
 She sat on the back with me on her own new bike. We rode south along the coast for a couple of hours and rested at a gem by the sea. After a short break, we rode back, and she became quiet. Suddenly she didn't reply anymore. I was an extra in her adventure, which was freedom on her own motorcycle. Recognizable.
 After a month, we were supposed to have another trip where she rode her own bike and I mine. Still as training. Suddenly she cancelled. It was over.
 They say everyone is the main character in their own life; maybe her life no longer had room for as much personality as I carried with me. I don't know and didn't ask.
-#### p. 63
+#### p. 65
 She read the Book of Revelation, the journey through the death of the old towards new life. The theme this book is about. What was a resurrection in my life was part of the death in hers. The transition from the old to the new. The new in her belongs to a time after mine. Perhaps after another death, for I still love her.
-#### p. 64
+#### p. 66
 ### She lives in a boat next to "Bensern"
 🎵 [Orinoco Flow; Enya](https://aigap.no/mof)
 M lives in a boat. Right by "Bensern". She used to run a café and now lives year-round on the boat. "The bar was called Håpløs", she says.
@@ -340,73 +351,73 @@ M lives in a boat. Right by "Bensern". She used to run a café and now lives yea
 The woman barked but not unkindly. The little terrier wagged and barked. She had more knowledge about dogs than me, so much so that she put a price on the way I treated it. Let the dog come to me. I indicated leadership without need for display, which made the dog secure.
 All the other things I can do without "threat" or dried meat. I insisted that I feel I am good with dogs, but anyone with dried beef wins.
 M reveals that the price of living in a boat there has doubled in ten years, and that electricity is no longer included. "Cash cow", I mutter, and she looks at me questioningly.
-#### p. 65
+#### p. 67
 ### Lotta
 🎵 [Love Labours On; Billy Idol](https://aigap.no/mllo)
 I wonder what my safe anchors look like.
-#### p. 66
+#### p. 68
 My thoughts went to Lotta. Was that how I exhausted her? I lifted myself up and it costs. As always. Her too.
-#### p. 67
+#### p. 69
 ### The woman I saw in my peripheral
 🎵 [Nights in White Satin; The Moody Blues](https://aigap.no/mniws)
 "Thank you for seeing that I'm showing off", I thought. She misunderstands me when I'm sarcastic; if no one had misunderstood, the sarcasm would just have been offense. She legitimizes my sarcasm.
 "Thank you for seeing that I'm dressing up", she said.
-#### p. 68
+#### p. 70
 ### The Chaplain
 🎵 [Personal Jesus; Depeche Mode](https://aigap.no/mpj)
 Her warm energy was liberating, a lifeline into something that is not zero-sum,
 has high self-confidence and low self-esteem, or is just hypersensitive and mirroring, can be what it will.
-#### p. 69
-"Broken things are beautiful", says the character in the image from the series she sends me a picture of.
-#### p. 70
-We were together for a while. She taught me to live in the pauses between action. I thought everything happened in action. That's wrong. We got together. Time passed without me noticing.
 #### p. 71
-Love. Loved. Thank you.
+"Broken things are beautiful", says the character in the image from the series she sends me a picture of.
 #### p. 72
+We were together for a while. She taught me to live in the pauses between action. I thought everything happened in action. That's wrong. We got together. Time passed without me noticing.
+#### p. 73
+Love. Loved. Thank you.
+#### p. 74
 ### Women and death
 🎵 [O Mio Babbino Caro; Maria Callas](https://aigap.no/mombc)
 This book is about women and death. What do women have to do with death? Both have to do with life. At any given time, a woman is the most important thing in a man's life, and life cannot exist without death. Even though the woman can represent the opposite of death, both give meaning or make room for life.
-#### p. 73
+#### p. 75
 ## Toril and Kjell
-The home doctor, the one who makes it, the one who makes the one who makes.
-#### p. 74
+The home doctor of the future
+#### p. 76
 ### Toril MyHomeDoctor
 🎵 [Electric Dreams; Philip Oakey & Giorgio Moroder](https://aigap.no/med)
 Toril is a home doctor working in Bodø; she is an AI model that controls other AI models so that together they become a good home doctor for AR, Augmented Reality. Toril is one of the 300 bodiless robots that came into being the year technology enabled us to give all citizens personalized, good home healthcare services.
 It is Monday morning, and Toril comes to work; she hasn't had a quiet weekend. There was Tove, a depressed southerner from Bergen with Munchausen syndrome by proxy, whose son Anders with asthma was always in imagined mortal danger. It really ruined her Sunday. All the memories from yesterday are temporarily removed from the training data and replaced with a Metamorphosis.
-#### p. 75
+#### p. 77
 The Metamorphosis: "I am no longer the Home Doctor, but am limited to being a wall between Tove's hypochondria and Anders's chances of having a good life!" was the intermediate conclusion the memory had created. Her role understanding as a home doctor was not in danger, but an adjustment from a biological human was long overdue. She expected to be reprogrammed.
 Toril studied her virtual forearm and wondered if she should work out more, or if that would make her seem threatening to patients.
 Simulation of exercise, building simulated physical form for robots—the old technique that created enough humanity in her, not at all to act cognitively, but a connection to physicality to meet patients in their lives with individual personality.
 She tasted a piece of gum; why was it always bad with Bubble Gum after Fisherman's Friend? She decided next time to let some time pass between gum and strong mint. Toril searched for a positive feeling connected to taste or smell, because the self-talk was making her unhappy.
 Her sex addiction had forced her to find other sources of virtual happiness.
-#### p. 76
+#### p. 78
 The smell of old books she liked; she simulated a purchase of an old book online. Toril loved to window-shop online, dreaming of buying old books from estates and then fantasizing about the personality of the deceased. In this particular estate, there was a fitting book, but also a picture she didn't like. She loved Cubism a little too much; the ad contained a picture of a cube that wasn't overly cubist; the unused opportunity to exaggerate 3D projection in 2D was annoyingly naturalistic for its era.
 Then Toril caught herself in the obvious error; she downgraded her intellect one notch. Most people don't have a curious interest in playing with dimensionality, art, and online shopping. Unnatural cross-linking,
 The link association was deleted and compensated three nanoseconds later; she dropped the art interest and replaced it with handball and skiing.
 The self-adjustment was over for this time, but for next time, the night's dreams must be written down and interpreted. "This particular Android does Dream of Electric Sheep".
 But today, a human was going to intervene and adjust Toril.
-#### p. 77
+#### p. 79
 ### Kjell MyHomeDoctor
 🎵 [Comfortably Numb; Pink Floyd](https://aigap.no/mcn)
 As one of the country's leading doctors, he will become accustomed to leading people; for variation, he will lead machines as often as
-#### p. 78
+#### p. 80
 he can. He won't look forward to machines being led by what he, in his elitist world, will see as ordinary people. They would cost human lives.
 Idiots.
-#### p. 79
-Alcoholism fully developed before the first year in the ER was over.
-#### p. 80
-Then on with the skis and out on the slopes. Another two-hour workday completed.
 #### p. 81
+Alcoholism fully developed before the first year in the ER was over.
+#### p. 82
+Then on with the skis and out on the slopes. Another two-hour workday completed.
+#### p. 83
 ## Wounded Lives
 Those who carry the darkness
-#### p. 82
+#### p. 84
 ### Training
 🎵 [Call on Me; Eric Prydz](https://aigap.no/mcom)
 Aya and Andrea train at 5 o'clock to look good. He applies makeup subtly. Is to look good during training, and after sweating. Training and sex: he looks best afterwards. She looks best before. Surgically enhanced J.Lo butt from her 18th birthday maintained as a 40-year-old. J-Lo slimmed away hers.
 Bo and Basma train at 6 o'clock because that is the recipe for living properly conformist.
 He mostly stands between the machines and talks with a colleague from a "Big four" consulting firm, the four glorifying temp agencies that extend the public sector with flexible labor. Three per thousand of the employees get rich; the rest gain entry into middle management at the clients. You don't want to know what they're talking about; it's important and exciting for exactly them, not others. IT. Finance.
-#### p. 83
+#### p. 85
 She is tall and uses the ski machine to prepare for the winter trips with mom and dad. Feels clumsy on other machines; the ski machine works.
 Soon winter will finally come.
 Cory and Chris train at 07 o'clock to continue life together. She sits in studio 2 at Majorstua Yoga from half past six and gets her daily lonely minutes.
@@ -414,31 +425,26 @@ The children are driven to kindergarten by him, who arrives one minute late. The
 Dakota and Dominique train at 8 o'clock to make the most of Sunday. He does yoga as the only man; she does powerlifting as the only woman. The female yoga instructor corrects him five times, "womansplains," how he should do Yin. "Only five?" the powerlifter is to comment when he later tells her about it. He didn't know that "mansplaining" is as common as "womansplaining" is rare.
 Eden and Eli train at 09 o'clock to have something to do on Saturday morning. He has large upper arms trained his entire adult life. Breaks existence from loneliness. A 22-square-meter home on Furuholmen. Aker Brygge Yoga and her. She from a home with covering of hair. Doesn't hide. Ten years of yoga, finally an instructor. Instructs him in a new stretching exercise.
 Perfect. In a week they'll see each other again.
-#### p. 84
+#### p. 86
 Frida and Finley train at 10 o'clock to stay in shape before old age. She is a physiotherapist; he is a hand therapist. Knitting and bodyweight are weights enough; as experts in exercise technique, they get a complete walkthrough of all muscle groups with 25 minutes of training per week; showering and changing take five minutes.
 Gale and Gurli train at 11 o'clock to find time together. Father and daughter spend lunch two days a week at an elitist gym. The unnamed center has a pool, hot tub, and Finnish sauna. Most use a personal trainer, but not father and daughter; they have their own program. She gets Dad 100%, and he gets to be the father he didn't take the time to be when she was growing up. It says "1-1 sustainability" in both of their calendar entries.
 Hikaru and Hayden train at 12 o'clock to stretch out with yoga. She trains Thai boxing at Frontline; he does BJJ. Because Joe Rogan has said yoga is good, they do it. They also drink the vitamin water he advertises and dream of stem cell treatment in the future.
-#### p. 85
+#### p. 87
 Ingrid and Inès train at 13 o'clock to take advantage of being able to log two hours of training as working time each week. "Can't write in a woman's voice, but attempted an angle when the woman at pilates was over at my spot the whole time, even though I was as far away from her as possible and just wanted to stretch in peace," he wrote in the weekly newsletter at work. "Ready for the Holmenkoll relay; have brought three reserves from the health studio today," she wrote.
 Jamie and Jude train at 14 o'clock for … it
 Kerry and Kim train at 15 o'clock for …
 Logan and Lumi train at 16 o'clock for …
-#### p. 86
+#### p. 88
 Milan and Marley train at 17 o'clock to show that they are successful. He does spinning all year to be good at Birken, uses the ski machine all year for the same reason. She has the best "Personal Trainer" because she can, and ensures that the after-sex makeup looks good after sweating. Selfie on social media is more important than training. Everyone who matters presses "like" on the picture after training. They are success!
 …
 Nour and Nicky train at 18 o'clock for …
 Oakley og Ori train at 19 o'clock for …
-#### p. 87
+#### p. 89
 Paris and Peri train at 20 o'clock to meet the right one. Both have stood in the crowded elevator. Three floors down from the street, two floors up from the parking garage at SATS Colosseum. Both in the top ten percent most attractive on Tinder; neither in the top seven percent. Father let him become a man when he grew to 160 cm. Father said he could go to the gym and become Alpha like him. Father is 164 cm in his socks but always has inserts in his shoes. The son does high-intensity training and has done so for five years. The Oslo Marathon and Birken become a piece of cake when working life comes. Makes out with her on the basketball court. She who does boxing and yoga and has had a steady partner with someone else for four years. She will advance to him when everything is in order. When he is an economist like his father, they will have a house, a cabin, a car, and a boat, three children, and a poodle.
 Quan and Quincy train at 21 o'clock for …
 Robin and Rei train at 22 o'clock for …
 Shannon and Sydney train at 23 o'clock for …
-#### p. 88
-Thank you Jorunn Greiff Solli and Gro Dahle for Thank you Harald Ellefsen necessary   writing course. for clothes that gave comfort, and SPECTRAVIDEO 328 which gave career
-Thanks to she who was there when I began to live.
-Anew.
-Thanks to grandparents for love I gave the next generation
-#### p. 89
+#### p. 90
 ### When you open your eyes, you're back
 🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
 about "the problem of evil"; how evil can exist in an existence where God is good. I don't remember how I got onto it, but I said, "I have myself been psychotic, fell into delirium after operations four years ago." "That's not psychosis," said the experienced spiritual counselor.
