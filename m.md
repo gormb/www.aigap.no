@@ -1025,6 +1025,22 @@ Shannon og Sydney trener klokken 23 for …
 Da vannet begynte å renne i dalen Eg som selv er gud skal ikke gi deg nåde Blodfattig er festmat Dyp segregering mellom familiene. Liker ikke segregeres Du spør feil Du hører ikke til Sámmol Ánte var gravalvorlig på norsk.
 Alvorlig på plattformen, er egentlig humoristisk men blir alvorlig på norsk Dyp segregering mellom familiene. Liker ikke segregeres
 #### p. 209
+### Drømmens siste episode
+🎵 [Video Killed the Radio Star;The Buggles](https://aigap.no/mvkr)
+🎵 [Spotify Playlist](https://aigap.no/mlist)
+14 år gammel fløy jeg over hoppkanten med vellykket sats. Så ned, og unnarennet var formet som bokstaven "L"; rett ned, så rett bort. Kunne like godt hoppet fra toppen av Postgirobygget med ski på beina.
+Hvordan kom jeg hit? Mange ganger hadde jeg drømt om å hoppe på ski.
+Dagen før hadde jeg hoppet på og brukket morfars gamle hoppski i en selvlaget hoppbakke med telemarklanding på tretten meter.
+På kvelden videreutviklet “skifly”, hoppspillet jeg programmerte i Basic på Spectravideo 328. Man kunne teoretisk sett hoppe 208 meter, 17 meter lengre enn gjeldende
+#### p. 210
+verdensrekord. Det var teoretisk, rekorden i spill var 198 meter med tre ganger 19 gjeldende i stil. 172 poeng. Lillebror og jeg hadde spilt kvelden før. I spillet var det  justert hvor lenge man skulle ligge i ro før man lente seg framover for perfekt drift, og det ble testet. Skihopping i virkeligheten, med spill, og nå i drømme.
+Den fine drømmen var blitt  mareritt. Nok hopping. Våren var på vei og det var på tide å begynne å jogge, gledet meg til å lage dataspill for friidrett.
+Prototyper på 100 meter sprint, 110 meter hekkeløp og lengehopp var påbegynt og laget grafikk for. Det var på tide å fullstendig skru av og avslutte “skihopp” og start på nytt spill.
+0 REM SC Score 10 SC=0
+Sjakk hadde lært meg at uansett hvor bra man tror ting går kan alt endre seg på et øyeblikk. En sjakkmotstanders geniale mottrekk kan kreve helt nye planer. Maretittet skrudde av vinterdrømmen. Våren på vei og velkommen.
+— Samboerskap i 20-årene
+Pamela vekket meg voldsomt. Du snakket om Ida i søvne!", sa hun. Omtåket forsøkte jeg forstå, og falt tilbake i søvn. Neste j "Id ! Gå b ! P l h P l ?"
+#### p. 211
 nødvendig   skrivekurs
 var der da jeg begynte å leve.
 På nytt.
