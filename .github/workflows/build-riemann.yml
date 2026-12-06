@@ -65,7 +65,17 @@ jobs:
           python verify_lean.py --run
 
       - name: Build book, editions and poster
-        run: python3 "b/${{ github.event.inputs.book || 'RiemannsHypotese' }}/_adm/makebook.py"
+        env:
+          # ingest.py/compose.py must run before makebook.py: makebook's
+          # verify.py --strict guard needs generated/index.json, which only
+          # ingest.py writes. GRH_SRC points ingest at the freshly cloned
+          # source (not the stale vendored _adm/upstream copy).
+          GRH_SRC: /tmp/grh-lean/grh-compact
+        run: |
+          cd b/${{ github.event.inputs.book || 'RiemannsHypotese' }}/_adm
+          python3 ingest.py
+          python3 compose.py
+          python3 makebook.py
 
       - name: Commit & Push if Updated
         run: |

@@ -348,7 +348,7 @@ $ python verify.py --strict; echo "exit=$?"
 verify: 7 checks · 0 FAIL · 1 PEND       exit=0
 ```
 
-Two honest notes (the acceptance expectations need adjusting):
+Two notes (the acceptance expectations need adjusting):
 
 1. **`compose.py` still reports 13, not < 13.** All 13 are `ingen AUTO-blokk` on the
    **`main`** slot of the 13 parts that have no `code`/`files` entry in parts-map
