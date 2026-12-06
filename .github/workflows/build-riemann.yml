@@ -39,15 +39,22 @@ jobs:
 
       - name: Increase Swap Space (prevent OOM)
         run: |
-          sudo fallocate -l 6G /swapfile
-          sudo chmod 600 /swapfile
-          sudo mkswap /swapfile
-          sudo swapon /swapfile
+          free -h
+          # ubuntu-latest already ships an active /swapfile, so fallocate on that
+          # path fails with "Text file busy" (ETXTBSY). Add a separate swap file
+          # at a fresh path instead, and never fail the job on swap setup.
+          sudo fallocate -l 8G /mnt/extra-swapfile 2>/dev/null \
+            || sudo dd if=/dev/zero of=/mnt/extra-swapfile bs=1M count=8192 status=none
+          sudo chmod 600 /mnt/extra-swapfile
+          sudo mkswap /mnt/extra-swapfile >/dev/null
+          sudo swapon /mnt/extra-swapfile \
+            || echo "::warning::kunne ikke aktivere ekstra swap – fortsetter med eksisterende swap"
+          free -h
 
       - name: Fetch Mathlib Cache
         run: |
           cd /tmp/grh-lean/grh-compact
-          lake exe cache get
+          lake exe cache get || echo "::warning::cache get feilet – fortsetter (verify_lean.py prøver på nytt)"
 
       - name: Lean build + axiom audit
         env:
