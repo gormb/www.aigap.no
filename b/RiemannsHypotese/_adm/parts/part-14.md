@@ -6,8 +6,8 @@ dirs: src/New/Main.lean
 ---
 
 ## lede
-NO: Hovedulikheten (⋆), star_inequality, i fila New/Main.lean — der halvplanet Re s > 1/2 vinnes.
-EN: The main inequality (⋆), star_inequality, in the file New/Main.lean — where the half-plane Re s > 1/2 is won.
+NO: Halvplans- og stripeestimater, feilleddet primeError, de tre teoremene A, B og C, og ulikheten (⋆) — hjertet av beviset.
+EN: Half-plane and strip estimates, the error term primeError, the three theorems A, B and C, and the inequality (⋆) — the heart of the proof.
 
 ## concepts
 NO: Underdelen er én fil (204 linjer, 5 deklarasjoner) uten egne definisjoner i @auto; innholdet er ulikhetene, ikke nye grunnbegreper.

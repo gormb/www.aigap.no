@@ -6,8 +6,8 @@ dirs: src/New/Endgame/OneSidedCriterion.lean
 ---
 
 ## lede
-NO: Det ensidige kriteriet: fila OneSidedCriterion.lean, som gir inngangen til hovedulikheten.
-EN: The one-sided criterion: the file OneSidedCriterion.lean, which gives the entry to the main inequality.
+NO: Halvplans- og stripeestimater, feilleddet primeError, de tre teoremene A, B og C, og ulikheten (⋆) — hjertet av beviset.
+EN: Half-plane and strip estimates, the error term primeError, the three theorems A, B and C, and the inequality (⋆) — the heart of the proof.
 
 ## concepts
 NO: Underdelen er én fil (99 linjer, 3 deklarasjoner) uten egne definisjoner i @auto; kriteriet uttrykkes gjennom lemmaene, ikke gjennom nye grunnbegreper.

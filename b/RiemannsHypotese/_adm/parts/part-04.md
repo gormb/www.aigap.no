@@ -6,8 +6,8 @@ dirs: src/Lib/ClassField, src/Lib/GaloisRep
 ---
 
 ## lede
-NO: Dirichlet-karakterer og grensene for dem: rammeverket i ClassField og GaloisRep som omformer karakter- og Frobenius-data til tall.
-EN: Dirichlet characters and the bounds on them: the ClassField and GaloisRep framework that turns character and Frobenius data into numbers.
+NO: Dirichlet-karakterer, primtall og multiplikative funksjoner, og bakgrunnsresultatene i src/Lib som mangler i Mathlib: ClassField, Cyclotomic, GaloisRep og CM.
+EN: Dirichlet characters, primes and multiplicative functions, and the background results in src/Lib missing from Mathlib: ClassField, Cyclotomic, GaloisRep and CM.
 
 ## concepts
 NO: Underdelen bygger på karakter- og Frobenius-objektene i ClassField og GaloisRep: strukturen FrobeniusDatum, filtrene mostFrobenii og mostFrobeniiAt, og karakterene som løftes mellom moduler. 87 filer og 858 deklarasjoner.

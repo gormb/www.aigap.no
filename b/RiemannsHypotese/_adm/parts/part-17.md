@@ -49,6 +49,22 @@ END
 NO: Hovedresultatet er at maskinen, ikke en matematiker, har kontrollert beviset. Det er både styrken og begrensningen: en kjerne kan ikke overses, men den leser ingen kommentarer og ingen guide. Comparatorgodkjenningen og aksiomlista er det nærmeste man kommer en kvittering.
 EN: The main result is that a machine, not a mathematician, has checked the proof. That is both the strength and the limitation: a kernel cannot be fooled, but it reads no comments and no guide. The Comparator acceptance and the axiom list are the closest thing to a receipt.
 AUTO
+# verified/meta.json
+{
+  "run_at": null,
+  "success": null,
+  "reason": "P0-6b not yet run",
+  "lean_version": "Lake version 5.0.0-src+611c117 (Lean version 4.36.0)",
+  "duration_s": null,
+  "cache_prebuilt": false,
+  "comparator_available": false,
+  "estimated_lines": 112854,
+  "estimated_files": 796,
+  "src": "D:\\doc\\grh-lean\\grh-compact",
+  "detected_at": "2026-12-06T17:43:24"
+}
+# verified/build.txt
+— mangler build.txt (produced by P0-6b / CI lake run)
 END
 
 ## deps

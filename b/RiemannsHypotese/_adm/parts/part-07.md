@@ -6,8 +6,8 @@ dirs:
 ---
 
 ## lede
-NO: Vekst- og integralestimatene: de analytiske verktøyene som gjør størrelse målbart, samlet i Lib/Analytic og nabofilene.
-EN: The growth and integral estimates: the analytic tools that make size measurable, gathered in Lib/Analytic and its neighbours.
+NO: Komplekse tall, holomorfe funksjoner og de vekst- og avgrensningsestimatene beviset trenger, samlet i src/Lib/Analytic og nabofilene.
+EN: Complex numbers, holomorphic functions and the growth and bound estimates the proof needs, gathered in src/Lib/Analytic and its neighbours.
 
 ## concepts
 NO: Underdelen definerer hjelpeobjektene for rekkeutvikling og p-adisk høyde, blant dem expSubst, CMLattice.naiveHeight og IsSeriesGenerator. 20 filer, 2638 linjer, 221 deklarasjoner.

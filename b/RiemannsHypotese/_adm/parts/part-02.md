@@ -6,8 +6,8 @@ dirs: src/Lib/General
 ---
 
 ## lede
-NO: Den delte grunnmuren: basistypene og instansene i Lib/General som alle senere deler importerer.
-EN: The shared foundation: the base types and instances in Lib/General that every later part imports.
+NO: Her legges utsagnene og notasjonen fast: src/Statements.lean og Mathlibs RiemannHypothesis, de tre aksiomene, og grunnlagstypene i Lib/General.
+EN: Here the statements and notation are fixed: src/Statements.lean and Mathlib's RiemannHypothesis, the three axioms, and the base types in Lib/General.
 
 ## concepts
 NO: Her ligger de grunnleggende strukturene og klassene i Lib/General — blant dem IsAIC, PadicField og PadicPlace — som fastsetter typene resten av beviset regner i. Underdelen rommer 82 filer med 1041 deklarasjoner.

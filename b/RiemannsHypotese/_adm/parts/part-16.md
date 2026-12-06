@@ -6,8 +6,8 @@ dirs: src/Main.lean
 ---
 
 ## lede
-NO: De avsluttende bevisene i Main.lean: de fem teoremene, med New.grh og oversettelsen fra New til Statements.
-EN: The closing proofs in Main.lean: the five theorems, with New.grh and the translation from New to Statements.
+NO: Brolemmaene fra New til Statements, de fem teoremene i Main.lean, og New.grh. Reduksjonen er gjort i New; Main.lean er bare oversettelsen.
+EN: The bridge lemmas from New to Statements, the five theorems of Main.lean, and New.grh. The reduction is done in New; Main.lean is only the translation.
 
 ## concepts
 NO: Underdelen er én fil (13 linjer, 5 deklarasjoner): de fem teoremene, uten egne definisjoner i @auto. Kommentaren øverst i New/Main.lean lister inngangene, hva som kansellerer, skalaene og feilleddene.

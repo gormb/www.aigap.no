@@ -324,6 +324,10 @@
       "dirs": [],
       "files": [],
       "code": [],
+      "receipts": [
+        "meta.json",
+        "build.txt"
+      ],
       "goal": "Kernel and nanoda proof-term checking.",
       "globs": [
         "Challenge.lean"
@@ -357,6 +361,10 @@
         "scripts/PrintAxioms.lean"
       ],
       "code": [],
+      "receipts": [
+        "axioms.txt",
+        "comparator.txt"
+      ],
       "goal": "Comparator statement check and standard-axiom audit (propext, Classical.choice, Quot.sound).",
       "seed": {
         "concepts": {

@@ -6,8 +6,8 @@ dirs: src/New/Curve, src/New/TwistedHecke, src/New/Core
 ---
 
 ## lede
-NO: Den aritmetiske bakgrunnen i New: Stepanov-stil og theta-løft, samlet i Curve, TwistedHecke og Core.
-EN: The arithmetic background in New: Stepanov-style arguments and theta lifts, gathered in Curve, TwistedHecke and Core.
+NO: Dirichlet-karakterer, primtall og multiplikative funksjoner, og bakgrunnsresultatene i src/Lib som mangler i Mathlib: ClassField, Cyclotomic, GaloisRep og CM.
+EN: Dirichlet characters, primes and multiplicative functions, and the background results in src/Lib missing from Mathlib: ClassField, Cyclotomic, GaloisRep and CM.
 
 ## concepts
 NO: Underdelen definerer det aritmetiske maskineriet for theta-løftene: IndexDvd, HasType og Kernel.raises. 22 filer, 2939 linjer, 158 deklarasjoner.

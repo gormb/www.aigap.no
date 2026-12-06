@@ -6,8 +6,8 @@ dirs: comparator.json, scripts/PrintAxioms.lean
 ---
 
 ## lede
-NO: Comparator og aksiomrevisjonen: PrintAxioms.lean, Challenge.lean og comparator.json — det nærmeste man kommer en kvittering.
-EN: Comparator and the axiom audit: PrintAxioms.lean, Challenge.lean and comparator.json — the closest thing to a receipt.
+NO: Kjernen, nanoda, Comparator og aksiomrevisjonen: PrintAxioms.lean, Challenge.lean og comparator.json. Det nærmeste man kommer en kvittering.
+EN: The kernel, nanoda, Comparator and the axiom audit: PrintAxioms.lean, Challenge.lean and comparator.json. The closest thing to a receipt.
 
 ## concepts
 NO: Underdelen er to filer (25 linjer, 0 deklarasjoner) og leser nøklene i comparator.json: challenge_module Challenge, solution_module Main, de fem theorem_names, permitted_axioms og enable_nanoda.
@@ -72,6 +72,10 @@ import Main
 #print axioms LFunction_ne_zero_of_half_lt_re
 #print axioms LFunction_eq_zero_re
 #print axioms LFunction_eq_zero_re_of_isPrimitive
+# verified/axioms.txt
+— mangler axioms.txt (produced by P0-6b / CI lake run)
+# verified/comparator.txt
+— mangler comparator.txt (produced by P0-6b / CI lake run)
 END
 
 ## deps

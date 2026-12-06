@@ -279,6 +279,13 @@ def code_blocks(part, src):
         if os.path.isfile(p):
             text = open(p, encoding="utf-8", errors="replace").read().rstrip("\n")
             yield f"# {c}\n" + "\n".join(text.split("\n")[:40])
+    for r in part.get("receipts", []):
+        p = os.path.join(HERE, "verified", r)
+        if os.path.isfile(p):
+            text = open(p, encoding="utf-8", errors="replace").read().rstrip("\n")
+            yield f"# verified/{r}\n" + "\n".join(text.split("\n")[:40])
+        else:
+            yield f"# verified/{r}\n— mangler {r} (produced by P0-6b / CI lake run)"
 
 
 def _find_decl(text, needle):

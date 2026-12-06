@@ -52,7 +52,7 @@ Mathlib:1
 New:1
 #### p. 9
 ## Del I — Grunnlagstyper i Lib/General
-Den delte grunnmuren: basistypene og instansene i Lib/General som alle senere deler importerer.
+Her legges utsagnene og notasjonen fast: src/Statements.lean og Mathlibs RiemannHypothesis, de tre aksiomene, og grunnlagstypene i Lib/General.
 #### p. 10
 ### Begreper og definisjoner
 Her ligger de grunnleggende strukturene og klassene i Lib/General — blant dem IsAIC, PadicField og PadicPlace — som fastsetter typene resten av beviset regner i. Underdelen rommer 82 filer med 1041 deklarasjoner.
@@ -201,7 +201,7 @@ importer fra denne delen: 38 moduler
 Lib:38
 #### p. 25
 ## Del II — Dirichlet-karakterer og grenser
-Dirichlet-karakterer og grensene for dem: rammeverket i ClassField og GaloisRep som omformer karakter- og Frobenius-data til tall.
+Dirichlet-karakterer, primtall og multiplikative funksjoner, og bakgrunnsresultatene i src/Lib som mangler i Mathlib: ClassField, Cyclotomic, GaloisRep og CM.
 #### p. 26
 ### Begreper og definisjoner
 Underdelen bygger på karakter- og Frobenius-objektene i ClassField og GaloisRep: strukturen FrobeniusDatum, filtrene mostFrobenii og mostFrobeniiAt, og karakterene som løftes mellom moduler. 87 filer og 858 deklarasjoner.
@@ -276,7 +276,7 @@ Lib:138
 #### p. 33
 ## Del II — Stepanov- og
 theta-løft-aritmetikk
-Den aritmetiske bakgrunnen i New: Stepanov-stil og theta-løft, samlet i Curve, TwistedHecke og Core.
+Dirichlet-karakterer, primtall og multiplikative funksjoner, og bakgrunnsresultatene i src/Lib som mangler i Mathlib: ClassField, Cyclotomic, GaloisRep og CM.
 #### p. 34
 ### Begreper og definisjoner
 Underdelen definerer det aritmetiske maskineriet for theta-løftene: IndexDvd, HasType og Kernel.raises. 22 filer, 2939 linjer, 158 deklarasjoner.
@@ -421,7 +421,7 @@ importer fra denne delen: 14 moduler
 Lib:14
 #### p. 49
 ## Del III — Vekst- og integralestimater
-Vekst- og integralestimatene: de analytiske verktøyene som gjør størrelse målbart, samlet i Lib/Analytic og nabofilene.
+Komplekse tall, holomorfe funksjoner og de vekst- og avgrensningsestimatene beviset trenger, samlet i src/Lib/Analytic og nabofilene.
 #### p. 50
 ### Begreper og definisjoner
 Underdelen definerer hjelpeobjektene for rekkeutvikling og p-adisk høyde, blant dem expSubst, CMLattice.naiveHeight og IsSeriesGenerator. 20 filer, 2638 linjer, 221 deklarasjoner.
@@ -535,7 +535,7 @@ importer fra denne delen: 1 moduler
 Mathlib:1
 #### p. 64
 ## Del IV — Eulerprodukter og egenskaper
-Eulerproduktet og de grunnleggende egenskapene til L-funksjonene, med objektene hentet fra Mathlib.
+Riemanns zeta-funksjon og Dirichlet-L-funksjonene: definisjoner, konvergens og Eulerprodukt, med objektene hentet fra Mathlib.
 #### p. 65
 ### Begreper og definisjoner
 Underdelen bygger på de konkrete L-funksjonsobjektene: chiK (Legendre-symbolet som Dirichlet-karakter), quadTwist (kvadratisk twist) og entireL (den hele funksjonen). 11 filer, 743 linjer, 86 deklarasjoner.
@@ -651,7 +651,7 @@ importer fra denne delen: 6 moduler
 Lib:6
 #### p. 79
 ## Del V — Funksjonalligninger
-Maskineriet bak funksjonallikningen: Weil- og kohomologikonstruksjonene som bærer symmetrien, samlet i Lib/Weil og Lib/Cohomology.
+Fortsettelsen av ζ og L til hele planet, og funksjonalikningen: symmetrien som knytter s til 1 − s, og som gjør halvplans-utsagnet ekvivalent med utsagnet om nullene.
 #### p. 80
 ### Begreper og definisjoner
 Underdelen definerer de kohomologiske objektene symmetriargumentet hviler på: tensorPoint, lerayHirsch og IsLerayHirschBasis. 112 filer, 16626 linjer, 1716 deklarasjoner — den største underdelen i boken.
@@ -801,7 +801,7 @@ Lib:12
 #### p. 95
 ## Del VI — OneSidedBound (ensidig
 kriterium)
-Det ensidige kriteriet: fila OneSidedCriterion.lean, som gir inngangen til hovedulikheten.
+Halvplans- og stripeestimater, feilleddet primeError, de tre teoremene A, B og C, og ulikheten ( ⋆ ) — hjertet av beviset.
 #### p. 96
 ### Begreper og definisjoner
 Underdelen er én fil (99 linjer, 3 deklarasjoner) uten egne definisjoner i @auto; kriteriet uttrykkes gjennom lemmaene, ikke gjennom nye grunnbegreper.
@@ -829,7 +829,7 @@ New:1
 #### p. 101
 ## Del VI — MainInequality
 (hovedulikheten)
-Hovedulikheten ( ⋆ ), star_inequality, i fila New/Main.lean — der halvplanet Re s > 1/2 vinnes.
+Halvplans- og stripeestimater, feilleddet primeError, de tre teoremene A, B og C, og ulikheten ( ⋆ ) — hjertet av beviset.
 #### p. 102
 ### Begreper og definisjoner
 Underdelen er én fil (204 linjer, 5 deklarasjoner) uten egne definisjoner i @auto; innholdet er ulikhetene, ikke nye grunnbegreper.
@@ -937,7 +937,7 @@ New:14
 Lib:6
 #### p. 115
 ## Del VII — Avsluttende bevis i Main.lean
-De avsluttende bevisene i Main.lean: de fem teoremene, med New.grh og oversettelsen fra New til Statements.
+Brolemmaene fra New til Statements, de fem teoremene i Main.lean, og New.grh. Reduksjonen er gjort i New; Main.lean er bare oversettelsen.
 #### p. 116
 ### Begreper og definisjoner
 Underdelen er én fil (13 linjer, 5 deklarasjoner): de fem teoremene, uten egne definisjoner i @auto. Kommentaren øverst i New/Main.lean lister inngangene, hva som kansellerer, skalaene og feilleddene.
@@ -1010,15 +1010,32 @@ theorem   LFunction_eq_zero_re_of_isPrimitive
 Hovedresultatet er at maskinen, ikke en matematiker, har kontrollert beviset. Det er både styrken og begrensningen: en kjerne kan ikke overses, men den leser ingen kommentarer og ingen guide.
 Comparatorgodkjenningen og aksiomlista er det nærmeste man kommer en kvittering.
 #### p. 126
+# verified/meta.json
+{
+"run_at": null,
+"success": null,
+"reason": "P0-6b not yet run",
+"lean_version": "Lake version 5.0.0-src+611c117 (Lean version 4.36.0)",
+"duration_s": null,
+"cache_prebuilt": false,
+"comparator_available": false,
+"estimated_lines": 112854,
+"estimated_files": 796,
+"src": "D:\\doc\\grh-lean\\grh-compact",
+"detected_at": "2026-12-06T17:43:24"
+}
+# verified/build.txt
+— mangler build.txt (produced by P0-6b / CI lake run)
+#### p. 127
 ### Avhengigheter til tidligere kapitler
 Alle tidligere deler. Verifikasjonen er meningsløs uten beviset den kontrollerer.
 importer fra denne delen: 1 moduler
 Statements:1
-#### p. 127
+#### p. 128
 ## Del VIII — Comparator og
 aksiomrevisjon
-Comparator og aksiomrevisjonen: PrintAxioms.lean, Challenge.lean og comparator.json — det nærmeste man kommer en kvittering.
-#### p. 128
+Kjernen, nanoda, Comparator og aksiomrevisjonen: PrintAxioms.lean, Challenge.lean og comparator.json. Det nærmeste man kommer en kvittering.
+#### p. 129
 ### Begreper og definisjoner
 Underdelen er to filer (25 linjer, 0 deklarasjoner) og leser nøklene i comparator.json: challenge_module Challenge, solution_module Main, de fem theorem_names, permitted_axioms og enable_nanoda.
 moduler: 2 filer · 25 linjer · deklarasjoner: 0
@@ -1028,7 +1045,7 @@ theorem_names: ["riemannHypothesis", "riemannZeta_eq_zero_re", "LFunction_n
 definition_names: []
 permitted_axioms: ["propext", "Quot.sound", "Classical.choice"]
 enable_nanoda: true
-#### p. 129
+#### p. 130
 ### Støttende lemmaer
 Støttel-emmaene er de kjørbare kontrollene: linjene #print axioms for hvert av de fem teoremene i scripts/PrintAxioms.lean, som skriver ut hvilke aksiomer de avhenger av.
 lemmaer i denne delen: 0
@@ -1037,14 +1054,14 @@ lemmaer i denne delen: 0
 #print axioms LFunction_ne_zero_of_half_lt_re
 #print axioms LFunction_eq_zero_re
 #print axioms LFunction_eq_zero_re_of_isPrimitive
-#### p. 130
+#### p. 131
 ### Mellomliggende teoremer
 Ingen egne teoremer (0 teoremer): aksiomrevisjonen er et verktøykall, ikke et teorem. comparator.json tillater bare propext, Classical.choice og Quot.sound.
 teoremer i denne delen: 0
-#### p. 131
+#### p. 132
 ### Hovedresultater
 Hovedresultatet er det siterte comparator.json og de kjørbare kontrollene: maskinen, ikke en matematiker, har kontrollert beviset. Det er både styrken og begrensningen — kjernen leser ingen kommentarer.
-#### p. 132
+#### p. 133
 # comparator.json
 {
 "challenge_module": "Challenge",
@@ -1069,7 +1086,7 @@ import Main
 #print axioms riemannHypothesis
 #print axioms riemannZeta_eq_zero_re
 #print axioms LFunction ne zero of half lt re
-#### p. 133
+#### p. 134
 ### Avhengigheter til tidligere kapitler
 Alle tidligere deler, og konkret Main (én avhengighet).
 Verifikasjonen er meningsløs uten beviset den kontrollerer.

@@ -24,6 +24,21 @@ import compose
 BOOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # b/RiemannsHypotese
 
 
+def _verified_ok():
+    """True only when the CI lake run produced real receipts (V2/V8/V9 PASS)."""
+    import json
+    here = os.path.dirname(os.path.abspath(__file__))
+    vd = os.path.join(here, "verified")
+    try:
+        meta = json.load(open(os.path.join(vd, "meta.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        return False
+    return (meta.get("success") is True
+            and os.path.isfile(os.path.join(vd, "build.txt"))
+            and os.path.isfile(os.path.join(vd, "axioms.txt"))
+            and os.path.isfile(os.path.join(vd, "comparator.txt")))
+
+
 def _repo():
     try:
         top = subprocess.check_output(["git", "rev-parse", "--show-toplevel"],
@@ -246,6 +261,15 @@ class Builder:
         self.draw_l("en", EN_X, 250,
                     "Source: github.com/lsernau/grh-lean (grh-compact). Apache 2.0, Copyright 2026 "
                     "Anthropic, PBC. The proof is Levent Alpöge's, with Claude.", BODY - 1.5, 12.4)
+        if not _verified_ok():
+            self.draw_l("no", NO_X, 300,
+                        "⚠ Verifikasjonsrapport mangler: Lean-bygget (lake build) kjøres i CI. "
+                        "Aksiomrevisjon og comparator-resultater vises i Del VIII når kjøringen "
+                        "er fullført.", BODY - 1.5, 12.4)
+            self.draw_l("en", EN_X, 300,
+                        "⚠ Verification report pending: the Lean build (lake build) runs in CI. "
+                        "The axiom audit and comparator results appear in Part VIII once the run "
+                        "has completed.", BODY - 1.5, 12.4)
         self._flush()
 
     def content(self, parts):

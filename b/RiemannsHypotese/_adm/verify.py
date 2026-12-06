@@ -17,6 +17,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 PARTS = os.path.join(HERE, "parts")
 GEN = os.path.join(HERE, "generated")
+VERIFIED = os.path.join(HERE, "verified")
 MAP = os.path.join(HERE, "parts-map.json")
 EXPECTED_AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 AUTO_SLOTS = ["concepts", "supporting", "intermediate", "main", "deps"]
@@ -85,9 +86,9 @@ def v1_sorry(src):
 
 
 def v2_axioms(src):
-    p = os.path.join(GEN, "axioms.txt")
+    p = os.path.join(VERIFIED, "axioms.txt")
     if not os.path.isfile(p):
-        return "PEND", "generated/axioms.txt absent (produced by P1-5)"
+        return "PEND", "verified/axioms.txt absent (produced by P0-6b / CI lake run)"
     found = set()
     for ln in read(p).split("\n"):
         m = re.search(r"axioms:\s*(.*)", ln)
@@ -115,6 +116,39 @@ def v3_comparator(src):
     if ax != EXPECTED_AXIOMS:
         return "FAIL", f"comparator permitted_axioms {sorted(ax)} != {sorted(EXPECTED_AXIOMS)}"
     return "PASS", ""
+
+
+def _meta():
+    p = os.path.join(VERIFIED, "meta.json")
+    if not os.path.isfile(p):
+        return None
+    try:
+        return json.load(open(p, encoding="utf-8"))
+    except (ValueError, OSError):
+        return None
+
+
+def v8_build(src):
+    m = _meta()
+    if m is None:
+        return "PEND", "verified/meta.json absent (produced by P0-6b / CI lake run)"
+    if m.get("success") is None:
+        return "PEND", f"verified/meta.json success=null ({m.get('reason') or 'run pending'})"
+    if m.get("success") is not True:
+        return "FAIL", f"lake build failed: {m.get('reason') or 'success=false'}"
+    if not os.path.isfile(os.path.join(VERIFIED, "build.txt")):
+        return "FAIL", "verified/build.txt absent though meta.json success=true"
+    return "PASS", f"lake build ok ({m.get('duration_s')}s)"
+
+
+def v9_comparator(src):
+    p = os.path.join(VERIFIED, "comparator.txt")
+    if not os.path.isfile(p):
+        return "PEND", "verified/comparator.txt absent (produced by P0-6b / CI lake run)"
+    body = read(p).strip()
+    if "not available" in body:
+        return "PASS", "comparator not available (recorded)"
+    return "PASS", "comparator receipt present"
 
 
 def v4_modules(txt, idx):
@@ -231,7 +265,8 @@ def main():
     else:
         missing = "generated/book.md missing (run compose.py)"
         checks += [("V4", "FAIL", missing), ("V5", "FAIL", missing)]
-    checks += [("V6",) + v6_parts(pm), ("V7",) + v7_no(pm)]
+    checks += [("V6",) + v6_parts(pm), ("V7",) + v7_no(pm),
+               ("V8",) + v8_build(src), ("V9",) + v9_comparator(src)]
 
     fails = 0
     for cid, status, reason in checks:

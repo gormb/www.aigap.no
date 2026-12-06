@@ -6,8 +6,8 @@ dirs: src/Lib/General/NumberTheory
 ---
 
 ## lede
-NO: Eulerproduktet og de grunnleggende egenskapene til L-funksjonene, med objektene hentet fra Mathlib.
-EN: The Euler product and the basic properties of the L-functions, with the objects taken from Mathlib.
+NO: Riemanns zeta-funksjon og Dirichlet-L-funksjonene: definisjoner, konvergens og Eulerprodukt, med objektene hentet fra Mathlib.
+EN: The Riemann zeta function and the Dirichlet L-functions: definitions, convergence and the Euler product, with the objects taken from Mathlib.
 
 ## concepts
 NO: Underdelen bygger på de konkrete L-funksjonsobjektene: chiK (Legendre-symbolet som Dirichlet-karakter), quadTwist (kvadratisk twist) og entireL (den hele funksjonen). 11 filer, 743 linjer, 86 deklarasjoner.

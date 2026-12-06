@@ -6,8 +6,8 @@ dirs: src/Lib/Weil, src/Lib/Cohomology
 ---
 
 ## lede
-NO: Maskineriet bak funksjonallikningen: Weil- og kohomologikonstruksjonene som bærer symmetrien, samlet i Lib/Weil og Lib/Cohomology.
-EN: The machinery behind the functional equation: the Weil and cohomology constructions that carry the symmetry, gathered in Lib/Weil and Lib/Cohomology.
+NO: Fortsettelsen av ζ og L til hele planet, og funksjonalikningen: symmetrien som knytter s til 1 − s, og som gjør halvplans-utsagnet ekvivalent med utsagnet om nullene.
+EN: The continuation of ζ and L to the whole plane, and the functional equation: the symmetry relating s to 1 − s, which makes the half-plane statement equivalent to the statement about the zeros.
 
 ## concepts
 NO: Underdelen definerer de kohomologiske objektene symmetriargumentet hviler på: tensorPoint, lerayHirsch og IsLerayHirschBasis. 112 filer, 16626 linjer, 1716 deklarasjoner — den største underdelen i boken.

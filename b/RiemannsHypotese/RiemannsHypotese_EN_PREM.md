@@ -50,7 +50,7 @@ Mathlib:1
 New:1
 #### p. 9
 ## Part I — Lib/General baseline types
-The shared foundation: the base types and instances in Lib/General that every later part imports.
+Here the statements and notation are fixed: src/Statements.lean and Mathlib's RiemannHypothesis, the three axioms, and the base types in Lib/General.
 #### p. 10
 ### Concepts and definitions
 Here are the basic structures and classes of Lib/General — among them IsAIC, PadicField and PadicPlace — fixing the types the rest of the proof computes in. The subchapter holds 82 files with 1041 declarations.
@@ -198,7 +198,7 @@ importer fra denne delen: 38 moduler
 Lib:38
 #### p. 25
 ## Part II — Dirichlet characters, bounds
-Dirichlet characters and the bounds on them: the ClassField and GaloisRep framework that turns character and Frobenius data into numbers.
+Dirichlet characters, primes and multiplicative functions, and the background results in src/Lib missing from Mathlib: ClassField, Cyclotomic, GaloisRep and CM.
 #### p. 26
 ### Concepts and definitions
 The subchapter builds on the character and Frobenius objects of ClassField and GaloisRep: the structure FrobeniusDatum, the filters mostFrobenii and mostFrobeniiAt, and the characters lifted between moduli. 87 files and 858 declarations.
@@ -273,7 +273,7 @@ importer fra denne delen: 138 moduler
 Lib:138
 #### p. 33
 ## Part II — Stepanov / theta-lift arithmetic
-The arithmetic background in New: Stepanov-style arguments and theta lifts, gathered in Curve, TwistedHecke and Core.
+Dirichlet characters, primes and multiplicative functions, and the background results in src/Lib missing from Mathlib: ClassField, Cyclotomic, GaloisRep and CM.
 #### p. 34
 ### Concepts and definitions
 The subchapter defines the arithmetic machinery for the theta lifts: IndexDvd, HasType and Kernel.raises. 22 files, 2939 lines, 158 declarations.
@@ -417,7 +417,7 @@ importer fra denne delen: 14 moduler
 Lib:14
 #### p. 49
 ## Part III — growth/integral estimates
-The growth and integral estimates: the analytic tools that make size measurable, gathered in Lib/Analytic and its neighbours.
+Complex numbers, holomorphic functions and the growth and bound estimates the proof needs, gathered in src/Lib/Analytic and its neighbours.
 #### p. 50
 ### Concepts and definitions
 The subchapter defines the auxiliary objects for series expansion and p-adic height, among them expSubst, CMLattice.naiveHeight and IsSeriesGenerator. 20 files, 2638 lines, 221 declarations.
@@ -531,7 +531,7 @@ importer fra denne delen: 1 moduler
 Mathlib:1
 #### p. 64
 ## Part IV — Euler products, properties
-The Euler product and the basic properties of the L-functions, with the objects taken from Mathlib.
+The Riemann zeta function and the Dirichlet L-functions: definitions, convergence and the Euler product, with the objects taken from Mathlib.
 #### p. 65
 ### Concepts and definitions
 The subchapter builds on the concrete L-function objects: chiK (the Legendre symbol as a Dirichlet character), quadTwist (the quadratic twist) and entireL (the entire function). 11 files, 743 lines, 86 declarations.
@@ -648,7 +648,7 @@ importer fra denne delen: 6 moduler
 Lib:6
 #### p. 79
 ## Part V — functional equations
-The machinery behind the functional equation: the Weil and cohomology constructions that carry the symmetry, gathered in Lib/Weil and Lib/Cohomology.
+The continuation of ζ and L to the whole plane, and the functional equation: the symmetry relating s to 1 − s, which makes the half-plane statement equivalent to the statement about the zeros.
 #### p. 80
 ### Concepts and definitions
 The subchapter defines the cohomological objects the symmetry argument rests on: tensorPoint, lerayHirsch and IsLerayHirschBasis.
@@ -797,7 +797,7 @@ New:36
 Lib:12
 #### p. 95
 ## Part VI — OneSidedBound
-The one-sided criterion: the file OneSidedCriterion.lean, which gives the entry to the main inequality.
+Half-plane and strip estimates, the error term primeError, the three theorems A, B and C, and the inequality ( ⋆ ) — the heart of the proof.
 #### p. 96
 ### Concepts and definitions
 The subchapter is a single file (99 lines, 3 declarations) with no definitions of its own in @auto; the criterion is expressed through its lemmas, not through new base notions.
@@ -824,7 +824,7 @@ Lib:1
 New:1
 #### p. 101
 ## Part VI — MainInequality
-The main inequality ( ⋆ ), star_inequality, in the file New/Main.lean — where the half-plane Re s > 1/2 is won.
+Half-plane and strip estimates, the error term primeError, the three theorems A, B and C, and the inequality ( ⋆ ) — the heart of the proof.
 #### p. 102
 ### Concepts and definitions
 The subchapter is a single file (204 lines, 5 declarations) with no definitions of its own in @auto; the content is the inequalities, not new base notions.
@@ -932,7 +932,7 @@ New:14
 Lib:6
 #### p. 115
 ## Part VII — Main.lean closing proofs
-The closing proofs in Main.lean: the five theorems, with New.grh and the translation from New to Statements.
+The bridge lemmas from New to Statements, the five theorems of Main.lean, and New.grh. The reduction is done in New; Main.lean is only the translation.
 #### p. 116
 ### Concepts and definitions
 The subchapter is a single file (13 lines, 5 declarations): the five theorems, with no definitions of its own in @auto. The comment at the top of New/Main.lean lists the inputs, what cancels, the scales and the errors.
@@ -1004,14 +1004,31 @@ theorem   LFunction_eq_zero_re_of_isPrimitive
 ### Main results
 The main result is that a machine, not a mathematician, has checked the proof. That is both the strength and the limitation: a kernel cannot be fooled, but it reads no comments and no guide. The Comparator acceptance and the axiom list are the closest thing to a receipt.
 #### p. 126
+# verified/meta.json
+{
+"run_at": null,
+"success": null,
+"reason": "P0-6b not yet run",
+"lean_version": "Lake version 5.0.0-src+611c117 (Lean version 4.36.0)",
+"duration_s": null,
+"cache_prebuilt": false,
+"comparator_available": false,
+"estimated_lines": 112854,
+"estimated_files": 796,
+"src": "D:\\doc\\grh-lean\\grh-compact",
+"detected_at": "2026-12-06T17:43:24"
+}
+# verified/build.txt
+— mangler build.txt (produced by P0-6b / CI lake run)
+#### p. 127
 ### Dependencies on earlier chapters
 All earlier parts. Verification is meaningless without the proof it checks.
 importer fra denne delen: 1 moduler
 Statements:1
-#### p. 127
-## Part VIII — comparator + axiom audit
-Comparator and the axiom audit: PrintAxioms.lean, Challenge.lean and comparator.json — the closest thing to a receipt.
 #### p. 128
+## Part VIII — comparator + axiom audit
+The kernel, nanoda, Comparator and the axiom audit: PrintAxioms.lean, Challenge.lean and comparator.json. The closest thing to a receipt.
+#### p. 129
 ### Concepts and definitions
 The subchapter is two files (25 lines, 0 declarations) and reads the keys of comparator.json: challenge_module Challenge, solution_module Main, the five theorem_names, permitted_axioms and enable_nanoda.
 moduler: 2 filer · 25 linjer · deklarasjoner: 0
@@ -1021,7 +1038,7 @@ theorem_names: ["riemannHypothesis", "riemannZeta_eq_zero_re", "LFunction_n
 definition_names: []
 permitted_axioms: ["propext", "Quot.sound", "Classical.choice"]
 enable_nanoda: true
-#### p. 129
+#### p. 130
 ### Supporting lemmas
 The supporting lemmas are the executable checks: the #print axioms lines for each of the five theorems in scripts/PrintAxioms.lean, which print the axioms they depend on.
 lemmaer i denne delen: 0
@@ -1030,14 +1047,14 @@ lemmaer i denne delen: 0
 #print axioms LFunction_ne_zero_of_half_lt_re
 #print axioms LFunction_eq_zero_re
 #print axioms LFunction_eq_zero_re_of_isPrimitive
-#### p. 130
+#### p. 131
 ### Intermediate theorems
 No theorems of its own (0 theorems): the axiom audit is a tool invocation, not a theorem. comparator.json permits only propext, Classical.choice and Quot.sound.
 teoremer i denne delen: 0
-#### p. 131
+#### p. 132
 ### Main results
 The main result is the quoted comparator.json and the executable checks: a machine, not a mathematician, has checked the proof. That is both the strength and the limitation — the kernel reads no comments.
-#### p. 132
+#### p. 133
 # comparator.json
 {
 "challenge_module": "Challenge",
@@ -1062,7 +1079,7 @@ import Main
 #print axioms riemannHypothesis
 #print axioms riemannZeta_eq_zero_re
 #print axioms LFunction ne zero of half lt re
-#### p. 133
+#### p. 134
 ### Dependencies on earlier chapters
 All earlier parts, and concretely Main (one dependency).
 Verification is meaningless without the proof it checks.
