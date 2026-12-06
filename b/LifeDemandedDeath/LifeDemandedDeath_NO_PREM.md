@@ -465,8 +465,8 @@ På kvelden videreutviklet “skifly”, hoppspillet jeg programmerte i Basic p�
 #### p. 71
 verdensrekord. Det var teoretisk, rekorden i spill var 198 meter med tre ganger 19 gjeldende i stil. 172 poeng. Lillebror og jeg hadde spilt kvelden før. I spillet var det  justert hvor lenge man skulle ligge i ro før man lente seg framover for perfekt drift, og det ble testet. Skihopping i virkeligheten, med spill, og nå i drømme.
 Den fine drømmen var blitt  mareritt. Nok hopping. Våren var på vei og det var på tide å begynne å jogge, gledet meg til å lage dataspill for friidrett.
-Prototyper på 100 meter sprint, 110 meter hekkeløp og lengehopp var påbegynt og laget grafikk for. Det var på tide å fullstendig skru av og avslutte “skihopp” og start på nytt spill.
-0 REM SC Score 10 SC=0
+Prototyper på 100 meter sprint, 110 meter hekkeløp og lengehopp var påbegynt og laget grafikk for. Det var på tide å fullstendig skru av og avslutte “skihopp” og starte på nytt spill.
+0 REM SC:Score. 3000 forside 10 SC=0 20 GOSUB 3000 …og så videre
 Sjakk hadde lært meg at uansett hvor bra man tror ting går kan alt endre seg på et øyeblikk. En sjakkmotstanders geniale mottrekk kan kreve helt nye planer. Maretittet skrudde av vinterdrømmen. Våren på vei og velkommen.
 #### p. 72
 ### Selvhatende prokrastinerer
