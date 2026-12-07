@@ -90,6 +90,22 @@ hr{border:0;border-top:1px solid var(--line);margin:14px 0}
 /* bilingual link rows: spans 3+ are the detail, in either language */
 .links a span:nth-child(n+3){color:var(--ink-3);font-size:.85rem;white-space:nowrap}
 
+/* ---- top bar (mirrors bldd/writer.html) ---- */
+header.top{
+  position:sticky;top:0;z-index:20;background:rgba(245,241,233,.86);
+  backdrop-filter:blur(10px) saturate(1.4);-webkit-backdrop-filter:blur(10px) saturate(1.4);
+  border-bottom:1px solid var(--line);margin-bottom:clamp(10px,2vw,22px)
+}
+header.top .bar{display:flex;align-items:center;gap:1rem;min-height:56px;flex-wrap:wrap}
+header.top .brand{display:flex;align-items:baseline;gap:.6rem;text-decoration:none;flex:0 0 auto}
+header.top .brand b{font-family:var(--serif);font-size:1.1rem;font-weight:600;letter-spacing:-.01em}
+header.top .brand span{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
+header.top nav{margin-left:auto;display:flex;align-items:center;gap:.2rem;flex-wrap:wrap;justify-content:flex-end}
+header.top nav a{text-decoration:none;color:var(--ink-2);font-size:.9rem;padding:.42em .7em;border-radius:var(--r-sm)}
+header.top nav a:hover{background:rgba(23,20,14,.06);color:var(--ink)}
+header.top .lang{margin-left:.4rem}
+html.embed header.top .brand{display:none}
+
 /* ---- language switch: Norwegian (Bokmål) default, English with <html class="en"> ---- */
 html.en .no{display:none !important}
 html:not(.en) .en{display:none !important}
@@ -102,6 +118,7 @@ html:not(.en) .en{display:none !important}
 
 /* ---- print ---- */
 @media print{
+  header.top{display:none !important}
   body{background:#fff;font-size:11pt}
   .sec{padding:14px 0;break-inside:avoid}
   .callout{box-shadow:none}
