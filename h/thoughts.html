@@ -1,19 +1,66 @@
 <!doctype html>
-<html lang=no>
-<meta charset=utf-8>
-<meta name=viewport content="width=device-width,initial-scale=1">
-<title>Tanker</title>
-<link rel=stylesheet href=base.css>
-<link rel=stylesheet href=d.css>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tanker / Thoughts</title>
+<meta name="description" content="Gorm Braarvig — tanker, nyhetsbrev og prosjektet bak boken om Riemann-hypotesen.">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="d.css">
+<script>try{var _l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('h.lang');if(_l==='en')document.documentElement.classList.add('en');if(self!==top)document.documentElement.classList.add('embed')}catch(e){}</script>
+</head>
+<body>
 
-<header class=masthead>
-<h1>Tanker</h1>
+<header class="masthead">
+  <h1><span class="no">Tanker</span><span class="en">Thoughts</span></h1>
+  <p class="lead"><span class="no">Nyhetsbrev, notater og åpne prosjekter.</span><span class="en">Newsletters, notes and open projects.</span></p>
+  <div class="actions">
+    <button id="langBtn" class="lang" type="button" aria-label="Show in English">EN</button>
+  </div>
 </header>
 
-<section class=sec>
-<ul class=links>
-<li><a target=_blank rel=noopener href="https://www.linkedin.com/newsletters/tirsdagsarkitekt-ser-p%C3%A5-ai-ki-7429157121755136000"><span>Tirsdagsarkitekt ser på AI/KI</span><span>— LinkedIn, NO</span></a></li>
-<li><a target=_blank rel=noopener href="https://www.linkedin.com/newsletters/midweek-architect-on-ai-7434326128082706432/"><span>Midweek Architect on AI</span><span>— LinkedIn, EN</span></a></li>
-<li><a target=_blank rel=noopener href="https://eabrief.substack.com/"><span>Architects AI Brief</span><span>— Substack, executive summary</span></a></li>
-</ul>
+<section class="sec">
+  <h2><span class="no">Nyhetsbrev</span><span class="en">Newsletters</span></h2>
+  <ul class="links">
+    <li class="no"><a target="_blank" rel="noopener" href="https://www.linkedin.com/newsletters/tirsdagsarkitekt-ser-p%C3%A5-ai-ki-7429157121755136000"><span>Tirsdagsarkitekt ser på AI/KI</span><span>— LinkedIn, NO</span></a></li>
+    <li class="en"><a target="_blank" rel="noopener" href="https://www.linkedin.com/newsletters/midweek-architect-on-ai-7434326128082706432/"><span>Midweek Architect on AI</span><span>— LinkedIn, EN</span></a></li>
+    <li><a target="_blank" rel="noopener" href="https://eabrief.substack.com/"><span>Architects AI Brief</span><span class="no">— Substack, sammendrag</span><span class="en">— Substack, executive summary</span></a></li>
+  </ul>
 </section>
+
+<section class="sec">
+  <h2><span class="no">Bok og prosjekt</span><span class="en">Book and project</span></h2>
+  <p class="lead no">Boken om Riemann-hypotesen bygges og verifiseres som programvare — tekst, Lean-bevis og byggelogg i samme bok.</p>
+  <p class="lead en">The book on the Riemann Hypothesis is built and verified as software — text, Lean proofs and the build log in the same book.</p>
+  <ul class="links">
+    <li><a target="_blank" rel="noopener" href="http://aigap.no/rmf"><span class="no">RiemannsHypotese — denne boka</span><span class="en">Riemann Hypothesis — this book</span><span class="no">— les boken</span><span class="en">— read the book</span></a></li>
+    <li><a target="_blank" rel="noopener" href="https://aigap.no/b/RiemannsHypotese/_adm/"><span class="no">Administrasjon</span><span class="en">Administration</span><span class="no">— _adm</span><span class="en">— _adm</span></a></li>
+    <li><a target="_blank" rel="noopener" href="https://github.com/gormb/www.aigap.no/tree/main/b/RiemannsHypotese"><span class="no">Kildekode</span><span class="en">Source code</span><span class="no">— GitHub</span><span class="en">— GitHub</span></a></li>
+  </ul>
+</section>
+
+<script>
+(function(){
+  var root=document.documentElement,btn=document.getElementById('langBtn');
+  function apply(lang,remember){
+    var en=lang==='en';
+    root.classList.toggle('en',en);
+    root.lang=en?'en':'no';
+    if(btn){
+      btn.textContent=en?'NO':'EN';
+      var lbl=en?'Vis på norsk':'Show in English';
+      btn.setAttribute('aria-label',lbl);
+      btn.setAttribute('title',lbl);
+    }
+    if(remember){try{localStorage.setItem('h.lang',lang)}catch(e){}}
+  }
+  var url=null;
+  try{url=new URLSearchParams(location.search).get('lang')}catch(e){}
+  var saved=null;
+  try{saved=localStorage.getItem('h.lang')}catch(e){}
+  apply(url||saved||'no',false);
+  if(btn){btn.addEventListener('click',function(){apply(root.classList.contains('en')?'no':'en',true)})}
+})();
+</script>
+</body>
+</html>

@@ -87,6 +87,18 @@ hr{border:0;border-top:1px solid var(--line);margin:14px 0}
 }
 .links a:hover{color:var(--bronze)}
 .links a span:last-child{color:var(--ink-3);font-size:.85rem;white-space:nowrap}
+/* bilingual link rows: spans 3+ are the detail, in either language */
+.links a span:nth-child(n+3){color:var(--ink-3);font-size:.85rem;white-space:nowrap}
+
+/* ---- language switch: Norwegian (Bokmål) default, English with <html class="en"> ---- */
+html.en .no{display:none !important}
+html:not(.en) .en{display:none !important}
+.lang{
+  font:600 .78rem/1 var(--sans);letter-spacing:.08em;color:var(--ink);
+  background:var(--card);border:1px solid var(--line-2);border-radius:999px;
+  padding:.5em .85em;cursor:pointer
+}
+.lang:hover{border-color:var(--bronze);color:var(--bronze)}
 
 /* ---- print ---- */
 @media print{
