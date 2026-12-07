@@ -7,7 +7,7 @@
 <meta name="description" content="Gorm Braarvig — tanker om KI-testing med Lean og boken om Riemann-hypotesen, nyhetsbrev og notater.">
 <link rel="stylesheet" href="base.css">
 <link rel="stylesheet" href="d.css">
-<script>try{var _l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('h.lang');if(_l==='en')document.documentElement.classList.add('en');if(self!==top)document.documentElement.classList.add('embed')}catch(e){}</script>
+<script>try{var _q=new URLSearchParams(location.search);var _l=(_q.get('lang')||_q.get('l')||localStorage.getItem('h.lang')||'').toLowerCase();if(_l==='en')document.documentElement.classList.add('en');if(self!==top)document.documentElement.classList.add('embed')}catch(e){}</script>
 </head>
 <body>
 
@@ -66,10 +66,10 @@
     if(remember){try{localStorage.setItem('h.lang',lang)}catch(e){}}
   }
   var url=null;
-  try{url=new URLSearchParams(location.search).get('lang')}catch(e){}
+  try{var _q=new URLSearchParams(location.search);url=_q.get('lang')||_q.get('l')}catch(e){}
   var saved=null;
   try{saved=localStorage.getItem('h.lang')}catch(e){}
-  apply(url||saved||'no',false);
+  apply((url||saved||'no').toLowerCase(),false);
   if(btn){btn.addEventListener('click',function(){apply(root.classList.contains('en')?'no':'en',true)})}
 })();
 </script>
