@@ -1,5 +1,5 @@
 #### p. 1
-# Liv krevde død
+# Liv krevde død’
 #### p. 2
 ## Nullsum
 🎵 [Spotify Playlist](https://aigap.no/mlist)
