@@ -1,7 +1,7 @@
 ---
 part: 14
-no: Del VI — MainInequality (hovedulikheten)
-en: Part VI — MainInequality
+no: Del VI - MainInequality (hovedulikheten)
+en: Part VI - MainInequality
 dirs: src/New/Main.lean
 ---
 

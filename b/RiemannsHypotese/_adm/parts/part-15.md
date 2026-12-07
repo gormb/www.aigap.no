@@ -1,7 +1,7 @@
 ---
 part: 15
-no: Del VII — Brolemmaer
-en: Part VII — bridge lemmas
+no: Del VII - Brolemmaer
+en: Part VII - bridge lemmas
 dirs: src/New/Endgame, src/New/Data
 ---
 

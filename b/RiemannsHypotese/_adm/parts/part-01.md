@@ -1,7 +1,7 @@
 ---
 part: 1
-no: Del I — Statements.lean og målgrensesnittet
-en: Part I — Statements.lean / target interface
+no: Del I - Statements.lean og målgrensesnittet
+en: Part I - Statements.lean / target interface
 dirs: src/Statements.lean, src/Main.lean
 ---
 

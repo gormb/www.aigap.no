@@ -1,7 +1,7 @@
 ---
 part: 18
-no: Del VIII — Comparator og aksiomrevisjon
-en: Part VIII — comparator + axiom audit
+no: Del VIII - Comparator og aksiomrevisjon
+en: Part VIII - comparator + axiom audit
 dirs: comparator.json, scripts/PrintAxioms.lean
 ---
 

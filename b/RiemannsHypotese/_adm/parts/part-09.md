@@ -1,7 +1,7 @@
 ---
 part: 9
-no: Del IV — Eulerprodukter og egenskaper
-en: Part IV — Euler products, properties
+no: Del IV - Eulerprodukter og egenskaper
+en: Part IV - Euler products, properties
 dirs: src/Lib/General/NumberTheory
 ---
 

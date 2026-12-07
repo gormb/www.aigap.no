@@ -1,7 +1,7 @@
 ---
 part: 17
-no: Del VIII — Kjerne og nanoda
-en: Part VIII — kernel / nanoda
+no: Del VIII - Kjerne og nanoda
+en: Part VIII - kernel / nanoda
 dirs: 
 ---
 

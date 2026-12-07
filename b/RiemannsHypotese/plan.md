@@ -1,13 +1,13 @@
-# FIXPLAN — execution plan for the RiemannsHypotese book
+# FIXPLAN - execution plan for the RiemannsHypotese book
 
-Status: **active** · extends plan.md §9–§11, supersedes nothing
+Status: **active** · extends plan.md §9-§11, supersedes nothing
 
 This is the execution layer on top of plan.md. It does not restate the
 architecture; it turns the 18-subchapter plan (§6) and the verification
 suite (§9) into checkable tasks. Every task has: ID, description, files
 touched, an **acceptance command** the AI must run, and a status box.
 
-Product assumption: **product B (indexed companion)** — see §2 of the
+Product assumption: **product B (indexed companion)** - see §2 of the
 gap analysis. If you want product C (the literal 5,000-page Lean dump in
 PDF) instead, STOP before P0-3 and rewrite the plan.
 
@@ -42,7 +42,7 @@ section before proceeding.
 
 ---
 
-## Phase P0 — unblock the pipeline
+## Phase P0 - unblock the pipeline
 
 ### [x] P0-1 · Confirm ingest runs on the real source
 Started: 2026-12-04T16:25+01:00 · Done: 2026-12-04T16:45+01:00
@@ -73,7 +73,7 @@ line's `·` renders as `�` only in the Windows console, the log is UTF-8).
 Pre-flight fix (without it P0-1's acceptance is unreachable): `ingest.py:_matches()`
 evaluated `entry["rel"]` but `entry` is a parts-map entry that has no `rel` key, so
 `ingest.py` died with `KeyError: 'rel'` before printing anything. Changed to
-`entry.get("rel")` — one line.
+`entry.get("rel")` - one line.
 
 Findings:
 - `files` 794 and `lines` 112,827 match plan.md §2 **exactly** → the source tree has
@@ -81,7 +81,7 @@ Findings:
 - `decls` 8789 vs the documented 10,360 (−15%), past the 1% pre-flight gate. An
   independent, wider scan of the *same* tree gives 10,965
   (theorem 19 · lemma 7076 · def 2127 · abbrev 778 · instance 699 · class 96 ·
-  structure 167 · inductive 3), so the documented per-kind numbers are reproducible —
+  structure 167 · inductive 3), so the documented per-kind numbers are reproducible -
   only with a wider rule than `ingest.py`'s current `DECL`. The gap is that `DECL`
   requires the keyword at line start, so it misses `private`/`protected`/
   `noncomputable`/`unsafe`/`partial` modifiers and anonymous `instance :`
@@ -158,7 +158,7 @@ compose: 113 advarsler
 compose: 18 deler -> generated/book.md     # 5,672 lines
 ```
 
-Revision (follow-up spec A–F):
+Revision (follow-up spec A-F):
 - Part 7's `src/Lib/*Bound*.lean` matched **0** files with `-maxdepth 1`/glob semantics
   (nothing sits directly in `src/Lib`; 12 `*Bound*` and 8 `*Integral*` files are nested).
   Chosen fix: globs are now `src/Lib/**/*Bound*.lean` / `src/Lib/**/*Integral*.lean` and
@@ -179,10 +179,10 @@ entries), so `compose.py` reports 113 advarsler and V6/verify.py will fail until
 subchapters are authored. Parts 1-8 are seeded **by index** from content.py, so part N's
 authored text is content.py's Nth group (a rough pairing to be re-authored).
 
-Seeding (**P0-3 is the one sanctioned exception** — recorded here as required; revised by
+Seeding (**P0-3 is the one sanctioned exception** - recorded here as required; revised by
 Fix 1): each part is seeded from the `content.py` group named by its `part_group`
 (`grp_no = part_group.no or part.no`; warn if absent). All eight groups exist, so **all
-18 parts** received NO:/EN: — parts 9-18 as well as 1-8. This supersedes the earlier
+18 parts** received NO:/EN: - parts 9-18 as well as 1-8. This supersedes the earlier
 "parts 9-18 stay empty" model: `compose.py` warnings fell from 113 to **13** (the 13 are
 empty `main` slots, not missing text). A group's authored text repeats across its
 subchapters, which P0-4c de-duplicates.
@@ -205,8 +205,8 @@ compose: 13 advarsler
 compose: 18 deler -> generated/book.md     # 5,672 lines
 ```
 
-(`diff parts/part-01.md parts/part-02.md` on the whole file is **not** empty — 1,027
-lines differ — because the `@auto` blocks differ: part-01 selects Statements/Main/
+(`diff parts/part-01.md parts/part-02.md` on the whole file is **not** empty - 1,027
+lines differ - because the `@auto` blocks differ: part-01 selects Statements/Main/
 Lib/General, part-02 selects Lib/General. Only the seeded NO:/EN: is identical.)
 
 What changed in `ingest.py` (one file, ~4 spots):
@@ -219,13 +219,13 @@ What changed in `ingest.py` (one file, ~4 spots):
   src walk unchanged otherwise.
 - `_matches`/`matches_one` select by `dirs`, `files` **and** `globs` (fnmatch), so the
   `*Bound*.lean` / `*Integral*.lean` globs in structure.md resolve.
-- Warnings: the per-slot check is restored — `del N / <slot> tom` when an analytical slot
-  matched no declarations — alongside a per-part `del N matchet ingen kilder` (only when
+- Warnings: the per-slot check is restored - `del N / <slot> tom` when an analytical slot
+  matched no declarations - alongside a per-part `del N matchet ingen kilder` (only when
   a part matches **no** source) and a per-token `kilde uten treff: <token>` (plan.md §6
   warns when a glob matches nothing). The per-slot `tom` line is informational: a
   legitimate subchapter may have no theorem.
 
-Globs corrected against the real tree (plan.md §6 was partly stale — "the exact globs
+Globs corrected against the real tree (plan.md §6 was partly stale - "the exact globs
 are data"): `Lib/Speed.lean` does not exist anywhere → dropped; `src/Lib/NumberTheory`
 → `src/Lib/General/NumberTheory`; `src/Lib/General/{Cech,Green}` → the real
 `src/Lib/General/{Analysis,Measure}` + `src/Lib/Analytic`;
@@ -243,10 +243,10 @@ plan.md); it is not a P0 acceptance and does not block.
 Files touched: `parts-map.json`, `ingest.py` (glob expansion + the above); the 18
 `parts/*.md` are regenerated *output*, not hand edits.
 
-### [x] P0-4a · Write verify.py (V1–V7)
+### [x] P0-4a · Write verify.py (V1-V7)
 Started: 2026-12-04T19:25+01:00 · Done: 2026-12-04T21:55+01:00
-Implement plan.md §9 as V1–V5 plus the redefined V6 and the new V7.
-Acceptance (Fix 2; criteria revised — see the [x] body):
+Implement plan.md §9 as V1-V5 plus the redefined V6 and the new V7.
+Acceptance (Fix 2; criteria revised - see the [x] body):
 
     python verify.py --lenient                   # 7 checks · 0 FAIL · 1 PEND
     python verify.py --strict; echo "exit=$?"    # clean tree: exit=0
@@ -293,9 +293,9 @@ CORRECTLY_FAILED
 $ cp /tmp/book.bak generated/book.md       # md5 unchanged (d80d5181…)
 ```
 
-Status `[x]` — verify.py implements V1–V7 and the corruption test works.
+Status `[x]` - verify.py implements V1-V7 and the corruption test works.
 
-Acceptance criteria revised — Fix 1 seeded all 18 parts, so V7 passes and `--strict`
+Acceptance criteria revised - Fix 1 seeded all 18 parts, so V7 passes and `--strict`
 exits 0 rather than 1. The earlier expectation ("FAIL V7, 10 parts"; strict exit 1) was
 wrong for reasons in `ingest.py`, not `verify.py`.
 - `--lenient`: `verify: 7 checks · 0 FAIL · 1 PEND` (V2 pending on `generated/axioms.txt`).
@@ -306,22 +306,22 @@ wrong for reasons in `ingest.py`, not `verify.py`.
   `_adm/verified/axioms.txt` receipt (produced by the CI Lean build) and PASSes.
 
 ### [!] P0-4b · (moot) Author the missing NO:/EN: text (parts 9-18)
-Reason: moot — Fix 1 (group-seeding) seeds **all 18** parts, so no part has empty
+Reason: moot - Fix 1 (group-seeding) seeds **all 18** parts, so no part has empty
 NO:/EN:. This task applies only if Fix 1 is narrowed to seed parts 1-8 only; kept for the
 record, not executed.
 Parts 9-18 have empty NO:/EN:. Fill each field with a one-sentence NO:/EN: pair that
 describes that subchapter (read its parts-map `goal` and the @auto content already in
-the file). Do NOT invent Lean names — reference only what is in the `@auto` block.
+the file). Do NOT invent Lean names - reference only what is in the `@auto` block.
 Acceptance: `python verify.py --strict` exits 0 (V7 clears).
 Files touched: `parts/part-09.md` … `parts/part-18.md`.
 
 ### [x] P0-4c · De-duplicate the 10 repeated subchapters
 Started: 2026-12-04T22:05+01:00 · Done: 2026-12-04T22:20+01:00
 After Fix 1 the 2nd+ subchapter of each group repeats its group's text from content.py.
-Corrected list — the actual duplicates: **2, 4, 5, 7, 9, 11, 13, 14, 16, 18**. (Parts 6,
+Corrected list - the actual duplicates: **2, 4, 5, 7, 9, 11, 13, 14, 16, 18**. (Parts 6,
 12, 15 keep the original Del III / Del VI / Del VII text as first-of-group; only the 10
 listed need new text.) Replace each with a distinct NO:/EN: pair describing that
-subchapter. V7 will not catch this — it is authoring judgement.
+subchapter. V7 will not catch this - it is authoring judgement.
 Acceptance: for each of the 10, the `NO:`/`EN:` lines differ from the sibling part, and
 the `@auto` blocks are unchanged by the edit (only `NO:`/`EN:` changed).
 Files touched: `parts/part-02.md`, `part-04.md`, `part-05.md`, `part-07.md`,
@@ -356,13 +356,13 @@ Two notes (the acceptance expectations need adjusting):
    (0 `mangler NO:`, 0 `mangler EN:`). P0-4c changes only `NO:`/`EN:`, so it cannot touch
    them; removing them needs `code`/`files` added to those parts in parts-map.json (a
    parts-map change, outside P0-4c's "NO:/EN: only" scope).
-2. **"same `@auto` as the sibling" does not hold in general** — siblings select
+2. **"same `@auto` as the sibling" does not hold in general** - siblings select
    *different* sources (part-01 → Statements/Main/Lib/General, part-02 → Lib/General;
    whole-file `diff` is 1,027 lines). The invariant P0-4c actually guarantees is that the
    `@auto` blocks are *unchanged by the edit* (the empty `git diff` above), which is the
    meaningful one.
 
-Goals: none of the 10 parts-map `goal`s needed sharpening — each is distinguishable from
+Goals: none of the 10 parts-map `goal`s needed sharpening - each is distinguishable from
 its sibling (closest pairs are 06/07 "complex analysis, norms" vs "growth/integral
 estimates" and 08/09 "zeta / L setup" vs "Euler products, properties"). All names cited
 are from each part's own `@auto`; nothing invented.
@@ -404,10 +404,10 @@ New script `_adm/verify_lean.py`, mode `--detect` (see Global constraint:
 the pipeline invokes Lean at P0-6b). Runs five checks in order, one line
 each:
 
-1. `lake --version` (or `elan run lean --version`) — capture stdout + exit code
+1. `lake --version` (or `elan run lean --version`) - capture stdout + exit code
 2. lakefile presence: `SRC/lakefile.lean` OR `SRC/lakefile.toml`
 3. pre-built cache: any `.olean` under `SRC/.lake/build/lib/lean/`
-4. `comparator --version` (or `which comparator`) — presence only
+4. `comparator --version` (or `which comparator`) - presence only
 5. rough estimate: number of `.lean` files under `SRC`, sum of lines
 
 Writes `_adm/verified/meta.json` with `lean_version`, `comparator_available`,
@@ -449,11 +449,11 @@ Note: Lean 4.36.0 / Lake 5.0.0 is installed via elan at `%USERPROFILE%\.elan\bin
 (not on PATH); `verify_lean.py` resolves it in-process, so no install step was
 needed. First-run duration estimate (from the local grh-compact README, not
 guessed): cache is MISS ⇒ `lake exe cache get` then a full `lake build` of
-Mathlib from source ≈85 min on 12 cores; 1–2 h and ~24 GB RAM for a full build.
+Mathlib from source ≈85 min on 12 cores; 1-2 h and ~24 GB RAM for a full build.
 The comparator needs ~64 GB and hours, and is MISS here.
 
 ### [x] P0-6b · Run `lake build` and the axiom audit (slow)
-Started: 2026-12-06 — CI-only. Corrected: builds happen in GitHub Actions,
+Started: 2026-12-06 - CI-only. Corrected: builds happen in GitHub Actions,
 never on the developer's machine. `verify_lean.py --run` resolves `SRC` from
 `$GRH_SRC` on CI (never the `D:\doc\...` fallback on Linux), runs
 `lake exe cache get` first (best-effort), and the cold-cache gate
@@ -462,7 +462,7 @@ upstream repo to `/tmp/grh-lean`, installs elan, then runs `verify_lean.py --run
 with `GRH_SRC=/tmp/grh-lean/grh-compact` and a 240-minute budget.
 
 Correction (2026-12-06): the earlier text here said `GRH_SRC=/tmp/grh-compact`.
-That was wrong — upstream `lsernau/grh-lean` root holds only LICENSE, README.md,
+That was wrong - upstream `lsernau/grh-lean` root holds only LICENSE, README.md,
 `grh-compact/` and `grh/`; the Lean project (`lakefile.toml`, `src/`,
 `comparator.json`, `scripts/`) lives in the `grh-compact/` subdirectory. Fixed by
 cloning to `/tmp/grh-lean` and setting `GRH_SRC=/tmp/grh-lean/grh-compact`
@@ -475,9 +475,9 @@ fresh `/mnt/extra-swapfile` (8 G), activates it non-fatally, and never touches t
 runner's live `/swapfile`; the standalone Fetch Mathlib Cache step is likewise
 non-fatal (commit `e3d83c6`).
 
-Status (2026-12-06): **done.** A green CI run committed the receipts —
+Status (2026-12-06): **done.** A green CI run committed the receipts -
 `_adm/verified/meta.json` has `success: true`, `lean_version "Lean 4.35.0"`,
-`duration_s 8997.9`, `cache_prebuilt true`, `comparator_available false` — plus
+`duration_s 8997.9`, `cache_prebuilt true`, `comparator_available false` - plus
 `build.txt` (32 718 B), `axioms.txt` (435 B) and `comparator.txt` (45 B). V2/V8/V9
 therefore PASS in `verify.py --strict`, and the "⚠ Verifikasjonsrapport mangler"
 banner is no longer in the PDF cover. P0-6b is `[x]`.
@@ -564,14 +564,14 @@ Acceptance output:
     ingest: 797 filer · 9709 deklarasjoner · 0 deler uten kilder · skrev 18 parts/*.md
     parts/part-17.md contains:  # verified/meta.json and # verified/build.txt
     parts/part-18.md contains:  # verified/axioms.txt and # verified/comparator.txt
-    (each followed by "— mangler <f> (produced by P0-6b / CI lake run)" while
-     the receipts are absent — the text is replaced by real content on CI)
+    (each followed by "- mangler <f> (produced by P0-6b / CI lake run)" while
+     the receipts are absent - the text is replaced by real content on CI)
 
 Files touched: `parts-map.json`, `ingest.py`.
 
 ### [x] P0-10 · makebook.py cover banner
 The cover shows a banner stating whether Lean was actually built, unless
-`_adm/verified/meta.json` exists, `success == true`, AND V2/V8/V9 all PASS —
+`_adm/verified/meta.json` exists, `success == true`, AND V2/V8/V9 all PASS -
 in which case the banner is omitted (the receipts speak for themselves).
 Acceptance (REVISED: no file named `RiemannsHypotese.md` exists; makebook.py
 writes PDFs + `.jpg` only, and the extracted `*_NO/EN_*.md` files omit the
@@ -590,14 +590,14 @@ Files touched: `makebook.py`.
 
 **P0 gate:** nine of ten boxes `[x]` (P0-1…P0-5, P0-6a, P0-7…P0-10);
 P0-6b stays `[~]` until a green CI run commits the receipts, because Lean is
-never run locally. `verify.py` exits 0 on a clean tree (`--strict` exit 0 —
+never run locally. `verify.py` exits 0 on a clean tree (`--strict` exit 0 -
 currently via 3 PEND: V2/V8/V9). `_adm/verified/meta.json` will report
 `success == true` **after the P0-6b CI run** (`build-riemann.yml`); until then
 the PDF banner shows and V2/V8/V9 correctly PEND.
 
 ---
 
-## Phase P1 — make it "read the Lean"
+## Phase P1 - make it "read the Lean"
 
 ### [x] P1-1 · Emit module docstrings in @auto blocks
 `ingest.py:auto_blocks()` must emit the module docstring for every file in
@@ -618,7 +618,7 @@ docstring (`moddoc=''`), so the P1-1 spec ("skip if empty") correctly omits
 them. The acceptance path was also stale (`generated/parts/` never existed;
 parts live in `_adm/parts/`). Part-07 (the `*Bound*.lean` files) emits 61
 `L)` lines, proving the emission works when a module docstring exists. The
-"`>= number of files`" threshold is therefore wrong as written — it should be
+"`>= number of files`" threshold is therefore wrong as written - it should be
 "`>= number of files with a non-empty module docstring`".
 
 Files touched: `ingest.py:auto_blocks()`.
@@ -636,7 +636,7 @@ Acceptance output (2026-12-06):
 
 Files touched: `ingest.py`.
 
-### [!] P1-3 · Add `@auto modules` and `@auto imports` directives — dropped as redundant
+### [!] P1-3 · Add `@auto modules` and `@auto imports` directives - dropped as redundant
 Extend `compose.py` to understand `@auto modules` (file list from
 `index.json`) and `@auto imports` (import edges resolved to part numbers).
 Acceptance:
@@ -644,7 +644,7 @@ Acceptance:
     grep -q '@auto modules' b/RiemannsHypotese/_adm/compose.py
     grep -q '@auto imports' b/RiemannsHypotese/_adm/compose.py
 
-**Acceptance NOT satisfied — the task was deliberately dropped, not done.**
+**Acceptance NOT satisfied - the task was deliberately dropped, not done.**
 Reason (evidence, not preference):
 
 1. **`compose.py` has no directive machinery to extend.** Its parser
@@ -654,20 +654,20 @@ Reason (evidence, not preference):
    no `@`-directive syntax anywhere, so `@auto modules` would be a new
    mini-language, not a two-line extension.
 2. **`generated/index.json` cannot answer the question.** Its top-level keys
-   are `src`, `files`, `counts` — it has **no part→file mapping**. `compose.py`
+   are `src`, `files`, `counts` - it has **no part→file mapping**. `compose.py`
    therefore cannot resolve "the modules of part N", and cannot map an
    imported module name back to an owning part.
 3. **Resolving part ownership would duplicate `ingest.py`.** Part→file
    ownership exists in exactly one place: `ingest.py`'s selection loop over
    `parts-map.json` (`dirs` / `globs` / `files` / `code`). Implementing P1-3 in
    `compose.py` alone would mean re-implementing that matching logic a second
-   time — two owners of one truth, with silent divergence on the next
+   time - two owners of one truth, with silent divergence on the next
    parts-map edit.
 4. **No new reader-facing information.** `[x]` P1-1 already prints each part's
    source files (module docstrings, one line per file) into every
    concepts/supporting/intermediate block; `[x]` P1-4's appendix lists every
    file with line count; `[x]` P1-7's cross-reference maps every declaration to
-   its file. The one novel artifact — part-level import edges — duplicates the
+   its file. The one novel artifact - part-level import edges - duplicates the
    authored `deps` prose, which already reports import counts by namespace
    (`importer fra denne delen: N moduler`, `Lib:..`, `Mathlib:..`).
 
@@ -690,14 +690,14 @@ Acceptance:
 Acceptance output (2026-12-06):
 
     (Select-String -Path generated\book.md -Pattern '^\| `').Count   -> 11743
-    last headings: "## Del VIII — Comparator og aksiomrevisjon"
-                   "## Vedlegg — The Lean index"
+    last headings: "## Del VIII - Comparator og aksiomrevisjon"
+                   "## Vedlegg - The Lean index"
     python compose.py  -> compose: 1 advarsler; 18 deler -> generated/book.md
     generated/book.md line count -> 19971
 
 DEVIATION: P1-4 required `generated/index.json` to carry docstrings, but the
 index only stored declaration names. So `ingest.py` was also touched (added a
-parallel `"docs"` array, index-aligned with `"decls"`, keeping V5 working) —
+parallel `"docs"` array, index-aligned with `"decls"`, keeping V5 working) -
 i.e. two files touched (`ingest.py`, `compose.py`), not one. This is recorded
 rather than split because the appendix cannot be built without it.
 
@@ -728,7 +728,7 @@ from the `parts` structure, so this markdown back-matter appears in the
 
 ---
 
-## Phase P2 — polish
+## Phase P2 - polish
 
 ### [x] P2-1 · Fix PDF /ID
 `makebook.py` sets a deterministic `/ID` on save.
@@ -777,13 +777,13 @@ Files touched: `plan.md`.
 
 Status (2026-12-06): **done.** Every P0/P1/P2 box above is `[x]` except two
 deliberate exceptions, both recorded rather than left silent: `[!]` P0-4b
-(moot — Fix 1 seeded all 18 parts) and `[!]` P1-3 (dropped as redundant; see
-the box for the four-point evidence — `compose.py` has no directive parser and
+(moot - Fix 1 seeded all 18 parts) and `[!]` P1-3 (dropped as redundant; see
+the box for the four-point evidence - `compose.py` has no directive parser and
 `index.json` carries no part→file map, so implementing it would duplicate
 `ingest.py`'s selection logic for zero new information). The two
 traceability-only stubs `P1-5` / `P1-6` were deleted in this pass: their real
 work was done, and both `[x]`, at their destinations P0-6b / P0-7. The index
-itself has grown past the plan §2 figures originally quoted here — the current,
+itself has grown past the plan §2 figures originally quoted here - the current,
 measured counts are **797 files / 10,946 declarations** (see the "Count note"
 in the Ground-truth section); 10,360 retains its acceptance value as the
 documented §2 figure.
@@ -810,7 +810,7 @@ Append one line per completed task:
 2026-12-04 · P0-10 · makebook.py _verified_ok() + cover NO/EN banner when meta.success != true; NO_BANNER/EN_BANNER True in PDF page 1 (acceptance path revised: no RiemannsHypotese.md) · -
 2026-12-06 · P1-2 · ingest.py MAXLIST 18 -> 200; grep 'MAXLIST' -> "MAXLIST = 200         # names listed per @auto block" · -
 2026-12-06 · P1-1 · ingest.py auto_blocks(): modlines prepended to concepts/supporting/intermediate; parts/part-07.md L) count = 61; part-01 = 0 (its 2 files have empty moddoc, correctly skipped) · -
-2026-12-06 · P1-4 · compose.py appendix() + ingest.py index "docs"; book.md = 19971 lines; 11743 appendix rows; heading "## Vedlegg — The Lean index" · -
+2026-12-06 · P1-4 · compose.py appendix() + ingest.py index "docs"; book.md = 19971 lines; 11743 appendix rows; heading "## Vedlegg - The Lean index" · -
 2026-12-06 · (fix) · ingest.py _index_file(): single-line docstring no longer opens a capture block, so declarations after it are indexed; index 9709 -> 10946 decls; FAIL V5 (LocProd) cleared · -
 2026-12-06 · (CI) · build-riemann.yml clone/GRH_SRC -> /tmp/grh-lean/grh-compact (upstream root holds grh-compact/ subdir, not the Lean project) · 5046aee
 2026-12-06 · (CI) · swap step -> fresh /mnt/extra-swapfile, non-fatal swapon (ubuntu-latest /swapfile is active; fallocate ETXTBSY aborted the job under bash -e); Fetch Mathlib Cache non-fatal · e3d83c6
@@ -822,5 +822,6 @@ Append one line per completed task:
 2026-12-06 · P2-2 · makebook.py content(): y["no"]/y["en"] += PGAP after code_block(); prem paragraph no longer folds into code; PDF 156 pages · -
 2026-12-06 · P2-3 · plan.md boxes P0-6b/P0-7/P1-7/P2-1/P2-2/P2-3 -> [x]; Progress log updated (dates refreshed to 2026-12-06) · -
 2026-12-06 · (gate) · final pipeline: ingest 797 filer/10946 dekl./18 parts; compose 18 deler/1 advarsel; makebook pages 156; verify.py --strict 9 PASS/0 FAIL/0 PEND exit 0 · -
-2026-12-06 · P1-3 · [!] dropped as redundant (compose.py has no directive parser — only literal AUTO/END markers; generated/index.json keys are src/files/counts with no part→file map; P1-1 file lists + P1-4 appendix + P1-7 cross-reference already give the reader the full inventory; acceptance greps intentionally unsatisfied) · -
+2026-12-06 · P1-3 · [!] dropped as redundant (compose.py has no directive parser - only literal AUTO/END markers; generated/index.json keys are src/files/counts with no part→file map; P1-1 file lists + P1-4 appendix + P1-7 cross-reference already give the reader the full inventory; acceptance greps intentionally unsatisfied) · -
 2026-12-06 · (tidy) · plan.md: deleted traceability-only stubs P1-5 [moved to P0-6] / P1-6 [moved to P0-7] (real work [x] at P0-6b/P0-7); P2-3 status paragraph now names two exceptions only ([!] P0-4b moot, [!] P1-3 dropped) · -
+2026-12-06 · (titles) · parts-map.json em dash 88->0, "The " 12->0, "Den " 0; content.py parts(ex) 8/8 MATCH part_groups groups; ingest 797 filer/10946 dekl./18 parts; compose 18 deler/1 advarsel; makebook pages 156; verify.py --strict 9 PASS/0 FAIL/0 PEND; PDF text EM/EN/soft-hyphen/ZW = 0 · -

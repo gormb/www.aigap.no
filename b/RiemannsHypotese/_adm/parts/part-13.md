@@ -1,7 +1,7 @@
 ---
 part: 13
-no: Del VI — OneSidedBound (ensidig kriterium)
-en: Part VI — OneSidedBound
+no: Del VI - OneSidedBound (ensidig kriterium)
+en: Part VI - OneSidedBound
 dirs: src/New/Endgame/OneSidedCriterion.lean
 ---
 

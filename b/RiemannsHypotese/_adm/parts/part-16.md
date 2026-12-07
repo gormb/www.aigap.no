@@ -1,7 +1,7 @@
 ---
 part: 16
-no: Del VII — Avsluttende bevis i Main.lean
-en: Part VII — Main.lean closing proofs
+no: Del VII - Avsluttende bevis i Main.lean
+en: Part VII - Main.lean closing proofs
 dirs: src/Main.lean
 ---
 
