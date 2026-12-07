@@ -9,6 +9,7 @@ five analytical slots as sub chapters under each of the eight parts. Fonts encod
 aigap tiers (Garamond = common, EB Garamond = premium, Calibri = free); the last four
 pages of ABook.pdf are appended as the template block the aigap pipeline looks for.
 """
+import hashlib
 import os
 import shutil
 import subprocess
@@ -290,6 +291,8 @@ class Builder:
                 self.paragraph("en", e)
                 if code:
                     self.code_block(code)
+                    self.y["no"] += PGAP
+                    self.y["en"] += PGAP
                 if key == "main" and part.get("prem"):
                     self.paragraph("no", part["prem"][0], tier="prem")
                     self.paragraph("en", part["prem"][1], tier="prem")
@@ -359,8 +362,12 @@ def main():
     tpl.close()
     b.doc.set_metadata({"title": "Riemannhypotesen; The Riemann Hypothesis",
                         "author": "Levent Alpöge, with Claude; systemstøtte by aigap.no"})
+    # Deterministic /ID: write both trailer elements ourselves and tell save() not
+    # to regenerate them, so two builds of the same sources produce identical bytes.
+    doc_id = hashlib.md5(b"riemann-verified-2026").hexdigest()
+    b.doc.xref_set_key(-1, "ID", "[<%s> <%s>]" % (doc_id, doc_id))
     os.makedirs(BOOK, exist_ok=True)
-    b.doc.save(OUT_PDF, garbage=4, deflate=True)
+    b.doc.save(OUT_PDF, garbage=4, deflate=True, no_new_id=True)
     b.doc.close()
     doc = pymupdf.open(OUT_PDF)
     fonts = {}

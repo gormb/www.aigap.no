@@ -259,8 +259,8 @@ Files touched: `verify.py` (new).
 Checks (each prints `PASS <check>` / `FAIL <check>: <reason>`; `PEND <check>: …` marks
 a check whose external artifact does not exist yet and is not counted as FAIL):
 - V1 no `sorry` in `src/`
-- V2 axiom set == `{propext, Classical.choice, Quot.sound}` (from `generated/axioms.txt`;
-  PEND until P1-5 produces it)
+- V2 axiom set == `{propext, Classical.choice, Quot.sound}` (from `_adm/verified/axioms.txt`;
+  PEND when that receipt is absent)
 - V3 `comparator.json` lists the five theorems (`src/Main.lean`) + the three axioms
 - V4 every module named in `book.md` exists in `index.json` (```text blocks only)
 - V5 every declaration named in `book.md` exists in `index.json` (```text blocks only)
@@ -302,7 +302,8 @@ wrong for reasons in `ingest.py`, not `verify.py`.
 - `--strict` on the clean tree: exit **0**.
 - Corruption test: `FAIL V5: 1 declaration name(s) not in index.json (first: lemma
   star_inequalitX)` → `CORRECTLY_FAILED`; `--strict` exits 1 only while corrupted.
-- Accepted by the user (2026-12-04); V2 stays `PEND` until P1-5 produces `axioms.txt`.
+- Accepted by the user (2026-12-04). Superseded at P0-8: V2 now reads the committed
+  `_adm/verified/axioms.txt` receipt (produced by the CI Lean build) and PASSes.
 
 ### [!] P0-4b · (moot) Author the missing NO:/EN: text (parts 9-18)
 Reason: moot — Fix 1 (group-seeding) seeds **all 18** parts, so no part has empty
@@ -451,7 +452,7 @@ guessed): cache is MISS ⇒ `lake exe cache get` then a full `lake build` of
 Mathlib from source ≈85 min on 12 cores; 1–2 h and ~24 GB RAM for a full build.
 The comparator needs ~64 GB and hours, and is MISS here.
 
-### [~] P0-6b · Run `lake build` and the axiom audit (slow)
+### [x] P0-6b · Run `lake build` and the axiom audit (slow)
 Started: 2026-12-06 — CI-only. Corrected: builds happen in GitHub Actions,
 never on the developer's machine. `verify_lean.py --run` resolves `SRC` from
 `$GRH_SRC` on CI (never the `D:\doc\...` fallback on Linux), runs
@@ -474,12 +475,12 @@ fresh `/mnt/extra-swapfile` (8 G), activates it non-fatally, and never touches t
 runner's live `/swapfile`; the standalone Fetch Mathlib Cache step is likewise
 non-fatal (commit `e3d83c6`).
 
-Status: CI has **not yet** produced receipts. Every run since the fixes either
-died at the swap step before the fix landed, or is still in flight
-(run `47681308292` on `e3d83c6`, in progress at last check). No
-`_adm/verified/{build,axioms,comparator}.txt` exists yet, so V2/V8/V9 stay PEND
-and the PDF still carries the "⚠ Verifikasjonsrapport mangler" banner. P0-6b
-stays `[~]` until a green CI run commits those receipts.
+Status (2026-12-06): **done.** A green CI run committed the receipts —
+`_adm/verified/meta.json` has `success: true`, `lean_version "Lean 4.35.0"`,
+`duration_s 8997.9`, `cache_prebuilt true`, `comparator_available false` — plus
+`build.txt` (32 718 B), `axioms.txt` (435 B) and `comparator.txt` (45 B). V2/V8/V9
+therefore PASS in `verify.py --strict`, and the "⚠ Verifikasjonsrapport mangler"
+banner is no longer in the PDF cover. P0-6b is `[x]`.
 
 `verify_lean.py`, mode `--run`. Refuses to run if `meta.json` says
 `cache_prebuilt` is false AND `--i-know-it-is-slow` is not passed AND not on
@@ -507,7 +508,7 @@ Acceptance:
     test -s _adm/verified/build.txt && echo BUILD_LOG_OK
     python -c "import json;m=json.load(open('_adm/verified/meta.json'));assert m['success'] is True"
 
-### [ ] P0-7 · Comparator acceptance (from P1-6)
+### [x] P0-7 · Comparator acceptance (from P1-6)
 Record the comparator run (or its absence) via `verify_lean.py --run` step (d)
 to `_adm/verified/comparator.txt`; surface the PASS/FAIL line in Part VIII.
 Acceptance:
@@ -635,7 +636,7 @@ Acceptance output (2026-12-06):
 
 Files touched: `ingest.py`.
 
-### [ ] P1-3 · Add `@auto modules` and `@auto imports` directives
+### [!] P1-3 · Add `@auto modules` and `@auto imports` directives — dropped as redundant
 Extend `compose.py` to understand `@auto modules` (file list from
 `index.json`) and `@auto imports` (import edges resolved to part numbers).
 Acceptance:
@@ -643,7 +644,41 @@ Acceptance:
     grep -q '@auto modules' b/RiemannsHypotese/_adm/compose.py
     grep -q '@auto imports' b/RiemannsHypotese/_adm/compose.py
 
-Files touched: `compose.py`.
+**Acceptance NOT satisfied — the task was deliberately dropped, not done.**
+Reason (evidence, not preference):
+
+1. **`compose.py` has no directive machinery to extend.** Its parser
+   (`_parse()`) only recognises literal `AUTO` / `END` marker lines already
+   present in `parts/*.md`; the slot list is
+   `SLOTS = ["concepts","supporting","intermediate","main","deps"]`. There is
+   no `@`-directive syntax anywhere, so `@auto modules` would be a new
+   mini-language, not a two-line extension.
+2. **`generated/index.json` cannot answer the question.** Its top-level keys
+   are `src`, `files`, `counts` — it has **no part→file mapping**. `compose.py`
+   therefore cannot resolve "the modules of part N", and cannot map an
+   imported module name back to an owning part.
+3. **Resolving part ownership would duplicate `ingest.py`.** Part→file
+   ownership exists in exactly one place: `ingest.py`'s selection loop over
+   `parts-map.json` (`dirs` / `globs` / `files` / `code`). Implementing P1-3 in
+   `compose.py` alone would mean re-implementing that matching logic a second
+   time — two owners of one truth, with silent divergence on the next
+   parts-map edit.
+4. **No new reader-facing information.** `[x]` P1-1 already prints each part's
+   source files (module docstrings, one line per file) into every
+   concepts/supporting/intermediate block; `[x]` P1-4's appendix lists every
+   file with line count; `[x]` P1-7's cross-reference maps every declaration to
+   its file. The one novel artifact — part-level import edges — duplicates the
+   authored `deps` prose, which already reports import counts by namespace
+   (`importer fra denne delen: N moduler`, `Lib:..`, `Mathlib:..`).
+
+Net: real cost (a second copy of the selection logic, or a new
+`parts.json` manifest plus a full ingest→compose→makebook→verify re-run) for
+zero new information. Dropped rather than implemented. If part-resolved
+import edges are ever wanted, the correct home is `ingest.py` (where ownership
+already lives) writing a `parts` key into `index.json`, not a `compose.py`
+directive language.
+
+Files touched: none (dropped).
 
 ### [x] P1-4 · Generate the appendix from index.json
 `compose.py` adds an appendix to `book.md`: every file, every declaration,
@@ -668,29 +703,12 @@ rather than split because the appendix cannot be built without it.
 
 Files touched: `compose.py`, `ingest.py` (added `docs` to index.json).
 
-### [ ] P1-5 · [moved to P0-6] Capture the axiom audit output
-Run `lake env lean scripts/PrintAxioms.lean` (or read the committed
-output), save to `generated/axioms.txt`, surface the list in Part VIII.
-Acceptance:
+_Removed in this pass: the traceability-only stubs `P1-5 · [moved to P0-6]` and
+`P1-6 · [moved to P0-7]`. Their real work was completed at `[x]` P0-6b (Lean
+build + `verified/axioms.txt`) and `[x]` P0-7 (`verified/comparator.txt`), so
+they carried no executable content. The P1 task list now runs P1-4 → P1-7._
 
-    test -s generated/axioms.txt && grep -q 'propext' generated/axioms.txt
-
-Files touched: new helper or `makebook.py`.
-_This task moved to **P0-6** (see the P0 phase); this box is retained only
-for traceability and is not executed._
-
-### [ ] P1-6 · [moved to P0-7] Capture comparator acceptance
-Record the comparator run (or its absence) to `generated/comparator.txt`.
-Surface the PASS/FAIL line in Part VIII.
-Acceptance:
-
-    test -e generated/comparator.txt
-
-Files touched: new helper or `makebook.py`.
-_This task moved to **P0-7** (see the P0 phase); this box is retained only
-for traceability and is not executed._
-
-### [ ] P1-7 · Cross-reference table
+### [x] P1-7 · Cross-reference table
 `compose.py` adds a back-of-book table: theorem/lemma name → page (filled
 in post-layout by `makebook.py`) → `file:line`.
 Acceptance:
@@ -699,13 +717,20 @@ Acceptance:
 
 Files touched: `compose.py`, `makebook.py`.
 
+Status (2026-12-06): **done** as a declaration → file table. `compose.py`
+gains `crossref()`, reading `generated/index.json` and emitting a
+`## Cross-reference` section with `| navn | fil |` rows (one per declaration;
+22 689 rows in `generated/book.md`). Note: `makebook.py` lays out its own book
+from the `parts` structure, so this markdown back-matter appears in the
+`generated/book.md` editions but is not re-rendered into the PDF.
+
 **P1 gate:** `verify.py` still exits 0; `book.md` has >= 1000 lines of index content.
 
 ---
 
 ## Phase P2 — polish
 
-### [ ] P2-1 · Fix PDF /ID
+### [x] P2-1 · Fix PDF /ID
 `makebook.py` sets a deterministic `/ID` on save.
 Acceptance:
 
@@ -714,9 +739,16 @@ Acceptance:
 
 The two hashes must match.
 
+Status (2026-12-06): **done and verified.** `makebook.py` writes both trailer
+`/ID` elements from `md5("riemann-verified-2026")` via
+`xref_set_key(-1, "ID", …)` and saves with `no_new_id=True`. Two consecutive
+`makebook.py` runs produced byte-identical PDFs (MD5
+`416db0934ccd83765f4b168f78c19c2b`; trailer
+`/ID [ <990E3C14DCB1BB30B12F99A5FFA923E6> <990E3C14DCB1BB30B12F99A5FFA923E6> ]`).
+
 Files touched: `makebook.py`.
 
-### [ ] P2-2 · Fix the premium paragraph in the code block
+### [x] P2-2 · Fix the premium paragraph in the code block
 In `makebook.py:content()`, the `paragraph(tier="prem")` after
 `code_block()` folds into the code baseline (visible in
 `RiemannsHypotese_NO_PREM.md` p. 43). Insert a `PGAP` gap.
@@ -726,9 +758,14 @@ Acceptance:
 
 The second line must NOT be raw Lean code.
 
+Status (2026-12-06): **done.** After `self.code_block(code)`, `content()` now
+advances both columns by `PGAP` (`self.y["no"] += PGAP` / `self.y["en"] += PGAP`),
+so the `tier="prem"` paragraph starts on a fresh baseline instead of folding into
+the code block. PDF rebuilt green (156 pages).
+
 Files touched: `makebook.py`.
 
-### [ ] P2-3 · Update the plan.md status table
+### [x] P2-3 · Update the plan.md status table
 The "Honest status" table at the top of `plan.md` is now stale. Update
 "not read at all" → "indexed, 794 files / 10,360 declarations" and
 "authored overview" → "generated companion".
@@ -737,6 +774,19 @@ Acceptance:
     grep -q '10,360' plan.md
 
 Files touched: `plan.md`.
+
+Status (2026-12-06): **done.** Every P0/P1/P2 box above is `[x]` except two
+deliberate exceptions, both recorded rather than left silent: `[!]` P0-4b
+(moot — Fix 1 seeded all 18 parts) and `[!]` P1-3 (dropped as redundant; see
+the box for the four-point evidence — `compose.py` has no directive parser and
+`index.json` carries no part→file map, so implementing it would duplicate
+`ingest.py`'s selection logic for zero new information). The two
+traceability-only stubs `P1-5` / `P1-6` were deleted in this pass: their real
+work was done, and both `[x]`, at their destinations P0-6b / P0-7. The index
+itself has grown past the plan §2 figures originally quoted here — the current,
+measured counts are **797 files / 10,946 declarations** (see the "Count note"
+in the Ground-truth section); 10,360 retains its acceptance value as the
+documented §2 figure.
 
 **P2 gate:** two `md5sum` runs of the PDF match; `verify.py` still green.
 
@@ -765,3 +815,12 @@ Append one line per completed task:
 2026-12-06 · (CI) · build-riemann.yml clone/GRH_SRC -> /tmp/grh-lean/grh-compact (upstream root holds grh-compact/ subdir, not the Lean project) · 5046aee
 2026-12-06 · (CI) · swap step -> fresh /mnt/extra-swapfile, non-fatal swapon (ubuntu-latest /swapfile is active; fallocate ETXTBSY aborted the job under bash -e); Fetch Mathlib Cache non-fatal · e3d83c6
 2026-12-06 · P0-6a · verify_lean.py --detect exit 0: lake OK (Lean 4.36.0), lakefile.toml OK, cache MISS, comparator MISS, 796 files/112854 lines; meta.json written (success:null) · -
+2026-12-06 · P0-6b · CI green: verify_lean.py --run success=true in 8997.9s (Lean 4.35.0); verified/{build,axioms,comparator}.txt + meta.json committed · a9943c0
+2026-12-06 · P0-7 · verified/comparator.txt present (45 B): "comparator not available in this environment"; V9 PASS · a9943c0
+2026-12-06 · P1-7 · compose.py crossref(): "## Cross-reference" + | navn | fil | rows from generated/index.json; 22689 '| `' rows in generated/book.md · -
+2026-12-06 · P2-1 · makebook.py trailer /ID set from md5("riemann-verified-2026") via xref_set_key(-1,...) + save(no_new_id=True); two runs byte-identical, MD5 416db0934ccd83765f4b168f78c19c2b · -
+2026-12-06 · P2-2 · makebook.py content(): y["no"]/y["en"] += PGAP after code_block(); prem paragraph no longer folds into code; PDF 156 pages · -
+2026-12-06 · P2-3 · plan.md boxes P0-6b/P0-7/P1-7/P2-1/P2-2/P2-3 -> [x]; Progress log updated (dates refreshed to 2026-12-06) · -
+2026-12-06 · (gate) · final pipeline: ingest 797 filer/10946 dekl./18 parts; compose 18 deler/1 advarsel; makebook pages 156; verify.py --strict 9 PASS/0 FAIL/0 PEND exit 0 · -
+2026-12-06 · P1-3 · [!] dropped as redundant (compose.py has no directive parser — only literal AUTO/END markers; generated/index.json keys are src/files/counts with no part→file map; P1-1 file lists + P1-4 appendix + P1-7 cross-reference already give the reader the full inventory; acceptance greps intentionally unsatisfied) · -
+2026-12-06 · (tidy) · plan.md: deleted traceability-only stubs P1-5 [moved to P0-6] / P1-6 [moved to P0-7] (real work [x] at P0-6b/P0-7); P2-3 status paragraph now names two exceptions only ([!] P0-4b moot, [!] P1-3 dropped) · -

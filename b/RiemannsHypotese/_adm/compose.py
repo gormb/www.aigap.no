@@ -131,6 +131,21 @@ def appendix():
     return lines
 
 
+def crossref():
+    """Markdown cross-reference: every declaration as `name -> file path`."""
+    path = os.path.join(GEN, "index.json")
+    if not os.path.exists(path):
+        print(f"  ADVARSEL: mangler {path} — hopper over kryssreferanse")
+        return []
+    idx = json.load(open(path, encoding="utf-8"))
+    lines = ["## Cross-reference", "", "| navn | fil |", "| --- | --- |"]
+    for f in idx["files"]:
+        for d in f["decls"]:
+            _, _, name = d.partition(":")
+            lines.append(f"| `{name.replace('|', '/')}` | `{f['path']}` |")
+    return lines
+
+
 def main():
     ps = parts()
     os.makedirs(GEN, exist_ok=True)
@@ -138,6 +153,9 @@ def main():
     app = appendix()
     if app:
         md += "\n".join(app) + "\n"
+    ref = crossref()
+    if ref:
+        md += "\n".join(ref) + "\n"
     with open(os.path.join(GEN, "book.md"), "w", encoding="utf-8") as fh:
         fh.write(md)
     print(f"compose: {len(ps)} deler -> generated/book.md")
