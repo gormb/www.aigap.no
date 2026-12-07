@@ -73,9 +73,13 @@ import Main
 #print axioms LFunction_eq_zero_re
 #print axioms LFunction_eq_zero_re_of_isPrimitive
 # verified/axioms.txt
-— mangler axioms.txt (produced by P0-6b / CI lake run)
+'riemannHypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'riemannZeta_eq_zero_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LFunction_ne_zero_of_half_lt_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LFunction_eq_zero_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LFunction_eq_zero_re_of_isPrimitive' depends on axioms: [propext, Classical.choice, Quot.sound]
 # verified/comparator.txt
-— mangler comparator.txt (produced by P0-6b / CI lake run)
+comparator not available in this environment
 END
 
 ## deps
