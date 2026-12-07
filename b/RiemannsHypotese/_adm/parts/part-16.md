@@ -17,8 +17,8 @@ moduler: 1 filer · 13 linjer · deklarasjoner: 5
 END
 
 ## supporting
-NO: Ingen egne støttel-emmaer i @auto (0 lemmaer) — denne underdelen er slutten, ikke en samling hjelperesultater.
-EN: No supporting lemmas of its own in @auto (0 lemmas) — this subchapter is the end, not a collection of auxiliary results.
+NO: Ingen egne støttel-emmaer i @auto (0 lemmaer) - denne underdelen er slutten, ikke en samling hjelperesultater.
+EN: No supporting lemmas of its own in @auto (0 lemmas) - this subchapter is the end, not a collection of auxiliary results.
 AUTO
 lemmaer i denne delen: 0
 END

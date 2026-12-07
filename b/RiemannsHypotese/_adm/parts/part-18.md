@@ -42,8 +42,8 @@ teoremer i denne delen: 0
 END
 
 ## main
-NO: Hovedresultatet er det siterte comparator.json og de kjørbare kontrollene: maskinen, ikke en matematiker, har kontrollert beviset. Det er både styrken og begrensningen — kjernen leser ingen kommentarer.
-EN: The main result is the quoted comparator.json and the executable checks: a machine, not a mathematician, has checked the proof. That is both the strength and the limitation — the kernel reads no comments.
+NO: Hovedresultatet er det siterte comparator.json og de kjørbare kontrollene: maskinen, ikke en matematiker, har kontrollert beviset. Det er både styrken og begrensningen - kjernen leser ingen kommentarer.
+EN: The main result is the quoted comparator.json and the executable checks: a machine, not a mathematician, has checked the proof. That is both the strength and the limitation - the kernel reads no comments.
 AUTO
 # comparator.json
 {

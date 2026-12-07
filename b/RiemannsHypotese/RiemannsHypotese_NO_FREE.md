@@ -1064,7 +1064,7 @@ importer fra denne delen: 161 moduler
 Lib:161
 #### p. 101
 ## Del VI - Stripe- og halvplansgrenser
-Halvplans- og stripeestimater, feilleddet primeError, de tre teoremene A, B og C, og ulikheten ( ⋆ ) - hjertet av beviset.
+Halvplans- og stripeestimater, feilleddet primeError, de tre teoremene A, B og C, og ulikheten ( ⋆ ), som er kjernen i beviset.
 #### p. 102
 ### Begreper og definisjoner
 Den kritiske stripa er området 0 < Re s < 1. Inne i den ligger de ikke-trivielle nullene, og de trivielle nullene ligger utenfor.
@@ -1185,7 +1185,7 @@ Lib:12
 #### p. 111
 ## Del VI - OneSidedBound (ensidig
 kriterium)
-Halvplans- og stripeestimater, feilleddet primeError, de tre teoremene A, B og C, og ulikheten ( ⋆ ) - hjertet av beviset.
+Halvplans- og stripeestimater, feilleddet primeError, de tre teoremene A, B og C, og ulikheten ( ⋆ ), som er kjernen i beviset.
 #### p. 112
 ### Begreper og definisjoner
 Underdelen er én fil (99 linjer, 3 deklarasjoner) uten egne definisjoner i @auto; kriteriet uttrykkes gjennom lemmaene, ikke gjennom nye grunnbegreper.
@@ -1237,7 +1237,7 @@ New:1
 #### p. 118
 ## Del VI - MainInequality
 (hovedulikheten)
-Halvplans- og stripeestimater, feilleddet primeError, de tre teoremene A, B og C, og ulikheten ( ⋆ ) - hjertet av beviset.
+Halvplans- og stripeestimater, feilleddet primeError, de tre teoremene A, B og C, og ulikheten ( ⋆ ), som er kjernen i beviset.
 #### p. 119
 ### Begreper og definisjoner
 Underdelen er én fil (204 linjer, 5 deklarasjoner) uten egne definisjoner i @auto; innholdet er ulikhetene, ikke nye grunnbegreper.

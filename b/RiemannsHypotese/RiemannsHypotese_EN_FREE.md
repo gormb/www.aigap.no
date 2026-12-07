@@ -1062,7 +1062,7 @@ importer fra denne delen: 161 moduler
 Lib:161
 #### p. 101
 ## Part VI - strip / half-plane bounds
-Half-plane and strip estimates, the error term primeError, the three theorems A, B and C, and the inequality ( ⋆ ) - the heart of the proof.
+Half-plane and strip estimates, the error term primeError, the three theorems A, B and C, and the inequality ( ⋆ ), which is the heart of the proof.
 #### p. 102
 ### Concepts and definitions
 The critical strip is the region 0 < Re s < 1. The non-trivial zeros lie inside it, the trivial ones outside. The error term primeError measures how far the weighted count of primes deviates from its expected value.
@@ -1181,7 +1181,7 @@ New:36
 Lib:12
 #### p. 111
 ## Part VI - OneSidedBound
-Half-plane and strip estimates, the error term primeError, the three theorems A, B and C, and the inequality ( ⋆ ) - the heart of the proof.
+Half-plane and strip estimates, the error term primeError, the three theorems A, B and C, and the inequality ( ⋆ ), which is the heart of the proof.
 #### p. 112
 ### Concepts and definitions
 The subchapter is a single file (99 lines, 3 declarations) with no definitions of its own in @auto; the criterion is expressed through its lemmas, not through new base notions.
@@ -1232,7 +1232,7 @@ Lib:1
 New:1
 #### p. 118
 ## Part VI - MainInequality
-Half-plane and strip estimates, the error term primeError, the three theorems A, B and C, and the inequality ( ⋆ ) - the heart of the proof.
+Half-plane and strip estimates, the error term primeError, the three theorems A, B and C, and the inequality ( ⋆ ), which is the heart of the proof.
 #### p. 119
 ### Concepts and definitions
 The subchapter is a single file (204 lines, 5 declarations) with no definitions of its own in @auto; the content is the inequalities, not new base notions.

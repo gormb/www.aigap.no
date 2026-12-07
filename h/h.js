@@ -1,14 +1,15 @@
 const f=document.querySelector('iframe'),p=document.getElementById('p'),navs=[...document.querySelectorAll('nav a.sec')];
 const q=new URLSearchParams(location.search);
-const lang=(q.get('l')||'').toUpperCase()==='EN'?'en':'no';
-document.documentElement.lang=lang;
-try{localStorage.setItem('h.lang',lang)}catch(e){}
+let lang=(q.get('l')||'').toUpperCase()==='EN'?'en':'no';
+const url=id=>'?l='+lang.toUpperCase()+'&p='+id;
+function setLang(v){lang=v==='en'?'en':'no';document.documentElement.lang=lang;try{localStorage.setItem('h.lang',lang)}catch(e){}}
+setLang(lang);
 let id=q.get('p')||'a0';if(/^p\d+$/.test(id))id='a'+id.slice(1);
 function show(a,set){
   navs.forEach(x=>x.classList.toggle('on',x===a));
   if(a.dataset.u){p.hidden=1;f.hidden=0;if(f.getAttribute('src')!==a.dataset.u)f.src=a.dataset.u;document.title=a.dataset.t||a.textContent}
   else{f.hidden=1;p.hidden=0;p.textContent=a.dataset.n+' — coming soon';document.title=a.dataset.t||a.dataset.n+' — coming soon'}
-  if(set)history.replaceState(0,'','?l='+lang.toUpperCase()+'&p='+a.id)
+  if(set)history.replaceState(0,'',url(a.id))
 }
 navs.forEach(a=>a.onclick=()=>show(a,1));
 show(navs.find(a=>a.id===id)||navs[0],1);
@@ -26,3 +27,10 @@ function guard(){
   },true)
 }
 f.addEventListener('load',guard);guard()
+addEventListener('storage',e=>{
+  if(e.key!=='h.lang')return;
+  const v=(e.newValue||'').toLowerCase();
+  if(v!=='en'&&v!=='no'||v===lang)return;
+  setLang(v);
+  history.replaceState(0,'',url((navs.find(x=>x.classList.contains('on'))||navs[0]).id))
+})
