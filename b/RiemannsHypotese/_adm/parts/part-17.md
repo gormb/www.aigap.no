@@ -44,11 +44,11 @@ EN: The main result is that a machine, not a mathematician, has checked the proo
 AUTO
 # verified/meta.json
 {
-  "run_at": "2026-12-06T21:35:18",
+  "run_at": "2026-12-07T13:21:34",
   "success": true,
   "reason": "ok",
   "lean_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
-  "duration_s": 8997.9,
+  "duration_s": 3.9,
   "cache_prebuilt": true,
   "comparator_available": false,
   "estimated_lines": 112854,
@@ -57,46 +57,46 @@ AUTO
   "detected_at": "2026-12-06T17:43:24"
 }
 # verified/build.txt
-
-Note: This linter can be disabled with `set_option linter.overlappingInstances false`
-warning: src/New/Seesaw/NamesAtSplitLevel.lean:504:35: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
-
-Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
-✔ [9728/9843] Built New.Rows.RealMatching (50s)
-✔ [9729/9843] Built Lib.SiegelWeil.Tower.LargeSideConstantTerm (63s)
-⚠ [9730/9843] Built New.Seesaw.DoubleLiftValue (41s)
-warning: src/New/Seesaw/DoubleLiftValue.lean:75:67: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-✔ [9731/9843] Built New.Exchange.SquareLawFourier (60s)
-✔ [9732/9843] Built Lib.SiegelWeil.Formula.SiegelWeilFormula (62s)
-ℹ [9733/9843] Built New.Rows.SparseThetaSum (82s)
-info: src/New/Rows/SparseThetaSum.lean:52:10: Try this:
-  [apply] field_simp
-info: src/New/Rows/SparseThetaSum.lean:73:44: Try this:
+info: src/New/Exchange/GridFirstColumns.lean:91:18: Try this:
   [apply] ring_nf
   
   The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
     
   Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
-ℹ [9734/9843] Built New.Curve.ConjugatesOfJets (110s)
-info: src/New/Curve/ConjugatesOfJets.lean:223:2: Try this:
-  [apply] field_simp [pos]
-⚠ [9735/9843] Built New.Lift.FewLowJumps (129s)
-warning: src/New/Lift/FewLowJumps.lean:63:2: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+⚠ [9736/9843] Replayed New.Exchange.CrudeRows
+warning: src/New/Exchange/CrudeRows.lean:104:89: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
 
-Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
-warning: src/New/Lift/FewLowJumps.lean:121:4: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9739/9843] Replayed New.Exchange.ChainNorms
+warning: src/New/Exchange/ChainNorms.lean:35:48: `Bool.cond_eq_ite` does not have the `[simp]` attribute
+⚠ [9743/9843] Replayed New.Heights.OneDeterminant
+warning: src/New/Heights/OneDeterminant.lean:51:4: `Finset.sum_nonneg'` has been deprecated: Use `Finset.sum_nonneg` instead
 
-Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
-✔ [9736/9843] Built New.Lift.SparseThickLetters (116s)
-✔ [9737/9843] Built New.Data.ChosenPlaceLevels (21s)
-✔ [9738/9843] Built New.Exchange.LowRankIdentity (83s)
-✔ [9739/9843] Built Lib.SiegelWeil.OneVector.OneVector (73s)
-✔ [9740/9843] Built New.Seesaw.AdmissibleEvaluation (103s)
-⚠ [9741/9843] Built Lib.SiegelWeil.RallisInner.SharpData (107s)
-warning: src/Lib/SiegelWeil/RallisInner/SharpData.lean:223:19: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ i ∈ s, 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+instead of
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ (i : ι), 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+warning: src/New/Heights/OneDeterminant.lean:51:4: `Finset.sum_nonneg'` has been deprecated: Use `Finset.sum_nonneg` instead
 
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ i ∈ s, 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+instead of
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ (i : ι), 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+warning: src/New/Heights/OneDeterminant.lean:51:4: `Finset.sum_nonneg'` has been deprecated: Use `Finset.sum_nonneg` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ i ∈ s, 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+instead of
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ (i : ι), 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+warning: src/New/Heights/OneDeterminant.lean:51:4: `Finset.sum_nonneg'` has been deprecated: Use `Finset.sum_nonneg` instead
+
+Note: The updated constant has a different type:
 END
 
 ## deps
