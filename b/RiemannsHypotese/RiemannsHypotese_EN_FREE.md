@@ -55,6 +55,8 @@ Here the statements and notation are fixed: src/Statements.lean and Mathlib's Ri
 ### Concepts and definitions
 Here are the basic structures and classes of Lib/General - among them IsAIC, PadicField and PadicPlace - fixing the types the rest of the proof computes in. The subchapter holds 82 files with 1041 declarations.
 #### p. 11
+src/Lib/General/Topology/LocalDefs.lean  (82L)  General lemmas of topology (textbook or fo
+src/Lib/General/Combinatorics/Average.lean  (120L)  General lemmas of combinatorics (te
 src/Lib/General/Algebra/AdicRingHomExt.lean  (144L)  General lemmas of commutative
 src/Lib/General/Algebra/BlockFittingBound.lean  (30L)  General lemmas of commutative
 src/Lib/General/Algebra/CechDescent.lean  (220L)  General lemmas of commutative and g
@@ -74,16 +76,16 @@ src/Lib/General/Algebra/SumOverUnits.lean  (9L)  General lemmas of commutative a
 src/Lib/General/Algebra/TangentNakayama.lean  (25L)  General lemmas of commutativ
 src/Lib/General/Algebra/TensorCohomology.lean  (72L)  General lemmas of commutative
 src/Lib/General/Algebra/ZerosCostDegree.lean  (313L)  Known result: Combinatorial Nul
-src/Lib/General/Analysis/FundamentalDomain.lean  (132L)  General lemmas of real and
-src/Lib/General/Analysis/HolomorphicIntegral.lean  (123L)  General lemmas of real and
-src/Lib/General/Analysis/OstrowskiTaussky.lean  (106L)  General lemmas of real and com
-src/Lib/General/Analysis/ZpowSum.lean  (91L)  General lemmas (textbook or folklore) of a
-src/Lib/General/Combinatorics/Average.lean  (120L)  General lemmas of combinatorics (te
-src/Lib/General/Geometry/ChartedSchemes lean Part of: Descent of torsion (33L) General lemmas of algebraic geom
+src/Lib/General/Groups/ArtinDefs.lean  (108L)  General lemmas of group theory (textbook
+src/Lib/General/Groups/CentralConvolution.lean  (28L)  General lemmas of group theory (
+src/Lib/General/Groups/CentralProjections.lean  (51L)  General lemmas of group theory (te
+src/Lib/General/Groups/CompactMean lean This file: Smooth and unitary rep (80L) General lemmas of group theory (textb
 #### p. 12
 ### Supporting lemmas
 The supporting lemmas are the elementary lemmas of Lib/General, 709 in all, from isAlgClosed and of_isIntegrallyClosedIn. They are the shared layer that lets later parts import once instead of repeating.
 #### p. 13
+src/Lib/General/Topology/LocalDefs.lean  (82L)  General lemmas of topology (textbook or fo
+src/Lib/General/Combinatorics/Average.lean  (120L)  General lemmas of combinatorics (te
 src/Lib/General/Algebra/AdicRingHomExt.lean  (144L)  General lemmas of commutative
 src/Lib/General/Algebra/BlockFittingBound.lean  (30L)  General lemmas of commutative
 src/Lib/General/Algebra/CechDescent.lean  (220L)  General lemmas of commutative and g
@@ -103,16 +105,16 @@ src/Lib/General/Algebra/SumOverUnits.lean  (9L)  General lemmas of commutative a
 src/Lib/General/Algebra/TangentNakayama.lean  (25L)  General lemmas of commutativ
 src/Lib/General/Algebra/TensorCohomology.lean  (72L)  General lemmas of commutative
 src/Lib/General/Algebra/ZerosCostDegree.lean  (313L)  Known result: Combinatorial Nul
-src/Lib/General/Analysis/FundamentalDomain.lean  (132L)  General lemmas of real and
-src/Lib/General/Analysis/HolomorphicIntegral.lean  (123L)  General lemmas of real and
-src/Lib/General/Analysis/OstrowskiTaussky.lean  (106L)  General lemmas of real and com
-src/Lib/General/Analysis/ZpowSum.lean  (91L)  General lemmas (textbook or folklore) of a
-src/Lib/General/Combinatorics/Average.lean  (120L)  General lemmas of combinatorics (te
-src/Lib/General/Geometry/ChartedSchemes lean Part of: Descent of torsion (33L) General lemmas of algebraic geom
+src/Lib/General/Groups/ArtinDefs.lean  (108L)  General lemmas of group theory (textbook
+src/Lib/General/Groups/CentralConvolution.lean  (28L)  General lemmas of group theory (
+src/Lib/General/Groups/CentralProjections.lean  (51L)  General lemmas of group theory (te
+src/Lib/General/Groups/CompactMean lean This file: Smooth and unitary rep (80L) General lemmas of group theory (textb
 #### p. 14
 ### Intermediate theorems
 This subchapter has no theorems of its own (0 theorems). The work is types and lemmas; the intermediate level is empty because nothing here is a standalone result.
 #### p. 15
+src/Lib/General/Topology/LocalDefs.lean  (82L)  General lemmas of topology (textbook or fo
+src/Lib/General/Combinatorics/Average.lean  (120L)  General lemmas of combinatorics (te
 src/Lib/General/Algebra/AdicRingHomExt.lean  (144L)  General lemmas of commutative
 src/Lib/General/Algebra/BlockFittingBound.lean  (30L)  General lemmas of commutative
 src/Lib/General/Algebra/CechDescent.lean  (220L)  General lemmas of commutative and g
@@ -132,12 +134,10 @@ src/Lib/General/Algebra/SumOverUnits.lean  (9L)  General lemmas of commutative a
 src/Lib/General/Algebra/TangentNakayama.lean  (25L)  General lemmas of commutativ
 src/Lib/General/Algebra/TensorCohomology.lean  (72L)  General lemmas of commutative
 src/Lib/General/Algebra/ZerosCostDegree.lean  (313L)  Known result: Combinatorial Nul
-src/Lib/General/Analysis/FundamentalDomain.lean  (132L)  General lemmas of real and
-src/Lib/General/Analysis/HolomorphicIntegral.lean  (123L)  General lemmas of real and
-src/Lib/General/Analysis/OstrowskiTaussky.lean  (106L)  General lemmas of real and com
-src/Lib/General/Analysis/ZpowSum.lean  (91L)  General lemmas (textbook or folklore) of a
-src/Lib/General/Combinatorics/Average.lean  (120L)  General lemmas of combinatorics (te
-src/Lib/General/Geometry/ChartedSchemes lean Part of: Descent of torsion (33L) General lemmas of algebraic geom
+src/Lib/General/Groups/ArtinDefs.lean  (108L)  General lemmas of group theory (textbook
+src/Lib/General/Groups/CentralConvolution.lean  (28L)  General lemmas of group theory (
+src/Lib/General/Groups/CentralProjections.lean  (51L)  General lemmas of group theory (te
+src/Lib/General/Groups/CompactMean lean This file: Smooth and unitary rep (80L) General lemmas of group theory (textb
 #### p. 16
 ### Main results
 The main result is that the base types and instances are in place: a shared foundation, with only Lib itself (89 modules) and Mathlib (1 module) as dependencies.
@@ -177,22 +177,6 @@ Dirichlet characters, primes and multiplicative functions, and the background re
 ### Concepts and definitions
 Dirichlet characters modulo N, the multiplicative group (Z/NZ)*, primes and multiplicative functions. A character χ lifts to every modulus that is a multiple of N, and a character is primitive when it does not factor through a proper divisor. These notions frame both zeta and the L-functions.
 #### p. 21
-src/Lib/CM/FormalGroup/FormalHeight.lean  (204L)  Known result: Height of the forma
-src/Lib/CM/Genus/QuadraticZeta.lean  (76L)  Known result: the class number of an imag
-src/Lib/CM/KroneckerLimit/LogTheta.lean  (178L)  Known result: Kronecker's first limit
-src/Lib/CM/LocalHeight/EulerAdditionFormula.lean  (50L)  Part of: Local heights and T
-src/Lib/CM/LocalHeight/IntegralParameter.lean  (306L)  Local heights and Tate's trick, a
-src/Lib/CM/LocalHeight/IsogenyIntegrality.lean  (165L)  Supporting lemmas (textbook or
-src/Lib/CM/MainTheorem/ConjugateCurve.lean  (109L)  Part of: Main theorem of compl
-src/Lib/CM/Reciprocity/SemilinearWeilLaw.lean  (79L)  Known result: the Galois action
-src/Lib/CM/Sigma/CurveTheta.lean  (390L)  Known result: sigma and theta functions of a
-src/Lib/CM/Sigma/PadicSeriesDefs.lean  (128L)  Supporting lemmas (textbook or folklore)
-src/Lib/CM/Sigma/SigmaFunction.lean  (183L)  Part of: Sigma and theta functions of a la
-src/Lib/Cyclotomic/Kolyvagin/ComponentBound.lean  (452L)  Known result: Stickelberger
-src/Lib/Cyclotomic/Kolyvagin/Components.lean  (34L)  Part of: Stickelberger annihilation
-src/Lib/Cyclotomic/OddSha/OddShaBound.lean  (134L)  Known result: Bound for the odd
-src/Lib/Cyclotomic/Stickelberger/GaussSums.lean  (138L)  Known result: Stickelberger's fac
-src/Lib/Cyclotomic/Voronoi/StickelbergerInteger.lean  (117L)  Known result: Voronoi's cong
 src/Lib/General/NumberTheory/ClassNumberBound.lean  (24L)  General lemmas of alge
 src/Lib/General/NumberTheory/Embeddings.lean  (20L)  General lemmas of algebraic nu
 src/Lib/General/NumberTheory/FundamentalDomains.lean  (74L)  General lemmas of a
@@ -201,27 +185,27 @@ src/Lib/General/NumberTheory/ProcyclicImage.lean  (29L)  General lemmas of algeb
 src/Lib/General/NumberTheory/QuadField.lean  (139L)  General lemmas of algebraic nu
 src/Lib/General/NumberTheory/QuadFieldSplitting.lean  (114L)  General lemmas of alge
 src/Lib/General/NumberTheory/StableLattice.lean  (110L)  General lemmas of algebraic n
-src/Lib/General/NumberTheory/UpsilonValues lean Part of: Adelic Weil r (103L) General lemmas of algebraic
+src/Lib/General/NumberTheory/UpsilonValues.lean  (103L)  General lemmas of algebraic
+src/Lib/General/NumberTheory/Valuation.lean  (72L)  General lemmas of algebraic num
+src/Lib/General/NumberTheory/ZeroSymmetry.lean  (33L)  General lemmas of algebraic
+src/Lib/Cyclotomic/Voronoi/StickelbergerInteger.lean  (117L)  Known result: Voronoi's cong
+src/Lib/Cyclotomic/Kolyvagin/ComponentBound.lean  (452L)  Known result: Stickelberger
+src/Lib/Cyclotomic/Kolyvagin/Components.lean  (34L)  Part of: Stickelberger annihilation
+src/Lib/Cyclotomic/OddSha/OddShaBound.lean  (134L)  Known result: Bound for the odd
+src/Lib/Cyclotomic/Stickelberger/GaussSums.lean  (138L)  Known result: Stickelberger's fac
+src/Lib/CM/LocalHeight/EulerAdditionFormula.lean  (50L)  Part of: Local heights and T
+src/Lib/CM/LocalHeight/IntegralParameter.lean  (306L)  Local heights and Tate's trick, a
+src/Lib/CM/LocalHeight/IsogenyIntegrality.lean  (165L)  Supporting lemmas (textbook or
+src/Lib/CM/Reciprocity/SemilinearWeilLaw.lean  (79L)  Known result: the Galois action
+src/Lib/CM/Genus/QuadraticZeta.lean  (76L)  Known result: the class number of an imag
+src/Lib/CM/MainTheorem/ConjugateCurve.lean  (109L)  Part of: Main theorem of compl
+src/Lib/CM/Sigma/CurveTheta.lean  (390L)  Known result: sigma and theta functions of a
+src/Lib/CM/Sigma/PadicSeriesDefs.lean  (128L)  Supporting lemmas (textbook or folklore)
+addition and doubling formulas src/Lib/CM/Sigma/SigmaFunction lean uniform (183L) Part of: Sigma and theta functions of a la
 #### p. 22
 ### Supporting lemmas
 src/Lib collects background results missing from Mathlib, in the form needed here. It ranges from class field theory (ClassField, Cyclotomic, CM) to Galois representations of eigenforms (GaloisRep), and on to elementary number theory and multiplicative functions. Lib is self-contained: it imports nothing from New.
 #### p. 23
-src/Lib/CM/FormalGroup/FormalHeight.lean  (204L)  Known result: Height of the forma
-src/Lib/CM/Genus/QuadraticZeta.lean  (76L)  Known result: the class number of an imag
-src/Lib/CM/KroneckerLimit/LogTheta.lean  (178L)  Known result: Kronecker's first limit
-src/Lib/CM/LocalHeight/EulerAdditionFormula.lean  (50L)  Part of: Local heights and T
-src/Lib/CM/LocalHeight/IntegralParameter.lean  (306L)  Local heights and Tate's trick, a
-src/Lib/CM/LocalHeight/IsogenyIntegrality.lean  (165L)  Supporting lemmas (textbook or
-src/Lib/CM/MainTheorem/ConjugateCurve.lean  (109L)  Part of: Main theorem of compl
-src/Lib/CM/Reciprocity/SemilinearWeilLaw.lean  (79L)  Known result: the Galois action
-src/Lib/CM/Sigma/CurveTheta.lean  (390L)  Known result: sigma and theta functions of a
-src/Lib/CM/Sigma/PadicSeriesDefs.lean  (128L)  Supporting lemmas (textbook or folklore)
-src/Lib/CM/Sigma/SigmaFunction.lean  (183L)  Part of: Sigma and theta functions of a la
-src/Lib/Cyclotomic/Kolyvagin/ComponentBound.lean  (452L)  Known result: Stickelberger
-src/Lib/Cyclotomic/Kolyvagin/Components.lean  (34L)  Part of: Stickelberger annihilation
-src/Lib/Cyclotomic/OddSha/OddShaBound.lean  (134L)  Known result: Bound for the odd
-src/Lib/Cyclotomic/Stickelberger/GaussSums.lean  (138L)  Known result: Stickelberger's fac
-src/Lib/Cyclotomic/Voronoi/StickelbergerInteger.lean  (117L)  Known result: Voronoi's cong
 src/Lib/General/NumberTheory/ClassNumberBound.lean  (24L)  General lemmas of alge
 src/Lib/General/NumberTheory/Embeddings.lean  (20L)  General lemmas of algebraic nu
 src/Lib/General/NumberTheory/FundamentalDomains.lean  (74L)  General lemmas of a
@@ -230,27 +214,27 @@ src/Lib/General/NumberTheory/ProcyclicImage.lean  (29L)  General lemmas of algeb
 src/Lib/General/NumberTheory/QuadField.lean  (139L)  General lemmas of algebraic nu
 src/Lib/General/NumberTheory/QuadFieldSplitting.lean  (114L)  General lemmas of alge
 src/Lib/General/NumberTheory/StableLattice.lean  (110L)  General lemmas of algebraic n
-src/Lib/General/NumberTheory/UpsilonValues lean Part of: Adelic Weil r (103L) General lemmas of algebraic
+src/Lib/General/NumberTheory/UpsilonValues.lean  (103L)  General lemmas of algebraic
+src/Lib/General/NumberTheory/Valuation.lean  (72L)  General lemmas of algebraic num
+src/Lib/General/NumberTheory/ZeroSymmetry.lean  (33L)  General lemmas of algebraic
+src/Lib/Cyclotomic/Voronoi/StickelbergerInteger.lean  (117L)  Known result: Voronoi's cong
+src/Lib/Cyclotomic/Kolyvagin/ComponentBound.lean  (452L)  Known result: Stickelberger
+src/Lib/Cyclotomic/Kolyvagin/Components.lean  (34L)  Part of: Stickelberger annihilation
+src/Lib/Cyclotomic/OddSha/OddShaBound.lean  (134L)  Known result: Bound for the odd
+src/Lib/Cyclotomic/Stickelberger/GaussSums.lean  (138L)  Known result: Stickelberger's fac
+src/Lib/CM/LocalHeight/EulerAdditionFormula.lean  (50L)  Part of: Local heights and T
+src/Lib/CM/LocalHeight/IntegralParameter.lean  (306L)  Local heights and Tate's trick, a
+src/Lib/CM/LocalHeight/IsogenyIntegrality.lean  (165L)  Supporting lemmas (textbook or
+src/Lib/CM/Reciprocity/SemilinearWeilLaw.lean  (79L)  Known result: the Galois action
+src/Lib/CM/Genus/QuadraticZeta.lean  (76L)  Known result: the class number of an imag
+src/Lib/CM/MainTheorem/ConjugateCurve.lean  (109L)  Part of: Main theorem of compl
+src/Lib/CM/Sigma/CurveTheta.lean  (390L)  Known result: sigma and theta functions of a
+src/Lib/CM/Sigma/PadicSeriesDefs.lean  (128L)  Supporting lemmas (textbook or folklore)
+addition and doubling formulas src/Lib/CM/Sigma/SigmaFunction lean uniform (183L) Part of: Sigma and theta functions of a la
 #### p. 24
 ### Intermediate theorems
 The intermediate layer consists of character bounds and arithmetic lemmas: bounds on sums over units, on Stepanov-style theta lifts, and on the arithmetic behaviour of the moduli involved. They are known in the literature but not in Mathlib, and so must be proved here.
 #### p. 25
-src/Lib/CM/FormalGroup/FormalHeight.lean  (204L)  Known result: Height of the forma
-src/Lib/CM/Genus/QuadraticZeta.lean  (76L)  Known result: the class number of an imag
-src/Lib/CM/KroneckerLimit/LogTheta.lean  (178L)  Known result: Kronecker's first limit
-src/Lib/CM/LocalHeight/EulerAdditionFormula.lean  (50L)  Part of: Local heights and T
-src/Lib/CM/LocalHeight/IntegralParameter.lean  (306L)  Local heights and Tate's trick, a
-src/Lib/CM/LocalHeight/IsogenyIntegrality.lean  (165L)  Supporting lemmas (textbook or
-src/Lib/CM/MainTheorem/ConjugateCurve.lean  (109L)  Part of: Main theorem of compl
-src/Lib/CM/Reciprocity/SemilinearWeilLaw.lean  (79L)  Known result: the Galois action
-src/Lib/CM/Sigma/CurveTheta.lean  (390L)  Known result: sigma and theta functions of a
-src/Lib/CM/Sigma/PadicSeriesDefs.lean  (128L)  Supporting lemmas (textbook or folklore)
-src/Lib/CM/Sigma/SigmaFunction.lean  (183L)  Part of: Sigma and theta functions of a la
-src/Lib/Cyclotomic/Kolyvagin/ComponentBound.lean  (452L)  Known result: Stickelberger
-src/Lib/Cyclotomic/Kolyvagin/Components.lean  (34L)  Part of: Stickelberger annihilation
-src/Lib/Cyclotomic/OddSha/OddShaBound.lean  (134L)  Known result: Bound for the odd
-src/Lib/Cyclotomic/Stickelberger/GaussSums.lean  (138L)  Known result: Stickelberger's fac
-src/Lib/Cyclotomic/Voronoi/StickelbergerInteger.lean  (117L)  Known result: Voronoi's cong
 src/Lib/General/NumberTheory/ClassNumberBound.lean  (24L)  General lemmas of alge
 src/Lib/General/NumberTheory/Embeddings.lean  (20L)  General lemmas of algebraic nu
 src/Lib/General/NumberTheory/FundamentalDomains.lean  (74L)  General lemmas of a
@@ -259,7 +243,23 @@ src/Lib/General/NumberTheory/ProcyclicImage.lean  (29L)  General lemmas of algeb
 src/Lib/General/NumberTheory/QuadField.lean  (139L)  General lemmas of algebraic nu
 src/Lib/General/NumberTheory/QuadFieldSplitting.lean  (114L)  General lemmas of alge
 src/Lib/General/NumberTheory/StableLattice.lean  (110L)  General lemmas of algebraic n
-src/Lib/General/NumberTheory/UpsilonValues lean Part of: Adelic Weil r (103L) General lemmas of algebraic
+src/Lib/General/NumberTheory/UpsilonValues.lean  (103L)  General lemmas of algebraic
+src/Lib/General/NumberTheory/Valuation.lean  (72L)  General lemmas of algebraic num
+src/Lib/General/NumberTheory/ZeroSymmetry.lean  (33L)  General lemmas of algebraic
+src/Lib/Cyclotomic/Voronoi/StickelbergerInteger.lean  (117L)  Known result: Voronoi's cong
+src/Lib/Cyclotomic/Kolyvagin/ComponentBound.lean  (452L)  Known result: Stickelberger
+src/Lib/Cyclotomic/Kolyvagin/Components.lean  (34L)  Part of: Stickelberger annihilation
+src/Lib/Cyclotomic/OddSha/OddShaBound.lean  (134L)  Known result: Bound for the odd
+src/Lib/Cyclotomic/Stickelberger/GaussSums.lean  (138L)  Known result: Stickelberger's fac
+src/Lib/CM/LocalHeight/EulerAdditionFormula.lean  (50L)  Part of: Local heights and T
+src/Lib/CM/LocalHeight/IntegralParameter.lean  (306L)  Local heights and Tate's trick, a
+src/Lib/CM/LocalHeight/IsogenyIntegrality.lean  (165L)  Supporting lemmas (textbook or
+src/Lib/CM/Reciprocity/SemilinearWeilLaw.lean  (79L)  Known result: the Galois action
+src/Lib/CM/Genus/QuadraticZeta.lean  (76L)  Known result: the class number of an imag
+src/Lib/CM/MainTheorem/ConjugateCurve.lean  (109L)  Part of: Main theorem of compl
+src/Lib/CM/Sigma/CurveTheta.lean  (390L)  Known result: sigma and theta functions of a
+src/Lib/CM/Sigma/PadicSeriesDefs.lean  (128L)  Supporting lemmas (textbook or folklore)
+addition and doubling formulas src/Lib/CM/Sigma/SigmaFunction lean uniform (183L) Part of: Sigma and theta functions of a la
 #### p. 26
 ### Main results
 The main result is that all moduli N ≥ 1 and all characters are covered, primitive or not. The proof does not carve out a special case to avoid work: the general form is kept all the way to the final theorem.
@@ -291,19 +291,15 @@ Dirichlet characters, primes and multiplicative functions, and the background re
 ### Concepts and definitions
 The subchapter builds on the character and Frobenius objects of ClassField and GaloisRep: the structure FrobeniusDatum, the filters mostFrobenii and mostFrobeniiAt, and the characters lifted between moduli. 87 files and 858 declarations.
 #### p. 31
-src/Lib/ClassField/Chebotarev/FrobeniusFilter.lean  (83L)  Known result: Chebotarev's den
-src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean  (63L)  Part of: Galois cohom
-src/Lib/ClassField/GaloisCohomology/CupProduct.lean  (89L)  Part of: Galois cohomology
-src/Lib/ClassField/GaloisCohomology/CyclicClass.lean  (49L)  Part of: Galois cohomology in
-src/Lib/ClassField/GaloisCohomology/CyclicNorm.lean  (167L)  Known result: Galois coho
-src/Lib/ClassField/GaloisCohomology/DiscreteUnits.lean  (239L)  Part of: Galois cohomolog
-src/Lib/ClassField/GaloisCohomology/SylowReduction.lean  (175L)  Part of: Galois cohomo
-src/Lib/ClassField/GaloisCohomology/TameCocycles.lean  (84L)  Part of: Galois cohomolog
-src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean  (294L)  Known result: Global c
-src/Lib/ClassField/Global/ArtinReciprocity.lean  (141L)  Part of: Global class field theory:
-src/Lib/ClassField/Global/Avatars.lean  (267L)  Part of: Global class field theory: Albert-B
-src/Lib/ClassField/Global/CMNorms.lean  (78L)  Part of: Global class field theory: Albert-
-src/Lib/ClassField/Global/NormTheorems.lean  (73L)  Part of: Global class field theory: Al
+src/Lib/ClassField/HeckeCharacter/CharOfDet.lean  (25L)  Part of: Algebraic Hecke chara
+src/Lib/ClassField/HeckeCharacter/CharacterConjugates.lean  (154L)  Part of: Algebraic H
+src/Lib/ClassField/HeckeCharacter/CharacterDefs.lean  (59L)  Part of: Algebraic Hecke ch
+src/Lib/ClassField/HeckeCharacter/CharacterLevels.lean  (59L)  Part of: Algebraic Hecke c
+src/Lib/ClassField/HeckeCharacter/LevelModulus.lean  (160L)  Part of: Algebraic Hecke ch
+src/Lib/ClassField/HeckeCharacter/LineParabolic.lean  (185L)  Part of: Algebraic Hecke ch
+src/Lib/ClassField/HeckeCharacter/LocalCharacters.lean  (38L)  Part of: Algebraic Hecke c
+src/Lib/ClassField/HeckeCharacter/SplittingCharExists.lean  (43L)  Known result: Algebra
+src/Lib/ClassField/HeckeCharacter/SplittingCharOnU1.lean  (82L)  Part of: Algebraic He
 src/Lib/ClassField/GreenbergWiles/EquivariantUnits.lean  (81L)  General lemmas of alge
 src/Lib/ClassField/GreenbergWiles/ExtendCharacter.lean  (131L)  Part of: Greenberg-Wi
 src/Lib/ClassField/GreenbergWiles/GreenbergWilesBound.lean  (71L)  Known result: Gre
@@ -312,28 +308,28 @@ src/Lib/ClassField/GreenbergWiles/SelmerBasic.lean  (157L)  Part of: Greenberg-W
 src/Lib/ClassField/GreenbergWiles/SelmerMembership.lean  (25L)  Part of: Greenberg-W
 src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean  (141L)  Part of: Greenberg-Wil
 src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean  (124L)  Part of: Greenberg
-src/Lib/ClassField/Grunwald/Grunwald.lean  (64L)  Part of: Grunwald-Wang theorem i
-src/Lib/ClassField/HeckeCharacter/CharOfDet.lean  (25L)  Part of: Algebraic Hecke chara
-src/Lib/ClassField/HeckeCharacter/CharacterConjugates.lean  (154L)  Part of: Algebraic H
-src/Lib/ClassField/HeckeCharacter/CharacterDefs lean (59L) Part of: Algebraic Hecke ch
+src/Lib/ClassField/Local/ArtinMapAtPlace.lean  (276L)  Known result: Local class field th
+src/Lib/ClassField/Places/AdeleNorm.lean  (167L)  General lemmas of algebraic number t
+src/Lib/ClassField/Places/Conjugation.lean  (95L)  Part of: Hilbert ramification theory for
+src/Lib/ClassField/Places/CyclotomicCharacter.lean  (159L)  Part of: Hilbert ramification
+src/Lib/ClassField/Places/CyclotomicRamification.lean  (30L)  Part of: Hilbert ramificatio
+src/Lib/ClassField/Places/DecompositionLocal.lean  (196L)  Part of: Hilbert ramification t
+src/Lib/ClassField/Places/FrobeniusOnRoots.lean  (23L)  Part of: Hilbert ramification theo
+src/Lib/ClassField/Places/GaloisDefs lean (137L) Part of: Hilbert ramification theory for
 #### p. 32
 ### Supporting lemmas
 The supporting lemmas are the 614 lemmas carrying the density arguments, among them chebotarev and tendsto_mostFrobeniiAt.
 They give the distribution of Frobenius elements and the summed bounds the characters need.
 #### p. 33
-src/Lib/ClassField/Chebotarev/FrobeniusFilter.lean  (83L)  Known result: Chebotarev's den
-src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean  (63L)  Part of: Galois cohom
-src/Lib/ClassField/GaloisCohomology/CupProduct.lean  (89L)  Part of: Galois cohomology
-src/Lib/ClassField/GaloisCohomology/CyclicClass.lean  (49L)  Part of: Galois cohomology in
-src/Lib/ClassField/GaloisCohomology/CyclicNorm.lean  (167L)  Known result: Galois coho
-src/Lib/ClassField/GaloisCohomology/DiscreteUnits.lean  (239L)  Part of: Galois cohomolog
-src/Lib/ClassField/GaloisCohomology/SylowReduction.lean  (175L)  Part of: Galois cohomo
-src/Lib/ClassField/GaloisCohomology/TameCocycles.lean  (84L)  Part of: Galois cohomolog
-src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean  (294L)  Known result: Global c
-src/Lib/ClassField/Global/ArtinReciprocity.lean  (141L)  Part of: Global class field theory:
-src/Lib/ClassField/Global/Avatars.lean  (267L)  Part of: Global class field theory: Albert-B
-src/Lib/ClassField/Global/CMNorms.lean  (78L)  Part of: Global class field theory: Albert-
-src/Lib/ClassField/Global/NormTheorems.lean  (73L)  Part of: Global class field theory: Al
+src/Lib/ClassField/HeckeCharacter/CharOfDet.lean  (25L)  Part of: Algebraic Hecke chara
+src/Lib/ClassField/HeckeCharacter/CharacterConjugates.lean  (154L)  Part of: Algebraic H
+src/Lib/ClassField/HeckeCharacter/CharacterDefs.lean  (59L)  Part of: Algebraic Hecke ch
+src/Lib/ClassField/HeckeCharacter/CharacterLevels.lean  (59L)  Part of: Algebraic Hecke c
+src/Lib/ClassField/HeckeCharacter/LevelModulus.lean  (160L)  Part of: Algebraic Hecke ch
+src/Lib/ClassField/HeckeCharacter/LineParabolic.lean  (185L)  Part of: Algebraic Hecke ch
+src/Lib/ClassField/HeckeCharacter/LocalCharacters.lean  (38L)  Part of: Algebraic Hecke c
+src/Lib/ClassField/HeckeCharacter/SplittingCharExists.lean  (43L)  Known result: Algebra
+src/Lib/ClassField/HeckeCharacter/SplittingCharOnU1.lean  (82L)  Part of: Algebraic He
 src/Lib/ClassField/GreenbergWiles/EquivariantUnits.lean  (81L)  General lemmas of alge
 src/Lib/ClassField/GreenbergWiles/ExtendCharacter.lean  (131L)  Part of: Greenberg-Wi
 src/Lib/ClassField/GreenbergWiles/GreenbergWilesBound.lean  (71L)  Known result: Gre
@@ -342,27 +338,27 @@ src/Lib/ClassField/GreenbergWiles/SelmerBasic.lean  (157L)  Part of: Greenberg-W
 src/Lib/ClassField/GreenbergWiles/SelmerMembership.lean  (25L)  Part of: Greenberg-W
 src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean  (141L)  Part of: Greenberg-Wil
 src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean  (124L)  Part of: Greenberg
-src/Lib/ClassField/Grunwald/Grunwald.lean  (64L)  Part of: Grunwald-Wang theorem i
-src/Lib/ClassField/HeckeCharacter/CharOfDet.lean  (25L)  Part of: Algebraic Hecke chara
-src/Lib/ClassField/HeckeCharacter/CharacterConjugates.lean  (154L)  Part of: Algebraic H
-src/Lib/ClassField/HeckeCharacter/CharacterDefs lean (59L) Part of: Algebraic Hecke ch
+src/Lib/ClassField/Local/ArtinMapAtPlace.lean  (276L)  Known result: Local class field th
+src/Lib/ClassField/Places/AdeleNorm.lean  (167L)  General lemmas of algebraic number t
+src/Lib/ClassField/Places/Conjugation.lean  (95L)  Part of: Hilbert ramification theory for
+src/Lib/ClassField/Places/CyclotomicCharacter.lean  (159L)  Part of: Hilbert ramification
+src/Lib/ClassField/Places/CyclotomicRamification.lean  (30L)  Part of: Hilbert ramificatio
+src/Lib/ClassField/Places/DecompositionLocal.lean  (196L)  Part of: Hilbert ramification t
+src/Lib/ClassField/Places/FrobeniusOnRoots.lean  (23L)  Part of: Hilbert ramification theo
+src/Lib/ClassField/Places/GaloisDefs lean (137L) Part of: Hilbert ramification theory for
 #### p. 34
 ### Intermediate theorems
 The single intermediate theorem is card_mul_pow_le, a bound on the cardinality of a module unramified outside the primes dividing N and fixed by complex conjugation.
 #### p. 35
-src/Lib/ClassField/Chebotarev/FrobeniusFilter.lean  (83L)  Known result: Chebotarev's den
-src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean  (63L)  Part of: Galois cohom
-src/Lib/ClassField/GaloisCohomology/CupProduct.lean  (89L)  Part of: Galois cohomology
-src/Lib/ClassField/GaloisCohomology/CyclicClass.lean  (49L)  Part of: Galois cohomology in
-src/Lib/ClassField/GaloisCohomology/CyclicNorm.lean  (167L)  Known result: Galois coho
-src/Lib/ClassField/GaloisCohomology/DiscreteUnits.lean  (239L)  Part of: Galois cohomolog
-src/Lib/ClassField/GaloisCohomology/SylowReduction.lean  (175L)  Part of: Galois cohomo
-src/Lib/ClassField/GaloisCohomology/TameCocycles.lean  (84L)  Part of: Galois cohomolog
-src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean  (294L)  Known result: Global c
-src/Lib/ClassField/Global/ArtinReciprocity.lean  (141L)  Part of: Global class field theory:
-src/Lib/ClassField/Global/Avatars.lean  (267L)  Part of: Global class field theory: Albert-B
-src/Lib/ClassField/Global/CMNorms.lean  (78L)  Part of: Global class field theory: Albert-
-src/Lib/ClassField/Global/NormTheorems.lean  (73L)  Part of: Global class field theory: Al
+src/Lib/ClassField/HeckeCharacter/CharOfDet.lean  (25L)  Part of: Algebraic Hecke chara
+src/Lib/ClassField/HeckeCharacter/CharacterConjugates.lean  (154L)  Part of: Algebraic H
+src/Lib/ClassField/HeckeCharacter/CharacterDefs.lean  (59L)  Part of: Algebraic Hecke ch
+src/Lib/ClassField/HeckeCharacter/CharacterLevels.lean  (59L)  Part of: Algebraic Hecke c
+src/Lib/ClassField/HeckeCharacter/LevelModulus.lean  (160L)  Part of: Algebraic Hecke ch
+src/Lib/ClassField/HeckeCharacter/LineParabolic.lean  (185L)  Part of: Algebraic Hecke ch
+src/Lib/ClassField/HeckeCharacter/LocalCharacters.lean  (38L)  Part of: Algebraic Hecke c
+src/Lib/ClassField/HeckeCharacter/SplittingCharExists.lean  (43L)  Known result: Algebra
+src/Lib/ClassField/HeckeCharacter/SplittingCharOnU1.lean  (82L)  Part of: Algebraic He
 src/Lib/ClassField/GreenbergWiles/EquivariantUnits.lean  (81L)  General lemmas of alge
 src/Lib/ClassField/GreenbergWiles/ExtendCharacter.lean  (131L)  Part of: Greenberg-Wi
 src/Lib/ClassField/GreenbergWiles/GreenbergWilesBound.lean  (71L)  Known result: Gre
@@ -371,10 +367,14 @@ src/Lib/ClassField/GreenbergWiles/SelmerBasic.lean  (157L)  Part of: Greenberg-W
 src/Lib/ClassField/GreenbergWiles/SelmerMembership.lean  (25L)  Part of: Greenberg-W
 src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean  (141L)  Part of: Greenberg-Wil
 src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean  (124L)  Part of: Greenberg
-src/Lib/ClassField/Grunwald/Grunwald.lean  (64L)  Part of: Grunwald-Wang theorem i
-src/Lib/ClassField/HeckeCharacter/CharOfDet.lean  (25L)  Part of: Algebraic Hecke chara
-src/Lib/ClassField/HeckeCharacter/CharacterConjugates.lean  (154L)  Part of: Algebraic H
-src/Lib/ClassField/HeckeCharacter/CharacterDefs lean (59L) Part of: Algebraic Hecke ch
+src/Lib/ClassField/Local/ArtinMapAtPlace.lean  (276L)  Known result: Local class field th
+src/Lib/ClassField/Places/AdeleNorm.lean  (167L)  General lemmas of algebraic number t
+src/Lib/ClassField/Places/Conjugation.lean  (95L)  Part of: Hilbert ramification theory for
+src/Lib/ClassField/Places/CyclotomicCharacter.lean  (159L)  Part of: Hilbert ramification
+src/Lib/ClassField/Places/CyclotomicRamification.lean  (30L)  Part of: Hilbert ramificatio
+src/Lib/ClassField/Places/DecompositionLocal.lean  (196L)  Part of: Hilbert ramification t
+src/Lib/ClassField/Places/FrobeniusOnRoots.lean  (23L)  Part of: Hilbert ramification theo
+src/Lib/ClassField/Places/GaloisDefs lean (137L) Part of: Hilbert ramification theory for
 #### p. 36
 ### Main results
 The main result is that the character bounds hold for all moduli and all characters, primitive or not - the general case, not a special one.
@@ -410,8 +410,6 @@ Dirichlet characters, primes and multiplicative functions, and the background re
 ### Concepts and definitions
 The subchapter defines the arithmetic machinery for the theta lifts: IndexDvd, HasType and Kernel.raises. 22 files, 2939 lines, 158 declarations.
 #### p. 41
-src/New/Core/ClassCountBound.lean  (37L)  Part of: Reduction theory: Mahler-Godement
-src/New/Core/ModuleIndex.lean  (73L)  General lemmas on `IndexDvd` and `HasType`: bo
 src/New/Curve/ConjugateGenerator.lean  (85L)  Known results stated on this proof's data:
 src/New/Curve/ConjugatesOfJets.lean  (225L)  Also holds known results stated on this proof
 src/New/Curve/DepthPairs.lean  (146L)  Part of: Some jet is no more divisible than predicte
@@ -432,15 +430,15 @@ src/New/TwistedHecke/FrobeniusFactors.lean  (138L)  Part of: An approximate proj
 src/New/TwistedHecke/InterlacingCone.lean  (138L)  Part of: Dimension bounds mod p fro
 src/New/TwistedHecke/RootLemma.lean  (154L)  A term least in all frames obeys Frobeniu
 src/New/TwistedHecke/TwistingData.lean  (152L)  Part of: A Frobenius-twisted Hecke oper
+src/New/Core/ClassCountBound.lean  (37L)  Part of: Reduction theory: Mahler-Godement
+src/New/Core/ModuleIndex.lean  (73L)  General lemmas on `IndexDvd` and `HasType`: bo
 moduler: 22 filer · 2939 linjer · deklarasjoner: 177
-def       IndexDvd  - The property that every finite family (Φ_k) in M admits a square ma
-def HasType The endomorphism y preserves the submodule M and the index of yM +
+def       _root_.Kernel.raises  - The additive monoid of data Φ such that, for all g, h, ξ, the g
+def IsFrobPacking Admissible pairing data with σ* = −p^{i σ}σ: y σ ≠0 forces i σ o
 #### p. 42
 ### Supporting lemmas
 The supporting lemmas are 105 lemmas about indices and classes, among them Space.card_classes_le, IndexDvd.comap and IndexDvd.trans. They show that the index conditions pull back and compose.
 #### p. 43
-src/New/Core/ClassCountBound.lean  (37L)  Part of: Reduction theory: Mahler-Godement
-src/New/Core/ModuleIndex.lean  (73L)  General lemmas on `IndexDvd` and `HasType`: bo
 src/New/Curve/ConjugateGenerator.lean  (85L)  Known results stated on this proof's data:
 src/New/Curve/ConjugatesOfJets.lean  (225L)  Also holds known results stated on this proof
 src/New/Curve/DepthPairs.lean  (146L)  Part of: Some jet is no more divisible than predicte
@@ -461,15 +459,15 @@ src/New/TwistedHecke/FrobeniusFactors.lean  (138L)  Part of: An approximate proj
 src/New/TwistedHecke/InterlacingCone.lean  (138L)  Part of: Dimension bounds mod p fro
 src/New/TwistedHecke/RootLemma.lean  (154L)  A term least in all frames obeys Frobeniu
 src/New/TwistedHecke/TwistingData.lean  (152L)  Part of: A Frobenius-twisted Hecke oper
+src/New/Core/ClassCountBound.lean  (37L)  Part of: Reduction theory: Mahler-Godement
+src/New/Core/ModuleIndex.lean  (73L)  General lemmas on `IndexDvd` and `HasType`: bo
 lemmaer i denne delen: 111
-lemma     Space.card_classes_le  - If N is a nonzero natural number in the different of E an
-lemma N z) f(M') IndexDvd comap ⊆ M `IndexDvd` pulls back along a linear map f: U →V: if it hol
+lemma     bigOmega_pos  - The real number Ω = `Parameters.bigOmega` attached to the p
+lemma jetScale ne zero The scale per of the derivatives is non zero for all parameters
 #### p. 44
 ### Intermediate theorems
 No theorems of its own (0 theorems) - these are background lemmas used by later parts, not a standalone result.
 #### p. 45
-src/New/Core/ClassCountBound.lean  (37L)  Part of: Reduction theory: Mahler-Godement
-src/New/Core/ModuleIndex.lean  (73L)  General lemmas on `IndexDvd` and `HasType`: bo
 src/New/Curve/ConjugateGenerator.lean  (85L)  Known results stated on this proof's data:
 src/New/Curve/ConjugatesOfJets.lean  (225L)  Also holds known results stated on this proof
 src/New/Curve/DepthPairs.lean  (146L)  Part of: Some jet is no more divisible than predicte
@@ -490,6 +488,8 @@ src/New/TwistedHecke/FrobeniusFactors.lean  (138L)  Part of: An approximate proj
 src/New/TwistedHecke/InterlacingCone.lean  (138L)  Part of: Dimension bounds mod p fro
 src/New/TwistedHecke/RootLemma.lean  (154L)  A term least in all frames obeys Frobeniu
 src/New/TwistedHecke/TwistingData.lean  (152L)  Part of: A Frobenius-twisted Hecke oper
+src/New/Core/ClassCountBound.lean  (37L)  Part of: Reduction theory: Mahler-Godement
+src/New/Core/ModuleIndex.lean  (73L)  General lemmas on `IndexDvd` and `HasType`: bo
 teoremer i denne delen: 0
 #### p. 46
 ### Main results
@@ -527,11 +527,6 @@ Complex numbers, holomorphic functions and the growth and bound estimates the pr
 ### Concepts and definitions
 Complex numbers, holomorphic and meromorphic functions, norms, growth and bounds. The real part s.re and imaginary part s.im fix a point in the plane, and the regions of convergence are separated by the line Re s = 1 and the critical strip 0 < Re s < 1.
 #### p. 51
-src/Lib/Analytic/DirichletTheta/MellinTheta.lean  (178L)  Known result: the transforma
-src/Lib/Analytic/Landau/PolarLandau.lean  (136L)  Known result: Landau's lemma on D
-src/Lib/Analytic/PolyaVinogradov/PolyaVinogradov.lean  (63L)  Known result: the Pólya-
-src/Lib/Analytic/Primes/AuxiliaryPrimes.lean  (119L)  Known result: A prime in a long w
-src/Lib/Analytic/QuadraticTwist/ZeroFreeTwist.lean  (206L)  Known result: Zero density
 src/Lib/General/Analysis/FundamentalDomain.lean  (132L)  General lemmas of real and
 src/Lib/General/Analysis/HolomorphicIntegral.lean  (123L)  General lemmas of real and
 src/Lib/General/Analysis/OstrowskiTaussky.lean  (106L)  General lemmas of real and com
@@ -539,28 +534,28 @@ src/Lib/General/Analysis/ZpowSum.lean  (91L)  General lemmas (textbook or folklo
 src/Lib/General/Measure/HaarModulus.lean  (111L)  General lemmas of measure and in
 src/Lib/General/Measure/Place.lean  (242L)  General lemmas of measure and integration
 src/Lib/General/Measure/SubgroupIntegral.lean  (75L)  General lemmas of measure and i
+src/Lib/Analytic/Landau/PolarLandau.lean  (136L)  Known result: Landau's lemma on D
+src/Lib/Analytic/PolyaVinogradov/PolyaVinogradov.lean  (63L)  Known result: the Pólya-
+src/Lib/Analytic/DirichletTheta/MellinTheta.lean  (178L)  Known result: the transforma
+src/Lib/Analytic/QuadraticTwist/ZeroFreeTwist.lean  (206L)  Known result: Zero density
+src/Lib/Analytic/Primes/AuxiliaryPrimes.lean  (119L)  Known result: A prime in a long w
 moduler: 12 filer · 1582 linjer · deklarasjoner: 152
-def       gaussianMonomial  - The function g(x) = x^j e^{−πx ² } of a real variable x.
-def       gaussianTheta  - The theta series ∑_{n ≥ 1} c(n) g(nt) with coefficients c, where g(x)
-abbrev    thetaTailIntegral  - The integral ∫_r^∞ |θ(t)| dt/√t, where θ(t) = ∑_{n ≥ 1} c(n) g(
-def       gaussianMellin  - The gamma factor Γ_j(s) = ∫_0^∞ g(t) t^{s−1} dt, the Mellin tra
-def       IsPolar  - E is measurable, O(e^v) on v ≥ 0; ∫₀^∞ E(v)e^{(1−s)v} dv continues from
 class     IsDualFamily  - The property that i ↦ χ_i is an injective homomorphism from I to
 def       IsAnalyticFamily  - f : E → K → ℂ ) that is analyt… ℂ agrees near a with a map from E to the Banach
 def       genericSchur  - For l in ℕ ^a, the determinant of the coefficients of the X^(l j) modul
 def       rootCoeffEval  - The ring homomorphism from integer polynomials in a variables t
 abbrev    Subgroup.IsOpen  - The subgroup U of G is an open subset of G.
 def       strongIntegral  - The strong integral of a family F of bounded operators: the bounde ↦ ∫ F(y)x…
-abbrev numInfPlaces The number of infinite places of the number field K
+abbrev    numInfPlaces  - The number of infinite places of the number field K.
+def       genIndex  - The multiplicative character of R sending a unit a to the inverse of its m
+class     TraceOne  - A choice of an element τ with τ + τ̄ = 1 in a commutative ring with inv
+class     Place  - A place: a locally compact Polish commutative ring with involution and Ha
+abbrev    skewPart  - The skew element x − x̄ attached to x.
+abbrev planeSumGram The Gram matrix of a hyperbolic plane plus the form T: block
 #### p. 52
 ### Supporting lemmas
 src/Lib/Analytic and its neighbours collect complex-analytic results missing from Mathlib, in the form the proof needs. This covers contour integration, holomorphy on domains, and the exact growth estimates that are later summed into an error term.
 #### p. 53
-src/Lib/Analytic/DirichletTheta/MellinTheta.lean  (178L)  Known result: the transforma
-src/Lib/Analytic/Landau/PolarLandau.lean  (136L)  Known result: Landau's lemma on D
-src/Lib/Analytic/PolyaVinogradov/PolyaVinogradov.lean  (63L)  Known result: the Pólya-
-src/Lib/Analytic/Primes/AuxiliaryPrimes.lean  (119L)  Known result: A prime in a long w
-src/Lib/Analytic/QuadraticTwist/ZeroFreeTwist.lean  (206L)  Known result: Zero density
 src/Lib/General/Analysis/FundamentalDomain.lean  (132L)  General lemmas of real and
 src/Lib/General/Analysis/HolomorphicIntegral.lean  (123L)  General lemmas of real and
 src/Lib/General/Analysis/OstrowskiTaussky.lean  (106L)  General lemmas of real and com
@@ -568,27 +563,27 @@ src/Lib/General/Analysis/ZpowSum.lean  (91L)  General lemmas (textbook or folklo
 src/Lib/General/Measure/HaarModulus.lean  (111L)  General lemmas of measure and in
 src/Lib/General/Measure/Place.lean  (242L)  General lemmas of measure and integration
 src/Lib/General/Measure/SubgroupIntegral.lean  (75L)  General lemmas of measure and i
+src/Lib/Analytic/Landau/PolarLandau.lean  (136L)  Known result: Landau's lemma on D
+src/Lib/Analytic/PolyaVinogradov/PolyaVinogradov.lean  (63L)  Known result: the Pólya-
+src/Lib/Analytic/DirichletTheta/MellinTheta.lean  (178L)  Known result: the transforma
+src/Lib/Analytic/QuadraticTwist/ZeroFreeTwist.lean  (206L)  Known result: Zero density
+src/Lib/Analytic/Primes/AuxiliaryPrimes.lean  (119L)  Known result: A prime in a long w
 lemmaer i denne delen: 115
-lemma     mellin_differentiableOn_and_bounded  - If f is measurable and |f(t)| ≤ D e^{−
-lemma     norm_gaussianMonomial_le
-lemma     summable_and_norm_gaussianTheta_le  - The trivial bound: for j ∈ {0, 1}, |c(n
-lemma     gaussianMellin_eq  - For Re s > 0, Γ_j(s) = ½ π^{−(s+j)/2} Γ((s+j)/2).
-lemma     mellin_gaussianTheta  - Riemann's formula: if |c| ≤ 1 and Re s > 1, the Mellin ↦ ∑_{n ≥ 1} c…
-lemma     two_mul_gaussianTheta  - If Φ on ∈ ℤ } Φ(n) g(nt) converg… ℤ /q satisfies Φ(−x) = (−1)^j Φ(x) and Φ(0)
-lemma     poisson_summation_gaussianMonomial  - Poisson summation for g = `gaussian ∈ ℤ } g…
-lemma     gaussianMellin_differentiableOn_and_bdd
-lemma     exists_pos_le_norm_gaussianMellin  - For j ≤ 1, |Γ_j| has a positive lower bound
-lemma     gaussianTheta_poisson_summation  - For j ≤ 1, non-principal χ mod q with χ(−1
-lemma     norm_gaussianTheta_functional_equation  - Theta functional equation in abso
-lemma j ∈ {0 norm 1} and t > 0: |∑{n gaussianTheta char le For a non principal character χ mod q with χ(−
+lemma     stone_weierstrass_span  - Stone-Weierstrass for monoids: a conjugation-closed sub ℂ )` that separate…
+lemma     IsDualFamily.zero_apply
+lemma     IsDualFamily.conj_apply
+lemma     IsDualFamily.quotMean_eq_ite
+lemma     IsDualFamily.tsum_coeff_eq_quotMean  - Let χ satisfy `IsDualFamily` for B₀, w
+lemma     IsDualFamily.isContPeriodic_mul
+lemma     IsDualFamily.mul_quotMean_translate
+lemma     IsDualFamily.fourier_inversion  - Fourier inversion for a dual family χ of char
+lemma     IsDualFamily.eq_zero_of_coeff  - Let the χ_i form a dual family of characters of
+lemma     average_quotMeasure_eq_quotMean  - For B₀ discrete and cocompact in B, μ a H
+∈ B₀} F(γ + x) converges everywhere and… lemma     quotMean_tsum_eq_integral  - Unfolding: if F is integrable on B and G(x) = ∑_
+j lemma the Minkowski embedding exists fundDomain prod Let j = (j j ): I →V×W be additive on the number
 #### p. 54
 ### Intermediate theorems
 The intermediate results are analytic and integral growth estimates supporting the argument. They are not standalone theorems about zeta but tools: a function that grows in a controlled way can be continued, and an integral that is small can be ignored in the limit.
-src/Lib/Analytic/DirichletTheta/MellinTheta.lean  (178L)  Known result: the transforma
-src/Lib/Analytic/Landau/PolarLandau.lean  (136L)  Known result: Landau's lemma on D
-src/Lib/Analytic/PolyaVinogradov/PolyaVinogradov.lean  (63L)  Known result: the Pólya-
-src/Lib/Analytic/Primes/AuxiliaryPrimes.lean  (119L)  Known result: A prime in a long w
-src/Lib/Analytic/QuadraticTwist/ZeroFreeTwist.lean  (206L)  Known result: Zero density
 src/Lib/General/Analysis/FundamentalDomain.lean  (132L)  General lemmas of real and
 src/Lib/General/Analysis/HolomorphicIntegral.lean  (123L)  General lemmas of real and
 src/Lib/General/Analysis/OstrowskiTaussky.lean  (106L)  General lemmas of real and com
@@ -596,6 +591,11 @@ src/Lib/General/Analysis/ZpowSum.lean  (91L)  General lemmas (textbook or folklo
 src/Lib/General/Measure/HaarModulus.lean  (111L)  General lemmas of measure and in
 src/Lib/General/Measure/Place.lean  (242L)  General lemmas of measure and integration
 src/Lib/General/Measure/SubgroupIntegral.lean  (75L)  General lemmas of measure and i
+src/Lib/Analytic/Landau/PolarLandau.lean  (136L)  Known result: Landau's lemma on D
+src/Lib/Analytic/PolyaVinogradov/PolyaVinogradov.lean  (63L)  Known result: the Pólya-
+src/Lib/Analytic/DirichletTheta/MellinTheta.lean  (178L)  Known result: the transforma
+src/Lib/Analytic/QuadraticTwist/ZeroFreeTwist.lean  (206L)  Known result: Zero density
+src/Lib/Analytic/Primes/AuxiliaryPrimes.lean  (119L)  Known result: A prime in a long w
 teoremer i denne delen: 0
 #### p. 55
 ### Main results
@@ -631,84 +631,84 @@ Complex numbers, holomorphic functions and the growth and bound estimates the pr
 ### Concepts and definitions
 The subchapter defines the auxiliary objects for series expansion and p-adic height, among them expSubst, CMLattice.naiveHeight and IsSeriesGenerator. 20 files, 2638 lines, 221 declarations.
 #### p. 60
+src/Lib/DiscreteSeries/Character/SectorBound.lean  (170L)  Part of: Discrete series characte
+src/Lib/DiscreteSeries/FlenstedJensen/TailBounds.lean  (66L)  Part of: Flensted-Jensen's fun
+src/Lib/DiscreteSeries/Rigidity/CasimirBound.lean  (185L)  Part of: Lowest K-type and Ca
+src/Lib/DiscreteSeries/Haar/SphereFibreIntegral.lean  (35L)  Part of: Haar measure of U(J
+src/Lib/DiscreteSeries/CuspKernel/BesselSchurBound.lean  (137L)  General lemmas of mea
+src/Lib/Weil/Periods/BesselIntegral.lean  (144L)  Part of: Transfer of Bessel and Fourier-Ja
+src/Lib/Weil/DualPair/ThetaIntegralLaws.lean  (84L)  Part of: Theta kernels of unitary d
 src/Lib/Adelic/Hecke/ClassSumBounds.lean  (29L)  Part of: Abstract Hecke operators of a p
-src/Lib/CM/LocalHeight/IntegralParameter.lean  (306L)  Local heights and Tate's trick, a
-src/Lib/CM/LocalHeight/IsogenyIntegrality.lean  (165L)  Supporting lemmas (textbook or
+src/Lib/General/Algebra/BlockFittingBound.lean  (30L)  General lemmas of commutative
+src/Lib/General/Algebra/DepthBounds.lean  (71L)  General lemmas of commutative and g
+src/Lib/General/NumberTheory/ClassNumberBound.lean  (24L)  General lemmas of alge
+src/Lib/General/Analysis/HolomorphicIntegral.lean  (123L)  General lemmas of real and
+src/Lib/General/Measure/SubgroupIntegral.lean  (75L)  General lemmas of measure and i
+src/Lib/General/LinearAlgebra/HuaIntegral.lean  (209L)  General lemmas of linear algeb
 src/Lib/ClassField/GreenbergWiles/GreenbergWilesBound.lean  (71L)  Known result: Gre
 src/Lib/Cyclotomic/Kolyvagin/ComponentBound.lean  (452L)  Known result: Stickelberger
 src/Lib/Cyclotomic/OddSha/OddShaBound.lean  (134L)  Known result: Bound for the odd
-src/Lib/DiscreteSeries/Character/SectorBound.lean  (170L)  Part of: Discrete series characte
-src/Lib/DiscreteSeries/CuspKernel/BesselSchurBound.lean  (137L)  General lemmas of mea
-src/Lib/DiscreteSeries/FlenstedJensen/TailBounds.lean  (66L)  Part of: Flensted-Jensen's fun
-src/Lib/DiscreteSeries/Haar/SphereFibreIntegral.lean  (35L)  Part of: Haar measure of U(J
-src/Lib/DiscreteSeries/Rigidity/CasimirBound.lean  (185L)  Part of: Lowest K-type and Ca
-src/Lib/General/Algebra/BlockFittingBound.lean  (30L)  General lemmas of commutative
-src/Lib/General/Algebra/DepthBounds.lean  (71L)  General lemmas of commutative and g
-src/Lib/General/Analysis/HolomorphicIntegral.lean  (123L)  General lemmas of real and
-src/Lib/General/LinearAlgebra/HuaIntegral.lean  (209L)  General lemmas of linear algeb
-src/Lib/General/Measure/SubgroupIntegral.lean  (75L)  General lemmas of measure and i
-src/Lib/General/NumberTheory/ClassNumberBound.lean  (24L)  General lemmas of alge
 src/Lib/Shimura/Deformation/TangentBound.lean  (128L)  Known result: Deformations o
-src/Lib/Weil/DualPair/ThetaIntegralLaws.lean  (84L)  Part of: Theta kernels of unitary d
-src/Lib/Weil/Periods/BesselIntegral.lean  (144L)  Part of: Transfer of Bessel and Fourier-Ja
+src/Lib/CM/LocalHeight/IntegralParameter.lean  (306L)  Local heights and Tate's trick, a
+src/Lib/CM/LocalHeight/IsogenyIntegrality.lean  (165L)  Supporting lemmas (textbook or
 moduler: 20 filer · 2638 linjer · deklarasjoner: 234
-abbrev    expSubst  - The series exp(a): a substituted into the exponential series over ℂ _p (me
-abbrev    CMLattice.naiveHeight  - The naive p-adic height h(w) = max(|ι(σ(w))|, |ι(θ(w))
-def       IsSeriesGenerator  - The series T has constant term 0 and linear coefficient 1, and A
-def CMLattice phiSeriesRing The subring o[[φ]] of ℂ p[[z]]: integral power series in
+def       openOrbit  - The set of matrices gb with g in U(diag ε) and b invertible and upper tr
+abbrev    twoPowDiagConj  - The matrix u*·diag(2^{f_i})·u, for u in GL_n( ℂ ) and an int
+def       IsUnitaryCasimirGe  - The inner product of H is invariant, ⟨E_ab v, w⟩ = ε_aε_b⟨v
+c|² with ρ def c the half sum of the HCParam casimirKValue The integer Σ a ν a(ν a + 2ρ {c a}) = |ν + ρ c| ² −|ρ
 #### p. 61
 ### Supporting lemmas
 The supporting lemmas are 163 growth and norm estimates, among them weylGauge_classSum_le_one, sqrt_weylNormSq_classSum_le and constantCoeff_subst_mv. They give the exact bounds later summed into an error term.
 #### p. 62
+src/Lib/DiscreteSeries/Character/SectorBound.lean  (170L)  Part of: Discrete series characte
+src/Lib/DiscreteSeries/FlenstedJensen/TailBounds.lean  (66L)  Part of: Flensted-Jensen's fun
+src/Lib/DiscreteSeries/Rigidity/CasimirBound.lean  (185L)  Part of: Lowest K-type and Ca
+src/Lib/DiscreteSeries/Haar/SphereFibreIntegral.lean  (35L)  Part of: Haar measure of U(J
+src/Lib/DiscreteSeries/CuspKernel/BesselSchurBound.lean  (137L)  General lemmas of mea
+src/Lib/Weil/Periods/BesselIntegral.lean  (144L)  Part of: Transfer of Bessel and Fourier-Ja
+src/Lib/Weil/DualPair/ThetaIntegralLaws.lean  (84L)  Part of: Theta kernels of unitary d
 src/Lib/Adelic/Hecke/ClassSumBounds.lean  (29L)  Part of: Abstract Hecke operators of a p
-src/Lib/CM/LocalHeight/IntegralParameter.lean  (306L)  Local heights and Tate's trick, a
-src/Lib/CM/LocalHeight/IsogenyIntegrality.lean  (165L)  Supporting lemmas (textbook or
+src/Lib/General/Algebra/BlockFittingBound.lean  (30L)  General lemmas of commutative
+src/Lib/General/Algebra/DepthBounds.lean  (71L)  General lemmas of commutative and g
+src/Lib/General/NumberTheory/ClassNumberBound.lean  (24L)  General lemmas of alge
+src/Lib/General/Analysis/HolomorphicIntegral.lean  (123L)  General lemmas of real and
+src/Lib/General/Measure/SubgroupIntegral.lean  (75L)  General lemmas of measure and i
+src/Lib/General/LinearAlgebra/HuaIntegral.lean  (209L)  General lemmas of linear algeb
 src/Lib/ClassField/GreenbergWiles/GreenbergWilesBound.lean  (71L)  Known result: Gre
 src/Lib/Cyclotomic/Kolyvagin/ComponentBound.lean  (452L)  Known result: Stickelberger
 src/Lib/Cyclotomic/OddSha/OddShaBound.lean  (134L)  Known result: Bound for the odd
-src/Lib/DiscreteSeries/Character/SectorBound.lean  (170L)  Part of: Discrete series characte
-src/Lib/DiscreteSeries/CuspKernel/BesselSchurBound.lean  (137L)  General lemmas of mea
-src/Lib/DiscreteSeries/FlenstedJensen/TailBounds.lean  (66L)  Part of: Flensted-Jensen's fun
-src/Lib/DiscreteSeries/Haar/SphereFibreIntegral.lean  (35L)  Part of: Haar measure of U(J
-src/Lib/DiscreteSeries/Rigidity/CasimirBound.lean  (185L)  Part of: Lowest K-type and Ca
-src/Lib/General/Algebra/BlockFittingBound.lean  (30L)  General lemmas of commutative
-src/Lib/General/Algebra/DepthBounds.lean  (71L)  General lemmas of commutative and g
-src/Lib/General/Analysis/HolomorphicIntegral.lean  (123L)  General lemmas of real and
-src/Lib/General/LinearAlgebra/HuaIntegral.lean  (209L)  General lemmas of linear algeb
-src/Lib/General/Measure/SubgroupIntegral.lean  (75L)  General lemmas of measure and i
-src/Lib/General/NumberTheory/ClassNumberBound.lean  (24L)  General lemmas of alge
 src/Lib/Shimura/Deformation/TangentBound.lean  (128L)  Known result: Deformations o
-src/Lib/Weil/DualPair/ThetaIntegralLaws.lean  (84L)  Part of: Theta kernels of unitary d
-src/Lib/Weil/Periods/BesselIntegral.lean  (144L)  Part of: Transfer of Bessel and Fourier-Ja
+src/Lib/CM/LocalHeight/IntegralParameter.lean  (306L)  Local heights and Tate's trick, a
+src/Lib/CM/LocalHeight/IsogenyIntegrality.lean  (165L)  Supporting lemmas (textbook or
 lemmaer i denne delen: 172
-lemma     weylGauge_classSum_le_one
-lemma     sqrt_weylNormSq_classSum_le
-lemma     constantCoeff_subst_mv
-lemma expSubst add
+lemma     IsBorelMatrix.unitary_eq_of_mul_eq
+lemma     abs_det_lowerLiePart  - For o injective, b invertible and upper triangular for o w
+lemma     isOpen_openOrbit_and_lintegral_le  - For o injective, B the o-upper-triangular g ∩ G_εB is open in…
+n( ℂ ) with F(yb) = |∏b lemma integral ii^{r haar i}|²F(y) for o trian eq integral openOrbit Let o be injective F continuous on GL n
 #### p. 63
 ### Intermediate theorems
 No theorems of its own (0 theorems). The estimates here are tools, not theorems about zeta: a function that grows in a controlled way can be continued, and a small integral can be ignored in the limit.
 #### p. 64
+src/Lib/DiscreteSeries/Character/SectorBound.lean  (170L)  Part of: Discrete series characte
+src/Lib/DiscreteSeries/FlenstedJensen/TailBounds.lean  (66L)  Part of: Flensted-Jensen's fun
+src/Lib/DiscreteSeries/Rigidity/CasimirBound.lean  (185L)  Part of: Lowest K-type and Ca
+src/Lib/DiscreteSeries/Haar/SphereFibreIntegral.lean  (35L)  Part of: Haar measure of U(J
+src/Lib/DiscreteSeries/CuspKernel/BesselSchurBound.lean  (137L)  General lemmas of mea
+src/Lib/Weil/Periods/BesselIntegral.lean  (144L)  Part of: Transfer of Bessel and Fourier-Ja
+src/Lib/Weil/DualPair/ThetaIntegralLaws.lean  (84L)  Part of: Theta kernels of unitary d
 src/Lib/Adelic/Hecke/ClassSumBounds.lean  (29L)  Part of: Abstract Hecke operators of a p
-src/Lib/CM/LocalHeight/IntegralParameter.lean  (306L)  Local heights and Tate's trick, a
-src/Lib/CM/LocalHeight/IsogenyIntegrality.lean  (165L)  Supporting lemmas (textbook or
+src/Lib/General/Algebra/BlockFittingBound.lean  (30L)  General lemmas of commutative
+src/Lib/General/Algebra/DepthBounds.lean  (71L)  General lemmas of commutative and g
+src/Lib/General/NumberTheory/ClassNumberBound.lean  (24L)  General lemmas of alge
+src/Lib/General/Analysis/HolomorphicIntegral.lean  (123L)  General lemmas of real and
+src/Lib/General/Measure/SubgroupIntegral.lean  (75L)  General lemmas of measure and i
+src/Lib/General/LinearAlgebra/HuaIntegral.lean  (209L)  General lemmas of linear algeb
 src/Lib/ClassField/GreenbergWiles/GreenbergWilesBound.lean  (71L)  Known result: Gre
 src/Lib/Cyclotomic/Kolyvagin/ComponentBound.lean  (452L)  Known result: Stickelberger
 src/Lib/Cyclotomic/OddSha/OddShaBound.lean  (134L)  Known result: Bound for the odd
-src/Lib/DiscreteSeries/Character/SectorBound.lean  (170L)  Part of: Discrete series characte
-src/Lib/DiscreteSeries/CuspKernel/BesselSchurBound.lean  (137L)  General lemmas of mea
-src/Lib/DiscreteSeries/FlenstedJensen/TailBounds.lean  (66L)  Part of: Flensted-Jensen's fun
-src/Lib/DiscreteSeries/Haar/SphereFibreIntegral.lean  (35L)  Part of: Haar measure of U(J
-src/Lib/DiscreteSeries/Rigidity/CasimirBound.lean  (185L)  Part of: Lowest K-type and Ca
-src/Lib/General/Algebra/BlockFittingBound.lean  (30L)  General lemmas of commutative
-src/Lib/General/Algebra/DepthBounds.lean  (71L)  General lemmas of commutative and g
-src/Lib/General/Analysis/HolomorphicIntegral.lean  (123L)  General lemmas of real and
-src/Lib/General/LinearAlgebra/HuaIntegral.lean  (209L)  General lemmas of linear algeb
-src/Lib/General/Measure/SubgroupIntegral.lean  (75L)  General lemmas of measure and i
-src/Lib/General/NumberTheory/ClassNumberBound.lean  (24L)  General lemmas of alge
 src/Lib/Shimura/Deformation/TangentBound.lean  (128L)  Known result: Deformations o
-src/Lib/Weil/DualPair/ThetaIntegralLaws.lean  (84L)  Part of: Theta kernels of unitary d
-src/Lib/Weil/Periods/BesselIntegral.lean  (144L)  Part of: Transfer of Bessel and Fourier-Ja
+src/Lib/CM/LocalHeight/IntegralParameter.lean  (306L)  Local heights and Tate's trick, a
+src/Lib/CM/LocalHeight/IsogenyIntegrality.lean  (165L)  Supporting lemmas (textbook or
 teoremer i denne delen: 0
 #### p. 65
 ### Main results
@@ -868,54 +868,54 @@ The continuation of ζ and L to the whole plane, and the functional equation: th
 ### Concepts and definitions
 Analytic continuation means that a function defined on one region is extended uniquely to a larger region, as long as it stays holomorphic.
 Zeta is continued from Re s > 1 to the whole plane, with only the pole at s = 1.
-src/Lib/Analytic/DirichletTheta/MellinTheta.lean  (178L)  Known result: the transforma
 src/Lib/Analytic/Landau/PolarLandau.lean  (136L)  Known result: Landau's lemma on D
 src/Lib/Analytic/PolyaVinogradov/PolyaVinogradov.lean  (63L)  Known result: the Pólya-
-src/Lib/Analytic/Primes/AuxiliaryPrimes.lean  (119L)  Known result: A prime in a long w
+src/Lib/Analytic/DirichletTheta/MellinTheta.lean  (178L)  Known result: the transforma
 src/Lib/Analytic/QuadraticTwist/ZeroFreeTwist.lean  (206L)  Known result: Zero density
+src/Lib/Analytic/Primes/AuxiliaryPrimes.lean  (119L)  Known result: A prime in a long w
 moduler: 5 filer · 702 linjer · deklarasjoner: 41
+def       IsPolar  - E is measurable, O(e^v) on v ≥ 0; ∫₀^∞ E(v)e^{(1−s)v} dv continues from
 def       gaussianMonomial  - The function g(x) = x^j e^{−πx ² } of a real variable x.
 def       gaussianTheta  - The theta series ∑_{n ≥ 1} c(n) g(nt) with coefficients c, where g(x)
 abbrev    thetaTailIntegral  - The integral ∫_r^∞ |θ(t)| dt/√t, where θ(t) = ∑_{n ≥ 1} c(n) g(
 def       gaussianMellin  - The gamma factor Γ_j(s) = ∫_0^∞ g(t) t^{s−1} dt, the Mellin tra
-def       IsPolar  - E is measurable, O(e^v) on v ≥ 0; ∫₀^∞ E(v)e^{(1−s)v} dv continues from
 #### p. 85
 ### Supporting lemmas
 The supporting lemmas here are meromorphic continuation arguments and the symmetries the functional equation rests on. They require keeping track of the regions on which the function is defined and of why the continuation is unique.
 #### p. 86
-src/Lib/Analytic/DirichletTheta/MellinTheta.lean  (178L)  Known result: the transforma
 src/Lib/Analytic/Landau/PolarLandau.lean  (136L)  Known result: Landau's lemma on D
 src/Lib/Analytic/PolyaVinogradov/PolyaVinogradov.lean  (63L)  Known result: the Pólya-
-src/Lib/Analytic/Primes/AuxiliaryPrimes.lean  (119L)  Known result: A prime in a long w
+src/Lib/Analytic/DirichletTheta/MellinTheta.lean  (178L)  Known result: the transforma
 src/Lib/Analytic/QuadraticTwist/ZeroFreeTwist.lean  (206L)  Known result: Zero density
+src/Lib/Analytic/Primes/AuxiliaryPrimes.lean  (119L)  Known result: A prime in a long w
 lemmaer i denne delen: 36
+lemma     quadTwist_apply  - For a Dirichlet character χ mod N, a prime d and every inte
+lemma     quadTwist_ne_one  - For a Dirichlet character χ mod N and an odd prime d cop
+lemma     integrableOn_laplace_of_abs_le
+lemma     laplace_pow  - Laplace transform of a power: for complex s with re s > 0 and ever
+lemma     analyticAt_entireL
+lemma     entireL_ne_zero
+lemma     LSeriesHasSum_mul_vonMangoldt
+lemma     tendsto_sub_mul_logDeriv_entireL
+lemma     summable_taylor_of_removable  - Removable singularity: if s ↦ (s − a)Ψ(s), wit
+lemma     IsPolar.landau  - Landau's lemma. Let E satisfy `IsPolar` with residues r, and le
+lemma     norm_gaussSum_of_isPrimitive  - The Gauss sum of a primitive character mod
+lemma     polya_vinogradov  - Pólya-Vinogradov inequality for a non-principal character
 lemma     mellin_differentiableOn_and_bounded  - If f is measurable and |f(t)| ≤ D e^{−
 lemma     norm_gaussianMonomial_le
 lemma     summable_and_norm_gaussianTheta_le  - The trivial bound: for j ∈ {0, 1}, |c(n
 lemma     gaussianMellin_eq  - For Re s > 0, Γ_j(s) = ½ π^{−(s+j)/2} Γ((s+j)/2).
 lemma     mellin_gaussianTheta  - Riemann's formula: if |c| ≤ 1 and Re s > 1, the Mellin ↦ ∑_{n ≥ 1} c…
 lemma     two_mul_gaussianTheta  - If Φ on ∈ ℤ } Φ(n) g(nt) converg… ℤ /q satisfies Φ(−x) = (−1)^j Φ(x) and Φ(0)
-lemma     poisson_summation_gaussianMonomial  - Poisson summation for g = `gaussian ∈ ℤ } g…
-lemma     gaussianMellin_differentiableOn_and_bdd
-lemma     exists_pos_le_norm_gaussianMellin  - For j ≤ 1, |Γ_j| has a positive lower bound
-lemma     gaussianTheta_poisson_summation  - For j ≤ 1, non-principal χ mod q with χ(−1
-lemma     norm_gaussianTheta_functional_equation  - Theta functional equation in abso
-lemma     norm_gaussianTheta_char_le  - For a non-principal character χ mod q with χ(− ∈ {0, 1}, and t > 0: |∑_{n …
-lemma     mellin_gaussianTheta_char  - For j ≤ 1 and non-principal χ with χ(−1) = (−1)^ ↦ ∑_{n ≥ 1}…
-lemma     thetaTailIntegral_zero_le_two_mul  - For j ≤ 1, primitive non-principal χ mod q
-lemma     quadTwist_apply  - For a Dirichlet character χ mod N, a prime d and every inte
-lemma     quadTwist_ne_one  - For a Dirichlet character χ mod N and an odd prime d cop
-lemma     integrableOn_laplace_of_abs_le
-lemma     laplace_pow  - Laplace transform of a power: for complex s with re s > 0 and ever
-lemma analyticAt entireL
+lemma j ≤1: for real a and t > 0 poisson summation ∑{n gaussianMonomial ∈ ℤ } g Poisson summation for g = `gaussian
 #### p. 87
 ### Intermediate theorems
 The intermediate results are the functional equation and the completed zeta products: a symmetry relating s to 1 − s, which lets the zeros outside the critical strip be accounted for as trivial ones.
-src/Lib/Analytic/DirichletTheta/MellinTheta.lean  (178L)  Known result: the transforma
 src/Lib/Analytic/Landau/PolarLandau.lean  (136L)  Known result: Landau's lemma on D
 src/Lib/Analytic/PolyaVinogradov/PolyaVinogradov.lean  (63L)  Known result: the Pólya-
-src/Lib/Analytic/Primes/AuxiliaryPrimes.lean  (119L)  Known result: A prime in a long w
+src/Lib/Analytic/DirichletTheta/MellinTheta.lean  (178L)  Known result: the transforma
 src/Lib/Analytic/QuadraticTwist/ZeroFreeTwist.lean  (206L)  Known result: Zero density
+src/Lib/Analytic/Primes/AuxiliaryPrimes.lean  (119L)  Known result: A prime in a long w
 teoremer i denne delen: 0
 #### p. 88
 ### Main results
@@ -952,89 +952,89 @@ The continuation of ζ and L to the whole plane, and the functional equation: th
 The subchapter defines the cohomological objects the symmetry argument rests on: tensorPoint, lerayHirsch and IsLerayHirschBasis.
 112 files, 16626 lines, 1716 declarations - the largest subchapter in the book.
 #### p. 93
-src/Lib/Cohomology/Duality/Contraction.lean  (527L)  Known result: Cup product with a d
-src/Lib/Cohomology/Etale/AcyclicTests.lean  (124L)  Part of: Descent of torsion étale cohomo
-src/Lib/Cohomology/Etale/BijectiveComparisons.lean  (216L)  Part of: Descent of torsion éta
-src/Lib/Cohomology/Etale/ClosedClasses.lean  (31L)  Part of: Descent of torsion étale cohom
-src/Lib/Cohomology/Etale/ConnectedComponents.lean  (195L)  Part of: Descent of torsion é
-src/Lib/Cohomology/Etale/ContinuityAtlas.lean  (120L)  Known result: Descent of torsion é
-src/Lib/Cohomology/Etale/Defs.lean  (209L)  Part of: Descent of torsion étale cohomology al
-src/Lib/Cohomology/Etale/EllAdicCohomology.lean  (94L)  Part of: Descent of torsion étale
-src/Lib/Cohomology/Etale/FilteredColimits.lean  (68L)  Part of: Descent of torsion étale coh
-src/Lib/Cohomology/Etale/Functoriality.lean  (105L)  Part of: Descent of torsion étale cohom
-src/Lib/Cohomology/Etale/GluingWithSupports.lean  (54L)  Part of: Descent of torsion étal
-src/Lib/Cohomology/Etale/Partitions.lean  (153L)  Part of: Descent of torsion étale cohomol
-src/Lib/Cohomology/Etale/ProperFunctors.lean  (82L)  Part of: Descent of torsion étale coho
-src/Lib/Cohomology/Etale/Relations.lean  (24L)  Part of: Descent of torsion étale cohomolog
-src/Lib/Cohomology/Etale/RelativeChains.lean  (136L)  Part of: Descent of torsion étale coh
-src/Lib/Cohomology/Etale/TestCohomology.lean  (84L)  Part of: Descent of torsion étale coho
-src/Lib/Cohomology/Etale/TestEnvelope.lean  (62L)  Part of: Descent of torsion étale cohomo
-src/Lib/Cohomology/Etale/TestRings.lean  (79L)  Part of: Descent of torsion étale cohomolog
-src/Lib/Cohomology/Hodge/CupProduct.lean  (253L)  Part of: Class of the diagonal and Kü
-src/Lib/Cohomology/Hodge/DepthVanishing.lean  (104L)  Part of: Class of the diagonal an
-src/Lib/Cohomology/Hodge/DiagonalClass.lean  (55L)  Part of: Class of the diagonal and K
-src/Lib/Cohomology/Hodge/FixedPointFormula.lean  (126L)  Known result: Class of the di
-src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean  (177L)  Part of: Class of the diagona
-src/Lib/Cohomology/Hodge/HodgeSite.lean  (240L)  General lemmas of commutative and g
-src/Lib/Cohomology/Hodge/Kunneth lean (81L) Part of: Class of the diagonal and Künne
+src/Lib/Weil/Periods/BesselIntegral.lean  (144L)  Part of: Transfer of Bessel and Fourier-Ja
+src/Lib/Weil/Periods/DegreeAndUnipotent.lean  (134L)  Part of: Transfer of Bessel and Fo
+src/Lib/Weil/Periods/DegreeOfT.lean  (43L)  Part of: Transfer of Bessel and Fourier-Jacobi
+src/Lib/Weil/Periods/FiniteBesselGroup.lean  (172L)  Part of: Transfer of Bessel and Fouri
+src/Lib/Weil/Periods/UnfoldingStep.lean  (390L)  Known result: the transfer of Bessel and
+src/Lib/Weil/DualPair/DatumLevel.lean  (19L)  Part of: Theta kernels of unitary dual pa
+src/Lib/Weil/DualPair/DescentsVanishDef.lean  (13L)  A step of the proof of: Theta kernel
+src/Lib/Weil/DualPair/Flip.lean  (89L)  Part of: Theta kernels of unitary dual pairs: func
+src/Lib/Weil/DualPair/FourierCoefficient.lean  (175L)  Part of: Theta kernels of unitary d
+src/Lib/Weil/DualPair/KernelDecay.lean  (148L)  Known result: Functoriality, seesaw, gr
+src/Lib/Weil/DualPair/Kronecker.lean  (30L)  Part of: Theta kernels of unitary dual pairs
+src/Lib/Weil/DualPair/Lift.lean  (120L)  Part of: Theta kernels of unitary dual pairs: fun
+src/Lib/Weil/DualPair/ModularDataDecay.lean  (67L)  Part of: Theta kernels of unitary
+src/Lib/Weil/DualPair/PairReal.lean  (112L)  Part of: Theta kernels of unitary dual pair
+src/Lib/Weil/DualPair/PairSplitting.lean  (339L)  Known result: Adelic Weil representat
+src/Lib/Weil/DualPair/PairSumNegation.lean  (250L)  Part of: Theta kernels of unitary
+src/Lib/Weil/DualPair/ThetaIntegralLaws.lean  (84L)  Part of: Theta kernels of unitary d
+src/Lib/Weil/DualPair/TwoEdgesOnePair.lean  (158L)  Part of: Theta kernels of unitary
+src/Lib/Weil/DualPair/TwoLineTerms.lean  (227L)  Part of: Theta kernels of unitary dua
+src/Lib/Weil/Fock/EntireTheta.lean  (41L)  Part of: Bargmann-Fock model of the harmoni
+src/Lib/Weil/Fock/FockAction.lean  (51L)  Part of: Bargmann-Fock model of the harmonic
+src/Lib/Weil/Fock/FockHarmonicCoeff.lean  (130L)  Part of: Bargmann-Fock model of the
+src/Lib/Weil/Fock/FockTensor.lean  (197L)  Part of: Bargmann-Fock model of the harmon
+src/Lib/Weil/Fock/FockVacuum.lean  (68L)  Part of: Bargmann-Fock model of the harmon
+src/Lib/Weil/Fock/MixedFockModel lean (162L) Part of: Bargmann Fock model of the ha
 #### p. 94
 ### Supporting lemmas
 The supporting lemmas are 1142 lemmas on cohomology and tensor structure, among them exists_tensor_class, lerayHirsch_single and lerayHirsch_naturality. They keep track of the regions on which the objects are defined, and of why the continuation is unique.
 #### p. 95
-src/Lib/Cohomology/Duality/Contraction.lean  (527L)  Known result: Cup product with a d
-src/Lib/Cohomology/Etale/AcyclicTests.lean  (124L)  Part of: Descent of torsion étale cohomo
-src/Lib/Cohomology/Etale/BijectiveComparisons.lean  (216L)  Part of: Descent of torsion éta
-src/Lib/Cohomology/Etale/ClosedClasses.lean  (31L)  Part of: Descent of torsion étale cohom
-src/Lib/Cohomology/Etale/ConnectedComponents.lean  (195L)  Part of: Descent of torsion é
-src/Lib/Cohomology/Etale/ContinuityAtlas.lean  (120L)  Known result: Descent of torsion é
-src/Lib/Cohomology/Etale/Defs.lean  (209L)  Part of: Descent of torsion étale cohomology al
-src/Lib/Cohomology/Etale/EllAdicCohomology.lean  (94L)  Part of: Descent of torsion étale
-src/Lib/Cohomology/Etale/FilteredColimits.lean  (68L)  Part of: Descent of torsion étale coh
-src/Lib/Cohomology/Etale/Functoriality.lean  (105L)  Part of: Descent of torsion étale cohom
-src/Lib/Cohomology/Etale/GluingWithSupports.lean  (54L)  Part of: Descent of torsion étal
-src/Lib/Cohomology/Etale/Partitions.lean  (153L)  Part of: Descent of torsion étale cohomol
-src/Lib/Cohomology/Etale/ProperFunctors.lean  (82L)  Part of: Descent of torsion étale coho
-src/Lib/Cohomology/Etale/Relations.lean  (24L)  Part of: Descent of torsion étale cohomolog
-src/Lib/Cohomology/Etale/RelativeChains.lean  (136L)  Part of: Descent of torsion étale coh
-src/Lib/Cohomology/Etale/TestCohomology.lean  (84L)  Part of: Descent of torsion étale coho
-src/Lib/Cohomology/Etale/TestEnvelope.lean  (62L)  Part of: Descent of torsion étale cohomo
-src/Lib/Cohomology/Etale/TestRings.lean  (79L)  Part of: Descent of torsion étale cohomolog
-src/Lib/Cohomology/Hodge/CupProduct.lean  (253L)  Part of: Class of the diagonal and Kü
-src/Lib/Cohomology/Hodge/DepthVanishing.lean  (104L)  Part of: Class of the diagonal an
-src/Lib/Cohomology/Hodge/DiagonalClass.lean  (55L)  Part of: Class of the diagonal and K
-src/Lib/Cohomology/Hodge/FixedPointFormula.lean  (126L)  Known result: Class of the di
-src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean  (177L)  Part of: Class of the diagona
-src/Lib/Cohomology/Hodge/HodgeSite.lean  (240L)  General lemmas of commutative and g
-src/Lib/Cohomology/Hodge/Kunneth lean (81L) Part of: Class of the diagonal and Künne
+src/Lib/Weil/Periods/BesselIntegral.lean  (144L)  Part of: Transfer of Bessel and Fourier-Ja
+src/Lib/Weil/Periods/DegreeAndUnipotent.lean  (134L)  Part of: Transfer of Bessel and Fo
+src/Lib/Weil/Periods/DegreeOfT.lean  (43L)  Part of: Transfer of Bessel and Fourier-Jacobi
+src/Lib/Weil/Periods/FiniteBesselGroup.lean  (172L)  Part of: Transfer of Bessel and Fouri
+src/Lib/Weil/Periods/UnfoldingStep.lean  (390L)  Known result: the transfer of Bessel and
+src/Lib/Weil/DualPair/DatumLevel.lean  (19L)  Part of: Theta kernels of unitary dual pa
+src/Lib/Weil/DualPair/DescentsVanishDef.lean  (13L)  A step of the proof of: Theta kernel
+src/Lib/Weil/DualPair/Flip.lean  (89L)  Part of: Theta kernels of unitary dual pairs: func
+src/Lib/Weil/DualPair/FourierCoefficient.lean  (175L)  Part of: Theta kernels of unitary d
+src/Lib/Weil/DualPair/KernelDecay.lean  (148L)  Known result: Functoriality, seesaw, gr
+src/Lib/Weil/DualPair/Kronecker.lean  (30L)  Part of: Theta kernels of unitary dual pairs
+src/Lib/Weil/DualPair/Lift.lean  (120L)  Part of: Theta kernels of unitary dual pairs: fun
+src/Lib/Weil/DualPair/ModularDataDecay.lean  (67L)  Part of: Theta kernels of unitary
+src/Lib/Weil/DualPair/PairReal.lean  (112L)  Part of: Theta kernels of unitary dual pair
+src/Lib/Weil/DualPair/PairSplitting.lean  (339L)  Known result: Adelic Weil representat
+src/Lib/Weil/DualPair/PairSumNegation.lean  (250L)  Part of: Theta kernels of unitary
+src/Lib/Weil/DualPair/ThetaIntegralLaws.lean  (84L)  Part of: Theta kernels of unitary d
+src/Lib/Weil/DualPair/TwoEdgesOnePair.lean  (158L)  Part of: Theta kernels of unitary
+src/Lib/Weil/DualPair/TwoLineTerms.lean  (227L)  Part of: Theta kernels of unitary dua
+src/Lib/Weil/Fock/EntireTheta.lean  (41L)  Part of: Bargmann-Fock model of the harmoni
+src/Lib/Weil/Fock/FockAction.lean  (51L)  Part of: Bargmann-Fock model of the harmonic
+src/Lib/Weil/Fock/FockHarmonicCoeff.lean  (130L)  Part of: Bargmann-Fock model of the
+src/Lib/Weil/Fock/FockTensor.lean  (197L)  Part of: Bargmann-Fock model of the harmon
+src/Lib/Weil/Fock/FockVacuum.lean  (68L)  Part of: Bargmann-Fock model of the harmon
+src/Lib/Weil/Fock/MixedFockModel lean (162L) Part of: Bargmann Fock model of the ha
 #### p. 96
 ### Intermediate theorems
 No theorems of its own (0 theorems); the functional-equation material lies in the lemmas and the cohomology constructions, not in a separate theorem here.
 #### p. 97
-src/Lib/Cohomology/Duality/Contraction.lean  (527L)  Known result: Cup product with a d
-src/Lib/Cohomology/Etale/AcyclicTests.lean  (124L)  Part of: Descent of torsion étale cohomo
-src/Lib/Cohomology/Etale/BijectiveComparisons.lean  (216L)  Part of: Descent of torsion éta
-src/Lib/Cohomology/Etale/ClosedClasses.lean  (31L)  Part of: Descent of torsion étale cohom
-src/Lib/Cohomology/Etale/ConnectedComponents.lean  (195L)  Part of: Descent of torsion é
-src/Lib/Cohomology/Etale/ContinuityAtlas.lean  (120L)  Known result: Descent of torsion é
-src/Lib/Cohomology/Etale/Defs.lean  (209L)  Part of: Descent of torsion étale cohomology al
-src/Lib/Cohomology/Etale/EllAdicCohomology.lean  (94L)  Part of: Descent of torsion étale
-src/Lib/Cohomology/Etale/FilteredColimits.lean  (68L)  Part of: Descent of torsion étale coh
-src/Lib/Cohomology/Etale/Functoriality.lean  (105L)  Part of: Descent of torsion étale cohom
-src/Lib/Cohomology/Etale/GluingWithSupports.lean  (54L)  Part of: Descent of torsion étal
-src/Lib/Cohomology/Etale/Partitions.lean  (153L)  Part of: Descent of torsion étale cohomol
-src/Lib/Cohomology/Etale/ProperFunctors.lean  (82L)  Part of: Descent of torsion étale coho
-src/Lib/Cohomology/Etale/Relations.lean  (24L)  Part of: Descent of torsion étale cohomolog
-src/Lib/Cohomology/Etale/RelativeChains.lean  (136L)  Part of: Descent of torsion étale coh
-src/Lib/Cohomology/Etale/TestCohomology.lean  (84L)  Part of: Descent of torsion étale coho
-src/Lib/Cohomology/Etale/TestEnvelope.lean  (62L)  Part of: Descent of torsion étale cohomo
-src/Lib/Cohomology/Etale/TestRings.lean  (79L)  Part of: Descent of torsion étale cohomolog
-src/Lib/Cohomology/Hodge/CupProduct.lean  (253L)  Part of: Class of the diagonal and Kü
-src/Lib/Cohomology/Hodge/DepthVanishing.lean  (104L)  Part of: Class of the diagonal an
-src/Lib/Cohomology/Hodge/DiagonalClass.lean  (55L)  Part of: Class of the diagonal and K
-src/Lib/Cohomology/Hodge/FixedPointFormula.lean  (126L)  Known result: Class of the di
-src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean  (177L)  Part of: Class of the diagona
-src/Lib/Cohomology/Hodge/HodgeSite.lean  (240L)  General lemmas of commutative and g
-src/Lib/Cohomology/Hodge/Kunneth lean (81L) Part of: Class of the diagonal and Künne
+src/Lib/Weil/Periods/BesselIntegral.lean  (144L)  Part of: Transfer of Bessel and Fourier-Ja
+src/Lib/Weil/Periods/DegreeAndUnipotent.lean  (134L)  Part of: Transfer of Bessel and Fo
+src/Lib/Weil/Periods/DegreeOfT.lean  (43L)  Part of: Transfer of Bessel and Fourier-Jacobi
+src/Lib/Weil/Periods/FiniteBesselGroup.lean  (172L)  Part of: Transfer of Bessel and Fouri
+src/Lib/Weil/Periods/UnfoldingStep.lean  (390L)  Known result: the transfer of Bessel and
+src/Lib/Weil/DualPair/DatumLevel.lean  (19L)  Part of: Theta kernels of unitary dual pa
+src/Lib/Weil/DualPair/DescentsVanishDef.lean  (13L)  A step of the proof of: Theta kernel
+src/Lib/Weil/DualPair/Flip.lean  (89L)  Part of: Theta kernels of unitary dual pairs: func
+src/Lib/Weil/DualPair/FourierCoefficient.lean  (175L)  Part of: Theta kernels of unitary d
+src/Lib/Weil/DualPair/KernelDecay.lean  (148L)  Known result: Functoriality, seesaw, gr
+src/Lib/Weil/DualPair/Kronecker.lean  (30L)  Part of: Theta kernels of unitary dual pairs
+src/Lib/Weil/DualPair/Lift.lean  (120L)  Part of: Theta kernels of unitary dual pairs: fun
+src/Lib/Weil/DualPair/ModularDataDecay.lean  (67L)  Part of: Theta kernels of unitary
+src/Lib/Weil/DualPair/PairReal.lean  (112L)  Part of: Theta kernels of unitary dual pair
+src/Lib/Weil/DualPair/PairSplitting.lean  (339L)  Known result: Adelic Weil representat
+src/Lib/Weil/DualPair/PairSumNegation.lean  (250L)  Part of: Theta kernels of unitary
+src/Lib/Weil/DualPair/ThetaIntegralLaws.lean  (84L)  Part of: Theta kernels of unitary d
+src/Lib/Weil/DualPair/TwoEdgesOnePair.lean  (158L)  Part of: Theta kernels of unitary
+src/Lib/Weil/DualPair/TwoLineTerms.lean  (227L)  Part of: Theta kernels of unitary dua
+src/Lib/Weil/Fock/EntireTheta.lean  (41L)  Part of: Bargmann-Fock model of the harmoni
+src/Lib/Weil/Fock/FockAction.lean  (51L)  Part of: Bargmann-Fock model of the harmonic
+src/Lib/Weil/Fock/FockHarmonicCoeff.lean  (130L)  Part of: Bargmann-Fock model of the
+src/Lib/Weil/Fock/FockTensor.lean  (197L)  Part of: Bargmann-Fock model of the harmon
+src/Lib/Weil/Fock/FockVacuum.lean  (68L)  Part of: Bargmann-Fock model of the harmon
+src/Lib/Weil/Fock/MixedFockModel lean (162L) Part of: Bargmann Fock model of the ha
 #### p. 98
 ### Main results
 The main result is that the proof has access to the symmetry about the critical line; without it the half-plane statement could not be translated into a statement about the zeros.
@@ -1067,6 +1067,8 @@ Half-plane and strip estimates, the error term primeError, the three theorems A,
 ### Concepts and definitions
 The critical strip is the region 0 < Re s < 1. The non-trivial zeros lie inside it, the trivial ones outside. The error term primeError measures how far the weighted count of primes deviates from its expected value.
 #### p. 103
+src/New/Heights/Heights.lean  (77L)  Heights of families indexed by ℓ-adic embeddings; pro
+src/New/Heights/OneDeterminant.lean  (149L)  Few translates nearly span; height of one G
 src/New/Exchange/AlgebraicPartConjugates.lean  (81L)  This file: Galois conjugate of the l
 src/New/Exchange/AlgebraicPartDefs.lean  (255L)  Set-up for this proof: general results app
 src/New/Exchange/BlockPartners.lean  (108L)  Part of: Exchange theorem for theta integra
@@ -1089,13 +1091,13 @@ src/New/Exchange/NonnegativeVanishing.lean  (103L)  Part of: Exchange theorem fo
 src/New/Exchange/OneSquare.lean  (134L)  Lift then descent is proportional to descent then
 src/New/Exchange/PartnersMatch.lean  (26L)  Part of: Exchange theorem for theta integra
 src/New/Exchange/RealPair.lean  (132L)  Part of: Exchange theorem for theta integrals of
-src/New/Exchange/RowLadder.lean  (62L)  Set-up for this proof: general results applied to t
-src/New/Exchange/RowsReached.lean  (162L)  Every row pairs with a restriction of explicit
-src/New/Exchange/SquareLawFourier lean (220L) Part of: Lift then descent is proportiona
+src/New/Exchange/RowLadder lean Part of: Cr (62L) Set up for this proof: general results applied to t
 #### p. 104
 ### Supporting lemmas
 The supporting lemmas are strip and half-plane bounds and estimates for the error term. The data are made available at every large x through Data/DataExist, and the scales are fixed so that the error term can be controlled.
 #### p. 105
+src/New/Heights/Heights.lean  (77L)  Heights of families indexed by ℓ-adic embeddings; pro
+src/New/Heights/OneDeterminant.lean  (149L)  Few translates nearly span; height of one G
 src/New/Exchange/AlgebraicPartConjugates.lean  (81L)  This file: Galois conjugate of the l
 src/New/Exchange/AlgebraicPartDefs.lean  (255L)  Set-up for this proof: general results app
 src/New/Exchange/BlockPartners.lean  (108L)  Part of: Exchange theorem for theta integra
@@ -1118,13 +1120,13 @@ src/New/Exchange/NonnegativeVanishing.lean  (103L)  Part of: Exchange theorem fo
 src/New/Exchange/OneSquare.lean  (134L)  Lift then descent is proportional to descent then
 src/New/Exchange/PartnersMatch.lean  (26L)  Part of: Exchange theorem for theta integra
 src/New/Exchange/RealPair.lean  (132L)  Part of: Exchange theorem for theta integrals of
-src/New/Exchange/RowLadder.lean  (62L)  Set-up for this proof: general results applied to t
-src/New/Exchange/RowsReached.lean  (162L)  Every row pairs with a restriction of explicit
-src/New/Exchange/SquareLawFourier lean (220L) Part of: Lift then descent is proportiona
+src/New/Exchange/RowLadder lean Part of: Cr (62L) Set up for this proof: general results applied to t
 #### p. 106
 ### Intermediate theorems
 The intermediate results are the three main theorems A, B and C: short forms, enough forms, and integral forms. A and B are short forms in Endgame/ShortAndEnough, C is the long integral forms in Endgame/LongForms. Short and long refer to the norms and the covolume of the theta lifts.
 #### p. 107
+src/New/Heights/Heights.lean  (77L)  Heights of families indexed by ℓ-adic embeddings; pro
+src/New/Heights/OneDeterminant.lean  (149L)  Few translates nearly span; height of one G
 src/New/Exchange/AlgebraicPartConjugates.lean  (81L)  This file: Galois conjugate of the l
 src/New/Exchange/AlgebraicPartDefs.lean  (255L)  Set-up for this proof: general results app
 src/New/Exchange/BlockPartners.lean  (108L)  Part of: Exchange theorem for theta integra
@@ -1147,9 +1149,7 @@ src/New/Exchange/NonnegativeVanishing.lean  (103L)  Part of: Exchange theorem fo
 src/New/Exchange/OneSquare.lean  (134L)  Lift then descent is proportional to descent then
 src/New/Exchange/PartnersMatch.lean  (26L)  Part of: Exchange theorem for theta integra
 src/New/Exchange/RealPair.lean  (132L)  Part of: Exchange theorem for theta integrals of
-src/New/Exchange/RowLadder.lean  (62L)  Set-up for this proof: general results applied to t
-src/New/Exchange/RowsReached.lean  (162L)  Every row pairs with a restriction of explicit
-src/New/Exchange/SquareLawFourier lean (220L) Part of: Lift then descent is proportiona
+src/New/Exchange/RowLadder lean Part of: Cr (62L) Set up for this proof: general results applied to t
 #### p. 108
 ### Main results
 The main result is the inequality ( ⋆ ), star_inequality, which combines A, B and C, and the one-sided bound eventually_primeError_le_rpow: for 0 < ε < 1/100 the error term is at most x^(8ε − 1/2) for all large x. This is where the half-plane Re s > 1/2 is won.
@@ -1442,11 +1442,11 @@ The main result is that a machine, not a mathematician, has checked the proof. T
 #### p. 144
 # verified/meta.json
 {
-"run_at": "2026-12-07T13:21:34",
+"run_at": "2026-12-07T21:18:54",
 "success": true,
 "reason": "ok",
 "lean_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
-"duration_s": 3.9,
+"duration_s": 4.1,
 "cache_prebuilt": true,
 "comparator_available": false,
 "estimated_lines": 112854,
@@ -1455,13 +1455,13 @@ The main result is that a machine, not a mathematician, has checked the proof. T
 "detected_at": "2026-12-06T17:43:24"
 }
 # verified/build.txt
-info: src/New/Exchange/GridFirstColumns.lean:91:18: Try this:
-[apply] ring_nf
 The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
 Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ri
-⚠ [9736/9843] Replayed New.Exchange.CrudeRows
+⚠ [9734/9843] Replayed New.Exchange.CrudeRows
 warning: src/New/Exchange/CrudeRows.lean:104:89: Unused tactic linter: `<;>` should be
-Note: This linter can be disabled with `set option linter unusedTactic false`
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9737/9843] Replayed New.Exchange.ChainNorms
+warning: src/New/Exchange/ChainNorms lean:35:48: `Bool cond eq ite` does not have the
 #### p. 145
 ### Dependencies on earlier chapters
 All earlier parts. Verification is meaningless without the proof it checks.

@@ -1,9 +1,9 @@
 {
-  "run_at": "2026-12-07T13:21:34",
+  "run_at": "2026-12-07T21:18:54",
   "success": true,
   "reason": "ok",
   "lean_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
-  "duration_s": 3.9,
+  "duration_s": 4.1,
   "cache_prebuilt": true,
   "comparator_available": false,
   "estimated_lines": 112854,

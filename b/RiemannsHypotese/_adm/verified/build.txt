@@ -1,16 +1,14 @@
-info: src/New/Exchange/GridFirstColumns.lean:91:18: Try this:
-  [apply] ring_nf
   
   The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
     
   Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
-⚠ [9736/9843] Replayed New.Exchange.CrudeRows
+⚠ [9734/9843] Replayed New.Exchange.CrudeRows
 warning: src/New/Exchange/CrudeRows.lean:104:89: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [9739/9843] Replayed New.Exchange.ChainNorms
+⚠ [9737/9843] Replayed New.Exchange.ChainNorms
 warning: src/New/Exchange/ChainNorms.lean:35:48: `Bool.cond_eq_ite` does not have the `[simp]` attribute
-⚠ [9743/9843] Replayed New.Heights.OneDeterminant
+⚠ [9741/9843] Replayed New.Heights.OneDeterminant
 warning: src/New/Heights/OneDeterminant.lean:51:4: `Finset.sum_nonneg'` has been deprecated: Use `Finset.sum_nonneg` instead
 
 Note: The updated constant has a different type:
@@ -107,10 +105,10 @@ Note: The updated constant has a different type:
 instead of
   ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
     [AddLeftMono N], (∀ (i : ι), 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
-ℹ [9744/9843] Replayed New.RealPlace.SobolevCell
+ℹ [9742/9843] Replayed New.RealPlace.SobolevCell
 info: src/New/RealPlace/SobolevCell.lean:134:10: Try this:
   [apply] field_simp
-ℹ [9745/9843] Replayed New.RealPlace.OpenCellBound
+ℹ [9743/9843] Replayed New.RealPlace.OpenCellBound
 info: src/New/RealPlace/OpenCellBound.lean:30:57: Try this:
   [apply] ring_nf
   
@@ -123,12 +121,12 @@ info: src/New/RealPlace/OpenCellBound.lean:75:47: Try this:
   The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
     
   Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
-⚠ [9747/9843] Replayed New.Filling.AmplitudeSums
+⚠ [9745/9843] Replayed New.Filling.AmplitudeSums
 warning: src/New/Filling/AmplitudeSums.lean:83:26: `Fintype.prod_mono'` has been deprecated: Use `Fintype.prod_mono` instead
 
 Hint: Replace the deprecated name:
   p̵r̵o̵d̵_̵m̵o̵n̵o̵'̵F̲i̲n̲t̲y̲p̲e̲.̲p̲r̲o̲d̲_̲m̲o̲n̲o̲
-⚠ [9751/9843] Replayed New.Filling.ThinClasses
+⚠ [9749/9843] Replayed New.Filling.ThinClasses
 warning: src/New/Filling/ThinClasses.lean:64:59: `Finset.one_le_prod''` has been deprecated: Use `Finset.one_le_prod` instead
 
 Note: The updated constant has a different type:
@@ -157,12 +155,12 @@ warning: src/New/Filling/ThinClasses.lean:78:60: `Fintype.prod_mono'` has been d
 
 Hint: Replace the deprecated name:
   p̵r̵o̵d̵_̵m̵o̵n̵o̵'̵F̲i̲n̲t̲y̲p̲e̲.̲p̲r̲o̲d̲_̲m̲o̲n̲o̲
-⚠ [9754/9843] Replayed New.Filling.GlobalSieve
+⚠ [9752/9843] Replayed New.Filling.GlobalSieve
 warning: src/New/Filling/GlobalSieve.lean:76:40: `div_nat_le_self_of_nonnneg` has been deprecated: Use `div_nat_le_self_of_nonneg` instead
 
 Hint: Replace the deprecated name:
   div_nat_le_self_of_nonnn̵eg
-⚠ [9760/9843] Replayed New.RealPlace.LocalTheorem
+⚠ [9758/9843] Replayed New.RealPlace.LocalTheorem
 warning: src/New/RealPlace/LocalTheorem.lean:135:54: This simp argument is unused:
   Φ
 
@@ -170,7 +168,7 @@ Hint: Omit it from the simp argument list.
   [apply] simp [upperPairing, descConv]
 
 Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-⚠ [9764/9843] Replayed New.Filling.FixedLines
+⚠ [9762/9843] Replayed New.Filling.FixedLines
 info: src/New/Filling/FixedLines.lean:69:2: Try this:
   [apply] ring_nf
   
@@ -181,7 +179,7 @@ warning: src/New/Filling/FixedLines.lean:142:39: `Finset.prod_le_prod'` has been
 
 Hint: Replace the deprecated name:
   prod_le_prod'̵
-⚠ [9765/9843] Replayed New.Filling.FiniteSystem
+⚠ [9763/9843] Replayed New.Filling.FiniteSystem
 warning: src/New/Filling/FiniteSystem.lean:87:6: `ENNReal.coe_finsetSum` has been deprecated: Use `ENNReal.ofNNReal_finsetSum` instead
 
 Hint: Replace the deprecated name:
@@ -195,7 +193,7 @@ info: src/New/Filling/FiniteSystem.lean:291:2: Try this:
   The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
     
   Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
-⚠ [9766/9843] Replayed New.Filling.Moments
+⚠ [9764/9843] Replayed New.Filling.Moments
 warning: src/New/Filling/Moments.lean:180:70: This simp argument is unused:
   prod_eq_zero_iff
 
@@ -286,11 +284,11 @@ Note: The updated constant has a different type:
 instead of
   ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
     [AddLeftMono N], (∀ (i : ι), 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
-⚠ [9767/9843] Replayed New.Seesaw.EqualLinesOrbit
+⚠ [9765/9843] Replayed New.Seesaw.EqualLinesOrbit
 warning: src/New/Seesaw/EqualLinesOrbit.lean:97:2: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
 
 Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
-⚠ [9769/9843] Replayed New.RealPlace.ComplexGauge
+⚠ [9767/9843] Replayed New.RealPlace.ComplexGauge
 info: src/New/RealPlace/ComplexGauge.lean:102:51: Try this:
   [apply] ring_nf
   
@@ -324,11 +322,11 @@ info: src/New/RealPlace/ComplexGauge.lean:179:54: Try this:
 warning: src/New/RealPlace/ComplexGauge.lean:171:92: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [9781/9843] Replayed New.Seesaw.LinesStep
+⚠ [9779/9843] Replayed New.Seesaw.LinesStep
 warning: src/New/Seesaw/LinesStep.lean:64:2: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
 
 Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
-⚠ [9784/9843] Replayed New.Rows.Carrier
+⚠ [9782/9843] Replayed New.Rows.Carrier
 info: src/New/Rows/Carrier.lean:75:60: Try this:
   [apply] field_simp
 warning: src/New/Rows/Carrier.lean:102:47: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
@@ -342,7 +340,7 @@ warning: src/New/Rows/Carrier.lean:146:25: Unused tactic linter: `<;>` should be
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
 info: src/New/Rows/Carrier.lean:168:2: Try this:
   [apply] field_simp [measureReal_univ_ne_zero]
-ℹ [9785/9843] Replayed New.Rows.SparseThetaSum
+ℹ [9783/9843] Replayed New.Rows.SparseThetaSum
 info: src/New/Rows/SparseThetaSum.lean:52:10: Try this:
   [apply] field_simp
 info: src/New/Rows/SparseThetaSum.lean:73:44: Try this:
@@ -351,14 +349,14 @@ info: src/New/Rows/SparseThetaSum.lean:73:44: Try this:
   The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
     
   Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
-ℹ [9787/9843] Replayed New.Exchange.AlgebraicPartConjugates
+ℹ [9785/9843] Replayed New.Exchange.AlgebraicPartConjugates
 info: src/New/Exchange/AlgebraicPartConjugates.lean:81:2: Try this:
   [apply] ring_nf
   
   The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
     
   Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
-⚠ [9788/9843] Replayed New.Rows.GluedFormTheta
+⚠ [9786/9843] Replayed New.Rows.GluedFormTheta
 info: src/New/Rows/GluedFormTheta.lean:76:73: Try this:
   [apply] ring_nf
   
@@ -374,18 +372,18 @@ info: src/New/Rows/GluedFormTheta.lean:321:48: Try this:
 warning: src/New/Rows/GluedFormTheta.lean:331:32: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
 
 Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
-ℹ [9790/9843] Replayed New.Rows.MonomialCoefficientVector
+ℹ [9788/9843] Replayed New.Rows.MonomialCoefficientVector
 info: src/New/Rows/MonomialCoefficientVector.lean:88:57: Try this:
   [apply] ring_nf
   
   The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
     
   Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
-⚠ [9796/9843] Replayed New.Rows.Separation
+⚠ [9794/9843] Replayed New.Rows.Separation
 warning: src/New/Rows/Separation.lean:125:58: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [9799/9843] Replayed New.Seesaw.SeesawTheorem
+⚠ [9797/9843] Replayed New.Seesaw.SeesawTheorem
 warning: src/New/Seesaw/SeesawTheorem.lean:121:83: This simp argument is unused:
   NeZero.one_le
 
@@ -393,14 +391,14 @@ Hint: Omit it from the simp argument list.
   [apply] simp [m_eq_two_mul_varrho_add_two, Nat.cast_inv_le_one, NeZero.pos]
 
 Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-ℹ [9800/9843] Replayed New.Endgame.ShortAndEnough
+ℹ [9798/9843] Replayed New.Endgame.ShortAndEnough
 info: src/New/Endgame/ShortAndEnough.lean:153:38: Try this:
   [apply] ring_nf
   
   The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
     
   Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
-⚠ [9802/9843] Replayed New.Selmer.ValueFamilies
+⚠ [9800/9843] Replayed New.Selmer.ValueFamilies
 warning: src/New/Selmer/ValueFamilies.lean:49:16: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
@@ -410,40 +408,40 @@ info: src/New/Selmer/ValueFamilies.lean:142:5: Try this:
   The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
     
   Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
-⚠ [9806/9843] Replayed New.Lift.CokernelKillers
+⚠ [9804/9843] Replayed New.Lift.CokernelKillers
 warning: src/New/Lift/CokernelKillers.lean:99:23: `Ideal.span_mul_span'` has been deprecated: Use `Ideal.span_mul_span` instead
 
 Hint: Replace the deprecated name:
   I̲d̲e̲a̲l̲.̲span_mul_span'̵
-⚠ [9807/9843] Replayed New.Lift.LongGap
+⚠ [9805/9843] Replayed New.Lift.LongGap
 warning: src/New/Lift/LongGap.lean:309:49: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [9809/9843] Replayed New.Lift.FewLowJumps
+⚠ [9807/9843] Replayed New.Lift.FewLowJumps
 warning: src/New/Lift/FewLowJumps.lean:63:2: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
 
 Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
 warning: src/New/Lift/FewLowJumps.lean:121:4: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
 
 Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
-⚠ [9810/9843] Replayed New.Lift.ExponentTheorems
+⚠ [9808/9843] Replayed New.Lift.ExponentTheorems
 warning: src/New/Lift/ExponentTheorems.lean:81:86: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [9811/9843] Replayed New.Selmer.ThickSpacing
+⚠ [9809/9843] Replayed New.Selmer.ThickSpacing
 warning: src/New/Selmer/ThickSpacing.lean:56:79: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-ℹ [9817/9843] Replayed New.Selmer.RowBalanced
+ℹ [9815/9843] Replayed New.Selmer.RowBalanced
 info: src/New/Selmer/RowBalanced.lean:169:42: Try this:
   [apply] ring_nf
   
   The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
     
   Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
-⚠ [9821/9843] Replayed New.Selmer.ReciprocityLaw
+⚠ [9819/9843] Replayed New.Selmer.ReciprocityLaw
 warning: src/New/Selmer/ReciprocityLaw.lean:153:11: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
-ℹ [9823/9843] Replayed New.Patching.OnePrime
+ℹ [9821/9843] Replayed New.Patching.OnePrime
 info: src/New/Patching/OnePrime.lean:114:38: Try this:
   [apply] ring_nf
   
@@ -468,7 +466,7 @@ info: src/New/Patching/OnePrime.lean:114:38: Try this:
   The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
     
   Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
-ℹ [9827/9843] Replayed New.Selmer.CrystallineBound
+ℹ [9826/9843] Replayed New.Selmer.CrystallineBound
 info: src/New/Selmer/CrystallineBound.lean:46:37: Try this:
   [apply] ring_nf
   
@@ -481,20 +479,22 @@ info: src/New/Selmer/CrystallineBound.lean:73:30: Try this:
   The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
     
   Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
-ℹ [9828/9843] Replayed New.Selmer.OnePlaceDefect
+ℹ [9827/9843] Replayed New.Selmer.OnePlaceDefect
 info: src/New/Selmer/OnePlaceDefect.lean:62:73: Try this:
   [apply] field_simp
-⚠ [9833/9843] Replayed New.Selmer.FitTwistsExist
+⚠ [9832/9843] Replayed New.Selmer.FitTwistsExist
 warning: src/New/Selmer/FitTwistsExist.lean:48:49: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
 
 Hint: Replace the deprecated name:
   prod_le_prod'̵
-⚠ [9834/9843] Replayed New.Rows.MemberOrthogonality
+⚠ [9833/9843] Replayed New.Rows.MemberOrthogonality
 warning: src/New/Rows/MemberOrthogonality.lean:138:28: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
 
 Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
-⚠ [9837/9843] Replayed New.Rows.ComparisonForms
+⚠ [9836/9843] Replayed New.Rows.ComparisonForms
 warning: src/New/Rows/ComparisonForms.lean:158:91: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9839/9843] Replayed Statements
+warning: src/Statements.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 Build completed successfully (9843 jobs).

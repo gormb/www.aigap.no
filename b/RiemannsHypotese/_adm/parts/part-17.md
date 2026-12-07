@@ -44,11 +44,11 @@ EN: The main result is that a machine, not a mathematician, has checked the proo
 AUTO
 # verified/meta.json
 {
-  "run_at": "2026-12-07T13:21:34",
+  "run_at": "2026-12-07T21:18:54",
   "success": true,
   "reason": "ok",
   "lean_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
-  "duration_s": 3.9,
+  "duration_s": 4.1,
   "cache_prebuilt": true,
   "comparator_available": false,
   "estimated_lines": 112854,
@@ -57,19 +57,17 @@ AUTO
   "detected_at": "2026-12-06T17:43:24"
 }
 # verified/build.txt
-info: src/New/Exchange/GridFirstColumns.lean:91:18: Try this:
-  [apply] ring_nf
   
   The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
     
   Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
-⚠ [9736/9843] Replayed New.Exchange.CrudeRows
+⚠ [9734/9843] Replayed New.Exchange.CrudeRows
 warning: src/New/Exchange/CrudeRows.lean:104:89: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [9739/9843] Replayed New.Exchange.ChainNorms
+⚠ [9737/9843] Replayed New.Exchange.ChainNorms
 warning: src/New/Exchange/ChainNorms.lean:35:48: `Bool.cond_eq_ite` does not have the `[simp]` attribute
-⚠ [9743/9843] Replayed New.Heights.OneDeterminant
+⚠ [9741/9843] Replayed New.Heights.OneDeterminant
 warning: src/New/Heights/OneDeterminant.lean:51:4: `Finset.sum_nonneg'` has been deprecated: Use `Finset.sum_nonneg` instead
 
 Note: The updated constant has a different type:
@@ -97,6 +95,8 @@ instead of
 warning: src/New/Heights/OneDeterminant.lean:51:4: `Finset.sum_nonneg'` has been deprecated: Use `Finset.sum_nonneg` instead
 
 Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ i ∈ s, 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
 END
 
 ## deps
