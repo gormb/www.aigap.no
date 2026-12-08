@@ -2,12 +2,14 @@ const f=document.querySelector('iframe'),p=document.getElementById('p'),navs=[..
 const q=new URLSearchParams(location.search);
 let lang=(q.get('l')||'').toUpperCase()==='EN'?'en':'no';
 const url=id=>'?l='+lang.toUpperCase()+'&p='+id;
+const src=u=>u+(u.indexOf('?')<0?'?':'&')+'l='+lang.toUpperCase();
 function setLang(v){lang=v==='en'?'en':'no';document.documentElement.lang=lang;try{localStorage.setItem('h.lang',lang)}catch(e){}}
 setLang(lang);
 let id=q.get('p')||'a0';if(/^p\d+$/.test(id))id='a'+id.slice(1);
+let cur=null;
 function show(a,set){
   navs.forEach(x=>x.classList.toggle('on',x===a));
-  if(a.dataset.u){p.hidden=1;f.hidden=0;if(f.getAttribute('src')!==a.dataset.u)f.src=a.dataset.u;document.title=a.dataset.t||a.textContent}
+  if(a.dataset.u){p.hidden=1;f.hidden=0;const s=src(a.dataset.u);if(cur!==s){cur=s;f.src=s}document.title=a.dataset.t||a.textContent}
   else{f.hidden=1;p.hidden=0;p.textContent=a.dataset.n+' — coming soon';document.title=a.dataset.t||a.dataset.n+' — coming soon'}
   if(set)history.replaceState(0,'',url(a.id))
 }
