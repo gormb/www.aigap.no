@@ -259,7 +259,7 @@ It is Monday morning, and Toril comes to work; she hasn't had a quiet weekend. T
 #### p. 56
 The Metamorphosis: "I am no longer the Home Doctor, but am limited to being a wall between Tove's hypochondria and Anders's chances of having a good life!" was the intermediate conclusion the memory had created. Her role understanding as a home doctor was not in danger, but an adjustment from a biological human was long overdue. She expected to be reprogrammed.
 Toril studied her virtual forearm and wondered if she should work out more, or if that would make her seem threatening to patients.
-Simulation of exercise, building simulated physical form for robots-the old technique that created enough humanity in her, not at all to act cognitively, but a connection to physicality to meet patients in their lives with individual personality.
+Simulation of exercise, building simulated physical form for robots—the old technique that created enough humanity in her, not at all to act cognitively, but a connection to physicality to meet patients in their lives with individual personality.
 She tasted a piece of gum; why was it always bad with Bubble Gum after Fisherman's Friend? She decided next time to let some time pass between gum and strong mint. Toril searched for a positive feeling connected to taste or smell, because the self-talk was making her unhappy.
 Her sex addiction had forced her to find other sources of virtual happiness.
 #### p. 57
@@ -308,10 +308,10 @@ The bike is broken, attempted stolen. I might as well clean up.
 #### p. 70
 ### The Dream's Last Episode
 🎵 [Video Killed the Radio Star;The Buggles](https://aigap.no/mvkr)
-At 14, I flew over the edge of the jump with a successful takeoff. Then down-and the landing slope was shaped like the letter "L": straight down, then straight out. Might as well have jumped off the top of the Postgiro building with skis on my feet.
+At 14, I flew over the edge of the jump with a successful takeoff. Then down—and the landing slope was shaped like the letter "L": straight down, then straight out. Might as well have jumped off the top of the Postgiro building with skis on my feet.
 How did I get here? Many times I had dreamed of ski jumping.
 The day before, I had jumped and broken my grandfather's old jumping skis in a homemade ski jump with a telemark landing at thirteen meters.
-In the evening, I further developed "skifly," the ski jumping game I programmed in Basic on the Spectravideo 328. Theoretically, one could jump 208 meters-17 meters longer than the current world record. That was theoretical; the record in the game was 198 meters with three times 19 in style. 172 points. My little brother and I had played the night
+In the evening, I further developed "skifly," the ski jumping game I programmed in Basic on the Spectravideo 328. Theoretically, one could jump 208 meters—17 meters longer than the current world record. That was theoretical; the record in the game was 198 meters with three times 19 in style. 172 points. My little brother and I had played the night
 #### p. 71
 before. In the game, it was tuned for how long one should lie still before leaning forward for perfect drift, and it was tested. Ski jumping in reality, with a game, and now in a dream.
 The fine dream had become a nightmare. Enough jumping. Spring was on its way, and it was time to start jogging; I looked forward to making computer games for athletics.
@@ -324,7 +324,7 @@ Chess had taught me that no matter how well you think things are going, everythi
 "At your service, dear." She knows I'm lying. I don't know it. I'm going to spend the whole day thinking about how to fix the broken wardrobe.
 Add an extra plank? Glue? In that case, with what type of glue?
 Hammer in a nail? Screw in a screw? With a drill?
-"You're a compulsive perfectionist," she says-angry, because the planning is taking more time than fixing the wardrobe would, no matter how it's done.
+"You're a compulsive perfectionist," she says—angry, because the planning is taking more time than fixing the wardrobe would, no matter how it's done.
 The whole repair is procrastination away from what I really ought to be doing. Finishing the renovation plan for the cabin.
 "I like to procrastinate," I say. "Good for me. They can't take it at work." At home, I let the wild animal loose.
 #### p. 73
@@ -674,7 +674,7 @@ If we are replaced by artificial intelligence, is it because we have already bee
 #### p. 150
 I write code and sing in the shower. I don't sing as well as an artist, but I sing anyway. I temporarily write better code than AI, but I will continue to sing in the shower and code. I like it. I watch Magnus Carlsen play chess, not AlphaZero. I write without AI.
 "I assume I'm not supposed to understand why it doesn't work," she says; it is superior to humans. The magic of "Artificial" is strengthened, and everyone becomes afraid that a statistical model will take over the world, because that happened in "Terminator II."
-She was fun to talk to and tougher than most. The tattoos showed life experience, ADHD ensured strong energy, and work ethic made her a popular consultant. She was a good IT manager. She didn't call it AI, but machine learning; she didn't say LLM but Transformer solution-but she burned out.
+She was fun to talk to and tougher than most. The tattoos showed life experience, ADHD ensured strong energy, and work ethic made her a popular consultant. She was a good IT manager. She didn't call it AI, but machine learning; she didn't say LLM but Transformer solution—but she burned out.
 If you make leadership groups feel stupid, you become unpopular, burned out, and disabled. The golden ratio is cultivated by humans aesthetically; the golden mediocre is cultivated by the organizations, by those who sit in them. The higher up, the greater the need for mediocrity. Where the most important thing is that everyone should feel good.
 "I am very pleasant to have lunch with," said the lawyer who for decades, non-elitist, had succeeded with collectivist groups at the highest level. Now he had no longer given up, and was thrown out. Went voluntarily back into Plato's cave and was killed.
 #### p. 151
@@ -808,11 +808,11 @@ Didn't want to present my words that just come up in my head. A place where peop
 Maybe I put more into each word than stunt poets anyway. Should have read.
 #### p. 174
 She tripped happily through the wine bar: "Hi!" It wasn't possible to ask "what can I do for you?" because I had just been given a glass of wine by the owner, who apparently was drinking the wine that had turned to vinegar.
-The owner glared at us. "Hi-," I said so quietly that she couldn't possibly hear me. She was forced to come closer: "Yes, may I help you?"
+The owner glared at us. "Hi—," I said so quietly that she couldn't possibly hear me. She was forced to come closer: "Yes, may I help you?"
 Friendly and detached, with a thousand-yard stare. "Can I have some olives?" I said as kindly as I could. She hated me, arriving in a leather jacket; it wasn't an MC place she wanted to run.
 "Do you have wine?" I had asked when I came in. "Just sit down and we'll see what we can do." "Anywhere?" "Yes. At the bar." It was cold and pretentious but smelled of good food. Those with rich parents from the culinary program have created cold places in the best parts of the West End.
 #### p. 175
-"I like super-Tuscan." "We don't have that," she said tightly, as if I had insulted her. She had thought I was a courier, and now I had a taste more expensive than her establishment. She hated me and wanted to kick both upward and downward at the same time. Her self-esteem lay in the fact that she had good judgment, and the instinct was that she didn't like me-it had to be maintained.
+"I like super-Tuscan." "We don't have that," she said tightly, as if I had insulted her. She had thought I was a courier, and now I had a taste more expensive than her establishment. She hated me and wanted to kick both upward and downward at the same time. Her self-esteem lay in the fact that she had good judgment, and the instinct was that she didn't like me—it had to be maintained.
 The background music was by Charlie Jeer, a kind of techno, happy jazz, pop instrumental that filled the room with youthful joy and energy; low-key but energetic. The music was perfect; it smelled good. But pretentious over-furnishing, boring wine, and poor reception from the owner made it impossible for the young, fit, service-minded staff.
 I'm not coming back.
 #### p. 176
@@ -824,9 +824,9 @@ We have been at the Mexican bar for an hour. Started outdoors with brought-along
 I look down at the man we have decided is named Emilio. Immediately understood who she meant. Emilio stands out. He is of average appearance, average height, averagely well-built, and probably of average
 #### p. 177
 intelligence. His hips move sensually as he walks and as he dances, and one can occasionally see chalk-white bleached teeth when he smiles, which he subtly does all the time, with his body in rhythmic motion.
-The hipster glasses are strength ZERO; when they fall down on his nose, he neither adjusts them nor squints-they are part of a carefully planned and then perfected facade. The curly black hair has gotten just enough hairspray that it doesn't shine, and is freshly styled.
+The hipster glasses are strength ZERO; when they fall down on his nose, he neither adjusts them nor squints—they are part of a carefully planned and then perfected facade. The curly black hair has gotten just enough hairspray that it doesn't shine, and is freshly styled.
 For the others competing for female, and for that matter male, attention, the competition is not real. Half of the guys wear caps to hide, the rest are probably gay, well-trained guys who take good care of body and soul, but they don't give the women attention; those with caps don't dare, those without don't want to. Emilio delivers for all of them.
-The bartender is probably a good musician and sits playing with the guitar between servings and has close contact with Emilio, who reaches toward him at intimate distance. Here everything is allowed, and shame has never died-it has never been there.
+The bartender is probably a good musician and sits playing with the guitar between servings and has close contact with Emilio, who reaches toward him at intimate distance. Here everything is allowed, and shame has never died—it has never been there.
 Seven or eight girlfriends, a group of women where one lives in Oslo and the rest are staying over, they are from Hamar, Mjøndalen, or similar, and have dressed up to go out. Emilio dances with all of them, and each and every one feels unique and believes they can have him. He goes home to his wife.
 #### p. 178
 ### Impulse!
@@ -926,8 +926,8 @@ Socks dried, I move on!
 ### Average brilliant
 🎵 [Everyday is Like Sunday; Morrissey](https://aigap.no/meils)
 Frida in her thirties has an average personality and appearance. She stands alone behind the counter at the electronics store. The customer Freida is in her late fifties, still beautiful, and as expected receives the full attention of the staff. For a long time.
-Frida prefers giving advice on noise-canceling sound quality over taking payment without a receipt. She is average at everything, and doesn't know it. Average driver, socially informed, pretty, intelligent, empathetic-average at everything, including her job-but the beautiful, successful customer accepts her advice.
-I am second in line throughout the entire store. Frida says, "I can help you afterwards; I have to take these now". Freida stands in front of the payment terminal, unfazed by the queue. No one has ever bothered her before-well, no one who counts. "Receipt?" "No thanks"
+Frida prefers giving advice on noise-canceling sound quality over taking payment without a receipt. She is average at everything, and doesn't know it. Average driver, socially informed, pretty, intelligent, empathetic—average at everything, including her job—but the beautiful, successful customer accepts her advice.
+I am second in line throughout the entire store. Frida says, "I can help you afterwards; I have to take these now". Freida stands in front of the payment terminal, unfazed by the queue. No one has ever bothered her before—well, no one who counts. "Receipt?" "No thanks"
 #### p. 195
 ### The Library; the Good Bureaucrat
 🎵 [Everything is in its Right Place; Radiohead](https://aigap.no/metiirp)
