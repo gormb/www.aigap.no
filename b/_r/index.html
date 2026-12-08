@@ -379,7 +379,7 @@
                             const l=raw.trim(); if(!l)continue;
                             if(m=/^#### p\. (\d+)/.exec(l)){cur=+m[1];continue;}
                             if(/^#\s+/.test(l))continue; // title line – not page text
-                            if(/^(?:##|###)\s+/.test(l)){add(cur,l.replace(/^#{2,3}\s+/,'').replace(/\s*(?:—|–)\s*p\.\s*\d+\s*$/,'').trim());continue;} // a heading stands on the page last marked
+                            if(/^(?:##|###)\s+/.test(l)){add(cur,l.replace(/^#{2,3}\s+/,'').replace(/\s*(?:-|–)\s*p\.\s*\d+\s*$/,'').trim());continue;} // a heading stands on the page last marked
                             if(/^🎵/.test(l))continue; // music line – url only
                             add(cur,l);
                         }

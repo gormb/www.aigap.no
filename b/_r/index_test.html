@@ -23,7 +23,7 @@
 </style>
 </head>
 <body>
-<h1>LdD — regression tests</h1>
+<h1>LdD - regression tests</h1>
 <div id="vis" class="warn" style="display:none"></div>
 <p><button id="runAll">▶ Run all</button> <span id="summary"></span></p>
 <div id="frameHost"></div>
@@ -118,7 +118,7 @@ function mdPage(md,Key,k){
 const TESTS=[
 {
   id:'music-deeplink-perf',
-  name:'?c='+CMD+' — deep link must not re-parse the whole PDF',
+  name:'?c='+CMD+' - deep link must not re-parse the whole PDF',
   note:'Times first view: plain vs. the real deep-link URL. A whole-PDF scan (the old '+
        'cBook.data.get) blows the budget. SKIPPED when the tab is hidden (background '+
        'throttling makes timings meaningless – focus this tab and re-run).',
@@ -136,7 +136,7 @@ const TESTS=[
 },
 {
   id:'music-deeplink',
-  name:'?c='+CMD+' — must jump to the song page (resolved from the .md)',
+  name:'?c='+CMD+' - must jump to the song page (resolved from the .md)',
   note:'page=1 pins the start so a stored page cannot mask a broken jump. The expected page is '+
        'derived from the sidecar itself and must match the reader. (The 🎵-anchor count is reported, not judged.)',
   async run(){
@@ -153,9 +153,9 @@ const TESTS=[
 {
   id:'both-page-and-music',
   name:'both ?page=<derived> and c=w,1000,med → both are applied (ends on the song page)',
-  note:'The page number is derived from the .md at run time — never hardcoded — so it survives book/pdf '+
+  note:'The page number is derived from the .md at run time - never hardcoded - so it survives book/pdf '+
        'changes. When both are asked for, both happen: open at page=, then jump via the .md (also warms '+
-       'the page cache). Timing is the sum by design — reported, not judged.',
+       'the page cache). Timing is the sum by design - reported, not judged.',
   async run(){
     const h=await openBook({book:BOOK,page:1,c:'w,1000,med'});
     let exp=0,pn=0,ms=0;
@@ -172,7 +172,7 @@ const TESTS=[
   id:'music-on-warm-page',
   name:'music lookup on a cache-warm page: ≤ 20% extra vs opening ?page=<derived>',
   note:'Runs AFTER the page= test. Opens at the song page (derived from the .md), then runs the music '+
-       'lookup on that same warm page — so it isolates the lookup overhead. PASS if the warm music case '+
+       'lookup on that same warm page - so it isolates the lookup overhead. PASS if the warm music case '+
        'is within 20% of the plain page= open. SKIPPED when the tab is hidden.',
   async run(){
     if(document.hidden) return {skip:true, detail:'tab hidden → timings unreliable (focus this tab, re-run)'};
@@ -210,7 +210,7 @@ function row(test){
   let tr=tbody.querySelector(`tr[data-id="${test.id}"]`);
   if(!tr){
     tr=document.createElement('tr'); tr.dataset.id=test.id;
-    tr.innerHTML=`<td>${test.id}<br><small>${test.name||''}</small></td><td class="PEND">—</td><td></td>`;
+    tr.innerHTML=`<td>${test.id}<br><small>${test.name||''}</small></td><td class="PEND">-</td><td></td>`;
     tbody.appendChild(tr);
   }
   return tr;
@@ -247,7 +247,7 @@ window.TESTS=TESTS;   // append more tests from the console if you like
 function visNote(){
   const b=document.getElementById('vis'); if(!b)return;
   b.style.display=document.hidden?'block':'none';
-  b.textContent='⚠ This tab is hidden — the timing test will be SKIPPED (background throttling). Focus this tab to time it.';
+  b.textContent='⚠ This tab is hidden - the timing test will be SKIPPED (background throttling). Focus this tab to time it.';
 }
 document.addEventListener('visibilitychange',visNote); visNote();
 </script>

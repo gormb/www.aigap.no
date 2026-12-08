@@ -10,7 +10,7 @@ let cur=null;
 function show(a,set){
   navs.forEach(x=>x.classList.toggle('on',x===a));
   if(a.dataset.u){p.hidden=1;f.hidden=0;const s=src(a.dataset.u);if(cur!==s){cur=s;f.src=s}document.title=a.dataset.t||a.textContent}
-  else{f.hidden=1;p.hidden=0;p.textContent=a.dataset.n+' — coming soon';document.title=a.dataset.t||a.dataset.n+' — coming soon'}
+  else{f.hidden=1;p.hidden=0;p.textContent=a.dataset.n+' - coming soon';document.title=a.dataset.t||a.dataset.n+' - coming soon'}
   if(set)history.replaceState(0,'',url(a.id))
 }
 navs.forEach(a=>a.onclick=()=>show(a,1));

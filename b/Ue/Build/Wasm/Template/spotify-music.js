@@ -1,4 +1,4 @@
-/* spotify-music.js — Spotify-lyd i basm (UE5.9 → WASM-bygget i b/Ue/LddMin_Pack/Wasm).
+/* spotify-music.js - Spotify-lyd i basm (UE5.9 → WASM-bygget i b/Ue/LddMin_Pack/Wasm).
  *
  * Selvstendig lag som legges ved sida av de andre wasm-*.js-filene og lastes fra
  * index.html/index_notest.html rett før </body>:
@@ -11,7 +11,7 @@
  *        { "defaultR": "rldd",
  *          "supabase": { "url": "https://<prosjekt>.supabase.co", "publishableKey": "sb_publishable_…" },
  *          "radios": [ { "id": "rldd", "title": "Life Demanded Death Radio", "url": "https://open.spotify.com/playlist/…" } ] }
- *   3) cfg-raden id='spotify_music' i Supabase (samme JSON) — hentes med nøkkelen fra (2) eller den innebygde.
+ *   3) cfg-raden id='spotify_music' i Supabase (samme JSON) - hentes med nøkkelen fra (2) eller den innebygde.
  *
  * Valg av spilleliste: ?book=LifeDemandedDeath  eller  #rldd  eller  ?r=rldd.
  * Valget huskes i localStorage. Uten konfigurasjon vises ingen knapp.
@@ -72,7 +72,7 @@
     document.head.appendChild(css);
 
     var btn = document.createElement('button');
-    btn.id = 'spmBtn'; btn.type = 'button'; btn.title = 'Spotify — musikk til boken'; btn.textContent = '\uD83C\uDFB5';
+    btn.id = 'spmBtn'; btn.type = 'button'; btn.title = 'Spotify - musikk til boken'; btn.textContent = '\uD83C\uDFB5';
     var ov = document.createElement('div'); ov.id = 'spmOv';
     var box = document.createElement('div'); box.id = 'spmBox';
     var bar = document.createElement('header');

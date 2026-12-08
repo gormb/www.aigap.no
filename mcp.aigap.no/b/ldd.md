@@ -15,7 +15,7 @@ compatible AI clients.
 
 The first goal is a trustworthy, versioned book catalog and a safe way to
 run the existing production pipeline. A reader companion, commercial
-features, and Unreal/VR experiences are later extensions—not prerequisites
+features, and Unreal/VR experiences are later extensions-not prerequisites
 for the first useful release.
 
 ### Principles
@@ -214,36 +214,36 @@ non-VR alternatives.
 
 ## 8. Delivery roadmap
 
-### Phase 0 — Inventory
+### Phase 0 - Inventory
 
 Document the current master, scripts, outputs, language conventions,
 Supabase schema, music/QR workflow, rights status, and safe automation
 boundaries. Confirm the publication boundary and which operations require
 approval.
 
-### Phase 1 — Register and build safely
+### Phase 1 - Register and build safely
 
 Register the existing book without changing it. Wrap supported existing
 pipeline operations; validate, build previews, report logs and artifacts,
 and prove that failures cannot alter the published release.
 
-### Phase 2 — Version catalog and read-only MCP
+### Phase 2 - Version catalog and read-only MCP
 
 Add book/version/build/release metadata, then expose version-aware
 manifests, authorized chapter and music retrieval, search, citations, and
 build status.
 
-### Phase 3 — Approved authoring and publishing
+### Phase 3 - Approved authoring and publishing
 
 Add change proposals, previews, validation, approved application, version
 comparison, and explicit release/rollback workflows behind authentication.
 
-### Phase 4 — Reader companion
+### Phase 4 - Reader companion
 
 Add reading paths, theme and music exploration, reflection prompts,
 accessibility options, and optional private notes or consent-based feedback.
 
-### Phase 5 — Validate products and spatial experiences
+### Phase 5 - Validate products and spatial experiences
 
 Test concrete commercial offers with readers. Prototype a small spatial
 experience only if the structured reader experience and stable APIs show

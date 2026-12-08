@@ -16,8 +16,8 @@ window.draw=()=>{const k=mQ.value.trim().toLowerCase();
   mCount.textContent=`${ROWS.length} sanger${k?` · ${rows.length} treff`:''}`;
   gridEl.innerHTML=rows.length?`<table><tr><th>id</th><th>p.</th><th>ch</th><th>su</th><th>song</th><th>txt</th><th></th></tr>`+
     rows.map(r=>`<tr><td>${esc(r.song_id)}</td>
-      <td class="${r.page==null?'soon':''}">${r.page??'—'}</td>
-      <td>${esc(r.ch)||'—'}</td><td>${esc(r.su)||'—'}</td>
+      <td class="${r.page==null?'soon':''}">${r.page??'-'}</td>
+      <td>${esc(r.ch)||'-'}</td><td>${esc(r.su)||'-'}</td>
       <td>${esc(r.song)}</td>
       <td title="${r.txt_id?'egen tekstrad':'sangens egen rad'}">${r.txt_id?esc(r.txt_id):'·'}</td>
       <td>${r.spotify?`<a href="${esc(r.spotify)}" target="_blank" title="åpne i Spotify">♪</a> `:''}<button onclick="edit('${q(r.song_id)}')">✎</button></td></tr>`).join('')+'</table>'

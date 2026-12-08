@@ -48,11 +48,11 @@ G.onclick=e=>{const th=e.target.closest('th');if(!th)return;const i=+th.dataset.
   H.textContent='loading '+p+'…'
   try{
     const r=await fetch(p,{cache:'no-store'})
-    if(!r.ok){H.textContent='no backup yet — '+p;return}
+    if(!r.ok){H.textContent='no backup yet - '+p;return}
     const L=parse(await r.text())
     head=L[0]||[];rows=L.slice(1).filter(x=>x.some(v=>v!==''))
     document.title=p
-    H.textContent=p+' — '+rows.length.toLocaleString()+' rows × '+head.length+' columns'
+    H.textContent=p+' - '+rows.length.toLocaleString()+' rows × '+head.length+' columns'
     render()
   }catch(e){H.textContent='failed: '+e.message}
 })()

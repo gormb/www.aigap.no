@@ -236,11 +236,11 @@ After thanking me for the conversation.
 ### Vine misses
 🎵 [Rehab; Amy Winehouse](https://aigap.no/mr)
 She tripped happily through the wine bar: "Hi!" It wasn't possible to ask "what can I do for you?" because I had just been given a glass of wine by the owner, who apparently was drinking the wine that had turned to vinegar.
-The owner glared at us. "Hi—," I said so quietly that she couldn't possibly hear me. She was forced to come closer: "Yes, may I help you?"
+The owner glared at us. "Hi-," I said so quietly that she couldn't possibly hear me. She was forced to come closer: "Yes, may I help you?"
 Friendly and detached, with a thousand-yard stare. "Can I have some olives?" I said as kindly as I could. She hated me, arriving in a leather jacket; it wasn't an MC place she wanted to run.
 "Do you have wine?" I had asked when I came in. "Just sit down and we'll see what we can do." "Anywhere?" "Yes. At the bar." It was cold and pretentious but smelled of good food. Those with rich parents from the culinary program have created cold places in the best parts of the West End.
 #### p. 42
-"I like super-Tuscan." "We don't have that," she said tightly, as if I had insulted her. She had thought I was a courier, and now I had a taste more expensive than her establishment. She hated me and wanted to kick both upward and downward at the same time. Her self-esteem lay in the fact that she had good judgment, and the instinct was that she didn't like me—it had to be maintained.
+"I like super-Tuscan." "We don't have that," she said tightly, as if I had insulted her. She had thought I was a courier, and now I had a taste more expensive than her establishment. She hated me and wanted to kick both upward and downward at the same time. Her self-esteem lay in the fact that she had good judgment, and the instinct was that she didn't like me-it had to be maintained.
 The background music was by Charlie Jeer, a kind of techno, happy jazz, pop instrumental that filled the room with youthful joy and energy; low-key but energetic. The music was perfect; it smelled good. But pretentious over-furnishing, boring wine, and poor reception from the owner made it impossible for the young, fit, service-minded staff.
 I'm not coming back.
 #### p. 43
@@ -252,9 +252,9 @@ We have been at the Mexican bar for an hour. Started outdoors with brought-along
 I look down at the man we have decided is named Emilio. Immediately understood who she meant. Emilio stands out. He is of average appearance, average height, averagely well-built, and probably of average
 #### p. 44
 intelligence. His hips move sensually as he walks and as he dances, and one can occasionally see chalk-white bleached teeth when he smiles, which he subtly does all the time, with his body in rhythmic motion.
-The hipster glasses are strength ZERO; when they fall down on his nose, he neither adjusts them nor squints—they are part of a carefully planned and then perfected facade. The curly black hair has gotten just enough hairspray that it doesn't shine, and is freshly styled.
+The hipster glasses are strength ZERO; when they fall down on his nose, he neither adjusts them nor squints-they are part of a carefully planned and then perfected facade. The curly black hair has gotten just enough hairspray that it doesn't shine, and is freshly styled.
 For the others competing for female, and for that matter male, attention, the competition is not real. Half of the guys wear caps to hide, the rest are probably gay, well-trained guys who take good care of body and soul, but they don't give the women attention; those with caps don't dare, those without don't want to. Emilio delivers for all of them.
-The bartender is probably a good musician and sits playing with the guitar between servings and has close contact with Emilio, who reaches toward him at intimate distance. Here everything is allowed, and shame has never died—it has never been there.
+The bartender is probably a good musician and sits playing with the guitar between servings and has close contact with Emilio, who reaches toward him at intimate distance. Here everything is allowed, and shame has never died-it has never been there.
 Seven or eight girlfriends, a group of women where one lives in Oslo and the rest are staying over, they are from Hamar, Mjøndalen, or similar, and have dressed up to go out. Emilio dances with all of them, and each and every one feels unique and believes they can have him. He goes home to his wife.
 #### p. 45
 ## Women
@@ -459,7 +459,7 @@ It is Monday morning, and Toril comes to work; she hasn't had a quiet weekend. T
 #### p. 77
 The Metamorphosis: "I am no longer the Home Doctor, but am limited to being a wall between Tove's hypochondria and Anders's chances of having a good life!" was the intermediate conclusion the memory had created. Her role understanding as a home doctor was not in danger, but an adjustment from a biological human was long overdue. She expected to be reprogrammed.
 Toril studied her virtual forearm and wondered if she should work out more, or if that would make her seem threatening to patients.
-Simulation of exercise, building simulated physical form for robots—the old technique that created enough humanity in her, not at all to act cognitively, but a connection to physicality to meet patients in their lives with individual personality.
+Simulation of exercise, building simulated physical form for robots-the old technique that created enough humanity in her, not at all to act cognitively, but a connection to physicality to meet patients in their lives with individual personality.
 She tasted a piece of gum; why was it always bad with Bubble Gum after Fisherman's Friend? She decided next time to let some time pass between gum and strong mint. Toril searched for a positive feeling connected to taste or smell, because the self-talk was making her unhappy.
 Her sex addiction had forced her to find other sources of virtual happiness.
 #### p. 78

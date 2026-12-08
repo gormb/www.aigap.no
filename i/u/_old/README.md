@@ -1,4 +1,4 @@
-# `_old` — archived QR tooling
+# `_old` - archived QR tooling
 
 Nothing here is wired into the site. It is kept only so the earlier attempts can
 be reviewed / mined later. The live tooling is one level up:
@@ -30,7 +30,7 @@ be reviewed / mined later. The live tooling is one level up:
 
 - `matrix/` and `probe/` are regenerable; safe to delete once you are happy.
 - The old `qrmatrix.html` and `probe/` reference `../<base>.qr*.png`, so their
-  relative paths no longer resolve from `_old/` — they are reference material,
+  relative paths no longer resolve from `_old/` - they are reference material,
   not runnable pages.
 - The engine is the single source of truth for *which* combo is safe; Python
   writes the bytes the engine has already approved, one file per stored token
