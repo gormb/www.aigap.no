@@ -945,11 +945,22 @@ Frida in her thirties has an average personality and appearance. She stands alon
 Frida prefers giving advice on noise-canceling sound quality over taking payment without a receipt. She is average at everything, and doesn't know it. Average driver, socially informed, pretty, intelligent, empathetic—average at everything, including her job—but the beautiful, successful customer accepts her advice.
 I am second in line throughout the entire store. Frida says, "I can help you afterwards; I have to take these now". Freida stands in front of the payment terminal, unfazed by the queue. No one has ever bothered her before—well, no one who counts. "Receipt?" "No thanks"
 #### p. 197
+### Regrinding
+🎵 [Paranoid Android; Radiohead](https://aigap.no/mpa)
+LLMs, endless regrinding of human ideas. People, endless stream of "consciousness." We like people, so LLMs simulate that too.
+First came Google. Making available everything said or written. Through search. Before that again came switchboard search and much else, but let's leave the 80s be.
+In 2022 came solutions for the stream of reground word soup of ideas as an extension of whatever you asked the AI about. Now we have Chat.
+The same, but with a lot of Gaffa tape, Smoke and Mirrors.
+It gives the impression of being able to twist into answers to all new questions that resemble questions previously answered. In history. The present's better version of the Oracle at Delphi. At least it feels that way.
+#### p. 198
+She continued. Her story was a long stream of incoherent points. She needed to tell me what had happened to her. Really she wanted me to know how she was doing. She liked me and couldn't say it to herself, and today not to me either.
+Everything that had happened, in the order it had happened, with the people involved. Observations without thoughts and without events. The level of humanity. She next to me, listening, suddenly said: "Congratulations!" she had heard everything and was involved; I was a cold fish. "Do you want a mint?" she said. I thanked her and thought that next time I would listen better. Maybe.
+#### p. 199
 ### The Library; the Good Bureaucrat
 🎵 [Everything is in its Right Place; Radiohead](https://aigap.no/metiirp)
 The library is the best place to recharge. Not Deichman Bjørvika, in the city center, where they shout over the PA system about today's offers, which legitimizes a good portion of visitors braying and flailing. "Sheep are not nice animals", I say to myself. I thoroughly enjoy myself every time a library is actually a library, and saying "shh" is legitimate, and my response is "excuse me". This is a day I am going to experience that.
 Grünerløkka works half the time, Majorstua three-quarters. "The fewer service designers who, under the auspices of tax money, have been involved in redefining the library into a city community center, the better", I think, and walk into the cool, quiet Deichman Grünerløkka.
-#### p. 198
+#### p. 200
 On my way to the coffee, I see fruit and juice on a table in the middle of the room. The room with comics. A colorful sign printed on A3 color printer has small text I don't read, and I fill a glass with juice.
 Behind me a sound, "that's actually for the children". A lonely woman in a vest who says " DEICHMAN " in a sans-serif font with low legibility addresses me kindly before she says she'll be leaving soon.
 Little craftsmanship, much flow of cognition. "Look at me!" I imagine her, the logo designer, the bureaucracy, the service designer, and all the others saying to themselves.
@@ -958,32 +969,32 @@ The librarian's job is to receive youths who have no other offer and give them g
 Good society we have; there is little to feed on being a grumpy old man.
 Feedable. Time is up; I can't sit here any longer.
 I must seek solitude on the road and ponder more on the dilemma that lies in the fact that truth-seeking Nietzsche is liked by no one,
-#### p. 199
+#### p. 201
 but dream-following Dostoevsky is loved. They handled the same problem: the loss of universal values rooted in faith in God.
 Nietzsche read Dostoevsky and said we must think anew. "The self must be formed; values are created by those who dare".
 Dostoevsky never read Nietzsche. "The self and moral meaning are discovered through life experience and suffering".
 I paste text into an LLM chat, and it says the text is fantastic. The sound of the Mac as I throw it on the floor is drowned out by my own primal scream. Well, I dream of throwing the Mac on the floor and screaming, and type a little harder on the keyboard. "I would rather be happy than Right. Any day", wrote Douglas Adams many years ago.
 The creaking sound of library staff disturbing the writing almost as much as my clattering on the keyboard irritates me, but I have decided not to tell them off because they tell me off. Learn from Dostoevsky and Adams, ignore Nietzsche. Let reality die, make room for popular truths.
 The lady at the library distributes fruit she has arranged and pierced with small sticks. "They were actually for the children", she smiles and gives them to us adults inside in the fine weather. Now I'm going out into summer traffic, somewhere to resist new contempt for humanity.
-#### p. 200
+#### p. 202
 ### Rowdy inferiority complexes
 🎵 [Eye of the Tiger; Survivor](https://aigap.no/meott)
 "Hogan knows best!" I say to the lingonberry police sitting on the throne between the floors of the library. "Hm…?" "Hogan knows best!" I like that the series exists, and assume the weak's pages with "The Will to Power" are not better described than in the reality series where we see the family life of wrestler Hulk Hogan.
 Hulk wants the most and therefore decides everything at home. The library guard decides everything at the library. Where he is allowed by the team leader who works two levels below the library manager. In daily life, his axe system, he is God.
 "All rich people are detail-focused," says the most beautiful one who has had so many climbers around her. Those who fight hardest for the women fight hardest for most things. Climb socially in their own eyes. I don't see the levels and don't have a box to think outside of.
-#### p. 201
+#### p. 203
 The desperation works, and climbing from the working class to the middle class became possible with ten years of hard work. "Think of those around you who don't like your AI solutions, what are you going to give them? Think of me, who has never ridden fast on an MC and only cheats a little on taxes, why should I care about your reflections?"
 I don't have any answers; they are right. This is not a book about their truths but mine. I cheer for all of them, but they are not like me, neither in origin, genetics, or attitude. I think that's fine, but often they hate me, the opponent against the uniformity and collectivism that gives them security, their most important virtues. Virtuous their mother has given them inherited fear of breaking.
 The overlap with life under communism is significant. Wondering how much of Norwegian classical culture is an indirect result of Russian propaganda, and how much comes from genuine idealism. Many genuinely good people I have met are anarchists, because they don't believe evil can come from people, only systems. Others' systems. Then they or their next generation become older cynical bitcoin investors who line up at the shops "Black Friday" and never work on Fridays.
 Those who had seen Hulk Hogan in the USA in groups of tens of thousands at stadiums rule our country with justice. That's fine.
-#### p. 202
+#### p. 204
 ### Barking about mortal danger
 🎵 [Freedom; Rage Against the Machine](https://aigap.no/mfratm)
 " ⚠ DANGER! ⚠ Due to VERY unstable masses under the road, it is associated with MORTAL DANGER to pass the barriers! Please use the path on the other side of the lake!"
 The sign stands on a gravel road in Nordmarka where car traffic is not permitted. The sign applies to pedestrians and cyclists. Deaths due to landslides on gravel roads in the outback have not been recorded since they began detailed registration 700 years ago. The gravel road is now only slightly safer than the path. In the forest. Pull yourselves together.
 The dog barks even though there is no danger. Does it think the reason there is no danger is that it barks?
 More people have died from blood clots while making stupid signs than the number of lives saved by the signs. I pass through.
-#### p. 203
+#### p. 205
 ### Oleksa
 🎵 [Thieves in the Temple; Prince](https://aigap.no/mtitt)
 I had made a quick errand on the motorcycle, walked into the store, and left the key in. In the middle of the MC parking on Karl Johan, Norway's safest, finest place. But it's ruined by well-organized crime.
@@ -991,8 +1002,8 @@ When I come back, the key is gone. With a sandwich in one hand and coffee in the
 Oleksa arrives on an electric scooter with room for an extra helmet.
 Active on the phone, he squints at the bike for five minutes with his peripheral vision. Then he pays the key thief. The addicts know who to call to sell a key. Oleksa nods to the fifty-year-old woman passing by.
 Approved. Oxycontin hidden in a cigarette drops into her bag. She goes home.
-#### p. 204
-#### p. 205
+#### p. 206
+#### p. 207
 I explain the situation and the sequence of events and nod toward Oleksa, who had intended to drive it away, and that I can't prove it.
 While one policewoman rides over toward him, I talk with the other from a distance: "Old bikes are vulnerable." "Yes," she says, "I had an old moped that was stolen, while the new ones around it were left in peace."
 "Yes, the electronics make the new ones hard to steal; the old ones are still attractive and untraceable."
@@ -1000,20 +1011,20 @@ The policewoman who has ridden over to Oleksa asks: "Hi, have you seen anything?
 "It's under camera surveillance; maybe they caught something," says one.
 I answer: "Yes, but if one were to prove crime, charge the matter, get the people caught and convicted within a couple of years, I wouldn't have won anything. The addict wouldn't stop being an addict, and Oleksa wouldn't stop seeing himself as a mixture of Robin Hood and Vito Corleone," I say. "Do you want to report it?" she says softly. I report it. For all of us.
 But whether it's a small contribution to next year's negotiations for police funding, or useful for the population? I don't know. But the interactions were fine.
-#### p. 206
+#### p. 208
 ### Lonely
 🎵 [Dirty Laundry; Don Henley](https://aigap.no/mdl)
 "You can't park here", said Rolf, 70 years old and lonely. After a long life of financial reporting at the hospital, he was used to having the power of definition.
 He remembers the "Gold Digging Mission" at Ullevål hospital. Where he systematically went through diagnoses and treatments from the previous year. Added more codes that triggered more money for the radiology department. The hospitals' parking attendants. 2006 was a beautiful year with aggressive searching for things that could be interpreted as more expensive. Holy war for the hospital's finances.
 "You're in the way. Maybe you'd like to stand in front of the door", he said. "No one has to take a detour; I hinder and prevent no one". "It's because the scaffolding is standing here," said the economist triumphantly.
 "The scaffolding is standing there. Thanks for talk; I'm done with you".
-#### p. 207
+#### p. 209
 ### Training
 🎵 [Call on Me; Eric Prydz](https://aigap.no/mcom)
 Aya and Andrea train at 5 o'clock to look good. He applies makeup subtly. Is to look good during training, and after sweating. Training and sex: he looks best afterwards. She looks best before. Surgically enhanced J.Lo butt from her 18th birthday maintained as a 40-year-old. J-Lo slimmed away hers.
 Bo and Basma train at 6 o'clock because that is the recipe for living properly conformist.
 He mostly stands between the machines and talks with a colleague from a "Big four" consulting firm, the four glorifying temp agencies that extend the public sector with flexible labor. Three per thousand of the employees get rich; the rest gain entry into middle management at the clients. You don't want to know what they're talking about; it's important and exciting for exactly them, not others. IT. Finance.
-#### p. 208
+#### p. 210
 She is tall and uses the ski machine to prepare for the winter trips with mom and dad. Feels clumsy on other machines; the ski machine works.
 Soon winter will finally come.
 Cory and Chris train at 07 o'clock to continue life together. She sits in studio 2 at Majorstua Yoga from half past six and gets her daily lonely minutes.
@@ -1021,37 +1032,29 @@ The children are driven to kindergarten by him, who arrives one minute late. The
 Dakota and Dominique train at 8 o'clock to make the most of Sunday. He does yoga as the only man; she does powerlifting as the only woman. The female yoga instructor corrects him five times, "womansplains," how he should do Yin. "Only five?" the powerlifter is to comment when he later tells her about it. He didn't know that "mansplaining" is as common as "womansplaining" is rare.
 Eden and Eli train at 09 o'clock to have something to do on Saturday morning. He has large upper arms trained his entire adult life. Breaks existence from loneliness. A 22-square-meter home on Furuholmen. Aker Brygge Yoga and her. She from a home with covering of hair. Doesn't hide. Ten years of yoga, finally an instructor. Instructs him in a new stretching exercise.
 Perfect. In a week they'll see each other again.
-#### p. 209
+#### p. 211
 Frida and Finley train at 10 o'clock to stay in shape before old age. She is a physiotherapist; he is a hand therapist. Knitting and bodyweight are weights enough; as experts in exercise technique, they get a complete walkthrough of all muscle groups with 25 minutes of training per week; showering and changing take five minutes.
 Gale and Gurli train at 11 o'clock to find time together. Father and daughter spend lunch two days a week at an elitist gym. The unnamed center has a pool, hot tub, and Finnish sauna. Most use a personal trainer, but not father and daughter; they have their own program. She gets Dad 100%, and he gets to be the father he didn't take the time to be when she was growing up. It says "1-1 sustainability" in both of their calendar entries.
 Hikaru and Hayden train at 12 o'clock to stretch out with yoga. She trains Thai boxing at Frontline; he does BJJ. Because Joe Rogan has said yoga is good, they do it. They also drink the vitamin water he advertises and dream of stem cell treatment in the future.
-#### p. 210
+#### p. 212
 Ingrid and Inès train at 13 o'clock to take advantage of being able to log two hours of training as working time each week. "Can't write in a woman's voice, but attempted an angle when the woman at pilates was over at my spot the whole time, even though I was as far away from her as possible and just wanted to stretch in peace," he wrote in the weekly newsletter at work. "Ready for the Holmenkoll relay; have brought three reserves from the health studio today," she wrote.
 Jamie and Jude train at 14 o'clock for … it
 Kerry and Kim train at 15 o'clock for …
 Logan and Lumi train at 16 o'clock for …
-#### p. 211
+#### p. 213
 Milan and Marley train at 17 o'clock to show that they are successful. He does spinning all year to be good at Birken, uses the ski machine all year for the same reason. She has the best "Personal Trainer" because she can, and ensures that the after-sex makeup looks good after sweating. Selfie on social media is more important than training. Everyone who matters presses "like" on the picture after training. They are success!
 …
 Nour and Nicky train at 18 o'clock for …
 Oakley og Ori train at 19 o'clock for …
-#### p. 212
+#### p. 214
 Paris and Peri train at 20 o'clock to meet the right one. Both have stood in the crowded elevator. Three floors down from the street, two floors up from the parking garage at SATS Colosseum. Both in the top ten percent most attractive on Tinder; neither in the top seven percent. Father let him become a man when he grew to 160 cm. Father said he could go to the gym and become Alpha like him. Father is 164 cm in his socks but always has inserts in his shoes. The son does high-intensity training and has done so for five years. The Oslo Marathon and Birken become a piece of cake when working life comes. Makes out with her on the basketball court. She who does boxing and yoga and has had a steady partner with someone else for four years. She will advance to him when everything is in order. When he is an economist like his father, they will have a house, a cabin, a car, and a boat, three children, and a poodle.
 Quan and Quincy train at 21 o'clock for …
 Robin and Rei train at 22 o'clock for …
 Shannon and Sydney train at 23 o'clock for …
-#### p. 213
-### Regrinding
-🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
-LLMs, endless regrinding of human ideas. People, endless stream of "consciousness." We like people, so LLMs simulate that too.
-First came Google. Making available everything said or written. Through search. Before that again came switchboard search and much else, but let's leave the 80s be.
-In 2022 came solutions for the stream of reground word soup of ideas as an extension of whatever you asked the AI about. Now we have Chat.
-The same, but with a lot of Gaffa tape, Smoke and Mirrors.
-It gives the impression of being able to twist into answers to all new questions that resemble questions previously answered. In history. The present's better version of the Oracle at Delphi. At least it feels that way.
-#### p. 214
-She continued. Her story was a long stream of incoherent points. She needed to tell me what had happened to her. Really she wanted me to know how she was doing. She liked me and couldn't say it to herself, and today not to me either.
-Everything that had happened, in the order it had happened, with the people involved. Observations without thoughts and without events. The level of humanity. She next to me, listening, suddenly said: "Congratulations!" she had heard everything and was involved; I was a cold fish. "Do you want a mint?" she said. I thanked her and thought that next time I would listen better. Maybe.
 #### p. 215
+Rebirth without death losing identity without losing self find new life not pretend old never existed
+Discover one can live on as another Not about coming back to life one had
+#### p. 216
 Thank you Jorunn Greiff Solli and Gro Dahle for Thank you Harald Ellefsen necessary   writing course. for clothes that gave comfort, and SPECTRAVIDEO 328 which gave career
 Thanks to she who was there when I began to live.
 Anew.
