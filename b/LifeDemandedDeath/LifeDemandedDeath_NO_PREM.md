@@ -1369,6 +1369,19 @@ Quan og Quincy trener klokken 21 for …
 Robin og Rei trener klokken 22 for …
 Shannon og Sydney trener klokken 23 for …
 #### p. 211
+### Nykverning
+🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
+🎵 [Spotify Playlist](https://aigap.no/mlist)
+LLM-er, endeløs nykverning av menneskelige ideer.
+Først kom google, tilgjengelighet av alt sagt eller skrevet.
+Tilgjengelig  gjennom søk.
+SP fant de ut at man kunne ta det og vri til andre spøsmål aldri stilt og svare på alle de.
+#### p. 212
+“Garamond” Etter boken husker du fortsatt følelsen den gav deg, ikke hva den handlet om. Skrevet i fonten “Garamond”.
+Dette er den vanlige skrifttypen som benyttes for gratisteksten.
+Den representerer det åpne og tilgjengelige innholdet i boken, og kjennetegnes av et rent, moderne og standardisert uttrykk med god lesbarhet. Freemium “Calibri” (Kjøp hele teksten i meny)
+Premium “EB Garamond” Etter boken husker du fortsatt følelsen den gav deg, ikke hva den handlet om.. Dette er betalt tekst, den er i “EB Garamond”. Dette er den spesifikke skrifttypen som benyttes for den betalte teksten. Den er basert på et klassisk, historisk trykk fra 1592, noe som gir teksten et litt mørkere, mykere og mer tradisjonelt boktrykkerpreg. For systemet fungerer den som en helt egen font-ID som gjør at visningsprogrammet ditt kan låse opp eller skjule teksten automatisk basert på betalingsstatus.
+#### p. 213
 nødvendig   skrivekurs
 var der da jeg begynte å leve.
 På nytt.

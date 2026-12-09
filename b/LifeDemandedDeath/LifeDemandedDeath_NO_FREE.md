@@ -1040,6 +1040,11 @@ Quan og Quincy trener klokken 21 for …
 Robin og Rei trener klokken 22 for …
 Shannon og Sydney trener klokken 23 for …
 #### p. 211
+### Nykverning
+🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
+🎵 [Spotify Playlist](https://aigap.no/mlist)
+#### p. 212
+#### p. 213
 nødvendig   skrivekurs
 var der da jeg begynte å leve.
 På nytt.
