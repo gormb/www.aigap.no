@@ -724,7 +724,7 @@ gains `crossref()`, reading `generated/index.json` and emitting a
 from the `parts` structure, so this markdown back-matter appears in the
 `generated/book.md` editions but is not re-rendered into the PDF.
 
-### [ ] P1-8 · Appendix: what a checked proof does not establish
+### [x] P1-8 · Appendix: what a checked proof does not establish
 A reader-facing appendix, written as a normal subchapter (part 19) in the
 existing chapter `Del VIII - Verifikasjon`, with authored bilingual `NO:`/`EN:`
 prose. It makes one argument plain: the de Bruijn criterion covers machine
@@ -732,13 +732,42 @@ trust only. The kernel is small enough to inspect by hand, so the rules of
 logic were followed - but the kernel checks validity, not meaning, and it
 cannot tell an insight from a brute-force maze; a proof is settled only when
 it is surveyable. Sources are the verification extras (`Challenge.lean`,
-`comparator.json`, `scripts/PrintAxioms.lean`) plus the four receipts.
+`comparator.json`, `scripts/PrintAxioms.lean`) plus the three receipts
+(`meta.json`, `axioms.txt`, `comparator.txt`).
 Acceptance:
 
     python ingest.py && grep -c '^NO: ' parts/part-19.md    # = 6
     python verify.py --strict; echo exit=$?
 
-Files touched: `parts-map.json`, `parts/part-19.md`, `structure.md`, `plan.md`.
+Acceptance output (2026-12-06):
+
+    python ingest.py  ->  ingest: 797 filer · 10946 deklarasjoner · 0 deler uten kilder · skrev 19 parts/*.md
+    (Select-String -Path _adm\parts\part-19.md -Pattern '^NO: ' -CaseSensitive).Count  ->  6
+    python verify.py --strict  ->  verify: 9 checks · 0 FAIL · 0 PEND        exit=0
+        PASS V1  V2  V3  V4 (15 module path(s))  V5  V6  V7
+        PASS V8 (lake build ok (4.1s))   V9 (comparator not available (recorded))
+
+    (A case-insensitive match counts 7, because the part-19 front matter line
+    "no: Del VIII - ..." also matches `^NO: `; `grep` is case-sensitive, so the
+    acceptance value is 6.)
+
+Status (2026-12-06): **done.** The appendix ships as an ordinary subchapter -
+part 19, in the existing chapter `Del VIII - Verifikasjon` - so no new machinery
+was added and `content.py` was not touched. Its bilingual `NO:`/`EN:` prose lives
+in `_adm/parts/part-19.md`; `structure.md` now counts 19 subchapters. The PDF was
+rebuilt green: 163 pages (158 content), appendix title on p. 153 and "de Bruijn"
+on pp. 154 and 157; all 5 PDFs scan clean of em/en dash, exotic space, soft
+hyphen and zero-width marks.
+
+DEVIATION: `_adm/ingest.py` was also touched (a two-line fix). `parse_md()`
+recognised `## <slot>` only for the five names in `SLOTS`, so `## lede` left
+`cur = None` and its `NO:`/`EN:` lines were discarded - every hand-written lede
+was silently re-seeded on each ingest, contradicting the module docstring. The
+guard now also accepts `lede`. Without this, the appended lede text could not
+survive a rebuild.
+
+Files touched: `parts-map.json`, `parts/part-19.md`, `structure.md`, `plan.md`,
+`ingest.py` (2-line `parse_md()` fix).
 
 **P1 gate:** `verify.py` still exits 0; `book.md` has >= 1000 lines of index content.
 
@@ -842,3 +871,4 @@ Append one line per completed task:
 2026-12-06 · (tidy) · plan.md: deleted traceability-only stubs P1-5 [moved to P0-6] / P1-6 [moved to P0-7] (real work [x] at P0-6b/P0-7); P2-3 status paragraph now names two exceptions only ([!] P0-4b moot, [!] P1-3 dropped) · -
 2026-12-06 · (titles) · parts-map.json em dash 88->0, "The " 12->0, "Den " 0; content.py parts(ex) 8/8 MATCH part_groups groups; ingest 797 filer/10946 dekl./18 parts; compose 18 deler/1 advarsel; makebook pages 156; verify.py --strict 9 PASS/0 FAIL/0 PEND; PDF text EM/EN/soft-hyphen/ZW = 0 · -
 2026-12-06 · (dashes) · em/en dash + exotic space + soft-hyphen sweep: ingest._dash()/tables + write_md() net; rows()/mangler separators; compose.py 6 sites; makebook.py docstrings + _SPACES net; verify_lean.py 4 sites; lean/run.py; lean/demo.lean; _adm/index.html; content.py prose; structure.md 18; plan.md; scoped sweep 40 files 0 hits; ingest 797 filer/10946 dekl./18 parts; compose 18 deler/1 advarsel; makebook pages 156 (151 content); verify.py --strict 9 PASS/0 FAIL/0 PEND exit 0; 5 PDFs text-scan CLEAN · -
+2026-12-06 · P1-8 · appendix = part 19 in "Del VIII - Verifikasjon" (bilingual, authored in parts/part-19.md); parts-map part 19 + structure.md 19 subchapters; ingest 797 filer/10946 dekl./19 parts; grep -c '^NO: ' parts/part-19.md = 6; ingest.py parse_md() lede-preservation fix; compose 19 deler/1 advarsel; makebook pages 163 (158 content); verify.py --strict 9 PASS/0 FAIL/0 PEND exit 0; 5 PDFs CLEAN (title p.153, de Bruijn pp.154/157) · -

@@ -1,8 +1,7 @@
 # Riemann structure
 
-The 18 subchapters that carry the RiemannsHypotese book, one `###` per subchapter,
-followed by the map to the Lean sources (plan.md §6). The number *19* in earlier
-drafts counted the map's `Total` row; the map below is the 18 real subchapters.
+The 19 subchapters that carry the RiemannsHypotese book, one `###` per subchapter,
+followed by the map to the Lean sources (plan.md §6).
 
 ### 1 · Part I - Statements.lean / target interface
 ### 2 · Part I - Lib/General baseline types
@@ -22,6 +21,7 @@ drafts counted the map's `Total` row; the map below is the 18 real subchapters.
 ### 16 · Part VII - Main.lean closing proofs
 ### 17 · Part VIII - kernel / nanoda
 ### 18 · Part VIII - comparator + axiom audit
+### 19 · Part VIII - limits of verification
 
 ## Subchapter → source map (plan.md §6)
 
@@ -45,3 +45,4 @@ drafts counted the map's `Total` row; the map below is the 18 real subchapters.
 | VII | Main.lean closing proofs | `src/Main.lean` | Closing proofs of `riemannHypothesis` and the GRH theorems. |
 | VIII | kernel / nanoda | `_adm/upstream/Challenge.lean`, comparator, `_adm/verified/{meta.json,build.txt}` | Kernel and nanoda proof-term checking; the recorded build receipt (`meta.json`, `build.txt`). |
 | VIII | comparator + axiom audit | `comparator.json`, `scripts/PrintAxioms.lean`, `_adm/verified/{axioms.txt,comparator.txt}` | Comparator statement check and standard-axiom audit (`propext`, `Classical.choice`, `Quot.sound`); the recorded audit receipt. |
+| VIII | limits of verification | `Challenge.lean`, `comparator.json`, `scripts/PrintAxioms.lean`, `_adm/verified/{meta.json,axioms.txt,comparator.txt}` | What the kernel does not establish: kernel blindness, incompleteness, and surveyability. |

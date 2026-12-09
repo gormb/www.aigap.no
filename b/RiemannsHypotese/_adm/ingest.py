@@ -8,7 +8,7 @@ scripts/PrintAxioms.lean), indexes its module docstring (/-!), its declarations
 (theorem/lemma/def/abbrev/structure/class/instance/inductive) and their /-- docstrings,
 and writes, per part:
 
-    _adm/parts/part-01.md ... part-18.md     the editable descriptions (NO + EN + @auto)
+    _adm/parts/part-01.md ... part-19.md     the editable descriptions (NO + EN + @auto)
     _adm/generated/index.json                the machine index (for verify.py)
 
 The @auto blocks are recomputed from the source on every run; the NO:/EN: lines are
@@ -341,7 +341,7 @@ def parse_md(path):
             head["en"] = ln[4:]
             continue
         m = re.match(r"^## (\w+)", ln)
-        if m and m.group(1) in SLOTS:
+        if m and (m.group(1) == "lede" or m.group(1) in SLOTS):
             cur = m.group(1)
             out[cur] = {"no": "", "en": "", "auto": []}
             state = None

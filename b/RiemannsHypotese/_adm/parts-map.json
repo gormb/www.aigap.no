@@ -443,7 +443,6 @@
       "code": [],
       "receipts": [
         "meta.json",
-        "build.txt",
         "axioms.txt",
         "comparator.txt"
       ],
