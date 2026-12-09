@@ -1,7 +1,7 @@
 ---
 part: 18
-no: Del VIII — Comparator og aksiomrevisjon
-en: Part VIII — comparator + axiom audit
+no: Del VIII - Comparator og aksiomrevisjon
+en: Part VIII - comparator + axiom audit
 dirs: comparator.json, scripts/PrintAxioms.lean
 ---
 
@@ -42,8 +42,8 @@ teoremer i denne delen: 0
 END
 
 ## main
-NO: Hovedresultatet er det siterte comparator.json og de kjørbare kontrollene: maskinen, ikke en matematiker, har kontrollert beviset. Det er både styrken og begrensningen — kjernen leser ingen kommentarer.
-EN: The main result is the quoted comparator.json and the executable checks: a machine, not a mathematician, has checked the proof. That is both the strength and the limitation — the kernel reads no comments.
+NO: Hovedresultatet er det siterte comparator.json og de kjørbare kontrollene: maskinen, ikke en matematiker, har kontrollert beviset. Det er både styrken og begrensningen - kjernen leser ingen kommentarer.
+EN: The main result is the quoted comparator.json and the executable checks: a machine, not a mathematician, has checked the proof. That is both the strength and the limitation - the kernel reads no comments.
 AUTO
 # comparator.json
 {
@@ -73,9 +73,13 @@ import Main
 #print axioms LFunction_eq_zero_re
 #print axioms LFunction_eq_zero_re_of_isPrimitive
 # verified/axioms.txt
-— mangler axioms.txt (produced by P0-6b / CI lake run)
+'riemannHypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'riemannZeta_eq_zero_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LFunction_ne_zero_of_half_lt_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LFunction_eq_zero_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LFunction_eq_zero_re_of_isPrimitive' depends on axioms: [propext, Classical.choice, Quot.sound]
 # verified/comparator.txt
-— mangler comparator.txt (produced by P0-6b / CI lake run)
+comparator not available in this environment
 END
 
 ## deps

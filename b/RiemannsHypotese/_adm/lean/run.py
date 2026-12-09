@@ -4,7 +4,7 @@
     python lean/run.py
 
 Finds the Lean toolchain (matching lean-toolchain: v4.35.0) via $LEAN, elan, or PATH,
-runs `lean --version` and `lean demo.lean`, and writes lean/transcript.txt — the
+runs `lean --version` and `lean demo.lean`, and writes lean/transcript.txt, the
 execution record that ingest.py puts into the book. Nothing here is synthesised: if Lean
 is missing, the script says so and leaves the previous transcript untouched.
 """

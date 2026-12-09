@@ -1,4 +1,4 @@
-/* Life Demanded Death — book presentation (bldd) */
+/* Life Demanded Death - book presentation (bldd) */
 
 :root{
   --ink:#17140e;
@@ -74,6 +74,7 @@ header.top{
   padding:.5em .85em;cursor:pointer;margin-left:.4rem
 }
 .lang:hover{border-color:var(--bronze);color:var(--bronze)}
+html.embed header.top .brand{display:none}
 @media(max-width:760px){.top nav a.opt{display:none}}
 
 /* ---- masthead (the work) ---- */

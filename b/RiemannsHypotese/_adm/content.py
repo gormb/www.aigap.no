@@ -17,7 +17,7 @@ def P(no, en, code=None):
 def parts(ex):
     return [
         dict(
-            no="Del I — Grunnlaget", en="Part I — Foundations",
+            no="Del I - Grunnlaget", en="Part I - Foundations",
             lede=P(
                 "Her legges utsagnene og notasjonen fast: src/Statements.lean og Mathlibs "
                 "RiemannHypothesis, de tre aksiomene, og grunnlagstypene i Lib/General.",
@@ -43,13 +43,13 @@ def parts(ex):
                     ex["statements"]),
                 "supporting": P(
                     "Grunnlaget er tre aksiomer: propext, Classical.choice og Quot.sound. Dette er Leans "
-                    "standardaksiomer for ekstensjonalitet, utvalg og kvotienter — ikke matematiske "
+                    "standardaksiomer for ekstensjonalitet, utvalg og kvotienter, ikke matematiske "
                     "antakelser om primtall eller zeta-funksjonen. Utover dem bruker beviset bare "
                     "Mathlibs definisjoner. Filene Lib/Speed.lean og Lib/General/LinearAlgebra/Base.lean "
                     "setter simp-regler og instansprioriteter som gjelder for hele prosjektet; de legger "
                     "ikke til noe aksiom.",
                     "The foundation is three axioms: propext, Classical.choice and Quot.sound. These "
-                    "are Lean's standard axioms for extensionality, choice and quotients — not "
+                    "are Lean's standard axioms for extensionality, choice and quotients, not "
                     "mathematical assumptions about primes or the zeta function. Beyond them the proof "
                     "uses only Mathlib's definitions. The files Lib/Speed.lean and "
                     "Lib/General/LinearAlgebra/Base.lean set simp lemmas and instance priorities that "
@@ -93,7 +93,7 @@ def parts(ex):
                 "and the machine check. The premium edition adds the deep-dive notes."),
         ),
         dict(
-            no="Del II — Tallteori", en="Part II — Number Theory",
+            no="Del II - Tallteori", en="Part II - Number Theory",
             lede=P(
                 "Dirichlet-karakterer, primtall og multiplikative funksjoner, og bakgrunnsresultatene i "
                 "src/Lib som mangler i Mathlib: ClassField, Cyclotomic, GaloisRep og CM.",
@@ -147,7 +147,7 @@ def parts(ex):
                 "explicitly, because the functional equation only holds in the primitive form."),
         ),
         dict(
-            no="Del III — Analyse", en="Part III — Analysis",
+            no="Del III - Analyse", en="Part III - Analysis",
             lede=P(
                 "Komplekse tall, holomorfe funksjoner og de vekst- og avgrensningsestimatene beviset "
                 "trenger, samlet i src/Lib/Analytic og nabofilene.",
@@ -201,7 +201,7 @@ def parts(ex):
                 "explicitly."),
         ),
         dict(
-            no="Del IV — Riemanns zeta-funksjon", en="Part IV — The Riemann Zeta Function",
+            no="Del IV - Riemanns zeta-funksjon", en="Part IV - Riemann Zeta Function",
             lede=P(
                 "Riemanns zeta-funksjon og Dirichlet-L-funksjonene: definisjoner, konvergens og "
                 "Eulerprodukt, med objektene hentet fra Mathlib.",
@@ -251,7 +251,7 @@ def parts(ex):
                 "a library many others use too."),
         ),
         dict(
-            no="Del V — Analytisk fortsettelse", en="Part V — Analytic Continuation",
+            no="Del V - Analytisk fortsettelse", en="Part V - Analytic Continuation",
             lede=P(
                 "Fortsettelsen av ζ og L til hele planet, og funksjonalikningen: symmetrien som knytter "
                 "s til 1 − s, og som gjør halvplans-utsagnet ekvivalent med utsagnet om nullene.",
@@ -300,12 +300,12 @@ def parts(ex):
                 "zeros lie. That they are equivalent is a theorem, not a definition."),
         ),
         dict(
-            no="Del VI — Den kritiske stripa", en="Part VI — The Critical Strip",
+            no="Del VI - Kritisk stripe", en="Part VI - Critical Strip",
             lede=P(
                 "Halvplans- og stripeestimater, feilleddet primeError, de tre teoremene A, B og C, og "
-                "ulikheten (⋆) — hjertet av beviset.",
+                "ulikheten (⋆), som er kjernen i beviset.",
                 "Half-plane and strip estimates, the error term primeError, the three theorems A, B and "
-                "C, and the inequality (⋆) — the heart of the proof."),
+                "C, and the inequality (⋆), which is the heart of the proof."),
             slots={
                 "concepts": P(
                     "Den kritiske stripa er området 0 < Re s < 1. Inne i den ligger de ikke-trivielle "
@@ -354,7 +354,7 @@ def parts(ex):
                 "rest of the proof is only to read off what it means for the primes."),
         ),
         dict(
-            no="Del VII — Hovedteoremet", en="Part VII — The Main Theorem",
+            no="Del VII - Hovedteoremet", en="Part VII - Main Theorem",
             lede=P(
                 "Brolemmaene fra New til Statements, de fem teoremene i Main.lean, og New.grh. "
                 "Reduksjonen er gjort i New; Main.lean er bare oversettelsen.",
@@ -410,7 +410,7 @@ def parts(ex):
                 "than a long one."),
         ),
         dict(
-            no="Del VIII — Verifikasjon", en="Part VIII — Verification",
+            no="Del VIII - Verifikasjon", en="Part VIII - Verification",
             lede=P(
                 "Kjernen, nanoda, Comparator og aksiomrevisjonen: PrintAxioms.lean, Challenge.lean og "
                 "comparator.json. Det nærmeste man kommer en kvittering.",

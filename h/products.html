@@ -1,4 +1,48 @@
-<!DOCTYPE html>
+<!doctype html>
+<html lang=no>
+<head>
+<meta charset=utf-8>
+<meta name=viewport content="width=device-width,initial-scale=1">
+<title>Produkter / Products</title>
+<link rel=stylesheet href=base.css>
 <link rel=stylesheet href=d.css>
+<script>try{var _q=new URLSearchParams(location.search);var _l=(_q.get('lang')||_q.get('l')||localStorage.getItem('h.lang')||'').toLowerCase();if(_l==='en')document.documentElement.classList.add('en');if(self!==top)document.documentElement.classList.add('embed')}catch(e){}</script>
+</head>
 <body class=stack>
+
+<header class=top>
+<div class=bar>
+<a class=brand href="../h.html"><b>Gorm Braarvig</b><span class="no">Produkter</span><span class="en">Products</span></a>
+<nav>
+<button id="langBtn" class="lang" type="button" aria-label="Show in English">EN</button>
+</nav>
+</div>
+</header>
+
 <iframe src="https://aigap.no/?ckat"></iframe>
+
+<script>
+(function(){
+  var root=document.documentElement,btn=document.getElementById('langBtn');
+  function apply(lang,remember){
+    var en=lang==='en';
+    root.classList.toggle('en',en);
+    root.lang=en?'en':'no';
+    if(btn){
+      btn.textContent=en?'NO':'EN';
+      var lbl=en?'Vis på norsk':'Show in English';
+      btn.setAttribute('aria-label',lbl);
+      btn.setAttribute('title',lbl);
+    }
+    if(remember){try{localStorage.setItem('h.lang',lang)}catch(e){}}
+  }
+  var url=null;
+  try{var _q=new URLSearchParams(location.search);url=_q.get('lang')||_q.get('l')}catch(e){}
+  var saved=null;
+  try{saved=localStorage.getItem('h.lang')}catch(e){}
+  apply((url||saved||'no').toLowerCase(),false);
+  if(btn){btn.addEventListener('click',function(){apply(root.classList.contains('en')?'no':'en',true)})}
+})();
+</script>
+</body>
+</html>

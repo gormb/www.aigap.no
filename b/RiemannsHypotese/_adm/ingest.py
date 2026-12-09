@@ -55,8 +55,21 @@ def _src():
     sys.exit("ingest: fant ingen Lean-kilde (sett GRH_SRC)")
 
 
+_DASHES = {0x2012: "-", 0x2013: "-", 0x2014: "-", 0x2015: "-"}
+_SPACES = {0x00A0: " ", 0x2002: " ", 0x2003: " ", 0x2007: " ",
+           0x2009: " ", 0x200A: " ", 0x202F: " "}
+_INVIS = {0x00AD: None, 0x200B: None, 0x200C: None, 0x200D: None, 0xFEFF: None}
+
+
+def _dash(s):
+    """Drop the typographic characters an LLM leaves behind: em/en dash, exotic
+    spaces, soft hyphen, zero-width marks. U+2212 (minus sign) is left alone - it
+    is real math notation in Lean, not a dash."""
+    return s.translate({**_DASHES, **_SPACES, **_INVIS}) if s else s
+
+
 def _clean(s):
-    s = re.sub(r"\s+", " ", s).strip()
+    s = re.sub(r"\s+", " ", _dash(s)).strip()
     return s[:DOCW] + ("…" if len(s) > DOCW else "")
 
 
@@ -242,7 +255,7 @@ def auto_blocks(part, recs, src):
             for d in r["decls"]:
                 if d["kind"] in kinds and d["name"] not in seen:
                     seen.add(d["name"])
-                    out.append(f"{d['kind']:9s} {d['name']}" + (f"  — {d['doc']}" if d["doc"] else ""))
+                    out.append(f"{d['kind']:9s} {d['name']}" + (f"  - {d['doc']}" if d["doc"] else ""))
         return out
 
     # One line per source module, before the declaration list, so the reader
@@ -278,7 +291,7 @@ def code_blocks(part, src):
     for c in part.get("code", []):
         p = os.path.join(src, c["path"])
         if not os.path.isfile(p):
-            yield f"— mangler {c['path']}"
+            yield f"- mangler {c['path']}"
             continue
         text = open(p, encoding="utf-8", errors="replace").read().rstrip("\n")
         if "decl" in c:
@@ -297,7 +310,7 @@ def code_blocks(part, src):
             text = open(p, encoding="utf-8", errors="replace").read().rstrip("\n")
             yield f"# verified/{r}\n" + "\n".join(text.split("\n")[:40])
         else:
-            yield f"# verified/{r}\n— mangler {r} (produced by P0-6b / CI lake run)"
+            yield f"# verified/{r}\n- mangler {r} (produced by P0-6b / CI lake run)"
 
 
 def _find_decl(text, needle):
@@ -376,7 +389,7 @@ def write_md(path, part, seeded, blocks):
             lines += blocks[key]
             lines.append("END")
     with open(path, "w", encoding="utf-8") as fh:
-        fh.write("\n".join(lines) + "\n")
+        fh.write(_dash("\n".join(lines)) + "\n")
 
 
 def main():

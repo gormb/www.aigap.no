@@ -8,10 +8,10 @@ const grid=async()=>{const{data,error}=await (await db()).from('codes').select('
   if(error){gridEl.innerHTML=`<p class="exp">${error.message}</p>`;return}
   // used per code: unique devices that activated the code (premium_activate)
   const{data:usage}=await (await db()).from('usage').select('code_id,fingerprint').eq('event','premium_activate');
-  const useCount={};(usage||[]).forEach(u=>{const k=u.code_id||'—';(useCount[k]=useCount[k]||new Set()).add(u.fingerprint)});
+  const useCount={};(usage||[]).forEach(u=>{const k=u.code_id||'-';(useCount[k]=useCount[k]||new Set()).add(u.fingerprint)});
   gridEl.innerHTML=`<table><tr><th>code</th><th>book</th><th>emails</th><th>limit</th><th>usage</th><th>from</th><th>to</th><th>status</th><th></th></tr>`+(data||[]).map(r=>{
     const[c,label]=stat(r), used=useCount[r.code]?.size||0;
-    return `<tr><td>${r.code}</td><td>${r.book||'—'}</td><td>${(r.mails||'').split(',').filter(Boolean).map(m=>m.trim()).join('<br>')||'—'}</td>
+    return `<tr><td>${r.code}</td><td>${r.book||'-'}</td><td>${(r.mails||'').split(',').filter(Boolean).map(m=>m.trim()).join('<br>')||'-'}</td>
       <td>${r.use_limit??'∞'}</td><td class="${r.use_limit!=null&&used>=r.use_limit?'exp':'ok'}">${used}/${r.use_limit??'∞'}</td>
       <td>${(r.dtfrom||'').slice(0,16)}</td><td>${(r.dtto||'').slice(0,16)}</td>
       <td class="${c}">${label}</td>
@@ -37,8 +37,8 @@ const gridB=async()=>{const{data,error}=await (await db()).from('books').select(
   const st=u=>{const a=hist[u]||[];if(!a.length)return ['exp','aldri ok / tom logg'];const last=a[a.length-1];
     return last.k==='sync'?['ok','siste synk ok']:(a.some(x=>x.k==='sync')?['soon','siste synk feilet (tidligere ok)']:['exp','aldri ok'])};
   gridBEl.innerHTML=(data||[]).length?`<table><tr><th>book</th><th>deployed</th><th>prod</th><th>autosync from</th><th>autosync to</th><th>premCheck (s)</th><th></th></tr>`+data.map(r=>{const[c,tip]=st(r.book);
-    return `<tr><td>${r.book}</td><td>${r.deployed?`<a class="${c}" title="${tip}" href="https://aigap.no/b?book=${encodeURIComponent(r.deployed)}" target="_blank">${r.deployed}</a>`:'—'}</td><td>${r.prod?`<a href="${r.prod}" target="_blank">link</a>`:'—'}</td>
-      <td>${(r.dtautosyncfrom||'').slice(0,16)||'—'}</td><td>${(r.dtautosyncto||'').slice(0,16)||'—'}</td>
+    return `<tr><td>${r.book}</td><td>${r.deployed?`<a class="${c}" title="${tip}" href="https://aigap.no/b?book=${encodeURIComponent(r.deployed)}" target="_blank">${r.deployed}</a>`:'-'}</td><td>${r.prod?`<a href="${r.prod}" target="_blank">link</a>`:'-'}</td>
+      <td>${(r.dtautosyncfrom||'').slice(0,16)||'-'}</td><td>${(r.dtautosyncto||'').slice(0,16)||'-'}</td>
       <td>${r.premiumCheckInterval??60}</td>
       <td><button onclick="editB('${r.book}')">✎</button> <button onclick="bookLog('${r.book}')" title="siste synk">⏱</button> <button onclick="delB('${r.book}')">×</button></td></tr>`}).join('')+'</table>':'<p>(empty)</p>'}
 window.resetB=()=>{fB.reset()}
@@ -131,7 +131,7 @@ const radToken=async()=>{const{data,error}=await(await db()).from('cfg').select(
 const spCall=async(tok,path,opt={})=>{const r=await fetch('https://api.spotify.com/v1'+path,
     {...opt,headers:{Authorization:'Bearer '+tok,'Content-Type':'application/json',...(opt.headers||{})}});
   if(r.status===204)return null;const j=await r.json().catch(()=>({}));
-  if(!r.ok)throw new Error('spotify: '+((j.error&&j.error.message)||r.status)+(r.status===401?" — sett/oppdater cfg-raden id='spotify' med en gyldig access-token":''));return j};
+  if(!r.ok)throw new Error('spotify: '+((j.error&&j.error.message)||r.status)+(r.status===401?" - sett/oppdater cfg-raden id='spotify' med en gyldig access-token":''));return j};
 window.updateMusic=async(btn,book,variant)=>{ // opprett/oppdater Spotify-spillelista og r-raden i redir
   const host=btn&&btn.closest('.tcVarBody')
     ,box=(host&&host.querySelector('.tcVarMsg'))||(btn&&btn.closest('.tcBook')&&btn.closest('.tcBook').querySelector('.tcBookMsg'))||null
@@ -143,8 +143,8 @@ window.updateMusic=async(btn,book,variant)=>{ // opprett/oppdater Spotify-spille
     if(!sc)throw new Error('finner ingen .md-sidecar for '+(variant?`${book}/${variant}`:book));
     const songs=radSongs(sc.text),{uris,skip}=await radUris(songs);
     if(!songs.length)throw new Error('ingen 🎵-linjer i '+esc(sc.ed)+'-sidecaren');
-    if(!uris.length)throw new Error('ingen Spotify-spor kunne løses ('+(skip.slice(0,3).join('; ')||'—')+')');
-    show(`.md (${esc(sc.ed)}): ${songs.length} sanger, ${uris.length} spor${skip.length?`, ${skip.length} hoppet over`:''} — spotify …`);
+    if(!uris.length)throw new Error('ingen Spotify-spor kunne løses ('+(skip.slice(0,3).join('; ')||'-')+')');
+    show(`.md (${esc(sc.ed)}): ${songs.length} sanger, ${uris.length} spor${skip.length?`, ${skip.length} hoppet over`:''} - spotify …`);
     const tok=await radToken(),d=await db(),idRad=variant?radVarKey(variant):radBookKey(book);
     const{data:ex}=await d.from('redir').select('id,url').eq('id',idRad).maybeSingle();
     let pid=(ex&&/playlist\/([A-Za-z0-9]+)/.exec(ex.url||'')||[])[1],made=false;
@@ -167,9 +167,9 @@ const gridU=async()=>{const{data,error}=await (await db()).from('usage').select(
   if(!(data||[]).length){gridUEl.innerHTML='<p>(empty)</p>';return}
   const byBook={};
   (data||[]).forEach(r=>{(byBook[r.book||'(ingen bok)']=byBook[r.book||'(ingen bok)']||[]).push(r)});
-  const byCode=rows=>{const g={};rows.forEach(r=>{const k=r.codes?.code||r.code_id||'—';(g[k]=g[k]||[]).push(r)});return Object.entries(g)};
-  gridUEl.innerHTML=Object.entries(byBook).map(([b,rows])=>`<details><summary>📖 ${b} — ${rows.length}</summary>`+
-    byCode(rows).map(([c,cr])=>`<details style="margin-left:1.2em"><summary>🔑 ${c} — ${cr.length}</summary>`+
+  const byCode=rows=>{const g={};rows.forEach(r=>{const k=r.codes?.code||r.code_id||'-';(g[k]=g[k]||[]).push(r)});return Object.entries(g)};
+  gridUEl.innerHTML=Object.entries(byBook).map(([b,rows])=>`<details><summary>📖 ${b} - ${rows.length}</summary>`+
+    byCode(rows).map(([c,cr])=>`<details style="margin-left:1.2em"><summary>🔑 ${c} - ${cr.length}</summary>`+
       cr.map(r=>`<div style="margin-left:2em">${(r.created_at||'').slice(0,16)} · ${r.event||''} · p${r.page??''} · ${(r.fingerprint||'').slice(0,8)}</div>`).join('')
     +`</details>`).join('')+`</details>`).join('')};
 gridU();

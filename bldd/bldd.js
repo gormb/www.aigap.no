@@ -1,6 +1,7 @@
 /* Language switch for the presentation pages. Norwegian (Bokmål) is the default;
-   <html> carries class="en" for English. Choice is remembered per browser and can
-   be forced with ?lang=en / ?lang=no (useful in a mail to a publisher). */
+   <html> carries class="en" for English. Choice is remembered per browser in the
+   site-wide 'h.lang' key and can be forced with ?lang=en / ?lang=no or the shell's
+   ?l=EN / ?l=NO (useful in a mail to a publisher). */
 (function () {
   var root = document.documentElement;
 
@@ -14,13 +15,16 @@
       b.setAttribute('aria-label', en ? 'Vis på norsk' : 'Show in English');
       b.title = en ? 'Vis på norsk' : 'Show in English';
     }
-    if (remember) { try { localStorage.setItem('bldd.lang', lang); } catch (e) {} }
+    if (remember) { try { localStorage.setItem('h.lang', lang); } catch (e) {} }
   }
 
   var q = null;
-  try { q = new URLSearchParams(location.search).get('lang'); } catch (e) {}
+  try {
+    var _qs = new URLSearchParams(location.search);
+    q = (_qs.get('lang') || _qs.get('l') || '').toLowerCase();
+  } catch (e) {}
   var saved = null;
-  try { saved = localStorage.getItem('bldd.lang'); } catch (e) {}
+  try { saved = localStorage.getItem('h.lang'); } catch (e) {}
   apply(q === 'en' || q === 'no' ? q : (saved === 'en' ? 'en' : 'no'), false);
 
   var b = document.getElementById('langBtn');

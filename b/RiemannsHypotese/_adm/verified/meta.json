@@ -1,13 +1,13 @@
 {
-  "run_at": null,
-  "success": null,
-  "reason": "P0-6b not yet run",
-  "lean_version": "Lake version 5.0.0-src+611c117 (Lean version 4.36.0)",
-  "duration_s": null,
-  "cache_prebuilt": false,
+  "run_at": "2026-12-07T21:18:54",
+  "success": true,
+  "reason": "ok",
+  "lean_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+  "duration_s": 4.1,
+  "cache_prebuilt": true,
   "comparator_available": false,
   "estimated_lines": 112854,
   "estimated_files": 796,
-  "src": "D:\\doc\\grh-lean\\grh-compact",
+  "src": "/tmp/grh-lean/grh-compact",
   "detected_at": "2026-12-06T17:43:24"
 }

@@ -32,7 +32,7 @@ SLOW_FLAG = "--i-know-it-is-slow"
 def _src():
     """Resolve the Lean source tree.
 
-    $GRH_SRC is authoritative — on CI the workflow sets it to the freshly
+    $GRH_SRC is authoritative - on CI the workflow sets it to the freshly
     cloned grh-compact. The D:\\ developer clone is a Windows-only
     convenience fallback, so a Linux runner never resolves to a Windows
     path. Last resort: the vendored _adm/upstream.
@@ -249,7 +249,7 @@ def run(assume_slow_ok=False):
     print(f"  cache     : {'prebuilt' if cache_prebuilt else 'cold'}")
     print(f"  comparator: {'available' if comparator_available else 'unavailable'}")
 
-    # (0) Mathlib cache — the documented fast path. Best-effort: a project
+    # (0) Mathlib cache - the documented fast path. Best-effort: a project
     # without a Mathlib cache dependency may legitimately fail here.
     code, out = _run([lake, "exe", "cache", "get"], cwd=src, timeout=3600)
     print(f"  lake exe cache get exit={code} "
@@ -271,13 +271,13 @@ def run(assume_slow_ok=False):
                  "comparator_available": comparator_available,
                  "src": src})
 
-    # (b) a failed build is the one hard failure — build.txt is the evidence.
+    # (b) a failed build is the one hard failure - build.txt is the evidence.
     if code != 0:
         meta.update({"success": False, "reason": "lake build failed"})
         _write_meta(meta)
         sys.exit(1)
 
-    # (c) axiom audit — recorded, but a failure here is evidence, not a gate.
+    # (c) axiom audit - recorded, but a failure here is evidence, not a gate.
     axioms_rel = os.path.join("scripts", "PrintAxioms.lean")
     if os.path.isfile(os.path.join(src, axioms_rel)):
         acode, aout = _run([lake, "env", "lean", axioms_rel], cwd=src)

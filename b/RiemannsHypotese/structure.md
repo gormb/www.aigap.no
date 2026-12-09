@@ -4,24 +4,24 @@ The 18 subchapters that carry the RiemannsHypotese book, one `###` per subchapte
 followed by the map to the Lean sources (plan.md §6). The number *19* in earlier
 drafts counted the map's `Total` row; the map below is the 18 real subchapters.
 
-### 1 · Part I — Statements.lean / target interface
-### 2 · Part I — Lib/General baseline types
-### 3 · Part II — arithmetic, primes, multiplicative
-### 4 · Part II — Dirichlet characters, bounds
-### 5 · Part II — Stepanov / theta-lift arithmetic
-### 6 · Part III — complex analysis, norms
-### 7 · Part III — growth/integral estimates
-### 8 · Part IV — zeta / L setup
-### 9 · Part IV — Euler products, properties
-### 10 · Part V — continuation of ζ and L
-### 11 · Part V — functional equations
-### 12 · Part VI — strip / half-plane bounds
-### 13 · Part VI — OneSidedBound
-### 14 · Part VI — MainInequality
-### 15 · Part VII — bridge lemmas
-### 16 · Part VII — Main.lean closing proofs
-### 17 · Part VIII — kernel / nanoda
-### 18 · Part VIII — comparator + axiom audit
+### 1 · Part I - Statements.lean / target interface
+### 2 · Part I - Lib/General baseline types
+### 3 · Part II - arithmetic, primes, multiplicative
+### 4 · Part II - Dirichlet characters, bounds
+### 5 · Part II - Stepanov / theta-lift arithmetic
+### 6 · Part III - complex analysis, norms
+### 7 · Part III - growth/integral estimates
+### 8 · Part IV - zeta / L setup
+### 9 · Part IV - Euler products, properties
+### 10 · Part V - continuation of ζ and L
+### 11 · Part V - functional equations
+### 12 · Part VI - strip / half-plane bounds
+### 13 · Part VI - OneSidedBound
+### 14 · Part VI - MainInequality
+### 15 · Part VII - bridge lemmas
+### 16 · Part VII - Main.lean closing proofs
+### 17 · Part VIII - kernel / nanoda
+### 18 · Part VIII - comparator + axiom audit
 
 ## Subchapter → source map (plan.md §6)
 
@@ -43,5 +43,5 @@ drafts counted the map's `Total` row; the map below is the 18 real subchapters.
 | VI | MainInequality | `src/New/Main.lean` (`star_inequality`) | The main inequality, `star_inequality`. |
 | VII | bridge lemmas | `src/New/Endgame/**`, `src/New/Data/**` | Bridge lemmas from the New reduction to the strip/half-plane claims. |
 | VII | Main.lean closing proofs | `src/Main.lean` | Closing proofs of `riemannHypothesis` and the GRH theorems. |
-| VIII | kernel / nanoda | `_adm/upstream/Challenge.lean`, comparator | Kernel and nanoda proof-term checking. |
-| VIII | comparator + axiom audit | `comparator.json`, `scripts/PrintAxioms.lean` | Comparator statement check and standard-axiom audit (`propext`, `Classical.choice`, `Quot.sound`). |
+| VIII | kernel / nanoda | `_adm/upstream/Challenge.lean`, comparator, `_adm/verified/{meta.json,build.txt}` | Kernel and nanoda proof-term checking; the recorded build receipt (`meta.json`, `build.txt`). |
+| VIII | comparator + axiom audit | `comparator.json`, `scripts/PrintAxioms.lean`, `_adm/verified/{axioms.txt,comparator.txt}` | Comparator statement check and standard-axiom audit (`propext`, `Classical.choice`, `Quot.sound`); the recorded audit receipt. |

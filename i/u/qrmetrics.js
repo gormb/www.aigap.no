@@ -1,4 +1,4 @@
-// QR "how much of the hole really erases" metric — measured from the real
+// QR "how much of the hole really erases" metric - measured from the real
 // codeword layout of the ISO/IEC 18004 standard, using the exact RS block table
 // and placement order of the qrcode-generator lib (MIT) already on this page.
 //

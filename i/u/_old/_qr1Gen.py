@@ -2,7 +2,7 @@
 """_qr1Gen.py - write the small clean hole-0 `.qr1.png` for every QR code.
 
 Each `.qr1.png` is a clean full QR (NO baked white centre, NO art) encoding
-`https://aigap.no/<base>` — the homepage overlays the cover art on it later.
+`https://aigap.no/<base>` - the homepage overlays the cover art on it later.
 Borderless 1-bit at the smallest version that fits the payload (tiny file).
 
 Usage (from i/):  python3 _qr1Gen.py

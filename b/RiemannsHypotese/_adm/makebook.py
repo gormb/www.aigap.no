@@ -9,6 +9,7 @@ five analytical slots as sub chapters under each of the eight parts. Fonts encod
 aigap tiers (Garamond = common, EB Garamond = premium, Calibri = free); the last four
 pages of ABook.pdf are appended as the template block the aigap pipeline looks for.
 """
+import hashlib
 import os
 import shutil
 import subprocess
@@ -140,18 +141,27 @@ def _font_path(tier, italic):
 
 
 def font(tier, lang):
-    """Regular font for Norwegian, italic for English — as in LifeDemandedDeath."""
+    """Regular font for Norwegian, italic for English - as in LifeDemandedDeath."""
     key = (tier, lang)
     if key not in _font_cache:
         _font_cache[key] = pymupdf.Font(fontfile=_font_path(tier, lang == "en"))
     return _font_cache[key]
 
 
+_DASHES = str.maketrans({"\u2012": "-", "\u2013": "-", "\u2014": "-", "\u2015": "-"})
+_SPACES = str.maketrans({c: " " for c in "\u00a0\u2002\u2003\u2007\u2009\u200a\u202f"})
+_INVISIBLE = dict.fromkeys(map(ord, "\u00ad\u200b\u200c\u200d\ufeff"))
+
+
 def sanitize(s):
     """Garamond lacks U+1D400-U+1D7FF (math alphanumerics: U, B, z, G, F...).
-    NFKD turns each into its plain base letter, which the font does render."""
-    return "".join(unicodedata.normalize("NFKD", c) if 0x1D400 <= ord(c) <= 0x1D7FF else c
-                   for c in s)
+    NFKD turns each into its plain base letter, which the font does render.
+    Long dashes become a plain hyphen, exotic spaces a plain space, and soft/invisible
+    breakers are dropped, so no title or paragraph can be split by a character that is
+    not a real space."""
+    s = "".join(unicodedata.normalize("NFKD", c) if 0x1D400 <= ord(c) <= 0x1D7FF else c
+                for c in s)
+    return s.translate(_DASHES).translate(_SPACES).translate(_INVISIBLE)
 
 
 def wrap(f, text, size, maxw=MAXW):
@@ -222,12 +232,14 @@ class Builder:
         self.y = {"no": y, "en": y}
 
     def draw_c(self, lang, x, y, text, size, tier="common"):
+        text = sanitize(text)
         f = font(tier, lang)
         for i, ln in enumerate(wrap(f, text, size)):
             self.tw.append((x - f.text_length(ln, size) / 2, y + i * size * 1.15), ln,
                            font=f, fontsize=size)
 
     def draw_l(self, lang, x, y, text, size, lead, tier="common"):
+        text = sanitize(text)
         f = font(tier, lang)
         for ln in wrap(f, text, size):
             self.tw.append((x, y), ln, font=f, fontsize=size)
@@ -244,7 +256,7 @@ class Builder:
     def cover(self):
         self.new_page()
         self.draw_c("no", NO_CX, 54.7, "Riemannhypotesen", 30)
-        self.draw_c("en", EN_CX, 52.9, "The Riemann Hypothesis", 30)
+        self.draw_c("en", EN_CX, 52.9, "Riemann Hypothesis", 30)
         self.draw_c("no", NO_CX, 92, "Systemstøtte for beviset i Lean 4", 12)
         self.draw_c("en", EN_CX, 92, "System support for the proof in Lean 4", 12)
         self.draw_l("no", NO_X, 150,
@@ -290,6 +302,8 @@ class Builder:
                 self.paragraph("en", e)
                 if code:
                     self.code_block(code)
+                    self.y["no"] += PGAP
+                    self.y["en"] += PGAP
                 if key == "main" and part.get("prem"):
                     self.paragraph("no", part["prem"][0], tier="prem")
                     self.paragraph("en", part["prem"][1], tier="prem")
@@ -322,7 +336,7 @@ class Builder:
 
 
 def extract(pdf):
-    """Four .md sidecars, four edition PDFs and the poster .jpg — the repo's own
+    """Four .md sidecars, four edition PDFs and the poster .jpg - the repo's own
     pipeline (sync-books.py) so a variant gets exactly the usual shape."""
     import importlib.util
     spec = importlib.util.spec_from_file_location(
@@ -359,8 +373,12 @@ def main():
     tpl.close()
     b.doc.set_metadata({"title": "Riemannhypotesen; The Riemann Hypothesis",
                         "author": "Levent Alpöge, with Claude; systemstøtte by aigap.no"})
+    # Deterministic /ID: write both trailer elements ourselves and tell save() not
+    # to regenerate them, so two builds of the same sources produce identical bytes.
+    doc_id = hashlib.md5(b"riemann-verified-2026").hexdigest()
+    b.doc.xref_set_key(-1, "ID", "[<%s> <%s>]" % (doc_id, doc_id))
     os.makedirs(BOOK, exist_ok=True)
-    b.doc.save(OUT_PDF, garbage=4, deflate=True)
+    b.doc.save(OUT_PDF, garbage=4, deflate=True, no_new_id=True)
     b.doc.close()
     doc = pymupdf.open(OUT_PDF)
     fonts = {}

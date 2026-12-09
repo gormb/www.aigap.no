@@ -1,13 +1,13 @@
 ---
 part: 13
-no: Del VI — OneSidedBound (ensidig kriterium)
-en: Part VI — OneSidedBound
+no: Del VI - OneSidedBound (ensidig kriterium)
+en: Part VI - OneSidedBound
 dirs: src/New/Endgame/OneSidedCriterion.lean
 ---
 
 ## lede
-NO: Halvplans- og stripeestimater, feilleddet primeError, de tre teoremene A, B og C, og ulikheten (⋆) — hjertet av beviset.
-EN: Half-plane and strip estimates, the error term primeError, the three theorems A, B and C, and the inequality (⋆) — the heart of the proof.
+NO: Halvplans- og stripeestimater, feilleddet primeError, de tre teoremene A, B og C, og ulikheten (⋆), som er kjernen i beviset.
+EN: Half-plane and strip estimates, the error term primeError, the three theorems A, B and C, and the inequality (⋆), which is the heart of the proof.
 
 ## concepts
 NO: Underdelen er én fil (99 linjer, 3 deklarasjoner) uten egne definisjoner i @auto; kriteriet uttrykkes gjennom lemmaene, ikke gjennom nye grunnbegreper.
@@ -23,9 +23,9 @@ EN: The supporting lemmas are the three lemmas here: entireL_ne_zero_of_primeErr
 AUTO
 src/New/Endgame/OneSidedCriterion.lean  (99L)  A good second scale in every long window. If E and E' are O(e^v) and their transforms∫E(…
 lemmaer i denne delen: 3
-  lemma     entireL_ne_zero_of_primeError_le  — One-sided criterion: let β > 1/2 and a be a unit mod M such that every prime d ≡ a is ≡ …
-  lemma     IsPolar.eventually_moment_le  — For polar E, all R > 3 close to 3 and then all large t: |E(v)| ≤ t e^v for v ≥ 0, and fo…
-  lemma     IsPolar.exists_window_sub_mul_le  — If E and E' are polar (`IsPolar`), then for all large t and every X in [0, e^t] there is…
+  lemma     entireL_ne_zero_of_primeError_le  - One-sided criterion: let β > 1/2 and a be a unit mod M such that every prime d ≡ a is ≡ …
+  lemma     IsPolar.eventually_moment_le  - For polar E, all R > 3 close to 3 and then all large t: |E(v)| ≤ t e^v for v ≥ 0, and fo…
+  lemma     IsPolar.exists_window_sub_mul_le  - If E and E' are polar (`IsPolar`), then for all large t and every X in [0, e^t] there is…
 END
 
 ## intermediate
@@ -37,8 +37,8 @@ teoremer i denne delen: 0
 END
 
 ## main
-NO: Hovedresultatet er lemmaet entireL_ne_zero_of_primeError_le: hvis feilleddet er lite nok, forsvinner ikke L-funksjonen — det ensidige kriteriet som hovedulikheten bygger på.
-EN: The main result is the lemma entireL_ne_zero_of_primeError_le: if the error term is small enough, the L-function does not vanish — the one-sided criterion the main inequality rests on.
+NO: Hovedresultatet er lemmaet entireL_ne_zero_of_primeError_le: hvis feilleddet er lite nok, forsvinner ikke L-funksjonen - det ensidige kriteriet som hovedulikheten bygger på.
+EN: The main result is the lemma entireL_ne_zero_of_primeError_le: if the error term is small enough, the L-function does not vanish - the one-sided criterion the main inequality rests on.
 AUTO
 # src/New/Endgame/OneSidedCriterion.lean
 import New.Endgame.PrimeError
@@ -48,7 +48,7 @@ import Lib.Analytic.QuadraticTwist.ZeroFreeTwist
 ∫E(v)e^((1−s)v)dv continue with no pole in Re s ≥ 1, then for large t and any X in [0, e^t] some u
 in [t, t²] has E(u) − X E'(u) ≤ e^(−t), which replaces a pointwise prime number theorem in
 progressions when the second scale of (⋆) is chosen. Localised one-sided bounds and sign changes for
-prime-sum errors are known. Related work: Pintz, On the sign changes of π(x) − li(x), 1976–78;
+prime-sum errors are known. Related work: Pintz, On the sign changes of π(x) − li(x), 1976-78;
 Kaczorowski, On sign-changes in the remainder-term of the prime-number formula, 1984.
 
 One-sided bound for non-split primes gives a zero-free half-plane. If β > 1/2 and, for every prime d
@@ -56,8 +56,8 @@ of a unit class mod M forcing d ≡ 7 mod 8, the normalised error at x in the we
 primes ≡ 1 mod M not split in Q(√−d) is eventually ≤ x^(β−1), then L(s,χ) has no zero in Re s > β
 for χ mod M, and this takes (⋆) to GRH. It is known that a one-sided bound for a weighted sum over
 primes 1 mod q gives a zero-free half-plane if there are no real zeros. Related work: M. Suzuki, On
-variants of Chebyshev's conjecture, arXiv 2411.07436, 2024; Montgomery–Vaughan, Multiplicative
-Number Theory I, §15.1–15.2, 2007; Landau, Über einen Satz von Tschebyschef, 1905.
+variants of Chebyshev's conjecture, arXiv 2411.07436, 2024; Montgomery-Vaughan, Multiplicative
+Number Theory I, §15.1-15.2, 2007; Landau, Über einen Satz von Tschebyschef, 1905.
 
 This file: One-sided bound gives a zero-free half-plane; small value in every long window. -/
 

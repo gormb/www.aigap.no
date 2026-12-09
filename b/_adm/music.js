@@ -1,4 +1,4 @@
-// adm; musikk / Spotify — se music.html.
+// adm; musikk / Spotify - se music.html.
 // Alt går mot Supabase (db.js → SUPABASE, same publike site-nøkkel som resten av adm).
 let _db;
 const db=()=>_db||(_db=import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js/+esm').then(m=>m.createClient(SUPABASE.url,SUPABASE.publishableKey))); // single client (avoid "Multiple GoTrueClient instances")
@@ -52,7 +52,7 @@ window.testToken=async btn=>{btn.disabled=true;msg('sMsg','tester …');
     const r=await fetch('https://api.spotify.com/v1/search?type=track&limit=1&q=aigap',{headers:{Authorization:'Bearer '+tok}});
     const j=await r.json().catch(()=>({}));
     if(!r.ok)throw new Error((j.error&&j.error.message)||r.status);
-    msg('sMsg','OK — '+(j.tracks&&j.tracks.items&&j.tracks.items[0]?('“'+j.tracks.items[0].name+'”'):'svar mottatt'));
+    msg('sMsg','OK - '+(j.tracks&&j.tracks.items&&j.tracks.items[0]?('“'+j.tracks.items[0].name+'”'):'svar mottatt'));
   }catch(err){msg('sMsg','feil: '+err.message,1)}
   finally{btn.disabled=false}};
 
@@ -70,8 +70,8 @@ window.drawR=()=>{const k=rQ.value.trim().toLowerCase();
   const rows=RROWS.filter(r=>!k||[r.id,r.desc,r.url].some(v=>String(v??'').toLowerCase().includes(k)));
   document.getElementById('gridR').innerHTML=rows.length?`<table><tr><th>id</th><th>tittel</th><th>spotify</th><th>sort</th><th>present</th><th></th></tr>`+
     rows.map(r=>`<tr><td>${esc(r.id)}</td><td>${esc(r.desc)}</td>
-      <td>${r.url?`<a href="${esc(r.url)}" target="_blank">${esc(r.url)}</a>`:'—'}</td>
-      <td>${r.sort??'—'}</td><td>${esc(r.present)||'—'}</td>
+      <td>${r.url?`<a href="${esc(r.url)}" target="_blank">${esc(r.url)}</a>`:'-'}</td>
+      <td>${r.sort??'-'}</td><td>${esc(r.present)||'-'}</td>
       <td>${r.id?`<a href="https://aigap.no/${esc(r.id)}" target="_blank" title="shortlenke">↗</a> `:''}<button onclick="editR('${q(r.id)}')">✎</button> <button onclick="delR('${q(r.id)}')">×</button></td></tr>`).join('')+'</table>'
     :'<p>(ingen radioer)</p>'};
 window.resetR=()=>{fR.reset()};

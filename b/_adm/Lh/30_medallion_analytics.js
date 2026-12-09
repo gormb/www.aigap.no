@@ -8,7 +8,7 @@ const T=rows=>rows.length?`<table><tr>${Object.keys(rows[0]).map(k=>`<th>${k}</t
 const kpi=(l,v)=>`<div style="display:inline-block;min-width:9rem;margin-right:1rem;padding:.6rem;border:1px solid #ddd;border-radius:6px"><div style="font-size:1.6rem;font-weight:700">${v}</div><div style="color:#666">${l}</div></div>`;
 
 async function goldQ(table,opt){ // check if the public view is available
-  try{return await gold(table,opt)}catch(e){$('note').innerHTML=`<p class="exp">⚠️ Kunne ikke lese <b>${table}</b> — ${esc(e.message)}</p><p>Kjør deploy på nytt (Copy all → Run) så public.ga_*-viewene opprettes.</p>`;return null}
+  try{return await gold(table,opt)}catch(e){$('note').innerHTML=`<p class="exp">⚠️ Kunne ikke lese <b>${table}</b> - ${esc(e.message)}</p><p>Kjør deploy på nytt (Copy all → Run) så public.ga_*-viewene opprettes.</p>`;return null}
 }
 
 async function load(){
@@ -45,11 +45,11 @@ async function drillRender(){
   const readers={};(data||[]).forEach(r=>{const k=r.fingerprint||'ukjent';(readers[k]=readers[k]||{pages:new Set(),last:r.created_at}).pages.add(r.page);if(r.created_at>readers[k].last)readers[k].last=r.created_at});
   const list=Object.entries(readers).map(([fp,x])=>({fp,pages:x.pages.size,last:x.last})).sort((a,b)=>b.pages-a.pages);
   const rows=list.map(r=>`<tr><td style="font-family:monospace;font-size:.78rem">${esc(r.fp)}</td><td>${r.pages}</td><td>${(r.last||'').slice(0,16)}</td><td><button onclick="drillFp('${esc(r.fp)}')">sider ▸</button></td></tr>`).join('');
-  let inner=`<p><button onclick="drillClose()">✕ lukk</button> <b>${esc(_book)}</b> — ${list.length} lesere`;
+  let inner=`<p><button onclick="drillClose()">✕ lukk</button> <b>${esc(_book)}</b> - ${list.length} lesere`;
   if(!_fp)inner+=`<table><tr><th>fingerprint</th><th>unike sider</th><th>sist sett</th><th></th></tr>${rows}</table>`;
   else{
     const fpEvents=(data||[]).filter(r=>(r.fingerprint||'ukjent')===_fp).sort((a,b)=>a.created_at<b.created_at?-1:1);
-    inner+=`<p><button onclick="drillBack()">← tilbake</button> leser <b style="font-family:monospace">${esc(_fp)}</b> — ${fpEvents.length} sidebesøk`;
+    inner+=`<p><button onclick="drillBack()">← tilbake</button> leser <b style="font-family:monospace">${esc(_fp)}</b> - ${fpEvents.length} sidebesøk`;
     inner+=`<table><tr><th>side</th><th>tidspunkt</th></tr>${fpEvents.map(r=>`<tr><td>${r.page}</td><td>${(r.created_at||'').slice(0,16)}</td></tr>`).join('')}</table>`;
   }
   d.innerHTML=inner;

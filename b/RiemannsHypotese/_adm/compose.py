@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Read _adm/parts/*.md (produced by ingest.py, edited by hand) into the structure the
-layout expects, and write _adm/generated/book.md — the whole book as one Markdown file.
+layout expects, and write _adm/generated/book.md - the whole book as one Markdown file.
 
     python compose.py       # prints a short summary
 
@@ -60,7 +60,7 @@ def _parse(path):
 def parts():
     files = sorted(glob.glob(os.path.join(PARTS, "part-*.md")))
     if not files:
-        sys.exit("compose: ingen parts/*.md — kjør ingest.py først")
+        sys.exit("compose: ingen parts/*.md - kjør ingest.py først")
     out = []
     warned = 0
     for f in files:
@@ -88,7 +88,7 @@ def parts():
 
 
 def book_md(ps):
-    lines = ["# Riemannhypotesen — The Riemann Hypothesis", ""]
+    lines = ["# Riemannhypotesen - Riemann Hypothesis", ""]
     for p in ps:
         lines += [f"## {p['no']}", "", f"*{p['en']}*", ""]
         if p["lede"][0]:
@@ -111,10 +111,10 @@ def appendix():
     """Markdown appendix: every indexed file and declaration (kind, name, docstring)."""
     path = os.path.join(GEN, "index.json")
     if not os.path.exists(path):
-        print(f"  ADVARSEL: mangler {path} — hopper over vedlegg")
+        print(f"  ADVARSEL: mangler {path} - hopper over vedlegg")
         return []
     idx = json.load(open(path, encoding="utf-8"))
-    lines = ["## Vedlegg — The Lean index", "",
+    lines = ["## Vedlegg - Lean index", "",
              f"{idx['counts']['files']} filer · {idx['counts']['lines']} linjer · "
              f"{idx['counts']['decls']} deklarasjoner.", "",
              "| fil | linjer | deklarasjoner |", "| --- | --- | --- |"]
@@ -131,6 +131,21 @@ def appendix():
     return lines
 
 
+def crossref():
+    """Markdown cross-reference: every declaration as `name -> file path`."""
+    path = os.path.join(GEN, "index.json")
+    if not os.path.exists(path):
+        print(f"  ADVARSEL: mangler {path} - hopper over kryssreferanse")
+        return []
+    idx = json.load(open(path, encoding="utf-8"))
+    lines = ["## Cross-reference", "", "| navn | fil |", "| --- | --- |"]
+    for f in idx["files"]:
+        for d in f["decls"]:
+            _, _, name = d.partition(":")
+            lines.append(f"| `{name.replace('|', '/')}` | `{f['path']}` |")
+    return lines
+
+
 def main():
     ps = parts()
     os.makedirs(GEN, exist_ok=True)
@@ -138,6 +153,9 @@ def main():
     app = appendix()
     if app:
         md += "\n".join(app) + "\n"
+    ref = crossref()
+    if ref:
+        md += "\n".join(ref) + "\n"
     with open(os.path.join(GEN, "book.md"), "w", encoding="utf-8") as fh:
         fh.write(md)
     print(f"compose: {len(ps)} deler -> generated/book.md")

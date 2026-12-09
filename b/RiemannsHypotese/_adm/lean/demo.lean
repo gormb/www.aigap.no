@@ -1,5 +1,5 @@
 /-
-  Lean 4 demo — the language, the kernel, and the three axioms.
+  Lean 4 demo - the language, the kernel, and the three axioms.
   Self-contained: imports nothing, needs no Mathlib.
 
       lean demo.lean

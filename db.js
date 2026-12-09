@@ -7,7 +7,7 @@ window.logVisit=(k,u)=>{
   fetch(SUPABASE.url+"/rest/v1/log",{method:"POST",keepalive:true,headers:{apikey:SUPABASE.publishableKey,'Authorization':'Bearer '+SUPABASE.publishableKey,'Content-Type':'application/json'},body:JSON.stringify({k,u,d})}).catch(()=>{})
 }
 
-// Supabase helpers (window.db) — PostgREST REST.
+// Supabase helpers (window.db) - PostgREST REST.
 window.db = {
   h() {
     return { apikey: SUPABASE.publishableKey, 'Authorization': 'Bearer ' + SUPABASE.publishableKey, 'Content-Type': 'application/json' };
@@ -99,7 +99,7 @@ window.db = {
       return { ok: false }; // full → ask for code again
     } catch (e) { return { ok: false, reason: 'connection', error: e?.message }; }
   },
-  // Premium recheck interval (s) for a book — default 60.
+  // Premium recheck interval (s) for a book - default 60.
   async bookInterval(book) {
     if (!SUPABASE || SUPABASE.url.includes('YOUR-')) return 60;
     try {

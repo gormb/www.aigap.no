@@ -47,7 +47,7 @@ Neurodiversity. Artist soul with or without art. Without the symptoms but with t
 "At your service, dear." She knows I'm lying. I don't know it. I'm going to spend the whole day thinking about how to fix the broken wardrobe.
 Add an extra plank? Glue? In that case, with what type of glue?
 Hammer in a nail? Screw in a screw? With a drill?
-"You're a compulsive perfectionist," she says—angry, because the planning is taking more time than fixing the wardrobe would, no matter how it's done.
+"You're a compulsive perfectionist," she says-angry, because the planning is taking more time than fixing the wardrobe would, no matter how it's done.
 The whole repair is procrastination away from what I really ought to be doing. Finishing the renovation plan for the cabin.
 "I like to procrastinate," I say. "Good for me. They can't take it at work." At home, I let the wild animal loose.
 #### p. 11
@@ -79,10 +79,10 @@ Is that how it goes when the brain gets bored?
 #### p. 15
 ### The Dream's Last Episode
 🎵 [Video Killed the Radio Star;The Buggles](https://aigap.no/mvkr)
-At 14, I flew over the edge of the jump with a successful takeoff. Then down—and the landing slope was shaped like the letter "L": straight down, then straight out. Might as well have jumped off the top of the Postgiro building with skis on my feet.
+At 14, I flew over the edge of the jump with a successful takeoff. Then down-and the landing slope was shaped like the letter "L": straight down, then straight out. Might as well have jumped off the top of the Postgiro building with skis on my feet.
 How did I get here? Many times I had dreamed of ski jumping.
 The day before, I had jumped and broken my grandfather's old jumping skis in a homemade ski jump with a telemark landing at thirteen meters.
-In the evening, I further developed "skifly," the ski jumping game I programmed in Basic on the Spectravideo 328. Theoretically, one could jump 208 meters—17 meters longer than the current world record. That was theoretical; the record in the game was 198 meters with three times 19 in style. 172 points. My little brother and I had played the night
+In the evening, I further developed "skifly," the ski jumping game I programmed in Basic on the Spectravideo 328. Theoretically, one could jump 208 meters-17 meters longer than the current world record. That was theoretical; the record in the game was 198 meters with three times 19 in style. 172 points. My little brother and I had played the night
 #### p. 16
 before. In the game, it was tuned for how long one should lie still before leaning forward for perfect drift, and it was tested. Ski jumping in reality, with a game, and now in a dream.
 The fine dream had become a nightmare. Enough jumping. Spring was on its way, and it was time to start jogging; I looked forward to making computer games for athletics.

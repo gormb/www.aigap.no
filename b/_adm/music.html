@@ -2,7 +2,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>adm — musikk / Spotify</title>
+<title>adm - musikk / Spotify</title>
 <link rel="icon" href="../_r/aigap.webp">
 
 <script src="https://aigap.no/db.js?v=8"></script>
@@ -10,7 +10,7 @@
 </head>
 <body>
 <h3>adm; musikk · Spotify &nbsp;<a href="index.html">← adm</a> · <a href="../_r/music.html">sanger ✎</a> · <a href="../_r/">leseren ↗</a></h3>
-<p class="tcHint">Alt musikken i bøkene drives av Spotify. Her settes app-nøklene opp, <b>radioene</b> (<code>public.redir</code>-rader i gruppa <b>Radio</b>, id-er som alltid starter med <code>r</code> — <code>rldd</code>, <code>rlddinnovki</code> …) vedlikeholdes, leser-innlogginga settes opp, og <b>basm</b> (UE5.9-WASM-bygget) får musikklaget sitt.</p>
+<p class="tcHint">Alt musikken i bøkene drives av Spotify. Her settes app-nøklene opp, <b>radioene</b> (<code>public.redir</code>-rader i gruppa <b>Radio</b>, id-er som alltid starter med <code>r</code> - <code>rldd</code>, <code>rlddinnovki</code> …) vedlikeholdes, leser-innlogginga settes opp, og <b>basm</b> (UE5.9-WASM-bygget) får musikklaget sitt.</p>
 
 <!-- =================================================================
      1. Spotify-app / nøkler / token
@@ -32,7 +32,7 @@
       <td>redirect uri <input id="s_redir" style="width:26em"></td>
     </tr>
     <tr>
-      <td>client secret <input id="s_secret" type="password" placeholder="lagres i cfg — se advarsel" style="width:22em"></td>
+      <td>client secret <input id="s_secret" type="password" placeholder="lagres i cfg - se advarsel" style="width:22em"></td>
       <td>access token <input id="s_tok" placeholder="lim inn, eller bruk «Hent token»" style="width:26em"></td>
     </tr>
     <tr>
@@ -52,9 +52,9 @@
 </form>
 <details>
 <summary>⚠️ Om client secret i en offentlig tabell</summary>
-<p class="tcHint">Nettleseren snakker med Supabase med den <b>offentlige</b> site-nøkkelen, og <code>cfg</code> har RLS <code>using(true)</code> — derfor er alt i <code>cfg</code> i praksis lesbart for alle som kjenner site-nøkkelen (den ligger i <code>db.js</code>). <b>Ikke</b> legg en secret du vil holde hemmelig her. Anbefalt:
+<p class="tcHint">Nettleseren snakker med Supabase med den <b>offentlige</b> site-nøkkelen, og <code>cfg</code> har RLS <code>using(true)</code> - derfor er alt i <code>cfg</code> i praksis lesbart for alle som kjenner site-nøkkelen (den ligger i <code>db.js</code>). <b>Ikke</b> legg en secret du vil holde hemmelig her. Anbefalt:
 <b>(a)</b> la client secret ligge utenfor (lag token lokalt eller i en Supabase <i>Edge Function</i> med service-role, og lagre bare det kortelevde <code>spotify</code>-tokenet i <code>cfg</code>); eller
-<b>(b)</b> godta at secret er offentlig — den gir bare tilgang til å hente app-tokens, ikke til kontoen din. Leser-innlogginga bruker <b>PKCE</b> og trenger derfor <i>ingen</i> secret.</p>
+<b>(b)</b> godta at secret er offentlig - den gir bare tilgang til å hente app-tokens, ikke til kontoen din. Leser-innlogginga bruker <b>PKCE</b> og trenger derfor <i>ingen</i> secret.</p>
 </details>
 <details>
 <summary>Create tables (SQL in Supabase)</summary>
@@ -141,8 +141,8 @@ create or replace view public.music_vw as select r.id as song_id, r.desc as song
      4. Leser-innlogging (PKCE)
      ================================================================= -->
 <details>
-<summary>adm; leser-innlogging (PKCE — lytte mens man leser)</summary>
-<p class="tcHint">Spotify-nettspilleren (iframe) krever <b>ikke</b> innlogging. Vil leseren spille av <i>hele</i> spor i nettleseren / styre en enhet (Web Playback SDK, «Play» på sangene), trengs en innlogging med <b>Authorization Code + PKCE</b> — som ikke bruker client secret. Sett inn client-id og redirect-uri over, trykk <b>Logg inn</b>, og bruk <b>Lagre til cfg</b> for å dele tokenet med leseren (<code>cfg</code>-radene <code>spotify_user_token</code>, <code>spotify_refresh_token</code>, <code>spotify_user</code>). Redirect-uri-en må stå i Spotify-dashboardet.</p>
+<summary>adm; leser-innlogging (PKCE - lytte mens man leser)</summary>
+<p class="tcHint">Spotify-nettspilleren (iframe) krever <b>ikke</b> innlogging. Vil leseren spille av <i>hele</i> spor i nettleseren / styre en enhet (Web Playback SDK, «Play» på sangene), trengs en innlogging med <b>Authorization Code + PKCE</b> - som ikke bruker client secret. Sett inn client-id og redirect-uri over, trykk <b>Logg inn</b>, og bruk <b>Lagre til cfg</b> for å dele tokenet med leseren (<code>cfg</code>-radene <code>spotify_user_token</code>, <code>spotify_refresh_token</code>, <code>spotify_user</code>). Redirect-uri-en må stå i Spotify-dashboardet.</p>
 <p>
   <button type="button" onclick="login()">Logg inn med Spotify</button>
   <button type="button" onclick="logout()">Logg ut</button>
@@ -150,7 +150,7 @@ create or replace view public.music_vw as select r.id as song_id, r.desc as song
   <span id="uWho">…</span>
   <span id="uMsg"></span>
 </p>
-<p class="tcHint">Merk: et access-token varer i ca. 1 time. Å fornye det krever <code>refresh_token</code> + client secret (server-side) — legg gjerne fornyelsen i en Supabase Edge Function. Leseren bør falle pent tilbake til den innebygde Spotify-spilleren når tokenet er utløpt.</p>
+<p class="tcHint">Merk: et access-token varer i ca. 1 time. Å fornye det krever <code>refresh_token</code> + client secret (server-side) - legg gjerne fornyelsen i en Supabase Edge Function. Leseren bør falle pent tilbake til den innebygde Spotify-spilleren når tokenet er utløpt.</p>
 </details>
 <hr>
 
@@ -158,12 +158,12 @@ create or replace view public.music_vw as select r.id as song_id, r.desc as song
      5. basm (UE5.9 WASM)
      ================================================================= -->
 <details>
-<summary>adm; basm (UE5.9 → WASM) — Spotify i det bygde spillet</summary>
-<p class="tcHint"><b>basm</b> er UE5.9-prosjektet <code>b/Ue</code> bygget til WASM (publiseres i <code>b/Ue/LddMin_Pack/Wasm/</code>). Musikklaget legges på som én selvstendig fil, <code>spotify-music.js</code>, som siden laster ved sida av de andre <code>wasm-*.js</code>-ene. Den leser radioene fra denne sida (eller <code>cfg</code>) og gir spillet en 🎵-knapp som åpner bokens spilleliste i et overlegg — uten endringer i det bygde spillet.</p>
+<summary>adm; basm (UE5.9 → WASM) - Spotify i det bygde spillet</summary>
+<p class="tcHint"><b>basm</b> er UE5.9-prosjektet <code>b/Ue</code> bygget til WASM (publiseres i <code>b/Ue/LddMin_Pack/Wasm/</code>). Musikklaget legges på som én selvstendig fil, <code>spotify-music.js</code>, som siden laster ved sida av de andre <code>wasm-*.js</code>-ene. Den leser radioene fra denne sida (eller <code>cfg</code>) og gir spillet en 🎵-knapp som åpner bokens spilleliste i et overlegg - uten endringer i det bygde spillet.</p>
 <ol class="tcHint">
   <li>Klikk <b>Bygg config</b> under. Den lager <code>spotify-music.json</code> (radioer + Supabase-nøkkel) og lagrer den også i <code>cfg</code>-raden <code>id='spotify_music'</code>.</li>
   <li>Klikk <b>Last ned</b> og legg fila ved sida av <code>index.html</code> i <code>b/Ue/LddMin_Pack/Wasm/</code> (eller la <code>spotify-music.js</code> hente den fra <code>cfg</code>).</li>
-  <li><code>publish_wasm.ps1</code> kopierer <code>spotify-music.js</code> inn i pakka og setter inn <code>&lt;script src="spotify-music.js"&gt;</code> i <code>index.html</code> + <code>index_notest.html</code> ved hver publisering — så musikk-laget overlever nye bygg.</li>
+  <li><code>publish_wasm.ps1</code> kopierer <code>spotify-music.js</code> inn i pakka og setter inn <code>&lt;script src="spotify-music.js"&gt;</code> i <code>index.html</code> + <code>index_notest.html</code> ved hver publisering - så musikk-laget overlever nye bygg.</li>
   <li>Åpne spillet med <code>?book=LifeDemandedDeath</code> (eller <code>#rldd</code>) for å velge spilleliste; valget huskes i <code>localStorage</code>.</li>
 </ol>
 <p>

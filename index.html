@@ -5,6 +5,7 @@
   var p = new URLSearchParams(location.search);
   var key = p.keys().next().value;
   if (!key) { location.replace('h.html'); return; }
+  if (key === 'l' || key === 'p') { location.replace('h.html' + location.search + location.hash); return; }  // ?l=EN&p=a3 → shell deep link
   var SUPA = window.SUPABASE;
   var H = { apikey: SUPA.publishableKey, 'Authorization': 'Bearer ' + SUPA.publishableKey };
   (async function () {

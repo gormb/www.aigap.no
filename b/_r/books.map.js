@@ -113,7 +113,7 @@ M.sidecar=opt=>{   // a book whose .md sidecar says what is where in the .pdf, h
             const s=raw.trim();if(!s)continue;
             if(m=/^#{3,4}\s*p\.\s*(\d+)\s*$/i.exec(s)){page=+m[1];continue;}
             if(m=/^(#{1,3})\s+(.*)$/.exec(s)){
-                const t=m[2].trim().replace(/\s*(?:—|–)\s*p\.\s*\d+\s*$/i,'');
+                const t=m[2].trim().replace(/\s*(?:-|–)\s*p\.\s*\d+\s*$/i,'');
                 if(m[1].length===1){o.t=o.t||t;continue;}
                 if(m[1].length===2){ch={t,page,subs:[]};o.chapters.push(ch);su=null;continue;}
                 if(!ch){ch={t:'',page,subs:[]};o.chapters.push(ch);}

@@ -1,21 +1,77 @@
-<!DOCTYPE html>
-<link rel=stylesheet href=d.css>
-<h1>Tanker</h1>
-<ul>
-<li><a target=_blank rel=noopener href="https://www.linkedin.com/newsletters/tirsdagsarkitekt-ser-p%C3%A5-ai-ki-7429157121755136000">Tirsdagsarkitekt ser på AI/KI</a> — LinkedIn, NO</li>
-<li><a target=_blank rel=noopener href="https://www.linkedin.com/newsletters/midweek-architect-on-ai-7434326128082706432/">Midweek Architect on AI</a> — LinkedIn, EN</li>
-<li><a target=_blank rel=noopener href="https://eabrief.substack.com/">Architects AI Brief</a> — Substack, executive summary</li>
-</ul>
-<br><h2>Bok</h2>
-<ul><li><a target=_blank rel=noopener href="https://aigap.no?ldd"><img class=qr src="https://aigap.no/i/ldd.21Q9tu.gif">&nbsp;&nbsp;Liv Krevde Død&nbsp;&nbsp;</a> — NO</li>
-<hr><li><a target=_blank rel=noopener href="https://aigap.no/LddInnovKi?c=nLg0">Innovasjon og KI i praksis</a> — Fagbok og sakprosa om innovasjon, KI, endringsledelse og byråkrati. <a target=_blank rel=noopener href="https://aigap.no/b/LifeDemandedDeath/LddInnovKi/LddInnovKi_NO_PREM.pdf">—</a> NO</li>
-<hr><li><a target=_blank rel=noopener href="https://aigap.no/LddJern?c=nLg0">Det vakre i jern og asfalt</a> — Punktroman om kropp, mekanikk, bevegelse, motstand og den rå skjønnheten i det som faktisk holder. <a target=_blank rel=noopener href="https://aigap.no/b/LifeDemandedDeath/LddJern/LddJern_NO_PREM.pdf">—</a> NO</li>
-<hr><li><a target=_blank rel=noopener href="https://aigap.no/LddPortrett?c=nLg0">Møter fanget av Sidesynet</a> — Kortprosa- og portrettsamling om møter, stemninger og kriser. <a target=_blank rel=noopener href="https://aigap.no/b/LifeDemandedDeath/LddPortrett/LddPortrett_NO_PREM.pdf">—</a> NO</li>
-<hr><li><a target=_blank rel=noopener href="https://aigap.no/LddReflekt?c=nLg0">Tap etter rasjonalisering</a> — Essay- og refleksjonsbok om sannhet, makt, status og indre spenninger. <a target=_blank rel=noopener href="https://aigap.no/b/LifeDemandedDeath/LddReflekt/LddReflekt_NO_PREM.pdf">—</a> NO</li>
-<hr><li><a target=_blank rel=noopener href="https://aigap.no?ldi"><img class=qr src="https://aigap.no/i/ldi.qr.png">&nbsp;&nbsp;Life Demanded Death&nbsp;&nbsp;</a> — EN</li>
-<hr><li><a target=_blank rel=noopener href="https://aigap.no/LddInnovKi?c=nLg1">Innovation &amp; AI practice</a> — Non-fiction on innovation, AI, change management, and bureaucracy. <a target=_blank rel=noopener href="https://aigap.no/b/LifeDemandedDeath/LddInnovKi/LddInnovKi_EN_PREM.pdf">—</a> EN</li>
-<hr><li><a target=_blank rel=noopener href="https://aigap.no/LddJern?c=nLg1">Beauty in Iron and Asphalt</a> — Vignettes on body, mechanics, motion, resistance, and the raw beauty of what actually holds. <a target=_blank rel=noopener href="https://aigap.no/b/LifeDemandedDeath/LddJern/LddJern_EN_PREM.pdf">—</a> EN</li>
-<hr><li><a target=_blank rel=noopener href="https://aigap.no/LddPortrett?c=nLg1">Encounters captured by Peripheral Vision</a> — A collection of short prose and portraits about encounters, moods, and crises. <a target=_blank rel=noopener href="https://aigap.no/b/LifeDemandedDeath/LddPortrett/LddPortrett_EN_PREM.pdf">—</a> EN</li>
-<hr><li><a target=_blank rel=noopener href="https://aigap.no/LddReflekt?c=nLg1">Loss Post Rationalization</a> — A book of essays and reflections on truth, power, status, and inner tensions. <a target=_blank rel=noopener href="https://aigap.no/b/LifeDemandedDeath/LddReflekt/LddReflekt_EN_PREM.pdf">—</a> EN</li>
-<hr><li><a target=_blank rel=noopener href="https://aigap.no?play"><img class=qr src="https://aigap.no/i/play.21L0.gif">&nbsp;&nbsp;Tools to read/write&nbsp;&nbsp;</a></li>
-</ul>
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tanker / Thoughts</title>
+<meta name="description" content="Gorm Braarvig - tanker om KI-testing med Lean og boken om Riemann-hypotesen, nyhetsbrev og notater.">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="d.css">
+<script>try{var _q=new URLSearchParams(location.search);var _l=(_q.get('lang')||_q.get('l')||localStorage.getItem('h.lang')||'').toLowerCase();if(_l==='en')document.documentElement.classList.add('en');if(self!==top)document.documentElement.classList.add('embed')}catch(e){}</script>
+</head>
+<body>
+
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="../h.html">
+      <b>Gorm Braarvig</b><span class="no">Tanker</span><span class="en">Thoughts</span>
+    </a>
+    <nav>
+      <a href="#nyhetsbrev"><span class="no">Nyhetsbrev</span><span class="en">Newsletters</span></a>
+      <a href="#ki"><span class="no">KI-testing med Lean</span><span class="en">AI testing with Lean</span></a>
+      <button id="langBtn" class="lang" type="button" aria-label="Show in English">EN</button>
+    </nav>
+  </div>
+</header>
+
+<section class="masthead">
+  <h1><span class="no">Tanker</span><span class="en">Thoughts</span></h1>
+  <p class="lead"><span class="no">KI-testing med Lean, nyhetsbrev og notater.</span><span class="en">AI testing with Lean, newsletters and notes.</span></p>
+</section>
+
+<section class="sec" id="nyhetsbrev">
+  <h2><span class="no">Nyhetsbrev</span><span class="en">Newsletters</span></h2>
+  <ul class="links">
+    <li class="no"><a target="_blank" rel="noopener" href="https://www.linkedin.com/newsletters/tirsdagsarkitekt-ser-p%C3%A5-ai-ki-7429157121755136000"><span>Tirsdagsarkitekt ser på AI/KI</span><span>- LinkedIn, NO</span></a></li>
+    <li class="en"><a target="_blank" rel="noopener" href="https://www.linkedin.com/newsletters/midweek-architect-on-ai-7434326128082706432/"><span>Midweek Architect on AI</span><span>- LinkedIn, EN</span></a></li>
+    <li><a target="_blank" rel="noopener" href="https://eabrief.substack.com/"><span>Architects AI Brief</span><span class="no">- Substack, sammendrag</span><span class="en">- Substack, executive summary</span></a></li>
+  </ul>
+</section>
+
+<section class="sec" id="ki">
+  <h2><span class="no">KI-testing med Lean</span><span class="en">AI testing with Lean</span></h2>
+  <p class="lead no">Et eksperiment: kan en KI skrive matematikk som en maskin kan verifisere? Boken om Riemann-hypotesen er testbenken - tekst, Lean-bevis og byggelogg i samme bok, bygget og kontrollert automatisk ved hver kjøring.</p>
+  <p class="lead en">An experiment: can an AI write mathematics a machine can verify? The Riemann Hypothesis book is the testbed - text, Lean proofs and the build log in one book, built and checked automatically on every run.</p>
+  <ul class="links">
+    <li class="no"><a target="_blank" rel="noopener" href="https://aigap.no/rmf?c=w,1,nLg0"><span>RiemannsHypotese</span><span>- les boken</span></a></li>
+    <li class="en"><a target="_blank" rel="noopener" href="https://aigap.no/rmf?c=w,1,nLg1"><span>Riemann Hypothesis</span><span>- read the book</span></a></li>
+    <li><a target="_blank" rel="noopener" href="https://aigap.no/b/RiemannsHypotese/_adm/"><span class="no">Administrasjon</span><span class="en">Administration</span><span class="no">- _adm</span><span class="en">- _adm</span></a></li>
+    <li><a target="_blank" rel="noopener" href="https://github.com/gormb/www.aigap.no/tree/main/b/RiemannsHypotese"><span class="no">Kildekode</span><span class="en">Source code</span><span class="no">- GitHub</span><span class="en">- GitHub</span></a></li>
+  </ul>
+</section>
+
+<script>
+(function(){
+  var root=document.documentElement,btn=document.getElementById('langBtn');
+  function apply(lang,remember){
+    var en=lang==='en';
+    root.classList.toggle('en',en);
+    root.lang=en?'en':'no';
+    if(btn){
+      btn.textContent=en?'NO':'EN';
+      var lbl=en?'Vis på norsk':'Show in English';
+      btn.setAttribute('aria-label',lbl);
+      btn.setAttribute('title',lbl);
+    }
+    if(remember){try{localStorage.setItem('h.lang',lang)}catch(e){}}
+  }
+  var url=null;
+  try{var _q=new URLSearchParams(location.search);url=_q.get('lang')||_q.get('l')}catch(e){}
+  var saved=null;
+  try{saved=localStorage.getItem('h.lang')}catch(e){}
+  apply((url||saved||'no').toLowerCase(),false);
+  if(btn){btn.addEventListener('click',function(){apply(root.classList.contains('en')?'no':'en',true)})}
+})();
+</script>
+</body>
+</html>

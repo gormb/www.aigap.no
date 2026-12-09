@@ -1,7 +1,7 @@
 ---
 part: 8
-no: Del IV — Zeta- og L-oppsett
-en: Part IV — zeta / L setup
+no: Del IV - Zeta- og L-oppsett
+en: Part IV - zeta / L setup
 dirs: src/Statements.lean
 ---
 
