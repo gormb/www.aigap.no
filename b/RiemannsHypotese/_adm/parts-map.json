@@ -423,6 +423,50 @@
           }
         }
       }
+    },
+    {
+      "part": 19,
+      "part_group": {
+        "no": "Del VIII - Verifikasjon",
+        "en": "Part VIII - Verification"
+      },
+      "no": "Del VIII - Verifikasjonens grenser",
+      "en": "Part VIII - limits of verification",
+      "dirs": [],
+      "files": [
+        "comparator.json",
+        "scripts/PrintAxioms.lean"
+      ],
+      "globs": [
+        "Challenge.lean"
+      ],
+      "code": [],
+      "receipts": [
+        "meta.json",
+        "build.txt",
+        "axioms.txt",
+        "comparator.txt"
+      ],
+      "goal": "What a hand-inspectable kernel does and does not establish: machine trust versus epistemic trust.",
+      "seed": {
+        "concepts": {
+          "from_json": {
+            "file": "comparator.json"
+          }
+        },
+        "supporting": {
+          "from_grep": {
+            "file": "scripts/PrintAxioms.lean",
+            "pattern": "#print axioms"
+          }
+        },
+        "intermediate": {
+          "from_grep": {
+            "file": "Challenge.lean",
+            "pattern": "theorem"
+          }
+        }
+      }
     }
   ]
 }

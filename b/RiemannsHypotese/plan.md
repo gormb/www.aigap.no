@@ -724,6 +724,22 @@ gains `crossref()`, reading `generated/index.json` and emitting a
 from the `parts` structure, so this markdown back-matter appears in the
 `generated/book.md` editions but is not re-rendered into the PDF.
 
+### [ ] P1-8 · Appendix: what a checked proof does not establish
+A reader-facing appendix, written as a normal subchapter (part 19) in the
+existing chapter `Del VIII - Verifikasjon`, with authored bilingual `NO:`/`EN:`
+prose. It makes one argument plain: the de Bruijn criterion covers machine
+trust only. The kernel is small enough to inspect by hand, so the rules of
+logic were followed - but the kernel checks validity, not meaning, and it
+cannot tell an insight from a brute-force maze; a proof is settled only when
+it is surveyable. Sources are the verification extras (`Challenge.lean`,
+`comparator.json`, `scripts/PrintAxioms.lean`) plus the four receipts.
+Acceptance:
+
+    python ingest.py && grep -c '^NO: ' parts/part-19.md    # = 6
+    python verify.py --strict; echo exit=$?
+
+Files touched: `parts-map.json`, `parts/part-19.md`, `structure.md`, `plan.md`.
+
 **P1 gate:** `verify.py` still exits 0; `book.md` has >= 1000 lines of index content.
 
 ---
