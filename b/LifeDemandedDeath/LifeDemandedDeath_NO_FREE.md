@@ -948,13 +948,17 @@ Frida i treittiårene har gjennomsnittlig personlighet og utseende. Hun står ba
 Frida liker å gi rådgivning om lydkvalitet på støyfjerning bedre enn å ta betaling uten kvittering. Hun er på midten av alt, og vet det ikke. Middels bilkjører, samfunnsopplyst, pen, intelligent, empatisk, middels på alt, også i jobben, men den vakre suksessrike kunden tar i mot hennes rådgivning.
 Jeg er nummer to i køen gjennom hele butikken. Frida sier “Jeg kan hjelpe deg etterpå, må ta disse nå“. Freida stiller seg foran betalingsautomaten, uanfektet av køen. Ingen har mast på henne før, vel ingen som teller. “Kvittering?” “nei takk”
 #### p. 197
+### Nykverning
+🎵 [Paranoid Android; Radiohead](https://aigap.no/mpa)
+#### p. 198
+#### p. 199
 ### Biblioteket; den gode byråkraten
 🎵 [Everything is in its Right Place; Radiohead](https://aigap.no/metiirp)
 Biblioteket er det beste stedet å lade opp batteriene. Ikke Deichman Bjørvika, i sentrum, der de roper over høyttaleranlegget om dagens tilbud, noe som legitimerer at en god andel av de besøkende breker og spjaker.
 ”Sauer er ikke ålreite dyr”, sier jeg til meg selv. Storkoser meg hver gang et bibliotek faktisk er et bibliotek, og det å si “hysj”
 er legitimt, og mitt svar er “unnskyld”. Dette er en dag jeg skal oppleve det.
 Grünerløkka fungerer halvparten av tiden, Majorstua tre fjerdedeler. “Jo færre tjenestedesignere som, i regi av skattepenger, har vært innom for å redefinere bibliotek til by-bygdehus, jo bedre”, tenker jeg og går inn på svale, stille Deichman Grünerløkka.
-#### p. 198
+#### p. 200
 På vei mot kaffe ser jeg frukt og saft på et bord midt i rommet. Rommet med tegneserier. Et fargefylt skilt skrevet ut på A3 fargeskriver har liten skrift jeg ikke leser, og jeg fyller meg et glass saft.
 Bak meg lyder, “det er egentlig til barna”. En ensom dame i vest som sier “ DEICHMAN ” i sans-serif font med lav lesbarhet henvender seg vennlig til meg før hun sier hun snart skal gå.
 Lite håndverk, mye strøm av kognitivitet. “Se meg!” innbiller jeg meg hun, logodesigneren, byråkratiet, tjenestedesigneren og alle de andre sier til seg selv.
@@ -962,14 +966,14 @@ Jobben til bibliotekaren er å ta mot ungdom som ikke har annet tilbud og gi dem
 Både for barna, den som tilbyr, byråkratiet som har formet tilbudet, og styring og stell i bauer og kanter. Det gjennomstrukturerte systemet avslører seg i at det er nok folk på jobb, temperatur og luftkvalitet er perfekt og til og med strømmen i kontaktene virker.
 “Velmenende og rikt”, mumler jeg etter å bli ferdig med mine egne fordommer. Godt samfunn vi har, det er lite spiselig å være gretten gammel gubbe. Spiselig. Tiden er ute, her kan jeg ikke sitte lenger.
 Det må søkes ensomhet på veien og funderes mer på dilemma som ligger i at sannhetssøkende Nietzsche ikke likes av noen,
-#### p. 199
+#### p. 201
 mens drømmefølgende Dostojevskij er elsket. De håndterte samme problem, tapet av universelle verdier rotet i gudstro.
 Nietzsche leste Dostojevskij og sa vi måtte tenke nytt. “Selvet må formes; verdier skapes av de som våger“.
 Dostojevskij leste aldri Nietzsche. “Selvet og moralsk mening oppdages gjennom livserfaring og lidelse”.
 Jeg limer tekst inn i en LLM-chat og den sier teksten er fantastisk. Lyden av Macen i det den… jeg slenger den i gulvet og lyden blir overdøvet av mitt eget primalskrik. Vel, jeg drømmer om å kaste Mac i gulvet og skrike, og skriver litt hardere på tastaturet. “I would rather be happy than Right.
 Any day”, skrev Douglas Adams for mange år siden. Den knirkende lyden av biblioteksmedarbeidere som forstyrrer skrivingen nesten like mye som min knatring på tastaturet irriterer meg, men jeg har bestemt meg for ikke å si fra til dem før de sier fra til meg. Lær av Dostojevsky og Adams, ignorer Nietzsche. La realitet dø, gi plass til populære sannheter.
 Damen på biblioteket deler ut frukt hun har dandert og penetrert med små pinner. “De var egentlig til barna”, hun smiler og gir det til oss voksne inne i det fine været. Nå skal jeg ut i sommertrafikken, et sted å motstå ny forakt for menneskeheten.
-#### p. 200
+#### p. 202
 ### Bøllete mindreverdighetskomplekser
 🎵 [Eye of the Tiger; Survivor](https://aigap.no/meott)
 “Hogan knows best!” sier jeg til tyttebærpolitiet som sitter på tronen mellom etagene på biblioteket. “Hm…?” “Hogan knows best!”. Jeg liker at serien finnes, og antar de svake sidene med “The Will to Power” ikke er bedre beskrevet enn i reality-serien, der vi ser familielivet til fribryteren Hulk Hogan.
@@ -977,12 +981,12 @@ Hulk vil mest og bestemmer derfor alt hjemme.
 Bibliotekvakten bestemmer alt på biblioteket. Hvis han får lov av teamlederen som jobber to nivåer under biblioteksbestyrer.
 I det daglige, i hans øksystem, er han Gud.
 “Alle rike er detaljefokusert” sier den vakreste som har hatt mange slike klatrere rundt seg. De som kjemper hardest for kvinnene kjemper hardest for det meste. Klatrer sosialt i egne øyne. Jeg ser ikke nivåene og har ikke en boks å tenke utenfor.
-#### p. 201
+#### p. 203
 Desperasjon virker, og klatring fra arbeiderklassen til mellomklassen er mulig med tiårs hardt arbeid. “Tenk på de rundt deg som ikke liker AI-løsningene dine, hva skal du gi dem? Tenk på meg, som aldri har kjørt fort på MC og bare snyter litt på skatten, hvorfor skal jeg bry meg om dine refleksjoner? Tenk på hva du koster folk rundt deg!”
 Jeg har ikke noen svar, de har rett. Dette er ikke en bok om deres sannheter, men mine. Heier på dem alle sammen. De er ikke som meg, hverken opphavsmessig, genetisk eller holdningsmessig. Greit for meg, ikke dem, ofte hater de meg: motarbeideren mot uniformiteten og kollektivismen som utfordrer deres trygghet. Deres viktigste dyder. Dydene deres mor har gitt dem nedarvet frykt mot å bryte. De er lov.
 Overlapp med livet under kommunismen er betydelig. Lurer på hvor mye av norsk kultur som er indirekte resultat av russisk propaganda, og hvor mye som kommer fra ekte idealisme og folkesjel. Mange rett gjennom gode mennesker jeg har møtt er anarkister, de tror ikke ondhet kan komme fra folk, bare systemer. Andres systemer. Så blir de eller barna deres kyniske bitcoin-investorer som står i kø utenfor butikkene på “Black Friday”, på hytta alle andre  fredager.
 De som i USA hadde sett Hulk Hogan, titusenvis på stadion, regjerer landet vårt med deres rettferdighet. Det er greit.
-#### p. 202
+#### p. 204
 ### Bjeffing om livsfare
 🎵 [Freedom; Rage Against the Machine](https://aigap.no/mfratm)
 “ ⚠ FARE! ⚠ Grunnet SVÆRT ustabile masser under veien er det forbundet med LIVSFARE å passere sperringene!
@@ -990,7 +994,7 @@ Vennligst benytt stien på andre siden av vannet!”
 Skiltet står på en grusvei i nordmarka der det ikke er lovlig ferdsel for bil. Skiltet gjelder for gående og syklister. Dødsfall grunnet ras på grusveier i utmark er ikke registrert siden de begynte detaljert registrering for 700 år siden. Grusveien er nå bare litt tryggere enn stien. Inne i skogen. Ta dere sammen
 Hunden bjeffer selv om det ikke er fare. Tror den selv grunnen til at det ikke er fare er at den bjeffer?
 Flere har dødd av blodpropp mens de laget dumme skilt enn antall liv reddet av skiltene. Jeg går gjennom.
-#### p. 203
+#### p. 205
 ### Oleksa
 🎵 [Thieves in the Temple; Prince](https://aigap.no/mtitt)
 Jeg har vært et kort ærend med motorsykkelen, gått inn i butikken og latt nøkkelen stå i. Midt på MC-parkeringen på Karl Johan, Norges tryggeste fineste sted. Men det er ødelagt av velorganisert kriminalitet.
@@ -998,18 +1002,18 @@ Når jeg kommer tilbake er nøkkelen borte.  Med sandwich i den ene hånden og k
 Oleksa kommer på elektrisk scooter med rom til ekstrahjelm.
 Aktiv på telefonen myser han fem minutter på sykkelen med sidesynet. Så betaler han den nøkkeltyven. De på kanten av loven vet hvem de skal ringe for å selge nøkkel. Oleksa nikker til den femti år gamle damen som passerer. Godkjent.
 Oxycotin gjemt i sigarett faller ned i posen hennes. Hun går hjem.
-#### p. 204
+#### p. 206
 Etter å ha sett det med mitt eget sidesyn går jeg bort og løsner giret. MC gires med venstre fot, og mitt kan løsnes med en skrue og en mutter. Jeg skrur det helt av og putter noen deler i sekken. Oleksa har betalt for for lite. Kanskje. Varebilen, som står på Ibsen-parkeringen, kan plukke opp sykkelen utover natten hvis den fortsatt står der.
 Den gamle maskuline sykkelen er allerede lovet bort til broren til en av Oleksas overordnede en tidligere kveld sykkelen sto bak operaen. Han bor i landsbyen der Oleksa vokste opp og lærte seg å skru motor. Før krigen. Nå har de mobiltelefoner med kamera og kan naske fra bortskjemte rike i andre land.
 Den smerteplagede rusavhengige mannen tok nøkkelen, kjæresten ringte “nøkkeltjenesten” og fikk morfinen. Oleksa tok jobben med å kjøre, det er bedre enn i krigen med hans døde kamerater. Jeg forteller ham at jeg har mistet nøkkelen og han later som at han leter i løvet etter den. Det er for sent.
 Han kunne ikke gitt den til meg om han ville, det ville utsette flere enn ham for fare selv om han skulle ha ønsket.
 To politidamer rir forbi: “Hei, kan dere hjelpe meg?” de stopper hjelpsomt i håp om litt action. “Jeg vil gjerne ha litt råd”. “Ja?” sier den ene. “Nøkkelen min er stjålet og solgt. Jeg har ikke ekstra, og venter på at de skal forsøke kjøre bort sykkelen”. “Hva?” sier den ene. De er hyggelig.
-#### p. 205
+#### p. 207
 Jeg forklarer situasjonen og hendelsesforløpet og nikker mot Oleksa som hadde tenkt å kjøre den bort, og at jeg ikke kan bevise det. Mens den ene politidamen rir bort mot ham snakker jeg med den andre fra avstand: “Gamle sykler er utsatt”. “Ja”, sier hun, “jeg hadde en gammel moped som ble stjålet, mens de nye rundt fikk stå i fred”. “Ja elektronikken gjør det vanskelig å stjele det nye, det gamle er fortsatt attraktivt og ikke sporbart”.
 Politidamen som har ridd bort til Oleksa spør: “Hei, har du sett noe”, hva skal han si? hva skal jeg? prosessen med å stjele sykler med nøkkel i er flere tiår inne i standardisering på tvers av Vesteuropa, dette er en vanlig dag på jobben. Kjeltringen er på jobb og politiet er på jobb, de kjenner hverandre og alt er uproblematisk.
 “Gata er kameraovervåket, kanskje kamera har fått med seg noe” sier den ene, jeg svarer: “ja, men skulle man bevist kriminalitet, tiltalt forholdet, fått fanget og straffedømt personene i løpet av et par år, ville jeg ikke vunnet noe.
 Rusmisbrukere  ville ikke blitt fri fra avhengighet og Oleksa ikke sluttet å se på seg selv som en blanding av Robin Hood og Vito Corleone”. Jeg smiler. “Vil du anmelde?” sier hun mykt. Jeg anmelder. For oss alle. Men om det er et lite bidrag til neste års forhandlinger om midler til politiet, eller nyttig for befolkningen? jeg vet ikke. Men interaksjonene var fine.
-#### p. 206
+#### p. 208
 ### Ensom
 🎵 [Dirty Laundry; Don Henley](https://aigap.no/mdl)
 “Du kan ikke parkere her “ sa Rolf, 70 år og ensom. Etter et langt liv som overbetalt konsulent, jobb med økonomi- rapportering på sykehus, var han vant til å ha definisjonsmakt.
@@ -1017,43 +1021,42 @@ Han tenkte på “Gullgravingsoppdraget” på Ullevål sykehus.
 Årelang, systematisk gjennomgang av diagnoser og behandlinger fra året før. Legge til koder som utløste mer penger til radiologisk avdeling. Sykehusenes parkeringsvakter.
 2006 var et vakkert år med aggressiv leting etter ting som kunne tolkes dyrere. Hellig kamp for sykehusinntektene.
 “Du står i veien, kanskje du vil blokkere døra” sa han.. “Ingen må gå omvei jeg hemmer og forhindrerer ingen”. “Det er bare fordi stilaset står her” sa økonomen triumferende. “Stilaset står der. Takk for praten, jeg er ferdig med å prate med deg”.
-#### p. 207
+#### p. 209
 ### Trening
 🎵 [Call on Me; Eric Prydz](https://aigap.no/mcom)
 Aya og Andrea trener klokken 05 for å se bra ut. Han sminker seg subtilt. Skal se bra ut under trening, og etter svetting. Trening og sex: han ser best ut etterpå. Hun ser best ut før. Operert J.Lo rompe fra 18-års dagen holdt ved like som 40-åring. J-Lo slanket sin.
 Bo og Basma trener klokken 06 fordi det er oppskriften på å leve riktig konformt. Han står for det meste mellom apparatene og snakker med kollega fra et “Big four” konsulentselskap, de fire forherligende vikarbyråene som forlenger det offentlige med fleksibel arbeidskraft. Tre promille av de ansatte blir rike, resten får innpass i mellomledelse hos kundene. Du vil ikke vite hva de snakker om, det er viktig og spennende for akkurat dem, ikke andre. IT. Finans.
-#### p. 208
+#### p. 210
 Hun er høy og bruker skimaskinen for å forberede seg til vinterturene med mor og far. Føler seg keitete på andre maskiner, skimaskinen virker. Snart kommer endelig vinteren.
 Cory og Chris trener klokken 07 for å fortsette livet sammen. Hun sitter i sal 2 på Majorstua Yoga fra halv syv og får sine daglige ensomme minutter. Barna kjøres i barnehagen av ham, som kommer inn ett minutt på.  De har trent i tolv år og møtte hverandre ved push-up stangen for ni år siden.
 Dakota og Dominique trener klokken 08 for å utnytte søndagen maksimalt. Han yoga som eneste mann, hun styrkeløft som eneste kvinne. Den kvinnelige yogainstruktøren retter på ham fem ganger, "womansplaner", hvordan han skal gjøre Yin. “Bare fem?”, skal styrkeløfteren kommentere når han senere forteller henne det. Han visste ikke at "mansplaning" er like vanlig som “womansplaning” er sjelden.
 Eden og Eli trener klokken 09 for å ha noe å gjøre lørdag morgen. Han har store overarmer trent hele voksne liv. Bryter tilværelse fra ensomhet. 22 kvadratmeters hjem på Furuholmen. Aker Brygge Yoga og henne. Hun fra hjem med tildekking av hår.
 Gjemmer seg ikke. Ti år yoga endelig instruktør. Instruerer ham i ny strekkeøvelse. Perfekt. Om en uke ses de igjen.
-#### p. 209
+#### p. 211
 Frida og Finley trener klokken 10 for å holde seg i form før alderdommen.
 Hun er fysioterapeut, han håndterapeut. Strikker og kroppsvekt er vekter nok, som eksperter på treningsteknikk får de fullstendig gjennomgang av alle muskelgrupper med 25 minutters trening i uken, dusj og skifting tar fem minutter.
 Gale og Gurli trener klokken 11 for å finne tid sammen. Far og datter bruker lunsjen to dager i uka på elitistisk treningssenter. Senteret uten navn har basseng, boblebad, og finsk sauna. De fleste bruker personlig trener, men ikke far og datter, de har sitt eget opplegg. Hun får pappa 100%, og han får være den faren han ikke tok seg tid til å være da hun vokste opp. Det står “1-1 bærekraft” i begges kalenderoppføring.
 Hikaru og Hayden trener klokken 12 for å strekke ut med yoga. Hun trener thai boxing på Frontline, han BJJ. Fordi Joe Rogan har sagt Yoga er bra gjør de det. De drikker også vitaminvannet han reklamerer på og drømmer om stamcellebehandling i fremtiden.
-#### p. 210
+#### p. 212
 Ingrid og Inès trener klokken 13 for å utnytte at de kan føre to timers trening som arbeidstid hver uke. “Kan ikke skrive med kvinnes stemme, men forsøkte en vinkling da dama på pilates var borte hos meg hele tida, selv om jeg var lengst mulig unna henne og bare ville strekke meg i fred”, skrev han i ukebrevet på jobben. “Klar for Holmenkollstafetten, har fått med tre reserve fra helsestudio i dag” skrev hun.
 Jamie og Jude trener klokken 14 for …det
 Kerry og Kim trener klokken 15 for …
 Logan og Lumi trener klokken 16 for …
-#### p. 211
+#### p. 213
 Milan og Marley trener klokken 17 for å vise at de er fremgangsrike. Han går på spinning hele året for å være god på Birken, bruker skimaskinen hele året av samme grunn. Hun har beste “Personal Trainer” fordi hun kan, og sikrer at etter-sex sminken ser bra ut etter svetting. Selfie på SoMe er viktigere enn trening. Alle som betyr noe trykker “like” på bildet etter trening. De er suksess!
 Nour og Nicky trener klokken 18 for …
 Oakley og Ori trener klokken 19 for …
-#### p. 212
+#### p. 214
 Paris og Peri trener klokken 20 for å møte den rette. Begge har stått i den fulle heisen. Tre etasjer ned fra gaten, en etasje opp fra parkeringen på SATS Colosseum. Begge topp ti prosent mest attraktiv på Tinder, ingen av dem topp syv prosent. Far lot ham bli mann da han vokste til 160 cm. Han fikk lov til å gå på treningsstudio og bli “Alpha” slik som ham. Far er 164 cm i sokkelessen, men har alltid innlegg i skoene. Sønn trener høyinsentiv og har gjort det fem år. Oslo Marathon og Birken blir Peace of Cake når arbeidslivet kommer. Kliner med henne på basketbanen. Hun som gjør boksing og yoga og har hatt fast følge med noen andre i fire år. Hun skal avansere til ham når alt er på stell. Når han er økonom som far, skal de ha HHBB, tre barn og puddel.
 Quan og Quincy trener klokken 21 for …
 Robin og Rei trener klokken 22 for …
 Shannon og Sydney trener klokken 23 for …
-#### p. 213
-### Nykverning
-🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
-🎵 [Spotify Playlist](https://aigap.no/mlist)
-#### p. 214
 #### p. 215
-nødvendig   skrivekurs
+Gjenfødelse uten død miste identitet uten å miste meg selv finne nytt liv ikke late som gamle aldri eksisterte
+Oppdage man kan leve videre som annen Ikke om å komme tilbake til liv man hadde
+#### p. 216
+Takk til Harald Ellefsen
+nødvendig   skrivekurs for bekledning som gav varme, samt SPECTRAVIDEO 328 som gav arbeidsliv
 var der da jeg begynte å leve.
 På nytt.
 kjærlighet jeg gav videre til neste generasjon
