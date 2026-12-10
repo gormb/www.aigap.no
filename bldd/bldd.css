@@ -75,6 +75,7 @@ header.top{
 }
 .lang:hover{border-color:var(--bronze);color:var(--bronze)}
 html.embed header.top .brand{display:none}
+html.embed header.top .lang{display:none}
 @media(max-width:760px){.top nav a.opt{display:none}}
 
 /* ---- masthead (the work) ---- */

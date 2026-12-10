@@ -9,6 +9,7 @@ nav{
 nav .brand{display:block;font:600 1.05rem/1.25 var(--serif);color:var(--ink);letter-spacing:-.01em}
 nav .mail{display:inline-block;font-size:.85rem;color:var(--ink-3);text-decoration:none}
 nav .mail:hover{color:var(--bronze)}
+nav .lang{display:block;width:max-content;margin:10px 0 2px}
 nav a.sec{
   display:block;padding:8px 10px;margin:2px 0;border-radius:var(--r-sm);
   color:var(--ink-2);text-decoration:none;cursor:pointer;
