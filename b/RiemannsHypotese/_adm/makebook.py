@@ -54,11 +54,10 @@ def _repo():
 REPO = _repo()
 OUT_PDF = os.path.join(BOOK, "RiemannsHypotese.pdf")
 ABOOK = os.path.join(REPO, "b", "ABook", "ABook.pdf")
-# Upstream source: the developer's own clone when it is there, else the copy vendored
-# under _adm/upstream (so the build also runs on CI, where the clone does not exist).
-SRC = next((p for p in (os.environ.get("GRH_SRC"), r"D:\doc\grh-lean\grh-compact",
-                        os.path.join(BOOK, "_adm", "upstream"))
-            if p and os.path.isdir(p)), os.path.join(BOOK, "_adm", "upstream"))
+# Upstream source: the Lean tree ships with the book (proof/), so the PDF can only
+# quote sources that are really present.
+SRC = next((p for p in (os.environ.get("GRH_SRC"), os.path.join(BOOK, "proof"))
+            if p and os.path.isdir(p)), os.path.join(BOOK, "proof"))
 TMP = tempfile.gettempdir()
 FONTDIR = os.path.join(TMP, "aigap-fonts")
 

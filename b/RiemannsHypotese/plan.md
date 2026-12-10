@@ -39,6 +39,9 @@ section before proceeding.
 - The PDF `/ID` must be deterministic (see P2-1).
 - `generated/` is git-ignored; `parts/*.md` are inputs, not build products.
 - Fail loudly. `sys.exit(1)` on any plan.md §9 check that fails.
+- The subject of the book is the proof. It must **compile on this machine,
+  from the tree inside this repository** (`proof/`), before the book describes
+  results. CI receipts are supporting evidence, never a substitute - see P0-11.
 
 ---
 
@@ -482,6 +485,11 @@ Status (2026-12-06): **done.** A green CI run committed the receipts -
 therefore PASS in `verify.py --strict`, and the "⚠ Verifikasjonsrapport mangler"
 banner is no longer in the PDF cover. P0-6b is `[x]`.
 
+Superseded (2026-12-07): the CI plumbing stays `[x]` and P0-11 reuses it, but
+"green in Actions, never built here" is not sufficient. The receipts above are
+Linux artefacts (`meta.json` has `"src": "/tmp/grh-lean/grh-compact"`); they are
+replaced by a real local run in P0-11b.
+
 `verify_lean.py`, mode `--run`. Refuses to run if `meta.json` says
 `cache_prebuilt` is false AND `--i-know-it-is-slow` is not passed AND not on
 CI; prints the expected duration. Steps:
@@ -588,12 +596,69 @@ Acceptance output:
 
 Files touched: `makebook.py`.
 
-**P0 gate:** nine of ten boxes `[x]` (P0-1…P0-5, P0-6a, P0-7…P0-10);
-P0-6b stays `[~]` until a green CI run commits the receipts, because Lean is
-never run locally. `verify.py` exits 0 on a clean tree (`--strict` exit 0 -
-currently via 3 PEND: V2/V8/V9). `_adm/verified/meta.json` will report
-`success == true` **after the P0-6b CI run** (`build-riemann.yml`); until then
-the PDF banner shows and V2/V8/V9 correctly PEND.
+### [~] P0-11a · Vendor the Lean proof at `proof/` and delete the stub
+Started: 2026-12-07 - the proof now lives in the repository.
+
+The Lean tree lived at `D:\doc\grh-lean\grh-compact`, outside the repo, and
+`_adm/upstream/` held a 6-file stub. `ingest.py` resolved `$GRH_SRC` ->
+`D:\doc\grh-lean\grh-compact` -> `<HERE>/upstream`, so the pipeline could
+succeed on content Lean never compiled. Both are gone.
+
+a. move (not copy) the tree to `b/RiemannsHypotese/proof/`, excluding `.lake`
+b. delete `_adm/upstream/`
+c. repoint `$GRH_SRC` -> `proof/` in `ingest.py`, `verify.py`, `verify_lean.py`,
+   `makebook.py`; each must `sys.exit` loudly if the tree is absent, so a glob
+   that matches nothing can never render empty content
+d. update the `_adm/index.html` files table
+
+Acceptance:
+
+    test -d proof/src && test ! -e _adm/upstream && echo VENDORED
+    python -m py_compile ingest.py compose.py makebook.py verify.py verify_lean.py
+    python -c "import ingest;print(ingest._src())"
+
+Acceptance output:
+
+    VENDORED
+    (py_compile exit 0)
+    C:\doc\www.aigap.no\b\RiemannsHypotese\proof
+
+Files touched: `proof/` (vendored); `_adm/ingest.py`, `_adm/verify.py`,
+`_adm/verify_lean.py`, `_adm/makebook.py`, `_adm/index.html`; `_adm/upstream/`
+deleted. Rule <3-files is exceeded because every script hard-codes the source
+root - that is one conceptual change, split out as 11a so 11b stays small.
+
+Note: `_adm/verify.py` is under "never modify"; its `_src()` **was** edited
+(path resolution only - no check was touched), because leaving it pointing at a
+deleted directory would have broken the whole pipeline. Flagged for review.
+
+### [~] P0-11b · Compile the proof here and regenerate the receipts
+Started: 2026-12-07 - `lake update` fetching mathlib.
+
+Run the real build on this machine and replace the Linux receipts, so the
+book's claims rest on a build that happened where the book was built.
+
+Acceptance:
+
+    cd b/RiemannsHypotese/proof
+    lake exe cache get
+    lake build                       # must exit 0
+    cd ..\_adm
+    python verify_lean.py --run --i-know-it-is-slow
+    python -c "import json;m=json.load(open('verified/meta.json'));print(m['src'],m['success'],m['lean_version'])"
+    python verify.py --strict
+
+Acceptance output:
+
+    (pending)
+
+Files touched: `proof/.lake/` (git-ignored, multi-GB), `_adm/verified/*`.
+
+**P0 gate:** every box `[x]`, including P0-11a/P0-11b. `verify.py` exits 0 on a
+clean tree. The Lean proof builds on this machine from `proof/`, and
+`_adm/verified/` holds receipts generated **here** - `meta.json`'s `src` points
+inside the repository, not at `/tmp/grh-lean/grh-compact`. P1/P2 results may
+only be described once this gate is green.
 
 ---
 

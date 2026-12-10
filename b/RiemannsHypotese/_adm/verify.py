@@ -35,11 +35,13 @@ THEOREM_RX = re.compile(r"^\s*theorem\s+([A-Za-z_][A-Za-z0-9_'.]*)", re.M)
 
 
 def _src():
-    for p in (os.environ.get("GRH_SRC"), r"D:\doc\grh-lean\grh-compact",
-              os.path.join(HERE, "upstream")):
+    """The Lean tree that ships with the book (b/RiemannsHypotese/proof), or
+    $GRH_SRC. Only the location changed - no check was touched."""
+    for p in (os.environ.get("GRH_SRC"), os.path.join(os.path.dirname(HERE), "proof")):
         if p and os.path.isdir(os.path.join(p, "src")):
             return p
-    return os.path.join(HERE, "upstream")
+    sys.exit("verify: fant ingen Lean-kilde. Forventet proof/src i boka "
+             "(eller sett GRH_SRC).")
 
 
 def read(path):

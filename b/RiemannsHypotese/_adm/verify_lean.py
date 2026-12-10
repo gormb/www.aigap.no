@@ -32,21 +32,16 @@ SLOW_FLAG = "--i-know-it-is-slow"
 def _src():
     """Resolve the Lean source tree.
 
-    $GRH_SRC is authoritative - on CI the workflow sets it to the freshly
-    cloned grh-compact. The D:\\ developer clone is a Windows-only
-    convenience fallback, so a Linux runner never resolves to a Windows
-    path. Last resort: the vendored _adm/upstream.
+    $GRH_SRC is authoritative - CI sets it to the freshly checked-out tree.
+    Otherwise the tree that ships with the book (b/RiemannsHypotese/proof) is
+    used, so a local run verifies exactly the Lean in the repo.
     """
     env = os.environ.get("GRH_SRC")
     if env and os.path.isdir(env):
         return env
-    if os.name == "nt":
-        win = r"D:\doc\grh-lean\grh-compact"
-        if os.path.isdir(os.path.join(win, "src")):
-            return win
-    upstream = os.path.join(HERE, "upstream")
-    if os.path.isdir(upstream):
-        return upstream
+    local = os.path.join(os.path.dirname(HERE), "proof")
+    if os.path.isdir(os.path.join(local, "src")):
+        return local
     return None
 
 

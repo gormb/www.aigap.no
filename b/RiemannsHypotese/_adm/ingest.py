@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Ingest the Lean source tree and (re)generate the description files that populate the book.
 
-    python ingest.py            # uses $GRH_SRC, else the local clone, else _adm/upstream
+    python ingest.py            # uses $GRH_SRC, else the in-repo Lean tree (../proof)
 
 Reads every .lean file under <src>/src (plus Challenge.lean, comparator.json,
 scripts/PrintAxioms.lean), indexes its module docstring (/-!), its declarations
@@ -46,13 +46,15 @@ DOCW = 88             # docstring characters kept per line
 
 
 def _src():
-    for p in (os.environ.get("GRH_SRC"), r"D:\doc\grh-lean\grh-compact",
-              os.path.join(HERE, "upstream")):
+    """The Lean tree is part of this book (b/RiemannsHypotese/proof), so every
+    quoted declaration comes from a tree that is really here. There is
+    deliberately no partial fallback: a stub would let the book quote Lean that
+    was never compiled."""
+    for p in (os.environ.get("GRH_SRC"), os.path.join(BOOK, "proof")):
         if p and os.path.isdir(os.path.join(p, "src")):
             return p
-    if os.path.isdir(os.path.join(HERE, "upstream")):
-        return os.path.join(HERE, "upstream")
-    sys.exit("ingest: fant ingen Lean-kilde (sett GRH_SRC)")
+    sys.exit("ingest: fant ingen Lean-kilde. Forventet proof/src i boka "
+             "(eller sett GRH_SRC til en tretopp med src/).")
 
 
 _DASHES = {0x2012: "-", 0x2013: "-", 0x2014: "-", 0x2015: "-"}
@@ -300,7 +302,7 @@ def code_blocks(part, src):
         else:
             yield f"# {c['path']}\n" + "\n".join(text.split("\n")[:40])
     for c in part.get("files", []):
-        p = os.path.join(HERE, "upstream", c)
+        p = os.path.join(src, c)
         if os.path.isfile(p):
             text = open(p, encoding="utf-8", errors="replace").read().rstrip("\n")
             yield f"# {c}\n" + "\n".join(text.split("\n")[:40])
