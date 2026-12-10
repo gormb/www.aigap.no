@@ -833,6 +833,50 @@ measured counts are **797 files / 10,946 declarations** (see the "Count note"
 in the Ground-truth section); 10,360 retains its acceptance value as the
 documented §2 figure.
 
+### [x] P2-4 · Wrap long @auto lines inside their half-page column
+Every `@auto` module/preview line is drawn verbatim by `makebook.py:code_block()`
+at 8 pt, so any line wider than `MAXW` (257 pt) runs past the gutter and into the
+English half. Measured on the rebuilt PDF: 750 spans on 58 pages (the only other
+crossing span is the 32 pt `The Name of the Book` on the last appended ABook
+template page, which is not our content). Wrap the code/preview lines to `MAXW`
+using the wider of the two half-page fonts, keep each line's leading indent, and
+hang continuation lines four spaces deeper.
+
+Acceptance:
+
+    python makebook.py && python -c "import pymupdf;d=pymupdf.open('RiemannsHypotese.pdf');print('overflow spans:',sum(1 for p in d for b in p.get_text('dict')['blocks'] if b.get('type')==0 for l in b['lines'] for s in l['spans'] if s['text'].strip() and s['size']==8.0 and s['bbox'][0]<305.5 and s['bbox'][2]>325.5))"
+
+Files touched: `makebook.py`, `plan.md`.
+
+Acceptance output:
+
+    $ python makebook.py
+    pages: 168 (content pages: 163)
+    wrote C:\doc\www.aigap.no\b\RiemannsHypotese\RiemannsHypotese.pdf
+    $ python -c "... span scan ..."
+    overflow spans: 0
+
+Before the fix the same scan reported `overflow pages=58 spans=751` (750 at 8.0 pt
+plus the one 32.0 pt ABook template title). After it, the *unfiltered* scan reports
+`overflow spans: 1` - the single surviving crossing is that 32.0 pt
+`The Name of the Book` on the last appended template page, which is not our content
+and is not produced by `code_block()`; the width-safe `size==8.0` scan is `0`.
+
+Re-verified after the change: `python verify.py --strict` -> 9 checks, 0 FAIL,
+0 PEND, exit 0; two `makebook.py` runs byte-identical (MD5
+`9DD391AC1D859B63E66FCF9CF0D649F9`); all five PDFs CLEAN of forbidden glyphs.
+
+Status (2026-12-07): **done.** Added `code_width()` + `wrap_code()` next to `wrap()`
+and made `Builder.code_block()` flatten every line through them: a line that already
+fits `MAXW` (in the wider of the two half-page fonts) is drawn verbatim, a longer one
+is word-wrapped with its original indent kept and four extra spaces on the
+continuations. `_need()` now uses the wrapped line count, so a wrapped block still
+reserves the right space. Zero content changed - every rendered token comes from the
+same `@auto` text, only its line breaks differ. PDF grew from 163 to 168 pages
+(taller code blocks push a few later pages over), and the EN/NO/FREE/PREM variants
+from 159 to 164; `RiemannsHypotese.md` / `.._{NO,EN}_{FREE,PREM}.md` are unaffected
+because they are rendered from the same wrapped lines.
+
 **P2 gate:** two `md5sum` runs of the PDF match; `verify.py` still green.
 
 ---
@@ -872,3 +916,4 @@ Append one line per completed task:
 2026-12-06 · (titles) · parts-map.json em dash 88->0, "The " 12->0, "Den " 0; content.py parts(ex) 8/8 MATCH part_groups groups; ingest 797 filer/10946 dekl./18 parts; compose 18 deler/1 advarsel; makebook pages 156; verify.py --strict 9 PASS/0 FAIL/0 PEND; PDF text EM/EN/soft-hyphen/ZW = 0 · -
 2026-12-06 · (dashes) · em/en dash + exotic space + soft-hyphen sweep: ingest._dash()/tables + write_md() net; rows()/mangler separators; compose.py 6 sites; makebook.py docstrings + _SPACES net; verify_lean.py 4 sites; lean/run.py; lean/demo.lean; _adm/index.html; content.py prose; structure.md 18; plan.md; scoped sweep 40 files 0 hits; ingest 797 filer/10946 dekl./18 parts; compose 18 deler/1 advarsel; makebook pages 156 (151 content); verify.py --strict 9 PASS/0 FAIL/0 PEND exit 0; 5 PDFs text-scan CLEAN · -
 2026-12-06 · P1-8 · appendix = part 19 in "Del VIII - Verifikasjon" (bilingual, authored in parts/part-19.md); parts-map part 19 + structure.md 19 subchapters; ingest 797 filer/10946 dekl./19 parts; grep -c '^NO: ' parts/part-19.md = 6; ingest.py parse_md() lede-preservation fix; compose 19 deler/1 advarsel; makebook pages 163 (158 content); verify.py --strict 9 PASS/0 FAIL/0 PEND exit 0; 5 PDFs CLEAN (title p.153, de Bruijn pp.154/157) · -
+2026-12-07 · P2-4 · makebook.py code_block() wraps to MAXW via code_width()/wrap_code() (wider of the two half-page fonts, indent kept, +4-space hanging indent); overflow span scan 8.0pt 751 -> 0 (58 pages -> 0); makebook pages 168 (163 content); two runs byte-identical MD5 9DD391AC1D859B63E66FCF9CF0D649F9; verify.py --strict 9 PASS/0 FAIL/0 PEND exit 0; 5 PDFs CLEAN · -

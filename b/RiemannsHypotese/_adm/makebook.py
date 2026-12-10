@@ -178,6 +178,33 @@ def wrap(f, text, size, maxw=MAXW):
     return lines
 
 
+def code_width(fa, fb, text, size=CODE):
+    """Width of a code line in the wider of the two half-page fonts."""
+    return max(fa.text_length(text, size), fb.text_length(text, size))
+
+
+def wrap_code(fa, fb, line, size=CODE, maxw=MAXW):
+    """Break one code or @auto preview line into as many lines as a half page needs.
+    The leading indent is kept, and continuation lines hang four spaces deeper, so a
+    wrapped preview still reads as one entry instead of crossing into the other half."""
+    indent = line[:len(line) - len(line.lstrip())]
+    hang = indent + "    "
+    words = line.split()
+    if not words:
+        return [line]
+    lines, cur = [], ""
+    for word in words:
+        cand = (cur + " " + word).strip()
+        pre = indent if not lines else hang
+        if cur and code_width(fa, fb, pre + cand, size) > maxw:
+            lines.append(pre + cur)
+            cur = word
+        else:
+            cur = cand
+    lines.append((indent if not lines else hang) + cur)
+    return lines
+
+
 # ------------------------------------------------------------------ source excerpts
 def read(path):
     with open(path, encoding="utf-8") as fh:
@@ -324,11 +351,16 @@ class Builder:
             self.y[lang] = self.draw_l(lang, x, y, blk, BODY, LEAD, tier)
 
     def code_block(self, code):
-        lines = sanitize(code.strip("\n")).split("\n")
-        self._need(len(lines) * CLEAD + PGAP)
-        y = max(self.y["no"], self.y["en"]) + PGAP / 2
         fn, fe = font("common", "no"), font("common", "en")
-        for ln in lines:
+        out = []
+        for ln in sanitize(code.strip("\n")).split("\n"):
+            if not ln.strip() or code_width(fn, fe, ln) <= MAXW:
+                out.append(ln)
+            else:
+                out.extend(wrap_code(fn, fe, ln))
+        self._need(len(out) * CLEAD + PGAP)
+        y = max(self.y["no"], self.y["en"]) + PGAP / 2
+        for ln in out:
             self.tw.append((NO_X, y), ln if ln.strip() else " ", font=fn, fontsize=CODE)
             self.tw.append((EN_X, y), ln if ln.strip() else " ", font=fe, fontsize=CODE)
             y += CLEAD
