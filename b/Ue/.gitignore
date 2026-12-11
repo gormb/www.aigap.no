@@ -1,23 +1,12 @@
-# Unreal Engine generated output
-Build/*
-!Build/Wasm/
-Build/Wasm/*
-!Build/Wasm/Template/
-DerivedDataCache/
-Intermediate/
-Binaries/
-Saved/
-
-# The deployed LddMin pack needs its game loader and compressed module.
-# `Binaries/` above ignores the pack's Binaries dir, so every parent
-# directory must be un-ignored before anything inside can be tracked.
-!LddMin_Pack/Wasm/LddMin/Binaries/
-!LddMin_Pack/Wasm/LddMin/Binaries/Wasm/
-!LddMin_Pack/Wasm/LddMin/Binaries/Wasm/*
-
-# Only the compressed module is shipped: GitHub rejects blobs over 100 MB and
-# Pages cannot serve Git LFS, so the uncompressed module(s) must stay out.
-/LddMin_Pack/Wasm/LddMin/Binaries/Wasm/*.wasm
+# Unreal Engine generated output (repo root only — never touches subfolders like LddMin_Pack)
+/Build/*
+!/Build/Wasm/
+/Build/Wasm/*
+!/Build/Wasm/Template/
+/DerivedDataCache/
+/Intermediate/
+/Binaries/
+/Saved/
 
 # Generated IDE project files
 .vs/
