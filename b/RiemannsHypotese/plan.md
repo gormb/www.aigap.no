@@ -633,16 +633,35 @@ Note: `_adm/verify.py` is under "never modify"; its `_src()` **was** edited
 deleted directory would have broken the whole pipeline. Flagged for review.
 
 ### [~] P0-11b · Compile the proof here and regenerate the receipts
-Started: 2026-12-07 - `lake update` fetching mathlib.
+Started: 2026-12-10 - `lake update` done; mathlib oleans materialized (5.9 GB);
+plain `lake build` fails from Windows commit exhaustion, so the serial driver
+`_adm/build_serial.py` is used to feed Lake one dependency chain per invocation.
 
 Run the real build on this machine and replace the Linux receipts, so the
 book's claims rest on a build that happened where the book was built.
 
+Why not a plain `lake build`: Lake has no job-count knob (`lake --help` has no
+`-j`/`--jobs`; `lake -j 2 check-build` -> `error: unknown short option '-j'`;
+no job-count variable in the toolchain binaries). It launches 11-12 Lean
+processes at once in the GRH wave. Each Lean process commits ~8 GB, and this
+machine has only ~26 GB of free commit, so ~all processes die with
+`failed to read file '<mathlib>\\...\\X.olean.private'` (nondeterministic file
+set, byte-identical to a controlled 8-way `import Mathlib.Tactic` experiment
+that failed 0/8 while a single process always succeeds). `_adm/build_serial.py`
+reads the module DAG (794 modules, 2 leaves), splits the unbuilt set into
+strict dependency chains (exactly one ready target per `lake build` call), and
+skips already-built modules, so it is restart-safe and can simply be relaunched
+after a kill. `--plan` prints the chain count and ETA; `--run [--limit-modules N]`
+executes. Log: `%TEMP%\build_serial.log`.
+
 Acceptance:
 
-    cd b/RiemannsHypotese/proof
+    cd b/RiemannsHypotese\_adm
+    python build_serial.py --plan                               # chain count + ETA
+    python build_serial.py --run                                # long: ~10-13 h
+    cd ..\proof
     lake exe cache get
-    lake build                       # must exit 0
+    lake build                       # must exit 0 (up to date after the driver)
     cd ..\_adm
     python verify_lean.py --run --i-know-it-is-slow
     python -c "import json;m=json.load(open('verified/meta.json'));print(m['src'],m['success'],m['lean_version'])"
@@ -652,7 +671,8 @@ Acceptance output:
 
     (pending)
 
-Files touched: `proof/.lake/` (git-ignored, multi-GB), `_adm/verified/*`.
+Files touched: `proof/.lake/` (git-ignored, multi-GB), `_adm/verified/*`,
+`_adm/build_serial.py`.
 
 **P0 gate:** every box `[x]`, including P0-11a/P0-11b. `verify.py` exits 0 on a
 clean tree. The Lean proof builds on this machine from `proof/`, and
@@ -982,3 +1002,4 @@ Append one line per completed task:
 2026-12-06 · (dashes) · em/en dash + exotic space + soft-hyphen sweep: ingest._dash()/tables + write_md() net; rows()/mangler separators; compose.py 6 sites; makebook.py docstrings + _SPACES net; verify_lean.py 4 sites; lean/run.py; lean/demo.lean; _adm/index.html; content.py prose; structure.md 18; plan.md; scoped sweep 40 files 0 hits; ingest 797 filer/10946 dekl./18 parts; compose 18 deler/1 advarsel; makebook pages 156 (151 content); verify.py --strict 9 PASS/0 FAIL/0 PEND exit 0; 5 PDFs text-scan CLEAN · -
 2026-12-06 · P1-8 · appendix = part 19 in "Del VIII - Verifikasjon" (bilingual, authored in parts/part-19.md); parts-map part 19 + structure.md 19 subchapters; ingest 797 filer/10946 dekl./19 parts; grep -c '^NO: ' parts/part-19.md = 6; ingest.py parse_md() lede-preservation fix; compose 19 deler/1 advarsel; makebook pages 163 (158 content); verify.py --strict 9 PASS/0 FAIL/0 PEND exit 0; 5 PDFs CLEAN (title p.153, de Bruijn pp.154/157) · -
 2026-12-07 · P2-4 · makebook.py code_block() wraps to MAXW via code_width()/wrap_code() (wider of the two half-page fonts, indent kept, +4-space hanging indent); overflow span scan 8.0pt 751 -> 0 (58 pages -> 0); makebook pages 168 (163 content); two runs byte-identical MD5 9DD391AC1D859B63E66FCF9CF0D649F9; verify.py --strict 9 PASS/0 FAIL/0 PEND exit 0; 5 PDFs CLEAN · -
+2026-12-10 · P0-11b · started; `lake update` materialized mathlib (5.9 GB); plain `lake build` fails from Windows commit exhaustion (11-12 concurrent Lean processes x ~8 GB commit vs ~26 GB free; single process always OK); `_adm/build_serial.py` added + validated (`--plan` 794 modules / 209 chains / ETA 16.8 h; `--run --limit-modules 2` exit 0 in 96 s) · -

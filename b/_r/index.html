@@ -473,16 +473,26 @@
                 // Book picker: press book title in TOC → list every book/version (book_versions) – pdf path read from books.deployed, NOT guessed
                 ,esc:s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
                 ,no:v=>/^(no|nb|norwegian|norsk)$/i.test(v||'') // version → Norwegian (left side)
-                ,BookVersions:async ()=>{ // every published pdf book (books.deployed) + localized names from book_versions when present
+                ,BookVersions:async ()=>{ // every published pdf book (books.deployed) + localized names (book_versions) + variants (book_variant), all from Supabase
                     const s=window.SUPABASE; if(!s||!s.url||s.url.includes('YOUR-'))return null;
                     const H={apikey:s.publishableKey,Authorization:'Bearer '+s.publishableKey};
                     try{
-                        const [a,b]=await Promise.all([fetch(s.url+'/rest/v1/book_versions?select=book,version,name&order=book,version',{headers:H}),fetch(s.url+'/rest/v1/books?select=book,deployed',{headers:H})]);
-                        const vers=await a.json(), rows=await b.json(), names={};
+                        const get=q=>fetch(s.url+'/rest/v1/'+q,{headers:H}).then(r=>r.ok?r.json():null).catch(()=>null);
+                        const [vers,rows,varz]=await Promise.all([
+                            get('book_versions?select=book,version,name&order=book,version'),
+                            get('books?select=book,deployed'),
+                            get('book_variant?select=book,variant,title_no,title_en&order=book,variant')]);
+                        const names={},vars={};
                         (vers||[]).forEach(r=>{if(r&&r.book)(names[r.book]=names[r.book]||[]).push({version:r.version||'EN',name:r.name||r.book})});
+                        (varz||[]).forEach(r=>{if(r&&r.book&&r.variant)(vars[r.book]=vars[r.book]||[]).push(r)});
                         const out={};
                         (rows||[]).forEach(r=>{if(!r||!r.book||!/\.pdf$/i.test(r.deployed||''))return; // pdf books only – reader opens pdfs
-                            out[r.book]={src:'../'+String(r.deployed).replace(/^b\//i,''),vers:(names[r.book]&&names[r.book].length)?names[r.book]:[{version:'NO',name:r.book},{version:'EN',name:r.book}]}; // deployed is repo-relative (b/<mappe>/<mappe>.pdf) → make it page-relative from /b/_r/
+                            const dir=String(r.deployed).replace(/^b\//i,'').split('/')[0]; // folder from books.deployed – a book's name need not match its folder
+                            out[r.book]={dir,src:'../'+String(r.deployed).replace(/^b\//i,''),vers:(names[r.book]&&names[r.book].length)?names[r.book]:[{version:'NO',name:r.book},{version:'EN',name:r.book}]}; // deployed is repo-relative (b/<mappe>/<mappe>.pdf) → make it page-relative from /b/_r/
+                        });
+                        Object.keys(vars).forEach(b=>{ // a variant is its own pdf in b/<book folder>/<variant>/<variant>.pdf
+                            const e=out[b]||(out[b]={dir:b,src:'',vers:(names[b]&&names[b].length)?names[b]:[{version:'NO',name:b},{version:'EN',name:b}]});
+                            e.vars=vars[b].map(v=>({variant:v.variant,title_no:v.title_no||v.variant,title_en:v.title_en||v.title_no||v.variant,src:'../'+(e.dir||b)+'/'+v.variant+'/'+v.variant+'.pdf'}));
                         });
                         return out;
                     }catch(e){return null}
@@ -498,14 +508,17 @@
                     _dTocList.innerHTML='…';
                     const bk=await nav.BookVersions();
                     if(!bk){_dTocList.dataset.bk='';_dTocList.innerHTML='⚠ could not load books';return;}
-                    // real deep links + TOC rows (flag + localized title); nLg0=NO, nLg1=EN
+                    // real deep links + TOC rows (flag + localized title); nLg0=NO, nLg1=EN. Books and their variants sit on the same level – one row per title, NO/EN at the ends.
                     const href=(src,no)=>'https://aigap.no/b/_r?book='+encodeURIComponent(src)+'&page='+(cBook.pn||1)+'&c=w,1000,'+(no?'nLg0':'nLg1');
                     const H=h=>h.replace(/&/g,'&amp;');
                     const esc=nav.esc;
-                    const a=(b,v,no)=>`<a class="toc-nav" href="${H(href(bk[b].src,no))}"><span>${no?'🇳🇴 ':''}${esc((v&&v.name)||b)}${no?'':' 🇬🇧'}</span></a>`; // NO: flag first · EN: flag last
+                    const a=(src,t,no)=>`<a class="toc-nav" href="${H(href(src,no))}"><span>${no?'🇳🇴 ':''}${esc(t)}${no?'':' 🇬🇧'}</span></a>`; // NO: flag first · EN: flag last
                     nav._bk=bk;
-                    const rows=Object.keys(bk).sort().map(b=>{const vs=bk[b].vers,pick=t=>vs.find(x=>nav.no(x.version)===t);
-                        return `<li data-b="${nav.esc(b)}">${a(b,pick(true),true)}${a(b,pick(false),false)}</li>`;}).join('');
+                    const ttl=(vs,no)=>{const v=(vs||[]).find(x=>nav.no(x.version)===no);return (v&&v.name)||'';};
+                    const rows=Object.keys(bk).sort().map(b=>{const e=bk[b],nt=ttl(e.vers,true)||b,et=ttl(e.vers,false)||nt;
+                        const head=e.src?`<li data-b="${nav.esc(b)}">${a(e.src,nt,true)}${a(e.src,et,false)}</li>`:'';
+                        const vars=(e.vars||[]).map(v=>`<li class="var">${a(v.src,v.title_no,true)}${a(v.src,v.title_en,false)}</li>`).join('');
+                        return head+vars;}).join('');
                     nav._bkHtml=rows?`<ul>${rows}</ul>`:'(ingen bøker / no books)';
                     _dTocList.innerHTML=nav._bkHtml;
                     nFdTxt.value=''; // book list is a fresh list – no inherited chapter filter
