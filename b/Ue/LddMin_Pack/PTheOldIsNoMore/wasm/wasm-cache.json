@@ -1,0 +1,16 @@
+[
+  {"url": "Engine/Config/StagedBuild_LifeDemandDeath.ini", "size": 3, "sha1": "57218c316b6921e2cd61027a2387edc31a2d9471", "br": 0},
+  {"url": "Engine/Content/Renderer/TessellationTable.bin", "size": 259568, "sha1": "3a3402ca2d3531ab8352c818ea1181288bd78c72", "br": 100032},
+  {"url": "Engine/GlobalShaderCache-SP_WEBGPU_ES3_1_DEFERRED.bin", "size": 843565, "sha1": "c4a11e5e33c519c9cb995e6c73b54f96c7243ddb", "br": 101919, "tier": "deferred"},
+  {"url": "LifeDemandDeath/Binaries/Wasm/UnrealGame-Wasm-Shipping.js", "size": 257852, "sha1": "741c88e727c0bd5e4a799b069357d8478b7df7be", "br": 51022},
+  {"url": "LifeDemandDeath/Binaries/Wasm/UnrealGame-Wasm-Shipping.wasm", "size": 144709736, "sha1": "f6f6617a6c45b0ce83847b5925fdc3c7944ebc8f", "br": 26634147, "code": "38b5ec7cc51887c0b63984e1bf9d6e4bc22fbab6"},
+  {"url": "LifeDemandDeath/Content/Paks/LifeDemandDeath-Wasm.pak", "size": 9256293, "sha1": "6c5a6f0a8685adaeab23d61640c12b2412d325ec", "br": 0},
+  {"url": "LifeDemandDeath/Content/Paks/LifeDemandDeath-Wasm.ucas", "size": 40222304, "sha1": "2dbfbff04ada56cbfec3a18f0ae30d158b2fdb4a", "br": 0},
+  {"url": "LifeDemandDeath/Content/Paks/LifeDemandDeath-Wasm.utoc", "size": 114697, "sha1": "49267145cd06f7dd77efd0c4e99ee869a9b675e9", "br": 60005},
+  {"url": "LifeDemandDeath/Content/Paks/global.ucas", "size": 16, "sha1": "e129f27c5103bc5cc44bcdf0a15e160d445066ff", "br": 0},
+  {"url": "LifeDemandDeath/Content/Paks/global.utoc", "size": 206, "sha1": "feefe947075479c18ecefc4229e5e36a5e043313", "br": 0},
+  {"url": "LifeDemandDeath/Content/ShaderArchive-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "size": 5629033, "sha1": "d3f8f0930031b833a2ee6b9a254928a1ae5c0596", "br": 2726390, "tier": "deferred"},
+  {"url": "LifeDemandDeath/Content/ShaderArchive-LifeDemandDeath-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "size": 1861908, "sha1": "a35e0c8164e9198e172f1e9271f551dbaa64250d", "br": 998173, "tier": "deferred"},
+  {"url": "LifeDemandDeath/Content/ShaderTypeInfo-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "size": 23168, "sha1": "9d98a06d0f460b82dc442454ba5005e530bfe195", "br": 7312, "tier": "deferred"},
+  {"url": "LifeDemandDeath/Content/ShaderTypeInfo-LifeDemandDeath-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "size": 7716, "sha1": "368d0b6933886f29dac54d9e98bec701a16e3b8f", "br": 954, "tier": "deferred"}
+]
