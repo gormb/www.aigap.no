@@ -3,8 +3,7 @@
 #### p. 2
 Kroppen etter
 ## sammenbruddet
-Skade, delir og gjenoppbygging.
-Kroppen som måtte settes sammen igjen.
+Skade, delir og gjenoppbygging
 #### p. 3
 ### 20 km/t og under
 🎵 [Flower; Moby](https://aigap.no/mfm)
@@ -63,8 +62,7 @@ Døden bla Ernst Hemmingway Død gir mening til livet, ved å oppleve død opple
 (på samme måte som at død gir oss perspektiv på liv); er altruisme født av drap?
 #### p. 18
 ## Asfalt, fart og motor
-Fart, motor og jern.
-Det vakre og det farlige er samme sak.
+Jern og bevegelse
 #### p. 19
 ### 200 km/t og oppover
 🎵 [Battle Without Honor or Humanity; HOTEI](https://aigap.no/mbwhoh)
@@ -76,22 +74,21 @@ Endelig forsvinner smerter og spenninger i kroppen, det er ikke plass til å ans
 Alle psykiske problemer er irrelevant, smerte også. Den ultimate stillheten ligger midt i et øredøvende bråk man kan høre langt unna, men ikke hvis man sitter der lyden kommer fra. Du trenger ikke Freud eller Jung, du leges. Eller dør.
 Nullsumlivet dør, skapelse uten ødeleggelse blir mulig. Død gir plass til nytt liv.
 #### p. 21
+### Oljen renner ut
+🎵 [Aint no Sunshine When Shes Gone; Bill Withers](https://aigap.no/mans)
+Godt å bo der folk ikke stjeler på høylys dag.
+#### p. 22
+Det har ikke vært høylys dag, det har vært natt. Sykkelen har stått i sentrum, ikke hjemme. Forskjellen forstår jeg når jeg ser tenningslåsen skadet.
+Ringer politi og forsikringsselskap mandag, er sesong slutt?
+#### p. 23
 ### Når du åpner øynene er du tilbake
 🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
 Den om ”det ondes problem”; hvordan ondskap kan finnes i en tilværelse der gud er god.
 “Det er ikke psykose” sa den erfarne sjelesørgeren.
 Hun var der, jeg fornektet galskap, valgte livet.
-#### p. 22
-### Oljen renner ut
-🎵 [Aint no Sunshine When Shes Gone; Bill Withers](https://aigap.no/mans)
-Godt å bo der folk ikke stjeler på høylys dag.
-#### p. 23
-Det har ikke vært høylys dag, det har vært natt. Sykkelen har stått i sentrum, ikke hjemme. Forskjellen forstår jeg når jeg ser tenningslåsen skadet.
-Ringer politi og forsikringsselskap mandag, er sesong slutt?
 #### p. 24
 ## Kropp, trening og motstand
-Trening, ulykke og behandling.
-Det som tåler trykk er det som står igjen.
+Det som tåler trøkk
 #### p. 25
 ### Trening
 🎵 [Call on Me; Eric Prydz](https://aigap.no/mcom)
@@ -123,28 +120,23 @@ Quan og Quincy trener klokken 21 for …
 Robin og Rei trener klokken 22 for …
 Shannon og Sydney trener klokken 23 for …
 #### p. 31
-nødvendig   skrivekurs
-var der da jeg begynte å leve.
-På nytt.
-kjærlighet jeg gav videre til neste generasjon
-#### p. 32
 ### Ulykken
 🎵 [Time to Die; The Stranglers](https://aigap.no/mttd)
 Den delen av meg som døde av den livreddende behandlingen på akutten ga mulighet for slutten på et liv, en identitet, et selv.
 Hvor mye jeg skulle beholde av det jeg hadde vært, det kunne jeg velge selv. Fordelen av koma og delir er at så lite er igjen av den man var, at man kan omskrive seg selv.
-#### p. 33
+#### p. 32
 Jeg fløy over styret på motorsykkelen i fart, langsomt nok for overlevelse, fort nok for store skader. Det første som treffer bakken går i stykker, for meg var det høyre ben.
-#### p. 34
+#### p. 33
 Ryggraden hadde kompresjonsbrudd i 2., 3. og 6. virvel ovenfra, men jeg ble ikke lam.
-#### p. 35
+#### p. 34
 ### Behandling
 🎵 [Magic Arrow; Timber Timbre](https://aigap.no/mma)
 Morfin av alle typer ble innoperert i kroppen, satt i ryggen, gitt intravenøst og servert i pilleform. Hurtigvirkende og langtidsvirkende.
-#### p. 36
+#### p. 35
 Etter episoden har jeg aldri igjen bedt noen ta seg sammen hvis de er redde, jeg er nå klar over at det ikke er gitt at det er mulig
-#### p. 37
+#### p. 36
 Fordelen med å bli gal er, som det også sies om døden og dumskap, at det ikke er ens eget problem, bare et problem for de nærmeste. Ulempen med å bli gal er at det er et problem for dem rundt deg.
-#### p. 38
+#### p. 37
 Livet som det var er ikke mer. Men det trenger ikke være dårligere, nå er det plass til å bygge noe nytt.
-#### p. 39
+#### p. 38
 Det var helt uaktuelt å få besøk av familie. De måtte overleve.

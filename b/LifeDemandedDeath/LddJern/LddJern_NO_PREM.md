@@ -3,8 +3,7 @@
 #### p. 2
 Kroppen etter
 ## sammenbruddet
-Skade, delir og gjenoppbygging.
-Kroppen som måtte settes sammen igjen.
+Skade, delir og gjenoppbygging
 #### p. 3
 ### 20 km/t og under
 🎵 [Flower; Moby](https://aigap.no/mfm)
@@ -99,8 +98,7 @@ Frykten, hvis man ikke lar angsten komme frem, kan derfor være en formidabel ki
 Historiske røtter til nulloppsummerings død Drapet bla Ernst Hemmingway En gepard-valp som er syk blir leget av mennesker, vi håper at en gang vi slipper den ut, at vi aldri skal se den igjen. Hvis den klarer å drepe er den fri fra vår menneskelige verden og påvirkning, den går tilbake til naturen. Er det slik at vi gjennom å miste vår menneskelighet setter pris på den, (på samme måte som at død gir oss perspektiv på liv); er altruisme født av drap?
 #### p. 18
 ## Asfalt, fart og motor
-Fart, motor og jern.
-Det vakre og det farlige er samme sak.
+Jern og bevegelse
 #### p. 19
 ### 200 km/t og oppover
 🎵 [Battle Without Honor or Humanity; HOTEI](https://aigap.no/mbwhoh)
@@ -112,12 +110,6 @@ Endelig forsvinner smerter og spenninger i kroppen, det er ikke plass til å ans
 Alle psykiske problemer er irrelevant, smerte også. Den ultimate stillheten ligger midt i et øredøvende bråk man kan høre langt unna, men ikke hvis man sitter der lyden kommer fra. Du trenger ikke Freud eller Jung, du leges. Eller dør.
 Nullsumlivet dør, skapelse uten ødeleggelse blir mulig. Død gir plass til nytt liv.
 #### p. 21
-### Når du åpner øynene er du tilbake
-🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
-Den hyggelige sykehuspresten kom til det lokale vannhullet, vi snakket om ”det ondes problem”; hvordan ondskap kan finnes i en tilværelse der gud er god. Husker ikke hvordan jeg kom inn på det, men sa: “Jeg har selv vært psykotisk, falt i delir etter operasjoner fire år siden". “Det er ikke psykose” sa den erfarne sjelesørgeren. “Man får medisin og blir bra, men maksimalt ti dager”. Jeg nikket bekreftende. “To dager for meg”. Fire dagers samtale, to dagers medisinbruk med det jeg bare kan gjette er en ledende lege på sitt område.
-“Hvordan så han ut?”, jeg kjenner mange ved Rikshospitalet.
-“Det var en kvinne, hun var høy og smart”, jeg beskrev henne i detalj. ”Hun er professor innen dette området, du var en enkel sak for en av hennes kaliber”. Så fikk jeg videresendt en takk til henne. Hun var der, jeg fornektet galskap, valgte livet.
-#### p. 22
 ### Oljen renner ut
 🎵 [Aint no Sunshine When Shes Gone; Bill Withers](https://aigap.no/mans)
 Batteriet på sykkelen er tomt for strøm, jeg rekker ikke lade det opp. Neste gang jeg stopper vil jeg ikke komme i gang.
@@ -126,17 +118,22 @@ Det blir fort sent, sykkelen står parkert over natten.
 Morgen kommer og mobilstarter lånt fra Y er klar, jeg står nær jobben hans. Startkabler og booster er klar og til sammen vet vi hvordan de brukes.
 Det tar en halvtime å lade. La sykkelen gå på tomgang. Denne har for høy romgang, den lader på tomgang.
 Godt å bo der folk ikke stjeler på høylys dag.
-#### p. 23
+#### p. 22
 Det har ikke vært høylys dag, det har vært natt. Sykkelen har stått i sentrum, ikke hjemme. Forskjellen forstår jeg når jeg ser tenningslåsen skadet.
 “Nøkkelen går fint inn” sier jeg til Y. Så vi starter sykkel og lar den gå. I første gir hopper den frem selv med clutchen inne.
 Hjelmen som hang på sykkelen var stjålet så jeg måtte hjem og hente en ekstra. Frem og tilbake; For masete å kjøre rundt i sentrum uten hjelm.
 “Med hettegenser kunne du teoretisk kjørt uten hjelm”, sa Y, men MC ført av noen uten noe på hodet er som å kjøre i bar overkropp. Minner om sydentur.
 Det tok en halv dag å få sykkel inn i venns garage der den nå lekker. Olje.
 Ringer politi og forsikringsselskap mandag, er sesong slutt?
+#### p. 23
+### Når du åpner øynene er du tilbake
+🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
+Den hyggelige sykehuspresten kom til det lokale vannhullet, vi snakket om ”det ondes problem”; hvordan ondskap kan finnes i en tilværelse der gud er god. Husker ikke hvordan jeg kom inn på det, men sa: “Jeg har selv vært psykotisk, falt i delir etter operasjoner fire år siden". “Det er ikke psykose” sa den erfarne sjelesørgeren. “Man får medisin og blir bra, men maksimalt ti dager”. Jeg nikket bekreftende. “To dager for meg”. Fire dagers samtale, to dagers medisinbruk med det jeg bare kan gjette er en ledende lege på sitt område.
+“Hvordan så han ut?”, jeg kjenner mange ved Rikshospitalet.
+“Det var en kvinne, hun var høy og smart”, jeg beskrev henne i detalj. ”Hun er professor innen dette området, du var en enkel sak for en av hennes kaliber”. Så fikk jeg videresendt en takk til henne. Hun var der, jeg fornektet galskap, valgte livet.
 #### p. 24
 ## Kropp, trening og motstand
-Trening, ulykke og behandling.
-Det som tåler trykk er det som står igjen.
+Det som tåler trøkk
 #### p. 25
 ### Trening
 🎵 [Call on Me; Eric Prydz](https://aigap.no/mcom)
@@ -168,11 +165,6 @@ Quan og Quincy trener klokken 21 for …
 Robin og Rei trener klokken 22 for …
 Shannon og Sydney trener klokken 23 for …
 #### p. 31
-nødvendig   skrivekurs
-var der da jeg begynte å leve.
-På nytt.
-kjærlighet jeg gav videre til neste generasjon
-#### p. 32
 ### Ulykken
 🎵 [Time to Die; The Stranglers](https://aigap.no/mttd)
 Jeg tok en Brun Tequila med M og dama hennes.
@@ -181,37 +173,37 @@ Det gav erfaringer som aldri kan avlæres.
 Den delen av meg som døde av den livreddende behandlingen på akutten ga mulighet for slutten på et liv, en identitet, et selv.
 Hvor mye jeg skulle beholde av det jeg hadde vært, det kunne jeg velge selv. Fordelen av koma og delir er at så lite er igjen av den man var, at man kan omskrive seg selv.
 Fysisk sett var livet som jeg kjente det over. En måned på akutten og månedsvis med morfin endret alt. Aksepten for at livet jeg hadde før var borte var enkel, en uklar periode hadde fått en varig avslutning og kroppen ble leget.
-#### p. 33
+#### p. 32
 Livreddende behandling ved polytraume gis med lite eller stort team, et lite var nok for meg. Skadene inkluderte brist i noen av de øverste ryggvirvlene, lungeblødning, elleve knekte ribbein, høyenergibrudd og en knekt lillefinger. Ingen gadd å bry seg med lillefingeren, så den ser litt rar ut fortsatt. Noen ting er ekstreme nok til at de må oppleves for at man skal kunne forstå dem.
 Det var ikke skadene som fikk meg til å gå fra forstanden.
 Lungeemfysem, en blødning etter operasjonene eller ulykken, hadde nådd lungene. For lite oksygen til hjernen. Selv merket jeg det som vrangforestillinger og fysisk angst. Noe som skiller fysisk angst fra intellektuell, er at det er nyttig å rasjonalisere med en som har den intellektuelle typen.
 Jeg fløy over styret på motorsykkelen i fart, langsomt nok for overlevelse, fort nok for store skader. Det første som treffer bakken går i stykker, for meg var det høyre ben.
 Skader Det ble brudd av kategori type 3b. Brudd deles inn i nivå en, to og tre. Nivå tre deles igjen inn i a, b og c. Statistisk sett ender 3a, b og c med amputasjon henholdsvis 5, 25 og 50 prosent av tilfellene. Mitt brudd medførte 25% sjanse for amputasjon, multitraume og alvorlige skader rundt omkring i kroppen.
 Sannsynlighet for kognitiv reduksjon. Forskjellige typer varige men av fysisk og psykisk art.
-#### p. 34
+#### p. 33
 “Like shifting sands in an ocean's bed”. Blodoppsamling i lungene begrenset oksygentilførselen til hjernen nok til at jeg, ifølge journaler, hadde ukontrollerte skjelvinger og angst, så jeg gikk i den psykotiske tilstanden delir. Ingenting var lengre stabilt; identitet, kropp og virkelighet var i bevegelse.
 Ryggraden hadde kompresjonsbrudd i 2., 3. og 6. virvel ovenfra, men jeg ble ikke lam.
 Selv om halvparten av ribbeina var knekt hadde de holdt seg på plass, og de som var forskjøvet punkterte ikke vitale organer. Jeg våknet med plast langs hele den ene siden av brystkassen, men vet ikke om det var fordi de plukket ut grusrester av meg eller hadde justert punkterende ribbein, det er ikke viktig.
 Mindre skader, som brister i et skulderblad, og brudd i en lillefinger ble ignorert den første uken mens de mange livsnødvendige operasjonene ble utført og benet ble reddet.
 Derfor sitter jeg igjen med bagatellmessige varige men som en skjev lillefinger og et nervesystem som ikke kjenner nok smerte når det egentlig burde.
-#### p. 35
+#### p. 34
 ### Behandling
 🎵 [Magic Arrow; Timber Timbre](https://aigap.no/mma)
 Behandlinger inkluderte et utall operasjoner, hudtransplantasjon, bli lagt i koma og behandling av delir. Delir er en psykotisk tilstand mange får når medisinbruk, operasjoner, manglende oksygentilførsel til hjernen og andre skader går over grensen for hva man som menneske kan takle.
 Man vet ikke hvor mye som skal til før man mister forstanden, før det skjer.
 Morfin av alle typer ble innoperert i kroppen, satt i ryggen, gitt intravenøst og servert i pilleform. Hurtigvirkende og langtidsvirkende.
 Etter at det verste var over fysisk ble det psykiatrimedisin to dager, og delir forsvant. Et uventet glimt av håp, en liten gnist var nok til å komme tilbake fra avgrunnen. Jeg kom ufortjent helt tilbake uten hverken beroliggende eller sovemedisin.
-#### p. 36
+#### p. 35
 Opplevelse Under delir var jeg overbevist om at operasjonene var finansiert av naken-TV, og at droner angrep sykehuset ute etter å ta livet mitt. Jeg hadde det jeg vil betegne som fysisk angst, noe vesensforskjellig fra intellektuell angst. Overbevist om at datter hadde ansiktstatovering og at min ukrainske venninne burde ta seg av planleggingen av behandlingen min, var jeg sikkert en irriterende pasient. Intens desorientering må oppleves for å forstås; delir, kaos og hallusinasjon er ikke mer forståelig enn kvantefysikk. Etter episoden har jeg aldri igjen bedt noen ta seg sammen hvis de er redde, jeg er nå klar over at det ikke er gitt at det er mulig . Perioden med delir framstår som ekte fullgode minner, der jeg hadde en annen forståelse av virkeligheten, det er en fortid jeg aksepterer. Kunnskap, håp, og selvopplevelse glir bort, som minner som ikke holder seg; tapet av kontroll er varig, jeg takker hver dag for at jeg er fri for angst og paranoia.
 Småsøsken S så en gang en kort film av meg fra før ulykken og jeg forsto ikke hvorfor hun gråt. Mennesker rundt meg har nok en dypere innsikt i hvor mye ulykken har endret meg enn det er mulig for meg å ha selv. Jeg vet at blodproppen som beveget seg rundt i kroppen er en av tingene som kunne ha drept meg, og kan ha gitt meg varige skader. Kroppen gikk inn i ukontrollerte skjelvinger jeg ikke husker, og på tross av at jeg var sterk og klar
-#### p. 37
+#### p. 36
 gjennom skader, operasjoner og medisinbruk gikk jeg i delir da kroppen kjempet for livet. Oksygenmangel til hjernen endret alt.
 Min yngste søster trodde aldri jeg skulle bli den samme igjen.
 Mens legene kjempet for livet mitt så hun to mulige utfall.
 Eldste bror skulle dø, eller bli invalid, og friheten han endelig fikk med MC-livet var over. Sjansen for at alt skulle bli som før var for henne minimal. Jeg får aldri vite om jeg ble som før, bare hun vet.
 Fordelen med å bli gal er, som det også sies om døden og dumskap, at det ikke er ens eget problem, bare et problem for de nærmeste. Ulempen med å bli gal er at det er et problem for dem rundt deg. Det er ikke viktig for meg å vite om jeg har endt opp med en varig personlighetsendring eller lavere kognitive evner, det ligger utenfor horisonten og gir ikke noe glede å vite det. Ikke mulig for meg å se eller måle, og hvis jeg spør noen av mine nærmeste, kan de være for formet av egne traumer, av å tro de skulle miste meg, til å være i stand til å svare.
 Jeg sitter fast i den kollapserte versjonen av meg selv, kan ikke tillate meg å flyte tilbake til et farlig liv uten å skade dem jeg elsker. Vurderinger rundt eget og andres potensial blir fort begrenset av hvordan man observerer, akkurat som at kvantefysikk er utilgjengelig for hjernen vår. Superposisjoner i kvanteverden blir begrenset ned til å følge behovet til den som observerer. Vil vurderinger av meg være i kontekst av forholdet jeg har til den som observerer, vår intuitive forståelse av både
-#### p. 38
+#### p. 37
 dimensjonalitet og sannsynlighet er formet av vår evne til å observere, både følelsesmessig og abstrakt.
 “Elsk meg for det jeg er, ikke mitt potensial” har jeg sagt til forelskede, men aldri en søster eller datter.
 Forholdet til mine søstre og døtre har blitt dårligere.
@@ -220,7 +212,7 @@ Vrangforestillinger Ikke alle vrangforestillinger kan jeg skrive om. Noen er for
 Avdelingen ved Ullevål sykehus der de driver akutt kamp for livredning, traumesenteret, akutten, har helikopterplass der det stadig lander helikoptre. Hver gang et helikopter landet, utspant det i hjernen min et droneangrep der jeg skulle drepes.
 Det begynte da hodet fikk for lite oksygen. Journalen avslører at ekstremitetene, armer og bein, begynte å skjelve ukontrollert.
 Jeg skulle dø. Hjernen fikk for lite oksygen og vrangforestillinger sto for tur. Først fløy det en uskyldig drone rundt den kunstige næringen jeg fikk, dronen tok bilder.
-#### p. 39
+#### p. 38
 Jeg klaget over den innbilte dronen og husker sykepleierne nikket forståelsesfullt, men ikke løste problemet. Fordi mannen til bonusdatter på det tidspunktet fløy droner i politiet tolker jeg det dithen at familien var der og fulgte med.
 Så kom veteraner i militæret etter meg. Først en mc-klubb fra Trøndelag, de var ute etter meg fordi jeg gav meg for tidlig fra militæret. Tok ikke utenlandstjeneste. En dame fra mc-klubben gikk inn og ut og skulle koordinere hvordan de skulle ta meg ut av spill.
 Etterhvert som tiden gikk grodde historiene sammen, og alle fra militært landsskytterstevne, som var avholdt et sted jeg nylig hadde besøkt, skulle drepe meg med droner fra lang avstand. Jeg visste døden var nær forestående og fikk stadig oppgitt nye tidspunkt jeg skulle skytes.
