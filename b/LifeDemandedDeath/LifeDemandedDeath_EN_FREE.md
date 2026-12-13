@@ -1052,9 +1052,19 @@ Quan and Quincy train at 21 o'clock for …
 Robin and Rei train at 22 o'clock for …
 Shannon and Sydney train at 23 o'clock for …
 #### p. 215
+### Physical Hierarchy
+🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
+At the Christmas party. First time since I started training half a year ago. I am taller than the others, 185 cm, tallest now, also strongest.
+Suddenly people want to be led by me. "I followed you here," he says. "I do as you say." He is interested in safety. The way home in the night with criminals, overflowing with aggression I don't see, but he does. Don't know that he is afraid.
+"Why do they hang after you for safety?" I ask my friend, who is 199 cm, two months ago. He shakes his head.
+"You're not that scary," says a guest at the football pub. Half my age, has used growth hormones and anabolic steroids. 170 cm and has never played hockey or trained boxing. "I'm not afraid of you," he says with intense eye contact.
+"Neither am I," I say. Thanks that I am spared their fear.
+#### p. 216
+"Garamond" After the book, you remember the feeling it gave you, not what it was about. Written in the font "Garamond". This is the standard typeface used for the free text. It represents the open and accessible content of the book, and is characterized by a clean, modern, and standardized expression with good readability. Freemium “Calibri” (Buy the whole text in menu)
+#### p. 217
 Rebirth without death losing identity without losing self find new life not pretend old never existed
 Discover one can live on as another Not about coming back to life one had
-#### p. 216
+#### p. 218
 Thank you Jorunn Greiff Solli and Gro Dahle for Thank you Harald Ellefsen necessary   writing course. for clothes that gave comfort, and SPECTRAVIDEO 328 which gave career
 Thanks to she who was there when I began to live.
 Anew.

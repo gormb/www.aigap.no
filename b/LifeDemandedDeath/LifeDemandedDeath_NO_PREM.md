@@ -1395,9 +1395,23 @@ Quan og Quincy trener klokken 21 for …
 Robin og Rei trener klokken 22 for …
 Shannon og Sydney trener klokken 23 for …
 #### p. 215
+### Fysisk hierarki
+🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
+🎵 [Spotify Playlist](https://aigap.no/mlist)
+På julebord. Første gang etter at jeg begynte å trene for et halvt år siden. Jeg er høyere enn de andre, 185cm, høyest nå også sterkest. Plutselig vil folk ledes av meg. “Jeg fulgte etter deg hit” sier han. Jeg gjør som du sier. Han er interessert i sikkerhet. Veien hjem i natten med kriminelle, overfylt av aggresjon jeg ikke ser, men han gjør det. Vet ikke han er redd.
+“Hvorfor henger de etter deg for trygghet?” spør jeg min venn på 199cm for to måneder siden. Han rister på hodet.
+“Du er ikke så skremmende” sier en gjest på fotballpuben.
+Halvparten av min alder, brukt veksthormoner og anabole steroider. 170cm og aldri spilt hockey eller trent boxing. “Jeg er ikke redd for deg” sier han med intens øyekontakt.
+“Ikke jeg heller” sier jeg. Takk for at jeg slipper frykten deres.
+#### p. 216
+“Garamond” Etter boken husker du fortsatt følelsen den gav deg, ikke hva den handlet om. Skrevet i fonten “Garamond”.
+Dette er den vanlige skrifttypen som benyttes for gratisteksten.
+Den representerer det åpne og tilgjengelige innholdet i boken, og kjennetegnes av et rent, moderne og standardisert uttrykk med god lesbarhet. Freemium “Calibri” (Kjøp hele teksten i meny)
+Premium “EB Garamond” Etter boken husker du fortsatt følelsen den gav deg, ikke hva den handlet om.. Dette er betalt tekst, den er i “EB Garamond”. Dette er den spesifikke skrifttypen som benyttes for den betalte teksten. Den er basert på et klassisk, historisk trykk fra 1592, noe som gir teksten et litt mørkere, mykere og mer tradisjonelt boktrykkerpreg. For systemet fungerer den som en helt egen font-ID som gjør at visningsprogrammet ditt kan låse opp eller skjule teksten automatisk basert på betalingsstatus.
+#### p. 217
 Gjenfødelse uten død miste identitet uten å miste meg selv finne nytt liv ikke late som gamle aldri eksisterte
 Oppdage man kan leve videre som annen Ikke om å komme tilbake til liv man hadde
-#### p. 216
+#### p. 218
 Takk til Harald Ellefsen
 nødvendig   skrivekurs for bekledning som gav varme, samt SPECTRAVIDEO 328 som gav arbeidsliv
 var der da jeg begynte å leve.
