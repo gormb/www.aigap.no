@@ -346,16 +346,18 @@ Sjakk hadde lært meg at uansett hvor bra man tror ting går kan alt endre seg p
 #### p. 73
 ### Selvhatende prokrastinerer
 🎵 [Time Is on My Side; The Rolling Stones](https://aigap.no/mtims)
-“Til tjeneste, kjære”. Hun vet jeg lyver. Jeg vet det ikke. Skal tenke på hvordan jeg skal fikse det ødelagte klesskapet hele dagen. Legge på ekstra planke? Lime? i tilfelle med hvilken type lim? slå i en spiker? skru inn en skrue? med drill?
-(mer dialog, bygg inn, ikke belær) “Du er tvangsmessig perfeksjonist”, hun er sint fordi planleggingen tar mer tid enn å fikse skapet, uansett hvordan.
+“Til tjeneste, kjære”. Hun vet jeg lyver. Jeg vet det ikke. Skal tenke på hvordan jeg skal fikse det ødelagte klesskapet hele dagen.
+“Jeg planlegger å legge en ekstra planke”. Hun svarer med bebreidende blikk. “Det kan limes. Må avgjøre hviklen type lim. slå i en spiker? skru inn en skrue? med drill?
+“Du er tvangsmessig perfeksjonist”, hun er sint fordi planleggingen tar mer tid enn å fikse skapet, uansett hvordan.
 Hele reparasjonen er prokrastinering unna det jeg egentlig burde gjøre. Ferdigstille plan for oppussing av hytta.
 “Jeg liker å prokrastinere”, sker jeg. “Bra for meg. De tåler det ikke i jobben min”. På hjemmeplan slipper jeg villdyret løs.
-Planer om planer i planer uten handling. Distraksjon.
+Pl l i l h dli Di k j
 #### p. 74
-På jobben er ikke prokrastionering tillatt. Så jeg er aldri sen, aldri upresis; den selvdiggende prokrastinatoren får ikke komme frem mellom åtte og seksten. Så jeg gir samboer all svakheten. Hun er glad for å kunne fylle behovet uendelig tålmodig. Bra dame.
+På jobben er ikke prokrastionering tillatt. Så jeg er aldri sen, aldri upresis; den selvdiggende prokrastinatoren får ikke komme frem mellom åtte og seksten. Så jeg gir “sambo” all svakheten. Hun er glad for å kunne fylle behovet uendelig tålmodig.
+Bra dame.
 En gang skal vi pensjonere oss. Ventilen jeg trenger i dag, for svakheter som ikke kan komme ut i det profesjonelle liv, blir unødvendig.
 Ugjenkjennelig og kjedelig. Kanskje jeg overtenker.
-Pensjonerer jeg meg, pensjonerer jeg henne.
+Pensjonerte meg, slik pensjonerte jeg henne.
 #### p. 75
 ### Raring normal
 🎵 [I Was Going Somewhere With This; Chris Rewired](https://aigap.no/miwgswt)
@@ -639,10 +641,10 @@ Gamle veier dør eller vi dør med dem.
 #### p. 139
 ### Blanke ark
 🎵 [Little Wing; Jimi Hendrix](https://aigap.no/mlw)
-Da jeg våknet, hadde jeg fått plass. Plass til å puste, plass til å se. Koma hadde ryddet vekk en del av det gamle livet, den tunge, selvødeleggende fortiden, og gitt rom for et helt nytt liv med helt nye muligheter. Forstanden døde, jeg hadde på en måte utryddet meg selv, men et tomrom var skapt for å bygge et helt nytt liv.
-Jeg var hennes første pasient på det elitistiske rikshospitalet og fortalte meg om turene hun ville ta i fjellet. Jeg fortalte om mine jeg hadde planlagt i Pyreneene med J. Jeg overtalte henne til å dra på Rammsteinkonsert. Hun husket meg og vår relasjon godt to år senere da jeg kom på kontroll, vi hadde delt mange samtaler mens jeg hadde Delir og brukte morfin.
-Tre år etter utskrivelse sporet jeg henne opp, sendte melding.
-Eventyret var ikke lenger hennes virkelighet. Det er greit.
+Da jeg våknet, hadde jeg fått plass. Plass til å puste, plass til å se. Koma hadde ryddet vekk en del av det gamle livet, den tunge, selvødeleggende fortiden, og gitt rom for et helt nytt liv med helt nye muligheter. Forstanden døde, jeg hadde på en måte utryddet meg selv, men et tomrom var skapt for å bygge et helt nytt liv. Morfin og Delir.
+Jeg var hennes første pasient på det elitistiske rikshospitalet, der hun fortalte meg om turene hun ville ta i fjellet. Jeg fortalte om min planlagt til Pyreneene med Julia.
+Jeg overtalte henne til å dra på Ramsteinkonsert, derfor husket hun meg og det vi hadde delt godt, to år senere på kontroll.
+Året etter fikk jeg nummeret hennes, men ikke. Eventyret var ikke lenger hennes virkelighet. Det er greit.
 #### p. 140
 ### Kapellanen
 🎵 [Personal Jesus; Depeche Mode](https://aigap.no/mpj)
