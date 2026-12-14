@@ -3,8 +3,7 @@
 #### p. 2
 The Body after the
 ## Breakdown
-Injury, delirium and rebuilding.
-The body that had to be put back together.
+Injury, delirium and rebuilding
 #### p. 3
 ### 20 km/h, and bellow
 🎵 [Flower; Moby](https://aigap.no/mfm)
@@ -61,8 +60,7 @@ Death see Ernest Hemingway Death gives meaning to life; by experiencing death, I
 (in the same way that death gives us perspective on life); is altruism born of killing?
 #### p. 18
 ## Asphalt, Speed and Engine
-Speed, engine and iron.
-The beautiful and the dangerous are the same thing.
+Iron and motion
 #### p. 19
 ### 200 km/h, and beyond
 🎵 [Battle Without Honor or Humanity; HOTEI](https://aigap.no/mbwhoh)
@@ -75,22 +73,21 @@ All psychological troubles become irrelevant, pain too.
 Ultimate silence lies at heart of a deafening roar, sound audible from afar, unheard when you are sitting where the noise originates. You do not need Freud nor Jung; you are healed. Or die.
 Zero-sum life dies; creation without destruction becomes possible. Death makes way for new life.
 #### p. 21
+### Oil leaks out
+🎵 [Aint no Sunshine When Shes Gone; Bill Withers](https://aigap.no/mans)
+Good to live where people don't steal in broad daylight.
+#### p. 22
+It hasn't been broad daylight; it's been night. The bike has been parked in the city center, not at home. I understand the difference when I see the ignition lock is damaged.
+Calling the police and insurance company on Monday; is the season over?
+#### p. 23
 ### When you open your eyes, you're back
 🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
 about "the problem of evil"; how evil can exist in an existence where God is good. I don't remember how I got onto it, but I said, "I have myself been psychotic, fell into delirium after operations four years ago." "That's not psychosis," said the experienced spiritual counselor.
 She was there; I denied madness, chose life.
-#### p. 22
-### Oil leaks out
-🎵 [Aint no Sunshine When Shes Gone; Bill Withers](https://aigap.no/mans)
-Good to live where people don't steal in broad daylight.
-#### p. 23
-It hasn't been broad daylight; it's been night. The bike has been parked in the city center, not at home. I understand the difference when I see the ignition lock is damaged.
-Calling the police and insurance company on Monday; is the season over?
 #### p. 24
 Body, Training and
 ## Resistance
-Training, accident and treatment.
-What withstands pressure is what remains.
+What withstands a beating
 #### p. 25
 ### Training
 🎵 [Call on Me; Eric Prydz](https://aigap.no/mcom)
@@ -125,27 +122,22 @@ Quan and Quincy train at 21 o'clock for …
 Robin and Rei train at 22 o'clock for …
 Shannon and Sydney train at 23 o'clock for …
 #### p. 31
-Thank you Jorunn Greiff Solli and Gro Dahle for Thank you Harald Ellefsen necessary   writing course. for clothes that gave comfort, and SPECTRAVIDEO 328 which gave career
-Thanks to she who was there when I began to live.
-Anew.
-Thanks to grandparents for love I gave the next generation
-#### p. 32
 ### The Accident
 🎵 [Time to Die; The Stranglers](https://aigap.no/mttd)
 The part of me that died from the life-saving treatment in the ER gave the opportunity for the end of a life, an identity, a self. How much I would keep of what I had been, I could choose myself. The advantage of coma and delirium is that so little remains of who you were that you can rewrite yourself.
-#### p. 33
+#### p. 32
 I flew over the handlebars of the motorcycle at speed, slow enough for survival, fast enough for major injuries. The first thing to hit the ground breaks; for me, it was the right leg.
-#### p. 34
+#### p. 33
 The spine had compression fractures in the 2nd, 3rd, and 6th vertebrae from the top, but I was not paralyzed.
-#### p. 35
+#### p. 34
 ### Treatment
 🎵 [Magic Arrow; Timber Timbre](https://aigap.no/mma)
 Morphine of all types was implanted in the body, placed in the back, given intravenously, and served in pill form. Fast-acting and long-acting.
-#### p. 36
+#### p. 35
 After the episode, I have never again asked anyone to pull themselves together if they are scared; I am now aware that it is not a given that it is possible.
-#### p. 37
+#### p. 36
 The advantage of going crazy is, as is also said about death and stupidity, that it is not your own problem, only a problem for those closest to you. The disadvantage of going crazy is that it is a problem for those around you. It is not important for me to know if I have ended up with a permanent personality change or lower cognitive abilities; it lies beyond the horizon and gives no joy to know. Not possible for me to see or measure, and if I ask those closest to me, they may be too shaped by their own traumas, by believing they would lose me, to be able to answer.
-#### p. 38
+#### p. 37
 The life as it was is no more. But it doesn't have to be worse; now there is room to build something new.
-#### p. 39
+#### p. 38
 It was completely out of the question for my family to visit. They had to survive.
