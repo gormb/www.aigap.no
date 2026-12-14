@@ -1647,3 +1647,687 @@ At level -1, it resolves individual kites.
 The same vector-based navigation system operates at every level.
 
 **The hierarchy provides scale; neighbour vectors provide movement; route refinement provides precision.**
+
+
+##design try
+# Einstein Hat Tiling Engine — Unreal Engine 5.9
+## Hierarchical Geometry, GPU Rendering, Navigation, and Tiling-Aware Character Movement
+
+**Project target:** Unreal Engine 5.9  
+**Primary implementation:** C++ and custom HLSL shaders  
+**Browser target:** Unreal Engine 5.9 experimental WebAssembly/WebGPU  
+**Core geometry:** Einstein Hat aperiodic monotile and its hierarchical supertile structure
+
+---
+
+## 1. Project objective
+
+Build an interactive Einstein Hat tiling environment in Unreal Engine 5.9.
+
+The project must support:
+
+1. Constructing and navigating the actual hierarchical Einstein Hat tiling.
+2. Representing H, T, P, and F supertile types and their orientations.
+3. Finding neighbouring tiles and calculating exact geometric displacement vectors.
+4. Navigating between distant regions through hierarchical levels.
+5. Rendering large portions of the tiling using custom GPU shaders.
+6. Rendering fine detail around the player, down to approximately levels 5–8 in the local character vicinity.
+7. Making character movement, hand placement, foot placement, and body orientation respond to the irregular local directions of the tiling.
+8. Supporting a future browser build through the UE 5.9 WebAssembly/WebGPU target, subject to its experimental limitations.
+
+The hierarchy must represent the actual Einstein Hat construction. It must not be approximated as a conventional grid or as a hierarchy with an assumed constant scale factor.
+
+## 2. Architectural separation
+
+The implementation is divided into four cooperating systems.
+
+| System | Responsibility |
+|---|---|
+| Geometry and substitution | Actual Hat geometry, supertile construction, orientation, adjacency |
+| Hierarchical navigation | Neighbour lookup, displacement vectors, coordinate conversion, routing |
+| GPU rendering | Procedural geometry, custom HLSL, level-of-detail selection |
+| Character and animation | Local movement directions, foot placement, hand placement, body orientation |
+
+These systems should communicate through stable data structures rather than duplicate the tiling logic.
+
+The geometry system is authoritative. Navigation and rendering must derive their data from it.
+
+## 3. Hierarchical geometry system
+
+### 3.1 Hierarchy
+
+Represent the hierarchy recursively:
+
+- Level -1: individual kite or other underlying geometric component, according to the chosen Hat decomposition.
+- Level 0: Hat.
+- Level 1: first-level supertiles.
+- Level 2: supertiles of supertiles.
+- Level 3 and above: recursively constructed higher-level regions.
+
+The H, T, P, and F supertile types must be represented explicitly.
+
+Do not assume every level has the same scale ratio, shape, number of children, or orientation pattern.
+
+### 3.2 Generic node structure
+
+Use a generic recursive node representation. The node type should not contain special-case logic for meta-hats or meta-meta-hats.
+
+Conceptual C++ structure:
+
+```cpp
+struct FTileNode
+{
+    int64 NodeId;
+
+    int32 HierarchyLevel;
+    ESupertileType Type;
+    int32 Orientation;
+
+    FTransform LocalTransform;
+    FBox2D LocalBounds;
+
+    TArray<int64> ChildNodeIds;
+
+    int64 ParentNodeId;
+};
+```
+
+`ESupertileType` should identify the applicable geometric type, including H, T, P, and F where appropriate.
+
+The actual child count and child transforms are determined by the substitution rules, not by a fixed array size.
+
+### 3.3 Substitution data
+
+Keep substitution rules in data-driven definitions rather than hardcoding each hierarchy level.
+
+A substitution definition must describe:
+
+- Parent supertile type.
+- Parent orientation.
+- Child supertile types.
+- Child orientations.
+- Child placements relative to the parent.
+- Shared boundaries and edge correspondences.
+- Any required geometric transformation.
+
+Conceptual structure:
+
+```cpp
+struct FSubtilePlacement
+{
+    ESupertileType ChildType;
+    int32 ChildOrientation;
+
+    FTransform2D RelativeTransform;
+};
+
+struct FSubstitutionRule
+{
+    ESupertileType ParentType;
+    int32 ParentOrientation;
+
+    TArray<FSubtilePlacement> Children;
+};
+```
+
+The exact data must come from a validated Einstein Hat substitution construction.
+
+### 3.4 Geometry representation
+
+Each tile or supertile needs:
+
+- A canonical polygon boundary.
+- A stable orientation identifier.
+- A local coordinate frame.
+- An ordered set of boundary edges.
+- Edge adjacency information.
+- A transform into its parent coordinate frame.
+
+Use a consistent winding order for polygon boundaries.
+
+Where the geometry permits it, retain exact or symbolic coordinates for construction and adjacency. Use floating-point transforms for rendering and runtime presentation.
+
+Avoid allowing accumulated floating-point error to determine whether two edges match.
+
+## 4. Adjacency and neighbour system
+
+### 4.1 Edge-based adjacency
+
+Neighbour relationships must be derived from actual shared boundaries.
+
+Two tiles are neighbours when their geometric boundaries share a matching edge segment under the relevant transformations.
+
+An edge record should include:
+
+```cpp
+struct FTileEdge
+{
+    int64 OwnerNodeId;
+
+    int32 EdgeIndex;
+
+    FVector2D Start;
+    FVector2D End;
+
+    int64 NeighbourNodeId;
+    int32 NeighbourEdgeIndex;
+
+    bool bReversed;
+};
+```
+
+The final implementation may use canonical edge identifiers instead of repeatedly comparing floating-point endpoints.
+
+### 4.2 Neighbour lookup
+
+Provide queries such as:
+
+```cpp
+bool FindNeighbour(
+    int64 NodeId,
+    int32 EdgeIndex,
+    int64& OutNeighbourId
+);
+```
+
+Also provide directional queries that identify neighbours in relation to a requested movement direction.
+
+Do not assume that every tile has the same number of neighbours.
+
+### 4.3 Geometric displacement vectors
+
+For every valid neighbour relationship, calculate a displacement vector from the actual geometry.
+
+At minimum, store:
+
+- Source node and neighbour node.
+- Source and destination hierarchy levels.
+- Relative translation.
+- Relative orientation.
+- Shared edge correspondence.
+- Optional centre-to-centre displacement.
+- Optional edge-crossing transform.
+
+Conceptual structure:
+
+```cpp
+struct FNeighbourTransform
+{
+    int64 SourceNodeId;
+    int64 DestinationNodeId;
+
+    FTransform2D RelativeTransform;
+
+    int32 SourceEdgeIndex;
+    int32 DestinationEdgeIndex;
+
+    bool bReversed;
+};
+```
+
+The displacement must be derived from the actual H/T/P/F construction.
+
+**Important:** A supertile population count, Fibonacci relationship, square root, or estimated scale factor is not a substitute for a geometric displacement calculation.
+
+The authoritative displacement comes from the transformed geometry.
+
+## 5. Hierarchical navigation
+
+### 5.1 Navigation goals
+
+The navigation system must support:
+
+- Finding the hierarchy node containing a world-space position.
+- Moving across a tile boundary.
+- Identifying the destination hierarchy node.
+- Navigating to distant regions using higher-level neighbours.
+- Refining a high-level route into lower-level transitions.
+
+### 5.2 Hierarchical identity
+
+A hierarchy location can be represented by a root identifier and a sequence of child selections.
+
+Conceptually:
+
+```cpp
+struct FHierarchyAddress
+{
+    int64 RootNodeId;
+    TArray<int32> ChildPath;
+};
+```
+
+This path identifies a node through the recursive substitution tree.
+
+A production implementation should also support stable node IDs and efficient lookup, so it does not need to traverse the entire tree for every query.
+
+### 5.3 World-to-hierarchy lookup
+
+Provide:
+
+```cpp
+bool FindHierarchyNodeAtPosition(
+    const FVector2D& WorldPosition,
+    int32 TargetLevel,
+    FHierarchyAddress& OutAddress
+);
+```
+
+The lookup should:
+
+1. Find a suitable high-level region using a spatial index.
+2. Transform the position into the candidate region's local coordinates.
+3. Test containment against its actual child geometry.
+4. Descend through the hierarchy.
+5. Stop at the requested level or the finest available geometry.
+
+Use spatial indexing to avoid testing every tile.
+
+### 5.4 Hierarchical navigation vectors
+
+Store neighbour displacement information at multiple levels.
+
+A high-level movement may cross a large region. Lower-level movement then refines the route.
+
+The system should be able to:
+
+1. Identify the current high-level supertile.
+2. Select a neighbouring supertile or sequence of supertiles.
+3. Use the stored geometric displacement and transform information to establish a coarse route.
+4. Descend into the selected region.
+5. Refine the route using its actual child geometry.
+6. Continue until the destination is resolved at the requested level.
+
+This is hierarchical route refinement, not a shortcut that assumes every lower-level movement is a scaled copy of a higher-level movement.
+
+### 5.5 Route versus physical movement
+
+Keep route planning separate from continuous movement.
+
+- Route planning selects a sequence of hierarchy nodes and boundaries.
+- Physical movement interpolates the character through world space.
+- Boundary crossing uses the actual edge correspondence.
+- The hierarchy address updates when the character crosses into the neighbouring region.
+
+Do not teleport the character from one tile centre to another simply because a neighbour vector exists.
+
+## 6. Unreal Engine 5.9 rendering system
+
+### 6.1 Rendering objectives
+
+The renderer must support a large aperiodic tiling without requiring every tile to exist as an individual heavyweight Unreal Actor.
+
+The preferred architecture is:
+
+- CPU-side C++ geometry and hierarchy management.
+- GPU-side procedural rendering.
+- Custom HLSL for tile appearance and geometric detail.
+- Hierarchical level-of-detail selection.
+- Local high-detail rendering around the player.
+
+### 6.2 Shader development
+
+Use Unreal's shader development infrastructure.
+
+Recommended shader assets and concepts:
+
+- `.usf` files for shader programs.
+- `.ush` files for reusable shader declarations and functions.
+- Global shaders where direct control over the rendering pipeline is required.
+- Compute shaders for suitable GPU-side generation or processing tasks.
+- Material Custom nodes for smaller shader experiments and material-level effects.
+
+Keep reusable geometry and transformation functions in shared shader includes where practical.
+
+Do not put the entire hierarchy-generation system inside a material shader. The CPU-side geometry system should remain the authoritative source of the tiling.
+
+### 6.3 GPU data
+
+Prepare compact GPU buffers containing the information required to render visible tiles.
+
+Potential data includes:
+
+- Tile type.
+- Orientation.
+- Local transform.
+- Parent or hierarchy identifier.
+- Polygon or edge data.
+- Detail level.
+- Material or visual classification.
+
+The exact buffer layout should be designed around the rendering method selected for the project.
+
+### 6.4 Rendering strategies
+
+Evaluate these approaches:
+
+**Procedural mesh generation**
+
+Useful for an initial implementation and for validating actual tile geometry.
+
+**Instanced rendering**
+
+Useful when many tiles share compatible geometry and material structure.
+
+**Custom vertex factory**
+
+A candidate for a more advanced renderer where geometry is generated or transformed efficiently on the GPU.
+
+**Compute-assisted rendering**
+
+Useful for visibility, tile expansion, or other GPU tasks when profiling demonstrates a benefit.
+
+Start with the simplest method that validates the geometry and hierarchy. Do not commit to a custom vertex factory before measuring the simpler alternatives.
+
+### 6.5 Level of detail
+
+LOD must follow the actual hierarchy and its geometry.
+
+Initial working bands:
+
+| Purpose | Target hierarchy level |
+|---|---:|
+| Distant world representation | 15–20 |
+| Regional landscape | 10–14 |
+| Character vicinity | 5–8 |
+| Detailed body and limb interactions | 3–5 |
+| Fine tile and surface interactions | 0–3 |
+| Underlying geometric detail | -1 |
+
+These are engineering targets, not claims about fixed physical sizes. The physical extent of each level must be measured from the actual substitution geometry.
+
+The renderer should select detail based on projected screen size, camera distance, visibility, and the importance of the region to the player.
+
+The character's local vicinity should retain enough hierarchy information to expose the irregular movement directions at levels 5–8.
+
+## 7. Tiling-aware character movement
+
+### 7.1 Objective
+
+The character must not behave as though the world is a conventional square grid.
+
+Its movement and articulation should respond to the actual local directions and geometry of the Einstein Hat tiling.
+
+This includes:
+
+- Root movement.
+- Body orientation.
+- Walking direction.
+- Foot placement.
+- Hand placement.
+- Reaching and climbing.
+- Contact with tile boundaries and surfaces.
+
+Conventional skeletal animation can remain the underlying animation system. The tiling should influence its movement constraints, contact targets, and local directional basis.
+
+### 7.2 Local movement basis
+
+At the character's current hierarchy location, obtain nearby geometric directions from the actual neighbour relationships.
+
+Potential inputs:
+
+- Centre-to-centre neighbour vectors.
+- Edge tangent directions.
+- Edge normal directions.
+- Local tile orientation.
+- Nearby tile boundaries.
+- Contact surface geometry.
+
+Do not assume that the resulting directions form an orthogonal basis or a regular lattice.
+
+A movement request can be expressed using available local directions.
+
+Conceptually:
+
+```cpp
+struct FLocalMovementDirection
+{
+    FVector2D Direction;
+    float AvailableDistance;
+
+    int64 NeighbourNodeId;
+    int32 SourceEdgeIndex;
+};
+```
+
+The movement controller can combine valid local directions, subject to collision, reachability, and character constraints.
+
+### 7.3 Character state
+
+Track both world-space and hierarchy-space state.
+
+```cpp
+struct FTilingCharacterState
+{
+    FHierarchyAddress CurrentLocation;
+
+    FVector WorldPosition;
+    FRotator WorldOrientation;
+
+    FVector2D LocalPosition;
+
+    TArray<FLocalMovementDirection> LocalDirections;
+};
+```
+
+The local movement directions should be refreshed when the character enters a new relevant region or when nearby geometry changes.
+
+### 7.4 Root movement
+
+The root controller should:
+
+1. Read the current local movement directions.
+2. Interpret player input relative to the available directions.
+3. Resolve the requested movement against collision and local geometry.
+4. Move continuously in world space.
+5. Detect boundary crossings.
+6. Update the hierarchy address.
+7. Rebuild the local movement basis when needed.
+
+The character should be able to move through the irregular geometry without snapping to tile centres.
+
+### 7.5 Foot placement
+
+Foot placement should be informed by nearby tile surfaces and boundaries.
+
+For each foot:
+
+- Find valid local contact surfaces.
+- Evaluate possible support positions.
+- Prefer stable contact locations.
+- Orient the foot relative to the local surface and relevant edge directions.
+- Avoid placements that intersect invalid geometry or unsupported gaps.
+
+The goal is not to force every foot onto an edge. The geometry should determine whether a surface interior, edge, or vertex is the appropriate contact.
+
+### 7.6 Hand placement
+
+Hand targets should be generated from reachable local geometry.
+
+Potential targets include:
+
+- Suitable edge segments.
+- Vertices.
+- Surface contact points.
+- Neighbouring tile boundaries.
+
+The hand IK system should consider:
+
+- Reach distance.
+- Local tile orientation.
+- Surface normal.
+- Edge tangent.
+- Collision.
+- Body balance.
+
+This allows climbing, bracing, reaching, and other movements to respond to the actual tiling.
+
+### 7.7 Body orientation and balance
+
+The character's body orientation should be influenced by:
+
+- Current movement direction.
+- Support foot positions.
+- Hand contacts.
+- Local surface orientation.
+- Nearby tile boundaries.
+
+Use Unreal's existing animation and IK systems where useful. The tiling-aware system should supply constraints and targets rather than replace every animation component.
+
+## 8. Data and runtime performance
+
+### 8.1 Separate persistent geometry from visible geometry
+
+The full mathematical hierarchy may be much larger than the currently visible region.
+
+Do not instantiate every hierarchy node as an Actor.
+
+Use compact data structures for geometry and hierarchy. Create rendering or collision representations only where required.
+
+### 8.2 Caching
+
+Cache:
+
+- Substitution results.
+- Child transforms.
+- Neighbour relationships.
+- Edge correspondences.
+- World-space bounds.
+- Hierarchy lookup results.
+- Local character movement directions.
+
+Cache keys should include the relevant tile type, orientation, hierarchy level, and stable identity.
+
+### 8.3 Precision
+
+Use a consistent coordinate strategy.
+
+Recommended approach:
+
+- Exact or symbolic geometry for substitution and edge matching wherever feasible.
+- Double-precision CPU calculations for large-scale world transforms where needed.
+- Camera-relative or local coordinates for GPU rendering.
+- Unreal's large-world coordinate facilities where appropriate.
+
+Avoid using ordinary single-precision world coordinates as the only source of truth for a very large hierarchical world.
+
+## 9. WebAssembly and WebGPU target
+
+Unreal Engine 5.9 introduces an experimental browser deployment path using WebAssembly and WebGPU.
+
+Treat browser deployment as a secondary target during initial development.
+
+Important constraints:
+
+- The browser target is experimental.
+- Supported rendering features differ from desktop rendering.
+- Some advanced UE rendering features are unavailable.
+- Browser memory and GPU limits need to be considered.
+- Performance must be profiled independently from the desktop build.
+
+The CPU-side C++ project is compiled for the WebAssembly target. HLSL shaders are handled through Unreal's shader compilation and rendering pipeline for the target graphics API.
+
+Do not assume that custom HLSL is itself compiled into WebAssembly.
+
+Keep the geometry and navigation systems independent of platform-specific rendering code.
+
+## 10. Implementation milestones
+
+### Milestone 1 — Validate the actual Hat geometry
+
+- Implement canonical Hat geometry.
+- Implement H/T/P/F supertile definitions.
+- Implement validated substitution rules.
+- Verify child placement and orientation.
+- Render several hierarchy levels.
+- Test shared-edge matching.
+
+**Acceptance:** Adjacent tiles match geometrically, and the generated hierarchy agrees with the selected reference construction.
+
+### Milestone 2 — Neighbour and displacement engine
+
+- Build edge adjacency.
+- Identify neighbouring nodes.
+- Calculate actual relative transforms.
+- Calculate geometric displacement vectors.
+- Test transformations across multiple supertile types and orientations.
+
+**Acceptance:** Neighbour transitions and displacement vectors are derived from geometry and pass consistency tests.
+
+### Milestone 3 — Hierarchical location and navigation
+
+- Implement hierarchy addresses.
+- Implement world-to-hierarchy lookup.
+- Implement spatial indexing.
+- Implement high-level neighbour navigation.
+- Implement coarse-to-fine route refinement.
+- Test boundary crossing.
+
+**Acceptance:** A world-space destination can be mapped to a hierarchy address, and a route can be refined through the hierarchy without relying on a regular grid.
+
+### Milestone 4 — Unreal GPU renderer
+
+- Integrate the geometry data with Unreal Engine 5.9.
+- Implement an initial procedural renderer.
+- Create custom HLSL shaders.
+- Add hierarchical LOD.
+- Profile CPU and GPU costs.
+- Evaluate instancing or custom vertex factory approaches.
+
+**Acceptance:** A large tiling region renders correctly, with higher detail around the camera.
+
+### Milestone 5 — Tiling-aware character
+
+- Implement local movement direction queries.
+- Connect movement input to local directions.
+- Implement continuous movement and boundary crossing.
+- Add foot contact queries.
+- Add hand contact queries.
+- Add IK targets and body orientation constraints.
+
+**Acceptance:** The character can move and articulate in response to actual local tiling geometry, including irregular directions in the level 5–8 vicinity.
+
+### Milestone 6 — Browser deployment
+
+- Build the simplest working WebAssembly/WebGPU version.
+- Validate custom shader compatibility.
+- Measure browser memory and rendering performance.
+- Reduce detail and workload where necessary.
+- Test character interaction in the browser build.
+
+**Acceptance:** A reduced but functional version runs in a supported browser environment.
+
+## 11. Core engineering rules
+
+1. The actual Einstein Hat construction is the source of truth.
+2. Do not assume a constant scale factor between hierarchy levels.
+3. Do not infer geometric displacement from tile population counts.
+4. Derive neighbours from shared boundaries and validated transforms.
+5. Keep hierarchy generation, navigation, rendering, and character movement separate.
+6. Keep the hierarchy recursive and generic.
+7. Use high-level navigation for large movements and refine routes through actual lower-level geometry.
+8. Use levels 5–8 as the important local character vicinity target.
+9. Use finer geometry to refine hand and foot contacts where needed.
+10. Let actual tiling geometry determine movement directions and contact constraints.
+11. Keep C++ geometry authoritative; use HLSL for GPU rendering and suitable GPU-side processing.
+12. Validate each stage against geometric tests before optimizing it.
+
+## 12. First implementation priority
+
+The first deliverable should be a small, independently testable Einstein Hat geometry and adjacency module.
+
+It should generate a known patch of the actual tiling, identify its supertile hierarchy, match shared edges, and calculate neighbour transforms.
+
+Only after those results are validated should the project build its navigation vectors, GPU renderer, and character movement system on top of them.
+
+This avoids building the rendering and animation systems around an incorrect assumption about the underlying geometry.
+
+
+How to Keep Halves Exact Without Rounding
+Count half-steps directly as integers (h, k): If 1 step in your counter equals 0.5 (for h) or 0.5 * sqrt(3) (for k), then h = 3 means $\frac{3}{2} = 1.5$ with zero rounding—no division needed during addition, subtraction, or exact equality checks (h1 == h2 && k1 == k2).
+Watch the parity when multiplying/rotating: Because $\sqrt{3} \cdot \sqrt{3} = 3$, multiplying two expressions with half-$\sqrt{3}$ terms produces integer multiples of $\frac{3}{2}$ or $\frac{1}{4}$ if you aren't careful with denominators. Keeping the denominator fixed (e.g., half-units vs. quarter-units if needed) prevents accidental truncation.
+Convert once at the FTransform boundary: Only when building the float transform for UInstancedStaticMeshComponent do you scale into Unreal world units:
+float coord = (0.5f * h + 0.5f * k * Sqrt3) * BaseScale; (or precompute 0.5f * BaseScale and 0.5f * Sqrt3 * BaseScale).
+
+#Important note about coordinates:
+Remember this! Keep the number of halves and sqrt3 halves to keep the lossless precision. Either pack some ints or on a bit level to ensure this happens!
