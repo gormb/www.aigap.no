@@ -1,5 +1,5 @@
 @echo off
-rem Plays LifeDemandDeath in the default browser: serves the Wasm folder next to this file on local port 8980 and opens
+rem Plays LifeDemandDeath in the default browser: serves the Wasm_ASTC folder next to this file on local port 8911 and opens
 rem the page. The server stops about 10 seconds after the game's tab is closed. Needs Python 3 (py or python on PATH,
 rem else the Python of an Unreal Engine installed on this computer).
 setlocal EnableExtensions
@@ -31,7 +31,7 @@ pause
 popd
 exit /b 1
 :run
-%PY% -I -B serve.py --root "Wasm" --port 8980 --port-tries 10 --open "index.html?ue-session=1" --exit-after-session 10
+%PY% -I -B serve.py --root "Wasm_ASTC" --port 8911 --port-tries 10 --open "index.html?ue-session=1" --exit-after-session 10
 set "RC=%errorlevel%"
 if not "%RC%"=="0" pause
 popd
