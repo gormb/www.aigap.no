@@ -1,8 +1,8 @@
 #### p. 1
 # Opplest
 #### p. 2
-## April 26
-Lest på MIR
+## Spring 26
+todo
 #### p. 3
 ### 200 km/h, and beyond
 🎵 [Battle Without Honor or Humanity; HOTEI](https://aigap.no/mbwhoh)
@@ -16,6 +16,7 @@ Ultimate silence lies at heart of a deafening roar, sound audible from afar, unh
 Zero-sum life dies; creation without destruction becomes possible. Death makes way for new life.
 #### p. 5
 ## Winter 26
+todo
 #### p. 6
 ### Clean up!
 🎵 [Cleanin' Out My Closet; Eminem](https://aigap.no/mcomc)

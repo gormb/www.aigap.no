@@ -16,9 +16,6 @@ Nullsumlivet dør, skapelse uten ødeleggelse blir mulig. Død gir plass til nyt
 #### p. 5
 ## Vinter 26
 Tradisjonen tro arrangerer Svovelstikker Åpen mikrofon på Mir scene hver desember.
-Her er folk velkomne til å lese, synge eller fortelle sørgelige, forferdelige, absurde, gøyale, snåle, latterlige, ærlige greier fra der de tusen julelys ikke slipper inn.
-Gi deg selv en deadline til å lage en 3-minutters opptreden innen 14. desember. Se på dette som en slags førjulsterapi på åpen scene foran et vennligsinnet publikum. Det er selvfølgelig lov å bryte reglene og opptre med noe totalt annet.
-Den 10. årgangen feirer vi med å krympifisere Svovelstikker til ett bretta A4-ark som deles ut gratis. Vi håper å komme tilbake med normal utgave de neste ni åra, for så å krympifisere hvert jubileumsår.
 #### p. 6
 ### Rydd!
 🎵 [Cleanin' Out My Closet; Eminem](https://aigap.no/mcomc)
