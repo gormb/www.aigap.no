@@ -2,7 +2,7 @@
 # Opplest
 #### p. 2
 ## Spring 26
-todo
+Read at someone else's book launch, open mic
 #### p. 3
 ### 200 km/h, and beyond
 🎵 [Battle Without Honor or Humanity; HOTEI](https://aigap.no/mbwhoh)
@@ -16,14 +16,8 @@ Ultimate silence lies at heart of a deafening roar, sound audible from afar, unh
 Zero-sum life dies; creation without destruction becomes possible. Death makes way for new life.
 #### p. 5
 ## Winter 26
-todo
+As tradition dictates, Svovelstikker arranges Open Mic at Mir scene every December.
 #### p. 6
-### Clean up!
-🎵 [Cleanin' Out My Closet; Eminem](https://aigap.no/mcomc)
-Everything must be cleaned up after you. Either by you or others. Either while you live or after you're dead. Everything must be cleaned up. Might as well do it.
-Clutter is inherited. At home it's messy; at a brother's and two sisters' it's messy. At one sister's it's tidy; she has broken the pattern. She has introduced a tidiness that is going to be inherited. Tidiness is a dominant "inherited" trait in the sense that the tidy ones reproduce in a planned manner more often than the messy ones. I think. Some don't reproduce in a planned manner, like my parents, but that probably has to do with the time one lives in. The 60s idealized mess, the 90s idealized tidiness. The 20s I don't know if one reproduces at all.
-The bike is broken, attempted stolen. I might as well clean up.
-#### p. 7
 ### Dishes
 🎵 [Road to Nowhere; Talking Heads](https://aigap.no/mrtn)
 There was more tableware in the cupboard, but the sink for washing dishes was full. The last time this happened, I had thrown the dishes in the trash, but now I was short on money. Glanced at the paper plates.
@@ -31,7 +25,7 @@ Looked at the pizza in the freezer. Both solutions I had used too much.
 Had to do the dishes. Couldn't just sit on the motorcycle. Couldn't just geek out on AI solutions. First hygiene, tidying up, dishes. I was going to starve to death. It smelled less of the dishes now. I had gotten used to it and wondered how far from normal I had become.
 Time to wash the dishes. I drove to Tvedestrand and had a beer. Fast enough to forget the dishes.
 You don't need a psychologist if you have an MC, but is it really so good to numb all natural signals and find an easy way out for everything?
-#### p. 8
+#### p. 7
 It was a regular dream. I was still staring at the dishes.
 The woman came out of the bedroom and stood between me and the sink.
 Ugh. "Tove, will you go out and buy a coffee while I wash the dishes?"
@@ -40,3 +34,19 @@ Tove said something I didn't catch; her voice was melodic and combined with her 
 I became happier and happier, appreciating the little quirks Tove has when she argues; her forehead grew redder and redder, and there was that annoying twitch by her eye she had talked about but I had never gotten to see.
 "I'm married," she said. I thought she was mine; doesn't matter. The door slammed shut; she was gone. It took two minutes before I ran out into the hallway and looked for her; I haven't seen her since.
 Time to hit the road again. Brønnøysund the day after tomorrow; might as well leave now. The dishes were still there two weeks later when I came home to Oslo.
+#### p. 8
+### Self-hating procrastinator
+🎵 [Time Is on My Side; The Rolling Stones](https://aigap.no/mtims)
+"At your service, dear." She knows I'm lying. I don't know it. I'm going to spend the whole day thinking about how to fix the broken wardrobe.
+Add an extra plank? Glue? In that case, with what type of glue?
+Hammer in a nail? Screw in a screw? With a drill?
+"You're a compulsive perfectionist," she says—angry, because the planning is taking more time than fixing the wardrobe would, no matter how it's done.
+The whole repair is procrastination away from what I really ought to be doing. Finishing the renovation plan for the cabin.
+"I like to procrastinate," I say. "Good for me. They can't take it at work." At home, I let the wild animal loose.
+#### p. 9
+Plans within plans within plans, without action. Distraction.
+At work, procrastination is not permitted. So I am never late, never imprecise; the self-disciplined procrastinator is not allowed to come out between eight and four. So I give my partner all the weakness. She is happy to be able to fill the need, endlessly patient. Good woman.
+One day we will retire. The vent I need today, for weaknesses that cannot come out in professional life, becomes unnecessary.
+Unrecognizable and boring. Maybe I'm overthinking.
+If I retire, I retire her.
+Then she retired me.
