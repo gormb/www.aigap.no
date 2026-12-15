@@ -56,6 +56,7 @@ At work, procrastination is not permitted. So I am never late, never imprecise; 
 One day we will retire. The vent I need today, for weaknesses that cannot come out in professional life, becomes unnecessary.
 Unrecognizable and boring. Maybe I'm overthinking.
 If I retire, I retire her.
+Then she retired me.
 #### p. 12
 ### Clumsy Category Error
 🎵 [Luka; Suzanne Vega](https://aigap.no/mluka)
@@ -310,11 +311,27 @@ H earns twice as much as G. He has always worked hard and is underpaid relative 
 G manages a nursery in her father's friend's nursery chain. Her assistant solves everything except the important investment decisions.
 G has had many suitors, but loves her best friend and will never part from him.
 #### p. 69
+### Ordinary Nervous
+🎵 [Dirty Laundry; Don Henley](https://aigap.no/mdl)
+"Fanfare for the Common Man" plays at the local bar.
+"Can you watch my bag and jacket? Don't think anyone will take them, but I want someone to keep an eye on them," he says, a nice guy without any visible need to mark himself. He has sat down on the chair where there is least chance of being in anyone's way. "I've lived in Grünerløkka for nine years, before that in Bærum," he says.
+When he was thirteen, a classmate got to go to Oslo alone; thankfully mom sent a report of concern to the municipality, unfortunately without result. He himself had traveled alone out of the local area, in his car, when he was 22. Two years before dad bought his apartment.
+"Have to run." He puts on his clothes. "Going to work tomorrow.
+Work with IT shell and quantum security for an insurance company."
+#### p. 70
+Rebirth without death losing identity without losing self find new life not pretend old never existed
+Discover one can live on as another Not about coming back to life one had
+#### p. 71
+Thank you Jorunn Greiff Solli and Gro Dahle for Thank you Harald Ellefsen necessary   writing course. for clothes that gave comfort, and SPECTRAVIDEO 328 which gave career
+Thanks to she who was there when I began to live.
+Anew.
+Thanks to grandparents for love I gave the next generation
+#### p. 72
 ### Helping others
 🎵 [Man in the Mirror; Michael Jackson](https://aigap.no/mmitm)
 "Why do you see the speck that is in your brother's eye, but do not notice the log that is in your own eye?" (Luke 6:41) I thought this was the entire expression. We remember the problems and not the solutions that follow? I have gone through the Children's Bible in Norwegian and the King James version in English audiobook. I don't remember everything; maybe I only remember fragments to take out of context. Even though the whole context is there.
 The verse goes: "Why do you see the speck that is in your brother's eye, but do not notice the log that is in your own eye? How can you say to your brother, 'Brother, let me take the speck out of your eye,' when you yourself do not see the log that is in your own eye? You hypocrite! First take the log out of your own eye, and then you will see clearly to take the speck out of your brother's eye." (Luke 6:41-42) The verse is obviously meant to help, not to judge. "Put on your own oxygen mask first, then help the person next to you."
-#### p. 70
+#### p. 73
 ### Change
 🎵 [Alpha Beta Gaga; Air](https://aigap.no/mabg)
 Will, ability, and security. What is enough? Habits trump will.
@@ -323,7 +340,7 @@ Both become happy by doing each other good, but do we want to be happy? "Don't l
 "Why don't you yell at me?" she said disappointed the day after. "If you don't stand up for yourself, you will never be able to stand up for me."
 "Don't take my side." I couldn't be bothered and went home.
 I walked in the forest wondering if people have similar or different emotions. "We create as many problems as we have strength to handle."
-#### p. 71
+#### p. 74
 I said it to an owner of a consulting firm. "We create as many problems as we have strength to handle," he replied, "Yes, you maybe." Whether it was reflective or an attack, I don't know; the leader was competition-oriented and reflective, but rarely at the same time.
 The woman said, "Don't love me!" and prejudiced as I was in believing that what we didn't get as children makes it so much more painful to receive as adults, I took it seriously.
 The contrast in my goodness and love is an indirect attack on those who brought her into the world. An attack on those she, in the life we have, has loved the highest. "Don't look at me! Why don't you yell at me?"
@@ -331,22 +348,22 @@ Attention and forgiveness became attacks on father and mother. She had forgiven 
 Sometimes it's okay to focus on what you can control; the IT manager said he had bad experience with too-smart IT people, unless they made themselves stupid and acted before they thought.
 Time to tidy up. Fifteen minutes every day between the shower and the front door.
 Go!
-#### p. 72
+#### p. 75
 ### Aftermath
 🎵 [Life is People; Bill Fay](https://aigap.no/mlip)
 I don't catch everything that happens around me. Thankfully. Before I began writing, I thought I caught more than others. Now I suspect I register less. The calm in letting go of control. That is my meditation, better than meditation.
 I see people meet, function, and not. There is just as much to register about me as about them. My behavior shows just as much life as others'!
 Music makes the world hang together for a moment. Then the connection lets go. The unpredictable finds its way back. Chaos stimulates my thoughts to renew. Everything continues, with or without me.
 But now I am part of it more than one who observes. Thank you,-
-#### p. 73
+#### p. 76
 ## The Book's Method
 Music, meta and ending
-#### p. 74
+#### p. 77
 ### Meta for book, music, and more
 🎵 [Bitter Sweet Symphony; The Verve](https://aigap.no/mbss)
 🎵 [Spotify Playlist](https://aigap.no/mlist)
 Background music can give atmosphere to the text; associated music can give depth and new content. An example from film and TV series is the show Miami Vice. Jan Hammer, responsible for the music, saw the music as the third lead actor in addition to Ricardo and Tubbs. Filmmakers both before and after have had the same attitude. In this book, the music of each chapter is an expression of feelings when the chapter was written.
-#### p. 75
+#### p. 78
 ### Music as emotional carrier
 🎵 [Revolutionary Etude; Chopin](https://aigap.no/mre)
 Words for emotions are difficult; we think largely through language.

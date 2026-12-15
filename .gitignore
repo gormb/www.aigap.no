@@ -39,3 +39,4 @@ __pycache__/
 # RiemannsHypotese build products (ingest.py / compose.py output; not inputs)
 /b/RiemannsHypotese/_adm/generated/
 
+*.wasm

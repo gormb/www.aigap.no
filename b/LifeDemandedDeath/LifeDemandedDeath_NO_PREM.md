@@ -480,21 +480,25 @@ Sjakk hadde lært meg at uansett hvor bra man tror ting går kan alt endre seg p
 #### p. 73
 ### Selvhatende prokrastinerer
 🎵 [Time Is on My Side; The Rolling Stones](https://aigap.no/mtims)
-“Til tjeneste, kjære”. Hun vet jeg lyver. Jeg vet det ikke. Skal tenke på hvordan jeg skal fikse det ødelagte klesskapet hele dagen. Legge på ekstra planke? Lime? i tilfelle med hvilken type lim? slå i en spiker? skru inn en skrue? med drill?
-(mer dialog, bygg inn, ikke belær) “Du er tvangsmessig perfeksjonist”, hun er sint fordi planleggingen tar mer tid enn å fikse skapet, uansett hvordan.
+“Til tjeneste, kjære”. Hun vet jeg lyver. Jeg vet det ikke. Skal tenke på hvordan jeg skal fikse det ødelagte klesskapet hele dagen.
+“Jeg planlegger å legge en ekstra planke”. Hun svarer med bebreidende blikk. “Det kan limes. Må avgjøre hviklen type lim. slå i en spiker? skru inn en skrue? med drill?
+“Du er tvangsmessig perfeksjonist”, hun er sint fordi planleggingen tar mer tid enn å fikse skapet, uansett hvordan.
 Hele reparasjonen er prokrastinering unna det jeg egentlig burde gjøre. Ferdigstille plan for oppussing av hytta.
 “Jeg liker å prokrastinere”, sker jeg. “Bra for meg. De tåler det ikke i jobben min”. På hjemmeplan slipper jeg villdyret løs.
-Planer om planer i planer uten handling. Distraksjon.
+Pl l i l h dli Di k j
 #### p. 74
-På jobben er ikke prokrastionering tillatt. Så jeg er aldri sen, aldri upresis; den selvdiggende prokrastinatoren får ikke komme frem mellom åtte og seksten. Så jeg gir samboer all svakheten. Hun er glad for å kunne fylle behovet uendelig tålmodig. Bra dame.
+På jobben er ikke prokrastionering tillatt. Så jeg er aldri sen, aldri upresis; den selvdiggende prokrastinatoren får ikke komme frem mellom åtte og seksten. Så jeg gir “sambo” all svakheten. Hun er glad for å kunne fylle behovet uendelig tålmodig.
+Bra dame.
 En gang skal vi pensjonere oss. Ventilen jeg trenger i dag, for svakheter som ikke kan komme ut i det profesjonelle liv, blir unødvendig.
 Ugjenkjennelig og kjedelig. Kanskje jeg overtenker.
-Pensjonerer jeg meg, pensjonerer jeg henne.
+Pensjonerte meg, slik pensjonerte jeg henne.
+Så pensjonerte hun meg.
 #### p. 75
 ### Raring normal
 🎵 [I Was Going Somewhere With This; Chris Rewired](https://aigap.no/miwgswt)
 Nerd (som før var ment negativt).
-“Jeg sover ikke godt om natta”, sa jeg. Ikke som et uttrykk for nattesøvn, men overtenking. Mens andre sover er jeg våken. Og motsatt. For livet med inntrykk er annerledes enn for gjennomsnittet. Ikke bedre. Annerledes. Det de sier om diagnostiserte med ADHD eller autisme. Og andre særinger.
+“Jeg sover ikke godt om natta”, sa jeg. Ikke som uttrykk for nattesøvn, men for overtenking. Mens andre sover er jeg våken.
+Og motsatt. For livet med inntrykk er annerledes enn for gjennomsnittet. Ikke bedre. Annerledes. Det de sier om diagnostiserte med ADHD eller autisme. Og andre særinger.
 Jeg er en av de andre.
 Jeg ga deg kjærlighet for så å ta den bort flere ganger. Det gjorde deg trygg så lenge at du mistet din. Spennende kjedelig.
 Takk.
@@ -904,10 +908,10 @@ Gamle veier dør eller vi dør med dem.
 #### p. 139
 ### Blanke ark
 🎵 [Little Wing; Jimi Hendrix](https://aigap.no/mlw)
-Da jeg våknet, hadde jeg fått plass. Plass til å puste, plass til å se. Koma hadde ryddet vekk en del av det gamle livet, den tunge, selvødeleggende fortiden, og gitt rom for et helt nytt liv med helt nye muligheter. Forstanden døde, jeg hadde på en måte utryddet meg selv, men et tomrom var skapt for å bygge et helt nytt liv.
-Jeg var hennes første pasient på det elitistiske rikshospitalet og fortalte meg om turene hun ville ta i fjellet. Jeg fortalte om mine jeg hadde planlagt i Pyreneene med J. Jeg overtalte henne til å dra på Rammsteinkonsert. Hun husket meg og vår relasjon godt to år senere da jeg kom på kontroll, vi hadde delt mange samtaler mens jeg hadde Delir og brukte morfin.
-Tre år etter utskrivelse sporet jeg henne opp, sendte melding.
-Eventyret var ikke lenger hennes virkelighet. Det er greit.
+Da jeg våknet, hadde jeg fått plass. Plass til å puste, plass til å se. Koma hadde ryddet vekk en del av det gamle livet, den tunge, selvødeleggende fortiden, og gitt rom for et helt nytt liv med helt nye muligheter. Forstanden døde, jeg hadde på en måte utryddet meg selv, men et tomrom var skapt for å bygge et helt nytt liv. Morfin og Delir.
+Jeg var hennes første pasient på det elitistiske rikshospitalet, der hun fortalte meg om turene hun ville ta i fjellet. Jeg fortalte om min planlagt til Pyreneene med Julia.
+Jeg overtalte henne til å dra på Ramsteinkonsert, derfor husket hun meg og det vi hadde delt godt, to år senere på kontroll.
+Året etter fikk jeg nummeret hennes, men ikke. Eventyret var ikke lenger hennes virkelighet. Det er greit.
 #### p. 140
 ### Kapellanen
 🎵 [Personal Jesus; Depeche Mode](https://aigap.no/mpj)
@@ -1374,39 +1378,55 @@ Han tenkte på “Gullgravingsoppdraget” på Ullevål sykehus.
 2006 var et vakkert år med aggressiv leting etter ting som kunne tolkes dyrere. Hellig kamp for sykehusinntektene.
 “Du står i veien, kanskje du vil blokkere døra” sa han.. “Ingen må gå omvei jeg hemmer og forhindrerer ingen”. “Det er bare fordi stilaset står her” sa økonomen triumferende. “Stilaset står der. Takk for praten, jeg er ferdig med å prate med deg”.
 #### p. 210
+### Ensom
+🎵 [Dirty Laundry; Don Henley](https://aigap.no/mdl)
+“Du kan ikke parkere her “ sa Rolf, 70 år og ensom. Etter et langt liv som overbetalt konsulent, jobb med økonomi- rapportering på sykehus, var han vant til å ha definisjonsmakt.
+Han tenkte på “Gullgravingsoppdraget” på Ullevål sykehus.
+Årelang, systematisk gjennomgang av diagnoser og behandlinger fra året før. Legge til koder som utløste mer penger til radiologisk avdeling. Sykehusenes parkeringsvakter.
+2006 var et vakkert år med aggressiv leting etter ting som kunne tolkes dyrere. Hellig kamp for sykehusinntektene.
+“Du står i veien, kanskje du vil blokkere døra” sa han.. “Ingen må gå omvei jeg hemmer og forhindrerer ingen”. “Det er bare fordi stilaset står her” sa økonomen triumferende. “Stilaset står der. Takk for praten, jeg er ferdig med å prate med deg”.
+#### p. 211
 ### Trening
 🎵 [Call on Me; Eric Prydz](https://aigap.no/mcom)
 Aya og Andrea trener klokken 05 for å se bra ut. Han sminker seg subtilt. Skal se bra ut under trening, og etter svetting. Trening og sex: han ser best ut etterpå. Hun ser best ut før. Operert J.Lo rompe fra 18-års dagen holdt ved like som 40-åring. J-Lo slanket sin.
 Bo og Basma trener klokken 06 fordi det er oppskriften på å leve riktig konformt. Han står for det meste mellom apparatene og snakker med kollega fra et “Big four” konsulentselskap, de fire forherligende vikarbyråene som forlenger det offentlige med fleksibel arbeidskraft. Tre promille av de ansatte blir rike, resten får innpass i mellomledelse hos kundene. Du vil ikke vite hva de snakker om, det er viktig og spennende for akkurat dem, ikke andre. IT. Finans.
-#### p. 211
+#### p. 212
 Hun er høy og bruker skimaskinen for å forberede seg til vinterturene med mor og far. Føler seg keitete på andre maskiner, skimaskinen virker. Snart kommer endelig vinteren.
 Cory og Chris trener klokken 07 for å fortsette livet sammen. Hun sitter i sal 2 på Majorstua Yoga fra halv syv og får sine daglige ensomme minutter. Barna kjøres i barnehagen av ham, som kommer inn ett minutt på.  De har trent i tolv år og møtte hverandre ved push-up stangen for ni år siden.
 Dakota og Dominique trener klokken 08 for å utnytte søndagen maksimalt. Han yoga som eneste mann, hun styrkeløft som eneste kvinne. Den kvinnelige yogainstruktøren retter på ham fem ganger, "womansplaner", hvordan han skal gjøre Yin. “Bare fem?”, skal styrkeløfteren kommentere når han senere forteller henne det. Han visste ikke at "mansplaning" er like vanlig som “womansplaning” er sjelden.
 Eden og Eli trener klokken 09 for å ha noe å gjøre lørdag morgen. Han har store overarmer trent hele voksne liv. Bryter tilværelse fra ensomhet. 22 kvadratmeters hjem på Furuholmen. Aker Brygge Yoga og henne. Hun fra hjem med tildekking av hår.
 Gjemmer seg ikke. Ti år yoga endelig instruktør. Instruerer ham i ny strekkeøvelse. Perfekt. Om en uke ses de igjen.
-#### p. 212
+#### p. 213
 Frida og Finley trener klokken 10 for å holde seg i form før alderdommen.
 Hun er fysioterapeut, han håndterapeut. Strikker og kroppsvekt er vekter nok, som eksperter på treningsteknikk får de fullstendig gjennomgang av alle muskelgrupper med 25 minutters trening i uken, dusj og skifting tar fem minutter.
 Gale og Gurli trener klokken 11 for å finne tid sammen. Far og datter bruker lunsjen to dager i uka på elitistisk treningssenter. Senteret uten navn har basseng, boblebad, og finsk sauna. De fleste bruker personlig trener, men ikke far og datter, de har sitt eget opplegg. Hun får pappa 100%, og han får være den faren han ikke tok seg tid til å være da hun vokste opp. Det står “1-1 bærekraft” i begges kalenderoppføring.
 Hikaru og Hayden trener klokken 12 for å strekke ut med yoga. Hun trener thai boxing på Frontline, han BJJ. Fordi Joe Rogan har sagt Yoga er bra gjør de det. De drikker også vitaminvannet han reklamerer på og drømmer om stamcellebehandling i fremtiden.
-#### p. 213
+#### p. 214
 Ingrid og Inès trener klokken 13 for å utnytte at de kan føre to timers trening som arbeidstid hver uke. “Kan ikke skrive med kvinnes stemme, men forsøkte en vinkling da dama på pilates var borte hos meg hele tida, selv om jeg var lengst mulig unna henne og bare ville strekke meg i fred”, skrev han i ukebrevet på jobben. “Klar for Holmenkollstafetten, har fått med tre reserve fra helsestudio i dag” skrev hun.
 Jamie og Jude trener klokken 14 for …det
 Kerry og Kim trener klokken 15 for …
 Logan og Lumi trener klokken 16 for …
-#### p. 214
+#### p. 215
 Milan og Marley trener klokken 17 for å vise at de er fremgangsrike. Han går på spinning hele året for å være god på Birken, bruker skimaskinen hele året av samme grunn. Hun har beste “Personal Trainer” fordi hun kan, og sikrer at etter-sex sminken ser bra ut etter svetting. Selfie på SoMe er viktigere enn trening. Alle som betyr noe trykker “like” på bildet etter trening. De er suksess!
 Nour og Nicky trener klokken 18 for …
 Oakley og Ori trener klokken 19 for …
-#### p. 215
+#### p. 216
 Paris og Peri trener klokken 20 for å møte den rette. Begge har stått i den fulle heisen. Tre etasjer ned fra gaten, en etasje opp fra parkeringen på SATS Colosseum. Begge topp ti prosent mest attraktiv på Tinder, ingen av dem topp syv prosent. Far lot ham bli mann da han vokste til 160 cm. Han fikk lov til å gå på treningsstudio og bli “Alpha” slik som ham. Far er 164 cm i sokkelessen, men har alltid innlegg i skoene. Sønn trener høyinsentiv og har gjort det fem år. Oslo Marathon og Birken blir Peace of Cake når arbeidslivet kommer. Kliner med henne på basketbanen. Hun som gjør boksing og yoga og har hatt fast følge med noen andre i fire år. Hun skal avansere til ham når alt er på stell. Når han er økonom som far, skal de ha HHBB, tre barn og puddel.
 Quan og Quincy trener klokken 21 for …
 Robin og Rei trener klokken 22 for …
 Shannon og Sydney trener klokken 23 for …
-#### p. 216
+#### p. 217
+### Vanlig nervøs
+🎵 [Dirty Laundry; Don Henley](https://aigap.no/mdl)
+“Fanfare for the common man” spiller på den lokale baren.
+“Kan di passe vesken og jakken min? tror ikke noen tar den, men vil noen skal passe på”, sier han, hyggelig fyr uten synlig markeringsbehov. Han har satt seg på stolen der det er minst sjanse for å være i veien for noen. “Jeg har bodd på løkka ni år, før det i Bærum” sier han.
+Da han var tretten fikk en i klassen dra til Oslo alene, heldigvis sendte mamma bekymringsmelding til kommunen, desverre uten resultat. Selv hadde han reiste alene ut av nærmiljøet, i bilen sin , da han var 22 år. To år før far kjøpte leiligheten hans.
+“Må stikke”. Han kler på seg. “Skal på jobben i morgen.
+Jobber med IT skall- og kvantesikring for forsikringsselskap”.
+#### p. 218
 Gjenfødelse uten død miste identitet uten å miste meg selv finne nytt liv ikke late som gamle aldri eksisterte
 Oppdage man kan leve videre som annen Ikke om å komme tilbake til liv man hadde
-#### p. 217
+#### p. 219
 Takk til Harald Ellefsen
 nødvendig   skrivekurs for bekledning som gav varme, samt SPECTRAVIDEO 328 som gav arbeidsliv
 var der da jeg begynte å leve.

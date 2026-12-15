@@ -40,16 +40,19 @@ Nevrodiversitet. Kunstnersjel med eller uten kunst. Uten symptomene men med diag
 #### p. 10
 ### Selvhatende prokrastinerer
 🎵 [Time Is on My Side; The Rolling Stones](https://aigap.no/mtims)
-“Til tjeneste, kjære”. Hun vet jeg lyver. Jeg vet det ikke. Skal tenke på hvordan jeg skal fikse det ødelagte klesskapet hele dagen. Legge på ekstra planke? Lime? i tilfelle med hvilken type lim? slå i en spiker? skru inn en skrue? med drill?
-(mer dialog, bygg inn, ikke belær) “Du er tvangsmessig perfeksjonist”, hun er sint fordi planleggingen tar mer tid enn å fikse skapet, uansett hvordan.
+“Til tjeneste, kjære”. Hun vet jeg lyver. Jeg vet det ikke. Skal tenke på hvordan jeg skal fikse det ødelagte klesskapet hele dagen.
+“Jeg planlegger å legge en ekstra planke”. Hun svarer med bebreidende blikk. “Det kan limes. Må avgjøre hviklen type lim. slå i en spiker? skru inn en skrue? med drill?
+“Du er tvangsmessig perfeksjonist”, hun er sint fordi planleggingen tar mer tid enn å fikse skapet, uansett hvordan.
 Hele reparasjonen er prokrastinering unna det jeg egentlig burde gjøre. Ferdigstille plan for oppussing av hytta.
 “Jeg liker å prokrastinere”, sker jeg. “Bra for meg. De tåler det ikke i jobben min”. På hjemmeplan slipper jeg villdyret løs.
-Planer om planer i planer uten handling. Distraksjon.
+Pl l i l h dli Di k j
 #### p. 11
-På jobben er ikke prokrastionering tillatt. Så jeg er aldri sen, aldri upresis; den selvdiggende prokrastinatoren får ikke komme frem mellom åtte og seksten. Så jeg gir samboer all svakheten. Hun er glad for å kunne fylle behovet uendelig tålmodig. Bra dame.
+På jobben er ikke prokrastionering tillatt. Så jeg er aldri sen, aldri upresis; den selvdiggende prokrastinatoren får ikke komme frem mellom åtte og seksten. Så jeg gir “sambo” all svakheten. Hun er glad for å kunne fylle behovet uendelig tålmodig.
+Bra dame.
 En gang skal vi pensjonere oss. Ventilen jeg trenger i dag, for svakheter som ikke kan komme ut i det profesjonelle liv, blir unødvendig.
 Ugjenkjennelig og kjedelig. Kanskje jeg overtenker.
-Pensjonerer jeg meg, pensjonerer jeg henne.
+Pensjonerte meg, slik pensjonerte jeg henne.
+Så pensjonerte hun meg.
 #### p. 12
 ### Tafatt kategorifeil
 🎵 [Luka; Suzanne Vega](https://aigap.no/mluka)
@@ -299,12 +302,29 @@ H tjener dobbelt så mye som G. Han har alltid jobbet hardt og er underbetalt if
 G leder gartneri i fars venns gartnerkjede. Hennes assistent løser alt unntatt de viktige investeringsbeslutningene.
 G har hatt mange beilere, men elsker sin bestevenn og vil aldri skilles fra ham.
 #### p. 69
+### Vanlig nervøs
+🎵 [Dirty Laundry; Don Henley](https://aigap.no/mdl)
+“Fanfare for the common man” spiller på den lokale baren.
+“Kan di passe vesken og jakken min? tror ikke noen tar den, men vil noen skal passe på”, sier han, hyggelig fyr uten synlig markeringsbehov. Han har satt seg på stolen der det er minst sjanse for å være i veien for noen. “Jeg har bodd på løkka ni år, før det i Bærum” sier han.
+Da han var tretten fikk en i klassen dra til Oslo alene, heldigvis sendte mamma bekymringsmelding til kommunen, desverre uten resultat. Selv hadde han reiste alene ut av nærmiljøet, i bilen sin , da han var 22 år. To år før far kjøpte leiligheten hans.
+“Må stikke”. Han kler på seg. “Skal på jobben i morgen.
+Jobber med IT skall- og kvantesikring for forsikringsselskap”.
+#### p. 70
+Gjenfødelse uten død miste identitet uten å miste meg selv finne nytt liv ikke late som gamle aldri eksisterte
+Oppdage man kan leve videre som annen Ikke om å komme tilbake til liv man hadde
+#### p. 71
+Takk til Harald Ellefsen
+nødvendig   skrivekurs for bekledning som gav varme, samt SPECTRAVIDEO 328 som gav arbeidsliv
+var der da jeg begynte å leve.
+På nytt.
+kjærlighet jeg gav videre til neste generasjon
+#### p. 72
 ### Hjelpe andre
 🎵 [Man in the Mirror; Michael Jackson](https://aigap.no/mmitm)
 "Hvorfor ser du flisen i din brors øye, men bjelken i ditt eget øye legger du ikke merke til?" (Lukas 6:41) Jeg trodde det var hele uttrykket. Vi husker problemene og ikke løsningene som følger med? Barnas bibel på norsk og King James versjon på engelsk lydbok har jeg gått gjennom.
 Husker ikke alt, kanskje bare huskes bruddstykker til å ta ut av sammenheng. Selv om hele sammenhengen står der.
 Verset går: "Hvorfor ser du flisen i din brors øye, men bjelken i ditt eget øye legger du ikke merke til? Hvordan kan du si til din bror: ‘Bror, la meg ta flisen ut av øyet ditt!’ når du ikke ser bjelken i ditt eget øye? Din hykler! Ta først bjelken ut av ditt eget øye! Da vil du se klart nok til å ta flisen ut av øyet til din bror". (Lukas 6:41-42) Verset er ment å kunne hjelpe, ikke dømme. "Ta på oksygenmasken din først, deretter hjelp sidemannen"
-#### p. 70
+#### p. 73
 ### Endring
 🎵 [Alpha Beta Gaga; Air](https://aigap.no/mabg)
 Vilje, evne og trygghet. Hva er nok? Vaner trumfer vilje.
@@ -314,14 +334,14 @@ Begge blir lykkelig av å gjøre hverandre godt, men ønsker vi lykke? “Ikke s
 “Hvorfor kjefter du ikke på meg?” sa hun skuffet dagen etter.
 “Står du ikke opp for deg selv vil du aldri kunne stå opp for meg”. “Ikke ta mitt parti”, dette gadd jeg ikke, og gikk hjem.
 Jeg gikk i skogen, undret på folks like og forskjellige følelsesliv.
-#### p. 71
+#### p. 74
 “Vi lager så mange problemer vi har styrke til å takle.”. Jeg sa det til en eier av et konsulentfirma. “Vi lager så mange problemer vi har styrke til å takle”, han svarte: “Ja du kanskje”. Om det var reflektert eller et angrep vet jeg ikke, lederen var konkurranseorientert og reflektert, men sjelden samtidig.
 Kvinnen sa “Ikke elsk meg!” og forutinntatt som jeg var i at det vi ikke fikk som barn gjør så ekstra vondt å få som voksen tok jeg det alvorlig. Kontrasten i min godhet og kjærlighet er indirekte angrep på de som satte henne til verden. Et angrep på de hun i livet har elsket høyest. “Ikke se meg! Hvorfor kjefter du ikke på meg?”
 Oppmerksomhet og tilgivelse ble angrep på far og mor. Hun hadde tilgitt dem, men vanene hang igjen. Plutselig bestemte jeg meg for å fokusere på meg selv, ikke all innsikt er viktig. Ta meg sammen.
 Av og til er det greit å fokusere på det man kan kontrollere, En IT-sjef hos en kunde sa han hadde dårlig erfaring med for smarte informatikere, med mindre de gjorde seg dumme og handlet før de tenkte.
 På tide å rydde. Femten minutter hver dag mellom dusjen og utgangsdøra.
 Go!
-#### p. 72
+#### p. 75
 ### Etterklang
 🎵 [Life is People; Bill Fay](https://aigap.no/mlip)
 Jeg får ikke med meg alt som skjer rundtomkring.. Heldigvis.
@@ -329,17 +349,17 @@ Før jeg begynte å skrive trodde jeg at jeg fikk med meg mer enn andre. Nå mis
 Jeg ser folk møtes, fungerer, og ikke. Det er like mye å registrere med meg som dem. Min oppførsel viser like mye liv som andres!
 Musikk får verden til å henge sammen et øyeblikk. Så slipper sammenhengen taket. Det uforutsigbare finner tilbake. Kaos stimulerer til at tankene fornyes. Alt fortsetter, med uten meg.
 Men nå er jeg del av det mer enn en som betrakter. Takk,-
-#### p. 73
+#### p. 76
 ## Bokens metode
 Musikk, meta og avslutning
-#### p. 74
+#### p. 77
 ### Meta for bok, musikk og akser
 🎵 [Bitter Sweet Symphony; The Verve](https://aigap.no/mbss)
 🎵 [Spotify Playlist](https://aigap.no/mlist)
 Bakgrunnsmusikk kan gi stemning til tekst, assosiert musikk dybde og nytt innhold.
 Et eksempel fra film og serier og TV er serien Miami Vice. Jan Hammer, ansvarlig for musikken, så musikken som den tredje hovedrolleinnehaveren i tillegg til Ricardo og Tubbs.
 Filmskapere har både før og etter hatt samme innstilling. I denne boka er musikken til det enkelte kapittel uttrykk for følelser da kapittelet ble skrevet.
-#### p. 75
+#### p. 78
 ### Musikk som følelsesbærer
 🎵 [Revolutionary Etude; Chopin](https://aigap.no/mre)
 Ord på følelser er vanskelig; Vi tenker i stor grad gjennom språket. Konsepter jeg ikke har ord for er vanskelig å fatte for min analytiske hjerne. Følelser er vanskelig å sette ord på og kommunisere til andre. Musikk er en bærer av følelse mellom folk uten ord, man kan dele en følelse gjennom assosiasjoner til musikk. Det blir det ikke presis kommunikasjon, men presisjon er overvurdert. Derfor oppgir jeg musikk som bærer av følelsen i mange underkapitler og kobler historien mot musikken for å kommunisere følelsestilknytningen på nye måter. “Revolutionsetuden, Chopin” ble laget etter en mislykket revolusjon, ironien er ikke tapt for meg.
