@@ -1,5 +1,5 @@
 #!/bin/sh
-# Plays LifeDemandDeath in the default browser: serves the Wasm_ASTC folder next to this file on local port 8911 and opens
+# Plays LifeDemandDeath in the default browser: serves the Wasm folder next to this file on local port 8980 and opens
 # the page. The server stops about 10 seconds after the game's tab is closed. Needs Python 3.8 or newer (on PATH, else the Python
 # of an Unreal Engine installed on this computer). Run it with 'sh play-lifedemanddeath.sh' (an archive
 # made on Windows cannot mark it executable).
@@ -14,4 +14,4 @@ if [ -z "$PY" ]; then
     while IFS= read -r E; do P="${E%/}/Engine/Binaries/ThirdParty/Python3/$H/bin/python3"; if [ -x "$P" ] && ok "$P"; then echo "$P"; break; fi; done )
 fi
 if [ -z "$PY" ]; then echo "Python 3.8 or newer is needed to serve the game on this computer: https://www.python.org/downloads/"; exit 1; fi
-exec "$PY" -I -B serve.py --root "Wasm_ASTC" --port 8911 --port-tries 10 --open "index.html?ue-session=1" --exit-after-session 10
+exec "$PY" -I -B serve.py --root "Wasm" --port 8980 --port-tries 10 --open "index.html?ue-session=1" --exit-after-session 10
