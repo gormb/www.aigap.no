@@ -7,8 +7,8 @@ const url=id=>lang?'?l='+lang.toUpperCase()+'&p='+id:'?p='+id;
 const src=u=>lang?u+(u.indexOf('?')<0?'?':'&')+'l='+lang.toUpperCase():u;
 function paint(){
   navs.forEach(a=>{
-    const no=a.dataset.no||'',en=a.dataset.en||'';
-    a.textContent=lang==='en'?(en||no):lang==='no'?(no||en):(no&&en&&no!==en?no+' / '+en:no||en);
+    const no=a.dataset.no||'',en=a.dataset.en||'',t=a.dataset.t||'';
+    a.textContent=lang==='en'?(en||no):lang==='no'?(no||en):(t&&t!==no?t:(no&&en&&no!==en?no+' / '+en:no||en));
   });
   btn.textContent=lang==='en'?'NO':lang==='no'?'EN':'NO / EN';
   const lbl=lang==='en'?'Vis p\u00e5 norsk':'Show in English';

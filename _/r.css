@@ -13,7 +13,7 @@ img{image-rendering:pixelated}
 .lk a{display:block;text-decoration:none;padding:.6em .8em;border:1px solid #e2ddd2;border-radius:9px;color:inherit}
 .lk a:hover{border-color:#b5902f}
 .lk code{font:600 13px/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-.lk span{display:block;color:#666;font-size:.86em}
+.lk a>span{display:block;color:#666;font-size:.86em}
 .hack{font-size:.92rem;color:#444}
 .hack code{font:12px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:rgba(0,0,0,.06);padding:.1em .35em;border-radius:4px;word-break:break-all}
 h2.redir{margin:1.2rem 1.2rem .3rem;padding-top:1rem;border-top:1px solid #ddd;font:600 1.15rem/1.2 Georgia,serif}
