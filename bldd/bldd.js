@@ -32,3 +32,33 @@
     apply(root.classList.contains('en') ? 'no' : 'en', true);
   });
 })();
+
+/* The tools page is embedded from /t/ in an iframe. Size the frame to its
+   content so the whole table is visible without a nested scrollbar, and keep
+   it in step when a <details> block is opened or the window is resized. */
+(function () {
+  var f = document.querySelector('iframe.tools-frame');
+  if (!f) return;
+
+  function fit() {
+    var d = null, h = 0;
+    try { d = f.contentDocument } catch (e) { return }
+    if (!d || !d.body) return;
+    h = d.body.offsetHeight;                       // content height, so the frame can also shrink
+    if (h > 80 && Math.abs(h - f.clientHeight) > 1) f.style.height = h + 'px';
+  }
+
+  var ro = null;
+  f.addEventListener('load', function () {
+    fit();
+    try {
+      if (ro) ro.disconnect();
+      ro = new ResizeObserver(fit);
+      ro.observe(f.contentDocument.documentElement);
+    } catch (e) {
+      f.contentDocument.addEventListener('toggle', fit, true);
+    }
+  });
+  fit();
+  addEventListener('resize', fit);
+})();

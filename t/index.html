@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="no">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Aigap tools</title>
+        <link rel="stylesheet" href="../h/base.css">
+        <style>
+            body{padding:clamp(14px,3vw,28px)}
+            h1{font-size:clamp(1.7rem,3.4vw,2.3rem)}
+            table{border-collapse:collapse;width:100%;background:var(--card)}
+            th,td{border:1px solid var(--line-2);padding:.5em .75em;text-align:left;vertical-align:top}
+            th{background:var(--paper);font:600 .82rem/1.4 var(--sans);color:var(--bronze)}
+            td:first-child{font-weight:600}
+            ul{margin:.3em 0 .3em 1.15em;padding:0}
+            summary{cursor:pointer}
+            summary img{vertical-align:-3px;height:18px;width:auto}
+            hr{margin:1.6rem 0}
+        </style>
+        <script>try{var _q=new URLSearchParams(location.search);var _l=(_q.get('lang')||_q.get('l')||localStorage.getItem('h.lang')||'').toLowerCase();if(_l==='en')document.documentElement.classList.add('en');if(self!==top)document.documentElement.classList.add('embed')}catch(e){}</script>
+    </head>
+    <body>
+        <h1>Aigap tools - mine</h1><p>Tools I made</p>
+        <p><a href="https://aigap.no/ckat">Chat catalog</a></p>
+        <hr>
+        <h1>Aigap tools - others</h1><p>Tools I use.</p>
+        <table border=1>
+            <thead><tr><th>Section</th><th>Paid</th><th>Free</th></tr></thead>
+            <tr><td>Chat &amp; assistants</td><td>–</td><td><a href="https://chatgpt.com">ChatGPT</a>, <a href="https://aigap.no/?tclaude">Claude</a>, <a href="https://aigap.no/?tgemini">Gemini</a>, <a href="https://aigap.no/?tgrok">Grok</a></td></tr>
+            <tr><td>Code &amp; developer</td><td><a href="https://github.com/features/copilot">GitHub Copilot</a></td><td><a href="https://aigap.no/?tvscode">VS Code</a>, <a href="https://aigap.no/?tgit">GitHub</a></td></tr>
+            <tr><td>API platforms</td><td><a href="https://aigap.no/?tdeepseek">DeepSeek</a>, <a href="https://aigap.no/?topenai">OpenAI</a>, <a href="https://aigap.no/?topenrouter">OpenRouter</a></td><td>–</td></tr>
+            <tr><td>Multimodal</td><td><a href="https://www.fab.com">Fab (asset marketplace)</a></td><td><details open><summary><img src="/i/tunreal.png" alt=""> Unreal Engine</summary><ul><li><a href="https://aigap.no/?tunreal">Unreal Engine</a></li><li><a href="https://www.mixamo.com">Mixamo</a></li></ul></details><details open><summary><img src="/i/tblender.png" alt=""> Blender</summary><ul><li><a href="https://aigap.no/?tblender">Blender</a></li><li><a href="https://www.blenderkit.com">BlenderKit</a></li><li><a href="https://polyhaven.com">Poly Haven</a></li></ul></details><a href="https://aigap.no/?twasm">Unreal Engine Wasm getting started</a></td></tr>
+            <tr><td>Image &amp; design</td><td><a href="https://www.midjourney.com">Midjourney</a></td><td><a href="https://www.krea.ai">Krea</a>, <a href="https://ideogram.ai">Ideogram</a></td></tr>
+            <tr><td>Audio &amp; speech</td><td><a href="https://elevenlabs.io">ElevenLabs</a>, <a href="https://suno.com">Suno</a></td><td><a href="https://github.com/openai/whisper">Whisper</a></td></tr>
+            <tr><td>Agents &amp; automation</td><td><a href="https://www.make.com">Make</a>, <a href="https://zapier.com">Zapier</a></td><td><a href="https://n8n.io">n8n</a></td></tr>
+        </table>
+        <p><a href="https://aigap.no/ckat">Chat catalog</a></p>
+        <hr>
+        <h1>Unrelated to AI</h1><p>Tools that have nothing to do with AI.</p><p>(sections to come)</p>
+        <script>
+            // Inside a frame the page cannot navigate itself: short links (aigap.no/?code)
+            // must resolve in the top window, everything else opens in a new tab.
+            (function () {
+                if (self === top) return;
+                document.addEventListener('click', function (e) {
+                    var a = e.target.closest && e.target.closest('a[href]');
+                    if (!a) return;
+                    var u;
+                    try { u = new URL(a.href, document.baseURI) } catch (_) { return }
+                    if (u.protocol !== 'http:' && u.protocol !== 'https:') return;
+                    if (u.origin === location.origin && /^\/(|index\.html)$/.test(u.pathname)) {
+                        e.preventDefault();
+                        try { top.location.href = a.href } catch (_) { open(a.href, '_blank', 'noopener') }
+                        return;
+                    }
+                    a.target = '_blank';
+                    a.rel = 'noopener noreferrer';
+                }, true);
+            })();
+        </script>
+    </body>
+</html>

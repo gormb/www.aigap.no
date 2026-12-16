@@ -14,6 +14,7 @@ const qr=async(x,N,ec,u)=>{window.qrcode||await new Promise((r,j)=>(s=document.c
 ,gl=x=>location.origin+'/i/u/qrgallery.html?id='+x
 ,hp=async (u='https://aigap.no/h.html')=>{if(!window.keep)await new Promise((r,j)=>{const s=document.createElement('script');s.src='/i/u/qrmetrics.js?v=3';s.onload=r;s.onerror=j;document.head.appendChild(s)});
 const out=document.createElement('div');document.body.appendChild(out);
+  const fr=document.getElementById('free');if(fr)fr.hidden=false;
   out.insertAdjacentHTML('beforeend',`<br>&nbsp;&nbsp;&nbsp;&nbsp;<img src="i/png.png" style="height:20vw">`);
   let g,pg,n=0,t=null,tr=null;
   const row=()=>{tr=document.createElement('tr');t.appendChild(tr)}
@@ -21,7 +22,8 @@ const out=document.createElement('div');document.body.appendChild(out);
   const rt=()=>{console.warn('OPTIMIZE QR','run-time generation for '+x,q?'token '+q:'no token in the DB','pre-generate to drop the qrcode-generator CDN: python3 i/u/qrgen.py '+x,'(then check the gif in)');Q=Q.then(()=>qr(x,N,ec,U).then(s=>{im.onerror=null;im.src=s}).catch(()=>{im.onerror=null;im.style.visibility='hidden';console.warn('OPTIMIZE QR','no QR for '+x,'neither '+(f||'a pre-generated gif')+' nor the in-browser generator worked')}))}
   ,nx=()=>{k++;if(k===1&&f)return void(im.src=f);if(k>2){im.onerror=null;im.style.visibility='hidden';return}
     if(q)console.warn('OPTIMIZE QR',f+' not pre-generated','execute: python3 i/u/qrgen.py '+x,'on the client and check the gif in');else console.warn('OPTIMIZE QR',x+' has no qr token','pick one: '+gl(x));rt()};im.onload=()=>{if(h&&im.naturalWidth>20&&im.naturalWidth<42)art(im,x,h,T)};im.onerror=nx;nx()}else{const im=td.querySelector('img');if(im)im.onerror=()=>im.src=phT}n++}}
-,p=new URLSearchParams(location.search); 
+,p=new URLSearchParams(location.search);
+{const v=(p.get('l')||p.get('lang')||(()=>{try{return localStorage.getItem('h.lang')}catch(e){return''}})()||'').toLowerCase();if(v==='en')document.documentElement.classList.add('en')}
 function cut(im,h,lo){                                  // the kept modules, cut out of the code
   const c=document.createElement('canvas');c.width=c.height=h,g=c.getContext('2d');
   g.drawImage(im,lo,lo,h,h,0,0,h,h);
@@ -34,7 +36,7 @@ function key(a){try{const w=a.naturalWidth||a.width,h=a.naturalHeight||a.height,
 function art(im,i,h,tr){const s=(100*artSide(im.naturalWidth,h)).toFixed(2)+'%',L=document.createElement('img');L.className='ov';L.loading='lazy';L.style.width=s;L.style.height=s;L.style.objectFit=tr?'contain':'cover';L.onerror=()=>{L.remove();console.warn('OPTIMIZE QR','art i/'+i+'.png not there','the '+h+'-module hole stays white: add the art image or pick a hole-0 variant: '+gl(i))};L.onload=()=>{L.onload=null;if(tr){q.push(()=>L.src=key(L));qrun()}};L.src='i/'+i+'.png';im.parentElement.appendChild(L);
   if(keepHole(im.naturalWidth,h)){const lo=(im.naturalWidth-h)>>1,K=document.createElement('img');K.className='ov';K.style.width=s;K.style.height=s;K.style.imageRendering='pixelated';K.src=cut(im,h,lo);im.parentElement.appendChild(K)}}
 (async()=>{
-  let k=[...p.keys()][0]
+  let k=[...p.keys()].find(x=>x!=='l'&&x!=='lang')
   if(!k){logVisit(k||'', '');hp() ;return}
   let u;try{u=await dbL(k)}catch(e){u=null}
   if(u){logVisit(k,u);go(p,k,u)}else{logVisit(k||'', '');hp()}
