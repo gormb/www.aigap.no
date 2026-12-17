@@ -22,6 +22,27 @@
 * **LOD-friendly:** Pair with screen-size/LOD gating in C++/Wasm so distant or sub-pixel clusters do not over-expand or waste fragment cycles.
 * **Exact hierarchical core:** Hierarchy addresses use mixed-radix `uint64_t` encoding and all CPU-side tiling geometry uses lossless exact integer lattice coordinates; floats appear only at the Unreal conversion boundaries.
 
+## Optional Spectre Output Backend
+
+The Spectre is a separate output path from the Hat H/T/P/F hierarchy. Do not treat it as a Hat polygon with a cosmetic outline change, and do not apply the H/T/P/F substitution rules to Spectre tiles.
+
+### Conversion and generation stages
+
+1. **Keep the Hat-family canonical model.** Store the Hat's 13-sided polygon and its underlying `Tile(a,b)` edge-family representation separately. The Hat is `Tile(1, sqrt(3))`; it is not already the Spectre.
+2. **Construct the equilateral intermediate.** Build `Tile(1,1)` from the canonical 14-edge boundary representation, including its collinear split vertex. Change the two edge-length classes according to the published Hat/turtle continuum construction; preserve the vertex and edge correspondence instead of applying an arbitrary uniform scale to the Hat.
+3. **Apply a Spectre edge rule.** Replace the 14 unit edges of `Tile(1,1)` with oriented copies of a selected smooth, non-straight curve. The published construction alternates the curve orientation at the two alternating vertex-angle classes (multiples of 90 degrees and multiples of 120 degrees). Reject curves that self-intersect or fail to produce a topological disk. Preserve the 14 distinguished vertices as tiling vertices.
+4. **Switch to the Spectre substitution grammar.** Use two parent kinds: one Spectre (`S`) and the two-Spectre Mystic compound (`M`). The published substitutions are `S -> M + 7 S` and `M -> M + 6 S` (nine and eight individual Spectres respectively when the two Spectres in each Mystic are counted). These are new rules with four key boundary points; they are not H/T/P/F children or H/T/P/F metatiles.
+5. **Generate placement from key points.** Carry the four key points on each Spectre/Mystic parent through substitution. Place the closed chain of neighboring Spectres and Mystics by matching shared key points and their required orientations, then derive the next cluster's four key points. Do not infer a single scale factor or construct higher nodes by uniformly scaling a prior outline: the paper notes these cluster rules are not rigid motions plus uniform scaling.
+6. **Validate the output correspondence.** Check non-overlap and boundary closure; confirm the curved-edge patch has the same tiling vertices as its `Tile(1,1)` proxy; and confirm the resulting tilings correspond to chiral `Tile(1,1)` tilings. A Spectre tiling is strictly chiral: allowing reflections does not introduce mixed-handed tilings.
+
+### Hierarchy and size trade-off
+
+The Spectre grammar has **two substitution parent kinds** (`S` and `M`) compared with the Hat grammar's four (`H`, `T`, `P`, `F`). This reduces the number of parent categories the Spectre backend must represent. It does **not** establish fewer individual tile instances or fewer hierarchy generations: the two substitutions produce different child counts, and the Spectre cluster shapes are not related by one uniform scale. Keep separate type tags, substitution tables, key-point data, and hierarchy-ID encoding for Spectre/Mystic; the existing H/T/P/F 2-bit root type cannot identify them safely.
+
+For rendering, use the `Tile(1,1)` polygon as the topological placement proxy and apply the chosen curved edge profile at the mesh boundary. This keeps hierarchy lookup and shared-vertex checks on a finite canonical representation while allowing the displayed Spectre edge to be curved. The curve/profile identifier and chirality orientation belong in the tile instance data.
+
+**Primary sources:** [Smith, Myers, Kaplan & Goodman-Strauss, *A chiral aperiodic monotile*, especially Sections 2 and Appendix A](https://arxiv.org/abs/2305.17743); [the authors' Spectre resources and source-code link](https://cs.uwaterloo.ca/~csk/spectre/). The Hat-family edge continuum is introduced in [*An aperiodic monotile*](https://arxiv.org/abs/2303.10798).
+
 ---
 
 ## Per-Instance Shader Inputs
