@@ -1,5 +1,13 @@
 # EinsteinHatTiler — Basic Shader & Pipeline Specification
 
+> **Terminology (following Smith, Myers, Kaplan & Goodman-Strauss, “An aperiodic monotile”, arXiv:2303.10798):**
+> - **Level -1 — Kite:** the underlying kite decomposition of the hat (implementation convention used in this document).
+> - **Level 0 — Hat:** the 13-sided hat polykite.
+> - **Level 1 — Metatile:** one of the four clusters of hats: **H** (4 hats), **T** (1 hat), **P** (2 hats), **F** (2 hats).
+> - **Level 2 and above — Supertile:** an **n-supertile** is the node at hierarchy level \(n+1\), with \(n \ge 1\). A **1-supertile** (level 2) is a substitution cluster of metatiles; a **2-supertile** (level 3) is a cluster of 1-supertiles; and so on. This is the paper’s “level-\(n\) supertile”.
+>
+> “Metahat”/“meta-hat”, “meta-metahat”/“meta-meta-hat”, and “m\(_n\)Hat” are not used: **metatile** is reserved for level 1 and **supertile** for levels 2 and above.
+
 ## Overview
 
 `EinsteinHatTiler` renders aperiodic Einstein hat monotilings in **Unreal Engine** targeting **WebAssembly (Wasm)** with a single master material and per-instance custom data. Instead of compiling 24 material permutations or pre-baking 24× texture sets, the shader reads a compact per-instance state (`variant` `0..23`, fill/section IDs, and flags) and applies shared textures, procedural fills, or baked masks cleanly.
@@ -63,23 +71,23 @@ float2 Rotate30Step(float2 uv, int step30)
 
 ---
 
-## 3D Extension: Z-Plane Rotation, Elevation & Bending Inside Metahats
+## 3D Extension: Z-Plane Rotation, Elevation & Bending Inside Metatiles and Supertiles
 
 To extend the 2D monotiling into a **3D story** without breaking aperiodic tessellation or inflating Wasm memory, keep the planar $(X, Y)$ tiling and $30^\circ$ yaw (`Z`-axis) rotation + mirror sign logic as the spatial ground truth, and introduce vertical variation along $Z$:
 
 * **30° Rotation in the Z-Plane (Yaw):** All 24 states (`12` steps of $30^\circ$ around $Z$ $\times$ `2` mirror states) remain valid for 3D prisms, beveled hats, and height-mapped tiles because the $(X, Y)$ footprint stays aligned to the $30^\circ$ lattice.
-* **Bending / Elevation Inside Hats, Sub-Clusters & Metahats:**
+* **Bending / Elevation Inside Hats, Sub-Clusters, Metatiles & Supertiles:**
   * **Hat & internal kite/sub-cluster level:** Apply local $Z$ offsets, crowns, or slopes across constituent kites/sub-parts while keeping shared edges consistent where continuity is desired.
-  * **Metahat / meta-metahat level:** Evaluate a smooth elevation curve, mound, or terrace profile across a metahat's local $(X, Y)$ span (or from a shared world-space heightfield) so entire grassy sections rise or bend coherently.
+  * **Metatile / n-supertile level:** Evaluate a smooth elevation curve, mound, or terrace profile across a metatile's or supertile's local $(X, Y)$ span (or from a shared world-space heightfield) so entire grassy sections rise or bend coherently. Metatiles are the level-1 H/T/P/F clusters of hats; n-supertiles are the higher-level clusters (level $n+1$) built recursively from lower-level nodes, starting with metatiles for $n=1$.
 * **Vertical Skirts / Extrusions vs. "Extra Hats":** Rather than squeezing new hats into raised zones (which risks overlap or broken substitution rules), extrude vertical walls/skirts down to a base datum (`BaseZ`) for stepped terraces, or use smooth height functions across adjacent tiles for continuous turf bends.
 
 ---
 
 ## Plans to Extend Further
 
-* `[PLACEHOLDER: Define multi-level metahat (H, T, P, F) 3D height/bend rules and depth caps]`
-* `[PLACEHOLDER: Plan dynamic grass/foliage placement, wind sway, or decal projection over raised metahat sections]`
-* `[PLACEHOLDER: Plan border/seam handling between adjacent meta-metahats with different elevation profiles]`
+* `[PLACEHOLDER: Define multi-level metatile and supertile (H, T, P, F) 3D height/bend rules and depth caps]`
+* `[PLACEHOLDER: Plan dynamic grass/foliage placement, wind sway, or decal projection over raised metatile and supertile sections]`
+* `[PLACEHOLDER: Plan border/seam handling between adjacent metatiles and supertiles with different elevation profiles]`
 * `[PLACEHOLDER: Plan runtime streaming / chunked generation for large worlds in Wasm]`
 
 ---
@@ -87,12 +95,12 @@ To extend the 2D monotiling into a **3D story** without breaking aperiodic tesse
 ## Possibilities & Believed Limitations
 
 ### Possibilities
-* **Coherent 3D Landforms & Architecture:** Smooth heightfields create rolling grassy mounds across meta-metahats, while discrete $Z$ steps/skirts create terraced ruins, mesas, or modular 3D blocks from one shared mesh family.
-* **Compact Hierarchical Encoding:** Combining 2-bit corner alphabets, substitution grammar IDs, and 24-variant transforms keeps memory small even when scaling up to higher metahat levels.
+* **Coherent 3D Landforms & Architecture:** Smooth heightfields create rolling grassy mounds across metatiles and supertiles, while discrete $Z$ steps/skirts create terraced ruins, mesas, or modular 3D blocks from one shared mesh family.
+* **Compact Hierarchical Encoding:** Combining 2-bit corner alphabets, substitution grammar IDs, and 24-variant transforms keeps memory small even when scaling up to higher supertile levels.
 * **Unified Rendering Path:** Reusing one master material and instanced static meshes avoids 24× asset/shader duplication across both flat and 3D-extruded modes.
 
 ### Believed Limitations
-* **Hard Cliff Stitching Complexity:** Sharp elevation jumps between neighboring hats or meta-metahats create stepped walls or require non-trivial boundary stitching if you try to force a single continuous bent surface across mismatched heights.
+* **Hard Cliff Stitching Complexity:** Sharp elevation jumps between neighboring hats, metatiles, or supertiles create stepped walls or require non-trivial boundary stitching if you try to force a single continuous bent surface across mismatched heights.
 * **3D Mirror Winding Order:** Reflecting across an axis in 3D can flip triangle winding or normals; mirrored variants need outward-consistent normals or two-sided/winding-aware handling.
 * **Wasm & Browser Constraints:** High triangle counts from tall extruded skirts, dense 3D meshes, or heavy per-pixel shader math can pressure Wasm linear memory and frame budgets—requiring LOD gating and lean shaders.
 
@@ -119,7 +127,7 @@ Configure the Unreal actor/component and material to pass compact per-instance a
 
 ### Unreal Engine — Manual Workflow
 1. Create or import the base hat static mesh (2D hat or 3D extruded/beveled hat) and assign the master material.
-2. Place/configure the `EinsteinHatTiler` actor in the level, set metahat depth, `VariantIndex` (`0..23`), fill/region IDs, and `Z`/bend parameters, and verify LOD switching.
+2. Place/configure the `EinsteinHatTiler` actor in the level, set hierarchy depth (how many metatile/supertile levels to generate), `VariantIndex` (`0..23`), fill/region IDs, and `Z`/bend parameters, and verify LOD switching.
 3. `[PLACEHOLDER: Add project-specific Unreal editor steps, data assets, or world partition/level notes]`
 
 ### Unreal Engine — MCP (Model Context Protocol) Workflow
@@ -128,11 +136,11 @@ Configure the Unreal actor/component and material to pass compact per-instance a
 
 ### Blender — Manual Workflow
 1. Author or inspect the canonical hat / kite / 3D extruded hat mesh and test $30^\circ$ Z-axis rotations and mirror states in edit/object mode (verifying face normals and UVs).
-2. Prototype metahat bending/terracing or export clean reference meshes/masks for Unreal.
+2. Prototype metatile/supertile bending and terracing, or export clean reference meshes/masks for Unreal.
 3. `[PLACEHOLDER: Add Blender scale/unit conventions, axis conventions, and export settings for Unreal]`
 
 ### Blender — MCP Workflow
-* Use Blender MCP tools to automate hat/kite mesh generation, verify $30^\circ$ rotational symmetry and normal orientation, batch-generate test metahat/bend variants, and export assets to the Unreal pipeline.
+* Use Blender MCP tools to automate hat/kite mesh generation, verify $30^\circ$ rotational symmetry and normal orientation, batch-generate test metatile and supertile bend variants, and export assets to the Unreal pipeline.
 * `[PLACEHOLDER: List exact Blender MCP tool calls, scripting hooks, and round-trip export steps to Unreal]`
 
 ---
@@ -141,11 +149,11 @@ Configure the Unreal actor/component and material to pass compact per-instance a
 
 ### LOD (Level of Detail)
 * **Close / Near View:** `[PLACEHOLDER: Define full leaf-hat rendering, crisp borders, and high-detail fills]`
-* **Mid-Range / Metahat Clusters:** `[PLACEHOLDER: Define metahat/supertile grouping rules and when sub-hat detail simplifies]`
+* **Mid-Range / Metatile and Supertile Clusters:** `[PLACEHOLDER: Define metatile/supertile grouping rules and when sub-hat detail simplifies]`
 * **Far / Zoomed-Out View:** `[PLACEHOLDER: Define coarse proxies, chunk bounds, or LOD switch distances for Wasm]`
 
 ### Procedural Generation
-* **Substitution & Metahat Expansion:** `[PLACEHOLDER: Reference C++/Wasm generator rules, archetype IDs (H, T, P, F), and expansion depth limits]`
+* **Substitution & Supertile Expansion:** `[PLACEHOLDER: Reference C++/Wasm generator rules, H/T/P/F metatile and supertile type IDs, and expansion depth limits]`
 * **Programmatic Maps & Borders:** `[PLACEHOLDER: Describe heightmaps, region ID maps, or contour generation feeding RegionOrBorderId]`
 * **Randomized Fills (e.g., Grass / Terrain):** `[PLACEHOLDER: Describe how SectionIndex / seeds map to grass patches or procedural noise without 24x texture bloat]`
 
@@ -157,23 +165,31 @@ Configure the Unreal actor/component and material to pass compact per-instance a
 
 
 ## MISC: Thoughts on coordinate systems
-// 64-bit substitution hierarchy: m20Hat -> ... -> m1Hat -> hat
+// 64-bit substitution hierarchy (low to high):
+// 19-supertile -> ... -> 2-supertile -> 1-supertile -> metatile (H/T/P/F) -> hat
+//
+// Hierarchy level -> node stored in that level's slot:
+//   level 0       = hat
+//   level 1       = metatile (an H, T, P, or F cluster of hats)
+//   level 2       = 1-supertile (a substitution cluster of metatiles)
+//   level n >= 2  = (n-1)-supertile
+//
 // [63..62] Unused / Reserved (2 bits)
-// [61..59] m20Hat (3 bits) | [58..56] m19Hat (3 bits) | [55..53] m18Hat (3 bits)
-// [52..50] m17Hat (3 bits) | [49..47] m16Hat (3 bits) | [46..44] m15Hat (3 bits)
-// [43..41] m14Hat (3 bits) | [40..38] m13Hat (3 bits) | [37..35] m12Hat (3 bits)
-// [34..32] m11Hat (3 bits) | [31..29] m10Hat (3 bits) | [28..26] m9Hat  (3 bits)
-// [25..23] m8Hat  (3 bits) | [22..20] m7Hat  (3 bits) | [19..17] m6Hat  (3 bits)
-// [16..14] m5Hat  (3 bits) | [13..11] m4Hat  (3 bits) | [10..8]  m3Hat  (3 bits)
-// [7..5]   m2Hat  (3 bits) | [4..2]   m1Hat  (3 bits) | [1..0]   hat    (2 bits)
+// [61..59] 19-supertile (3 bits) | [58..56] 18-supertile (3 bits) | [55..53] 17-supertile (3 bits)
+// [52..50] 16-supertile (3 bits) | [49..47] 15-supertile (3 bits) | [46..44] 14-supertile (3 bits)
+// [43..41] 13-supertile (3 bits) | [40..38] 12-supertile (3 bits) | [37..35] 11-supertile (3 bits)
+// [34..32] 10-supertile (3 bits) | [31..29] 9-supertile  (3 bits) | [28..26] 8-supertile  (3 bits)
+// [25..23] 7-supertile  (3 bits) | [22..20] 6-supertile  (3 bits) | [19..17] 5-supertile  (3 bits)
+// [16..14] 4-supertile  (3 bits) | [13..11] 3-supertile  (3 bits) | [10..8]  2-supertile  (3 bits)
+// [7..5]   1-supertile  (3 bits) | [4..2]   metatile     (3 bits) | [1..0]   hat          (2 bits)
 
 struct HatHierarchyId {
     uint64_t raw;
 
-    static constexpr uint64_t pack(const uint32_t mLevels[20], uint32_t hatSlot) {
+    static constexpr uint64_t pack(const uint32_t hierarchySlots[20], uint32_t hatSlot) {
         uint64_t id = uint64_t(hatSlot & 0x3u);
         for (uint32_t i = 0; i < 20; ++i) {
-            id |= uint64_t(mLevels[i] & 0x7u) << (2u + i * 3u);
+            id |= uint64_t(hierarchySlots[i] & 0x7u) << (2u + i * 3u);
         }
         return id;
     }
@@ -182,61 +198,47 @@ struct HatHierarchyId {
         return uint32_t(raw & 0x3u);
     }
 
-    // level 1 = m1Hat ... level 20 = m20Hat
+    // level 1 = metatile, level 2 = 1-supertile, ..., level 20 = 19-supertile
     constexpr uint32_t level(uint32_t lvl) const {
         return uint32_t((raw >> (2u + (lvl - 1u) * 3u)) & 0x7u);
     }
 
-    constexpr uint32_t m1Hat()  const { return level(1);  }
-    constexpr uint32_t m2Hat()  const { return level(2);  }
-    constexpr uint32_t m3Hat()  const { return level(3);  }
-    constexpr uint32_t m4Hat()  const { return level(4);  }
-    constexpr uint32_t m5Hat()  const { return level(5);  }
-    constexpr uint32_t m6Hat()  const { return level(6);  }
-    constexpr uint32_t m7Hat()  const { return level(7);  }
-    constexpr uint32_t m8Hat()  const { return level(8);  }
-    constexpr uint32_t m9Hat()  const { return level(9);  }
-    constexpr uint32_t m10Hat() const { return level(10); }
-    constexpr uint32_t m11Hat() const { return level(11); }
-    constexpr uint32_t m12Hat() const { return level(12); }
-    constexpr uint32_t m13Hat() const { return level(13); }
-    constexpr uint32_t m14Hat() const { return level(14); }
-    constexpr uint32_t m15Hat() const { return level(15); }
-    constexpr uint32_t m16Hat() const { return level(16); }
-    constexpr uint32_t m17Hat() const { return level(17); }
-    constexpr uint32_t m18Hat() const { return level(18); }
-    constexpr uint32_t m19Hat() const { return level(19); }
-    constexpr uint32_t m20Hat() const { return level(20); }
+    constexpr uint32_t metatile() const { return level(1); }
+
+    // n = 1..19; an n-supertile is stored at hierarchy level n + 1
+    constexpr uint32_t supertile(uint32_t n) const { return level(n + 1u); }
 };
 
-// Pure 64-bit substitution hierarchy: m19Hat -> ... -> m1Hat -> hat
+// Pure 64-bit substitution hierarchy:
+// 18-supertile -> ... -> 2-supertile -> 1-supertile -> metatile -> hat
 // DragonInHat and flags live in separate variables/structs, not inside this key.
 //
-// [63..56] m19Hat slot (8 bits -> 0..255)
-// [55..53] m18Hat slot (3 bits -> 0..7)
-// [52..50] m17Hat slot (3 bits -> 0..7)
-// [49..47] m16Hat slot (3 bits -> 0..7)
-// [46..44] m15Hat slot (3 bits -> 0..7)
-// [43..41] m14Hat slot (3 bits -> 0..7)
-// [40..38] m13Hat slot (3 bits -> 0..7)
-// [37..35] m12Hat slot (3 bits -> 0..7)
-// [34..32] m11Hat slot (3 bits -> 0..7)
-// [31..29] m10Hat slot (3 bits -> 0..7)
-// [28..26] m9Hat  slot (3 bits -> 0..7)
-// [25..23] m8Hat  slot (3 bits -> 0..7)
-// [22..20] m7Hat  slot (3 bits -> 0..7)
-// [19..17] m6Hat  slot (3 bits -> 0..7)
-// [16..14] m5Hat  slot (3 bits -> 0..7)
-// [13..11] m4Hat  slot (3 bits -> 0..7)
-// [10..8]  m3Hat  slot (3 bits -> 0..7)
-// [7..5]   m2Hat  slot (3 bits -> 0..7)
-// [4..2]   m1Hat  slot (3 bits -> 0..7)
-// [1..0]   hat    slot (2 bits -> 0..3: H=4, T=1, P=2, F=2)
+// [63..56] 18-supertile slot (8 bits -> 0..255)   // hierarchy level 19
+// [55..53] 17-supertile slot (3 bits -> 0..7)
+// [52..50] 16-supertile slot (3 bits -> 0..7)
+// [49..47] 15-supertile slot (3 bits -> 0..7)
+// [46..44] 14-supertile slot (3 bits -> 0..7)
+// [43..41] 13-supertile slot (3 bits -> 0..7)
+// [40..38] 12-supertile slot (3 bits -> 0..7)
+// [37..35] 11-supertile slot (3 bits -> 0..7)
+// [34..32] 10-supertile slot (3 bits -> 0..7)
+// [31..29] 9-supertile  slot (3 bits -> 0..7)
+// [28..26] 8-supertile  slot (3 bits -> 0..7)
+// [25..23] 7-supertile  slot (3 bits -> 0..7)
+// [22..20] 6-supertile  slot (3 bits -> 0..7)
+// [19..17] 5-supertile  slot (3 bits -> 0..7)
+// [16..14] 4-supertile  slot (3 bits -> 0..7)
+// [13..11] 3-supertile  slot (3 bits -> 0..7)
+// [10..8]  2-supertile  slot (3 bits -> 0..7)
+// [7..5]   1-supertile  slot (3 bits -> 0..7)
+// [4..2]   metatile     slot (3 bits -> 0..7)
+// [1..0]   hat          slot (2 bits -> 0..3; selects one of the hats inside the parent metatile, which holds 4 hats for H, 1 for T, 2 for P, 2 for F)
 
 struct HatHierarchyId {
     uint64_t raw;
 
-    // level 0 = hat (2 bits), level 1..18 = m1Hat..m18Hat (3 bits each), level 19 = m19Hat (8 bits)
+    // level 0 = hat (2 bits); level 1 = metatile (3 bits);
+    // levels 2..18 = 1-supertile..17-supertile (3 bits each); level 19 = 18-supertile (8 bits)
     static constexpr uint32_t slotOffset(uint32_t level) {
         if (level == 0) return 0;
         if (level <= 18) return 2u + (level - 1u) * 3u;
@@ -262,24 +264,20 @@ struct HatHierarchyId {
         return id;
     }
 
-    uint32_t hat()   const { return getLevel(0); }
-    uint32_t m1Hat() const { return getLevel(1); }
-    uint32_t m2Hat() const { return getLevel(2); }
-    uint32_t m3Hat() const { return getLevel(3); }
-    uint32_t m4Hat() const { return getLevel(4); }
-    uint32_t m5Hat() const { return getLevel(5); }
-    uint32_t m6Hat() const { return getLevel(6); }
-    uint32_t m7Hat() const { return getLevel(7); }
-    uint32_t m8Hat() const { return getLevel(8); }
+    uint32_t hat()      const { return getLevel(0); }
+    uint32_t metatile() const { return getLevel(1); }
+
+    // n = 1..18; an n-supertile is stored at hierarchy level n + 1
+    uint32_t supertile(uint32_t n) const { return getLevel(n + 1u); }
 };
 
 // and/or maybe
 uint32_t dragonInHat, flags = 0
 
 //and/or
-// 64-bit hierarchy ID with metaHat -> mmHat -> m3Hat -> m4Hat -> m5Hat
+// 64-bit hierarchy ID with ... -> 4-supertile -> 3-supertile -> 2-supertile -> 1-supertile -> metatile -> hat
 // [63..56] Region / Chunk Id      (8 bits  -> 0..255)
-// [55..50] m5Hat Slot             (6 bits  -> 0..63)
+// [55..50] 4-supertile Slot       (6 bits  -> 0..63)
 
 //possibly
 // [32..29] Corner / Edge / Kite     (4 bits  -> 0..15: 0..12 corners/edges, 0..7 kites)
@@ -323,8 +321,8 @@ We work with three nested frames:
 - **Local hat frame** \( \mathbf{p}_\ell = (x_\ell, y_\ell) \)  
   Canonical coordinates of a single hat (or its kite decomposition).
 
-- **Metatile frame** at level \( n \)  
-  Local coordinates of a metatile of type \( \tau \in \{H,T,P,F\} \) (or higher-order analogues \( m_n \)).
+- **Metatile / supertile frame** at hierarchy level \( n \)  
+  Local coordinates of the node of type \( \tau \in \{H,T,P,F\} \) at level \( n \): a **metatile** when \( n=1 \), and an **\((n-1)\)-supertile** when \( n \ge 2 \) (the paper’s “level-\((n-1)\) supertile”).
 
 - **World frame** \( \mathbf{p}_w = (x_w, y_w) \)  
   Final embedding in the plane.
@@ -372,7 +370,7 @@ A hierarchy identifier encodes a sequence of slots
 \[
 (s_N, s_{N-1}, \dots, s_1, s_0),
 \]
-where \( s_0 \) selects the leaf hat inside its parent metatile and \( s_n \) selects the child of type \( \tau_n \) inside the parent of type \( \tau_{n+1} \).
+where \( s_0 \) selects the leaf hat inside its parent metatile, and for \( k \ge 1 \), \( s_k \) selects the child of type \( \tau_k \in \{H,T,P,F\} \) at hierarchy level \( k \) inside its parent at level \( k+1 \). That child is a metatile when \( k=1 \) and a \((k-1)\)-supertile when \( k \ge 2 \); its parent is a \(k\)-supertile.
 
 Associate to each pair \( (\tau,s) \) a fixed affine transform
 \[
@@ -405,7 +403,7 @@ T = A_{\tau_N,s_N}\cdots A_{\tau_1,s_1}\, R_v.
 
 Given a world point \( \mathbf{p}_w \) that is known to be the origin of a leaf hat, recover the hierarchy by successive recognition:
 
-1. Identify the unique highest-level metatile that contains \( \mathbf{p}_w \).  
+1. Identify the unique highest-level node that contains \( \mathbf{p}_w \): a supertile at level 2 or above, or a metatile at level 1.  
 2. Apply the inverse of the corresponding child transform \( A_{\tau,s}^{-1} \).  
 3. Descend one level and repeat until the leaf is reached.  
 
@@ -437,15 +435,15 @@ Once the planar transform \( T \) is known, a height function may be applied ind
 \[
 z = h\bigl(T^{-1}\mathbf{p}_w\bigr)
 \quad\text{or}\quad
-z = h_{\text{meta}}(\text{parent coordinates}).
+z = h_{\text{node}}(\text{parent coordinates}).
 \]
-Vertical skirts or smooth bends are therefore decoupled from the aperiodic planar hierarchy.
+Here the node may be a metatile (level 1) or a supertile (level 2 or above). Vertical skirts or smooth bends are therefore decoupled from the aperiodic planar hierarchy.
 
-## Hierarchical Spatial Representation for Deep Metahat Tilings
+## Hierarchical Spatial Representation for Deep Hierarchical Tilings
 
 ### Design Goal
 
-Support arbitrarily deep hierarchies (20+ levels of meta-meta-… hats) while keeping memory and evaluation cost practical.  
+Support arbitrarily deep hierarchies (20+ levels: hats, metatiles, and 1-, 2-, … supertiles) while keeping memory and evaluation cost practical.  
 All geometry is stored **relatively**. World-space positions are never stored for intermediate levels; they are reconstructed by composition.
 
 ### Core Data Model
@@ -465,8 +463,8 @@ struct HierarchyNode {
     // optional: AABB / radius / spatial hash for fast inverse queries
 };
 
-You can treat the entire (possibly very deep) metahat hierarchy as a navigable coordinate system and freely convert between:
-Discrete hierarchical path (which kite / hat / metahat you are standing on)
+You can treat the entire (possibly very deep) hierarchy of hats, metatiles, and supertiles as a navigable coordinate system and freely convert between:
+Discrete hierarchical path (which kite, hat, metatile, or supertile you are standing on)
 Continuous local coordinates inside the current kite or hat
 World X,Y (and then let the engine supply Z)
 This gives you a clean way to move a character across the aperiodic surface.Practical movement loop
@@ -485,7 +483,7 @@ worldZ  = engine height query / terrain / your own height function
 Because the forward evaluation is just a short chain of relative transforms, it is fast enough to run every frame for one (or even many) characters.Key capabilities this enables
 Walk continuously across kite boundaries while the hierarchy quietly updates
 Jump or teleport to any other place in the tiling by setting a new path + local offset
-Query “which metahat am I inside?” at any depth for gameplay logic, LOD, streaming, biomes, etc.
+Query “which metatile or supertile am I inside?” at any depth for gameplay logic, LOD, streaming, biomes, etc.
 Keep the character’s feet correctly oriented (you already have the variant / rotation)
 Use the same system for NPCs, projectiles, decals, grass placement, etc.
 What you still need to implement
@@ -504,9 +502,9 @@ The system must support:
 
 - Level -1: Kite.
 - Level 0: Hat.
-- Level 1: Meta-hat.
-- Level 2: Meta-meta-hat.
-- Level N: Any further metahat construction.
+- Level 1: Metatile (an H, T, P, or F cluster of hats).
+- Level 2: 1-supertile (a substitution cluster of metatiles).
+- Level N for N ≥ 2: (N−1)-supertile (the paper’s “level-(N−1) supertile”).
 
 The system must allow a character to move continuously across the tiling while maintaining its hierarchical location.
 
@@ -726,7 +724,7 @@ NodeId FindNeighbour(
 }
 ```
 
-This operation is independent of whether the current node is a kite, hat, meta-hat, or meta-meta-hat.
+This operation is independent of whether the current node is a kite, hat, metatile, or supertile (at any hierarchy level).
 
 ### 5.4 Finding which edge was crossed
 
@@ -983,9 +981,10 @@ The destination hierarchy can be returned at any requested level:
 ```cpp
 WorldToHierarchy(position, -1); // Kite
 WorldToHierarchy(position,  0); // Hat
-WorldToHierarchy(position,  1); // Meta-hat
-WorldToHierarchy(position,  2); // Meta-meta-hat
-WorldToHierarchy(position, 20); // Deep hierarchy
+WorldToHierarchy(position,  1); // Metatile (H, T, P, or F cluster of hats)
+WorldToHierarchy(position,  2); // 1-supertile
+WorldToHierarchy(position,  3); // 2-supertile
+WorldToHierarchy(position, 20); // 19-supertile (deep hierarchy)
 ```
 
 ---
@@ -1002,7 +1001,7 @@ Therefore, neighbour lookup must support two approaches:
 
 1. Find the neighbouring kite.
 2. Read its parent hierarchy.
-3. Derive the neighbouring hat, meta-hat, or higher-level ID.
+3. Derive the neighbouring hat, metatile, or supertile ID at the requested level.
 
 **Approach B: Parent-level**
 
@@ -1092,12 +1091,12 @@ Acceptance test: crossing between hats updates the hat hierarchy ID correctly.
 
 ### Milestone 3: Generic higher levels
 
-- Generate meta-hats from hats.
+- Generate metatiles (level 1: H, T, P, F) from hats.
 - Derive their outer boundaries.
 - Generate parent-level neighbour relationships.
-- Repeat the exact same procedure for meta-meta-hats and all further levels.
+- Generate 1-supertiles (level 2) from metatiles, then repeat the exact same procedure for 2-supertiles (level 3) and all further levels.
 
-Acceptance test: identical navigation code works at levels -1, 0, 1, 2, and 20.
+Acceptance test: identical navigation code works at levels -1 (kite), 0 (hat), 1 (metatile), 2 (1-supertile), and 20 (19-supertile).
 
 ### Milestone 4: World-coordinate lookup
 
@@ -1160,9 +1159,9 @@ A kite is a node.
 
 A hat is a node containing smaller nodes.
 
-A meta-hat is a node containing smaller nodes.
+A metatile (level 1) is a node containing hats: H, T, P, or F.
 
-A meta-meta-hat is a node containing smaller nodes.
+A 1-supertile (level 2) is a node containing metatiles; an n-supertile (level n+1, n ≥ 2) is a node containing (n−1)-supertiles.
 
 There is no maximum conceptual hierarchy level.
 
@@ -1176,7 +1175,7 @@ The same operations are used everywhere:
 - Parent lookup.
 - Child lookup.
 
-The game character does not need to understand what a meta-meta-hat is.
+The game character does not need to understand what a metatile or an n-supertile is.
 
 It only needs:
 
@@ -1197,18 +1196,18 @@ Instead of moving one kite or hat at a time, the character navigates using the l
 
 For example:
 
-- At level 20, jump between neighbouring level-20 supertiles.
-- At level 19, make smaller corrections.
-- Continue descending through levels.
+- At level 20, jump between neighbouring 19-supertiles.
+- At level 19, make smaller corrections using 18-supertiles.
+- Continue descending through n-supertiles (stored at level n+1) until level 2 (1-supertiles), then level 1 (metatiles) and level 0 (hats).
 - At level -1, resolve the exact kite-level destination.
 
 This is coarse-to-fine spatial navigation.
 
-The algorithm must preserve the actual H, T, P and F geometries and their substitution rules. There is no assumed constant scale factor.
+The algorithm must preserve the actual H, T, P, and F metatile geometries and the substitution rules that build supertiles from them. There is no assumed constant scale factor.
 
 ## 2. Store neighbour vectors
 
-For every supertile, store its neighbours and the relative displacement to each neighbour.
+For every node above hat level (metatiles at level 1 and n-supertiles at level n+1), store its neighbours and the relative displacement to each neighbour.
 
 ```cpp
 struct NeighbourLink {
@@ -1229,7 +1228,7 @@ struct HierarchyNode {
     NodeId id;
 
     int level;
-    uint8_t type; // H, T, P, F
+    uint8_t type; // H, T, P, F (metatile/supertile type)
 
     Transform2D localTransform;
 
@@ -1245,11 +1244,11 @@ The displacement is calculated from actual geometry, not estimated from populati
 
 Neighbour vectors should be generated from the substitution geometry.
 
-For each level:
+For each hierarchy level (metatiles at level 1; n-supertiles at level n+1, n ≥ 1):
 
-1. Generate the H, T, P and F supertile configurations.
+1. Generate the H, T, P, and F configurations for that level: metatiles at level 1, and supertiles of the corresponding type at higher levels.
 2. Calculate their actual boundary polygons.
-3. Find which supertiles share boundary segments.
+3. Find which metatiles/supertiles at that level share boundary segments.
 4. Identify corresponding edges and edge orientations.
 5. Calculate the relative displacement between their origins.
 6. Store the neighbour relationship.
@@ -1423,9 +1422,9 @@ NavigationResult Navigate(
 
 Conceptually:
 
-- Level 20 makes large jumps.
-- Level 19 corrects the route.
-- Level 18 makes smaller corrections.
+- Level 20 (19-supertiles) makes large jumps.
+- Level 19 (18-supertiles) corrects the route.
+- Level 18 (17-supertiles) makes smaller corrections.
 - Continue until the destination is resolved at kite level.
 
 **Important:** The level transition is not necessarily a simple change of node ID. When descending, determine the child containing the destination using the actual child polygons and transforms.
@@ -1493,18 +1492,21 @@ A route can therefore look like:
 
 ```text
 Level 20:
-    H20 -> P20 -> F20
+    19-supertiles: H -> P -> F
 
 Level 19:
-    Refine the transition
+    Refine the transition using 18-supertiles
 
 Level 18:
-    Refine further
+    Refine further using 17-supertiles
 
 ...
 
+Level 2:
+    1-supertile transitions
+
 Level 1:
-    Meta-hat transitions
+    Metatile transitions (H, T, P, F)
 
 Level 0:
     Hat transitions
@@ -1538,7 +1540,9 @@ Separate the implementation into four systems:
 
 Stores:
 
-- H/T/P/F geometry.
+- Hat geometry (level 0).
+- H/T/P/F metatile geometry (level 1).
+- Supertile geometry (level 2 and above).
 - Child placements.
 - Relative transforms.
 - Boundary polygons.
@@ -1607,15 +1611,15 @@ This avoids storing large amounts of duplicated geometry.
 
 ## 12. MVP implementation order
 
-1. Generate exact H/T/P/F level-0 geometry.
-2. Generate level-1 substitution configurations.
-3. Extract neighbour relationships and displacement vectors.
+1. Generate exact hat (level 0) geometry from its kite decomposition (level -1).
+2. Generate the H/T/P/F metatiles (level 1) from hats.
+3. Extract neighbour relationships and displacement vectors between metatiles.
 4. Validate that crossing an edge produces the correct neighbouring origin.
-5. Generate level 2 using the same algorithm.
+5. Generate 1-supertiles (level 2) using the same algorithm, then repeat for 2-supertiles (level 3) and higher.
 6. Implement destination lookup.
 7. Implement high-level neighbour navigation.
 8. Implement hierarchical route refinement.
-9. Extend generation and navigation to level 20.
+9. Extend generation and navigation to level 20 (19-supertiles).
 10. Integrate character movement into the game engine.
 
 ## 13. Performance objectives
@@ -1638,7 +1642,9 @@ The character should be able to explore the Einstein Hat tiling at multiple reso
 
 At high levels, it moves between large supertiles.
 
-At intermediate levels, it moves between smaller supertiles.
+At intermediate levels, it moves between smaller supertiles (1-supertiles at level 2, 2-supertiles at level 3, and so on).
+
+At level 1, it moves between metatiles (H, T, P, F).
 
 At level 0, it moves between individual hats.
 
@@ -1656,7 +1662,7 @@ The same vector-based navigation system operates at every level.
 **Project target:** Unreal Engine 5.9  
 **Primary implementation:** C++ and custom HLSL shaders  
 **Browser target:** Unreal Engine 5.9 experimental WebAssembly/WebGPU  
-**Core geometry:** Einstein Hat aperiodic monotile and its hierarchical supertile structure
+**Core geometry:** Einstein Hat aperiodic monotile and its hierarchical metatile and supertile structure
 
 ---
 
@@ -1667,7 +1673,7 @@ Build an interactive Einstein Hat tiling environment in Unreal Engine 5.9.
 The project must support:
 
 1. Constructing and navigating the actual hierarchical Einstein Hat tiling.
-2. Representing H, T, P, and F supertile types and their orientations.
+2. Representing the H, T, P, and F metatile and supertile types and their orientations.
 3. Finding neighbouring tiles and calculating exact geometric displacement vectors.
 4. Navigating between distant regions through hierarchical levels.
 5. Rendering large portions of the tiling using custom GPU shaders.
@@ -1683,7 +1689,7 @@ The implementation is divided into four cooperating systems.
 
 | System | Responsibility |
 |---|---|
-| Geometry and substitution | Actual Hat geometry, supertile construction, orientation, adjacency |
+| Geometry and substitution | Actual Hat geometry, metatile and supertile construction, orientation, adjacency |
 | Hierarchical navigation | Neighbour lookup, displacement vectors, coordinate conversion, routing |
 | GPU rendering | Procedural geometry, custom HLSL, level-of-detail selection |
 | Character and animation | Local movement directions, foot placement, hand placement, body orientation |
@@ -1699,18 +1705,18 @@ The geometry system is authoritative. Navigation and rendering must derive their
 Represent the hierarchy recursively:
 
 - Level -1: individual kite or other underlying geometric component, according to the chosen Hat decomposition.
-- Level 0: Hat.
-- Level 1: first-level supertiles.
-- Level 2: supertiles of supertiles.
-- Level 3 and above: recursively constructed higher-level regions.
+- Level 0: Hat (the 13-sided polykite).
+- Level 1: Metatile — an H, T, P, or F cluster of hats.
+- Level 2: 1-supertile — a substitution cluster of metatiles.
+- Level n ≥ 3: (n−1)-supertile — recursively constructed from (n−2)-supertiles.
 
-The H, T, P, and F supertile types must be represented explicitly.
+The H, T, P, and F types must be represented explicitly. At level 1 they are the four metatile types; at level 2 and above they label the corresponding supertile types. This matches the paper’s terminology, where an n-supertile is called a “level-n supertile”.
 
 Do not assume every level has the same scale ratio, shape, number of children, or orientation pattern.
 
 ### 3.2 Generic node structure
 
-Use a generic recursive node representation. The node type should not contain special-case logic for meta-hats or meta-meta-hats.
+Use a generic recursive node representation. The node type should not contain special-case logic for metatiles or particular supertile depths (1-supertiles, 2-supertiles, …).
 
 Conceptual C++ structure:
 
@@ -1720,7 +1726,7 @@ struct FTileNode
     int64 NodeId;
 
     int32 HierarchyLevel;
-    ESupertileType Type;
+    ETileType Type;
     int32 Orientation;
 
     FTransform LocalTransform;
@@ -1732,7 +1738,7 @@ struct FTileNode
 };
 ```
 
-`ESupertileType` should identify the applicable geometric type, including H, T, P, and F where appropriate.
+`ETileType` should identify the applicable geometric type: H, T, P, or F. At level 1 this is the metatile type; at level 2 and above it is the corresponding supertile type.
 
 The actual child count and child transforms are determined by the substitution rules, not by a fixed array size.
 
@@ -1740,11 +1746,13 @@ The actual child count and child transforms are determined by the substitution r
 
 Keep substitution rules in data-driven definitions rather than hardcoding each hierarchy level.
 
+A substitution definition describes how a node at one hierarchy level is composed of child nodes at the level below. At the first step, the parent is a 1-supertile (level 2) and its children are metatiles (level 1). At each later step, an n-supertile (level n+1, n ≥ 2) has (n−1)-supertiles (level n) as children.
+
 A substitution definition must describe:
 
-- Parent supertile type.
+- Parent type (H, T, P, or F).
 - Parent orientation.
-- Child supertile types.
+- Child types (H, T, P, or F).
 - Child orientations.
 - Child placements relative to the parent.
 - Shared boundaries and edge correspondences.
@@ -1753,9 +1761,9 @@ A substitution definition must describe:
 Conceptual structure:
 
 ```cpp
-struct FSubtilePlacement
+struct FChildPlacement
 {
-    ESupertileType ChildType;
+    ETileType ChildType;
     int32 ChildOrientation;
 
     FTransform2D RelativeTransform;
@@ -1763,10 +1771,10 @@ struct FSubtilePlacement
 
 struct FSubstitutionRule
 {
-    ESupertileType ParentType;
+    ETileType ParentType;
     int32 ParentOrientation;
 
-    TArray<FSubtilePlacement> Children;
+    TArray<FChildPlacement> Children;
 };
 ```
 
@@ -1774,7 +1782,7 @@ The exact data must come from a validated Einstein Hat substitution construction
 
 ### 3.4 Geometry representation
 
-Each tile or supertile needs:
+Each node (hat, metatile, or supertile) needs:
 
 - A canonical polygon boundary.
 - A stable orientation identifier.
@@ -1865,9 +1873,9 @@ struct FNeighbourTransform
 };
 ```
 
-The displacement must be derived from the actual H/T/P/F construction.
+The displacement must be derived from the actual H/T/P/F metatile and supertile construction.
 
-**Important:** A supertile population count, Fibonacci relationship, square root, or estimated scale factor is not a substitute for a geometric displacement calculation.
+**Important:** A metatile or supertile population count, Fibonacci relationship, square root, or estimated scale factor is not a substitute for a geometric displacement calculation.
 
 The authoritative displacement comes from the transformed geometry.
 
@@ -2236,8 +2244,8 @@ Keep the geometry and navigation systems independent of platform-specific render
 ### Milestone 1 — Validate the actual Hat geometry
 
 - Implement canonical Hat geometry.
-- Implement H/T/P/F supertile definitions.
-- Implement validated substitution rules.
+- Implement H/T/P/F metatile definitions (level 1).
+- Implement validated supertile substitution rules (1-supertiles at level 2 and above).
 - Verify child placement and orientation.
 - Render several hierarchy levels.
 - Test shared-edge matching.
@@ -2250,7 +2258,7 @@ Keep the geometry and navigation systems independent of platform-specific render
 - Identify neighbouring nodes.
 - Calculate actual relative transforms.
 - Calculate geometric displacement vectors.
-- Test transformations across multiple supertile types and orientations.
+- Test transformations across multiple metatile (H/T/P/F) and supertile types and orientations.
 
 **Acceptance:** Neighbour transitions and displacement vectors are derived from geometry and pass consistency tests.
 
@@ -2316,7 +2324,7 @@ Keep the geometry and navigation systems independent of platform-specific render
 
 The first deliverable should be a small, independently testable Einstein Hat geometry and adjacency module.
 
-It should generate a known patch of the actual tiling, identify its supertile hierarchy, match shared edges, and calculate neighbour transforms.
+It should generate a known patch of the actual tiling, identify its metatile and supertile hierarchy, match shared edges, and calculate neighbour transforms.
 
 Only after those results are validated should the project build its navigation vectors, GPU renderer, and character movement system on top of them.
 

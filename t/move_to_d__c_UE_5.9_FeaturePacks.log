@@ -1,0 +1,44 @@
+[16/12/2026 23:49:31.14] START "C:\UE_5.9\FeaturePacks" -> "D:\c_UE_5.9_FeaturePacks"
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : 16 December 2026 23:49:31
+   Source : C:\UE_5.9\FeaturePacks\
+     Dest = D:\c_UE_5.9_FeaturePacks\
+
+    Files : *.*
+	    
+  Options : *.* /S /E /COPYALL /MOVE /R:1000000 /W:30 
+
+------------------------------------------------------------------------------
+
+NOTE : Security may not be copied - Destination might not support persistent ACLs.
+
+	  New Dir          9	C:\UE_5.9\FeaturePacks\
+	    New File  		  139391	TP_FirstPerson.upack100%  
+	    New File  		  137751	TP_FirstPersonBP.upack100%  
+	    New File  		   1.0 m	TP_HandheldARBP.upack 92%  100%  
+	    New File  		  186283	TP_ThirdPerson.upack100%  
+	    New File  		  186184	TP_ThirdPersonBP.upack100%  
+	    New File  		  138665	TP_TopDown.upack100%  
+	    New File  		  138487	TP_TopDownBP.upack100%  
+	    New File  		  118589	TP_VehicleAdvBP.upack100%  
+	    New File  		  139328	TP_VirtualRealityBP.upack100%  
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :         1         1         0         0         0         0
+   Files :         9         9         0         0         0         0
+   Bytes :    2.20 m    2.20 m         0         0         0         0
+   Times :   0:00:00   0:00:00                       0:00:00   0:00:00
+
+
+   Speed :           13,768,958 Bytes/sec.
+   Speed :              787.866 MegaBytes/min.
+   Ended : 16 December 2026 23:49:31
+
+symbolic link created for C:\UE_5.9\FeaturePacks <<===>> D:\c_UE_5.9_FeaturePacks
+[16/12/2026 23:49:31.43] DONE "C:\UE_5.9\FeaturePacks" -> "D:\c_UE_5.9_FeaturePacks"
