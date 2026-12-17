@@ -1,6 +1,6 @@
 /* Shared rendering and topology helpers over the actual level-0 H/T/P/F metatiles. */
 (function(){
-  const state={active:'geometry',activeMeta:'H',selected:'H:0',destination:'H:2',seed:27,route:[],elevation:.35,density:.42,lod:true,cameraScale:1,direction:0,ruleInputs:{H:'',T:'',P:'',F:''},rulePreview:null};
+  const state={active:'geometry',activeMeta:'H',activeLevel:1,selected:'H:0',destination:'H:2',seed:0,route:[],elevation:.35,density:.42,lod:true,cameraScale:1,direction:0,ruleInputs:{H:'',T:'',P:'',F:''},rulePreview:null};
   const modules=[];
   const key=(meta,index)=>`${meta}:${index}`;
   const hash=value=>{let h=2166136261;for(const c of String(value)){h^=c.charCodeAt(0);h=Math.imul(h,16777619);}return h>>>0;};

@@ -2,12 +2,7 @@
   const typeNames=['H','T','P','F'],superRadix={H:10,T:1,P:5,F:6},metaRadix={H:4,T:1,P:2,F:2};
   const levelName=L=>L===0?'Hat':L===1?'metatile':`${L-1}-supertile`;
   function centerOrdered(meta){
-    const target=meta.mainHat.meanCenter;
-    return meta.children.map((child,sourceIndex)=>{
-      const center=child.definition?(()=>{const hats=HAT_LEAF_HATS(child.definition);return hats.reduce((sum,hat)=>{const ps=HAT_SHAPE.points.map(p=>EH.applyMatrix(EH.applyMatrix(child.matrix,hat.matrix),p));const c=ps.reduce((a,p)=>({x:a.x+p.x/ps.length,y:a.y+p.y/ps.length}),{x:0,y:0});return{x:sum.x+c.x/hats.length,y:sum.y+c.y/hats.length};},{x:0,y:0});})():(()=>{const ps=HAT_SHAPE.points.map(p=>EH.applyMatrix(child.matrix,p));return ps.reduce((a,p)=>({x:a.x+p.x/ps.length,y:a.y+p.y/ps.length}),{x:0,y:0});})();
-      const dist=(center.x-target.x)**2+(center.y-target.y)**2;
-      return{...child,sourceIndex,center,dist};
-    }).sort((a,b)=>a.dist-b.dist||a.sourceIndex-b.sourceIndex);
+    return meta.children.map((child,slot)=>({...child,sourceIndex:child.sourceIndex,slot}));
   }
   function encode(rootType,slots,radices,endsAtHat){let payload=0n,place=1n;for(let i=0;i<slots.length;i++){payload+=BigInt(slots[i])*place;place*=BigInt(radices[i]);}const raw=BigInt(typeNames.indexOf(rootType))|(BigInt(endsAtHat?1:0)<<2n)|(BigInt(slots.length)<<3n)|(payload<<8n);return{payload,raw};}
   const mod={id:'hierarchy',number:'03',title:'Traverse hierarchy IDs',nav:'Hierarchy IDs',description:'Walk from a selected H/T/P/F root to any lower node or leaf Hat, inspect the mixed-radix HatHierarchyId, and resolve a local kite index.',status:'ADDRESS WALKTHROUGH',footer:'ID FORMAT · mixed-radix root-first slots from the hierarchy specification'};
