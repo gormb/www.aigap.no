@@ -1,9 +1,17 @@
+@echo off
 if exist "%~2" exit /b 1
-robocopy "%~1" "%~2" /E /COPYALL /MOVE
-if %errorlevel% lss 8 (
-    takeown /F "%~2" /R /D Y >nul 2>&1
-    icacls "%~2" /setowner "*S-1-1-0" /T /C /Q >nul 2>&1
-    icacls "%~2" /inheritance:r /grant "*S-1-1-0:(OI)(CI)F" /T /C /Q >nul 2>&1
-    if exist "%~1" rmdir "%~1"
-    mklink /D "%~1" "%~2"
+set "LOG=%~3"
+if not defined LOG set "LOG=%~dpn0.log"
+if not exist "%~d2\" (
+    >>"%LOG%" echo [%DATE% %TIME%] FAILED drive %~d2 not available
+    exit /b 1
 )
+>>"%LOG%" echo [%DATE% %TIME%] START "%~1" -^> "%~2"
+robocopy "%~1" "%~2" /E /MOVE /R:1 /W:1 /LOG+:"%LOG%"
+if errorlevel 8 (
+    >>"%LOG%" echo [%DATE% %TIME%] FAILED robocopy errorlevel %errorlevel%
+    exit /b 1
+)
+if exist "%~1" rmdir "%~1"
+mklink /J "%~1" "%~2" >>"%LOG%" 2>&1
+>>"%LOG%" echo [%DATE% %TIME%] DONE "%~1" -^> "%~2"

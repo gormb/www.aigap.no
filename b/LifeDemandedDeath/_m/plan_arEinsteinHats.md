@@ -1,5 +1,13 @@
 # EinsteinHatTiler — Basic Shader & Pipeline Specification
 
+> **Terminology (following Smith, Myers, Kaplan & Goodman-Strauss, “An aperiodic monotile”, arXiv:2303.10798):**
+> - **Level -1 — Kite:** the underlying kite decomposition of the hat (implementation convention used in this document).
+> - **Level 0 — Hat:** the 13-sided hat polykite.
+> - **Level 1 — Metatile:** one of the four clusters of hats: **H** (4 hats), **T** (1 hat), **P** (2 hats), **F** (2 hats).
+> - **Level 2 and above — Supertile:** an **n-supertile** is the node at hierarchy level \(n+1\), with \(n \ge 1\). A **1-supertile** (level 2) is a substitution cluster of metatiles; a **2-supertile** (level 3) is a cluster of 1-supertiles; and so on. This is the paper’s “level-\(n\) supertile”.
+>
+> “Metahat”/“meta-hat”, “meta-metahat”/“meta-meta-hat”, and “m\(_n\)Hat” are not used: **metatile** is reserved for level 1 and **supertile** for levels 2 and above.
+
 ## Overview
 
 `EinsteinHatTiler` renders aperiodic Einstein hat monotilings in **Unreal Engine** targeting **WebAssembly (Wasm)** with a single master material and per-instance custom data. Instead of compiling 24 material permutations or pre-baking 24× texture sets, the shader reads a compact per-instance state (`variant` `0..23`, fill/section IDs, and flags) and applies shared textures, procedural fills, or baked masks cleanly.
@@ -63,23 +71,23 @@ float2 Rotate30Step(float2 uv, int step30)
 
 ---
 
-## 3D Extension: Z-Plane Rotation, Elevation & Bending Inside Metahats
+## 3D Extension: Z-Plane Rotation, Elevation & Bending Inside Metatiles and Supertiles
 
 To extend the 2D monotiling into a **3D story** without breaking aperiodic tessellation or inflating Wasm memory, keep the planar $(X, Y)$ tiling and $30^\circ$ yaw (`Z`-axis) rotation + mirror sign logic as the spatial ground truth, and introduce vertical variation along $Z$:
 
 * **30° Rotation in the Z-Plane (Yaw):** All 24 states (`12` steps of $30^\circ$ around $Z$ $\times$ `2` mirror states) remain valid for 3D prisms, beveled hats, and height-mapped tiles because the $(X, Y)$ footprint stays aligned to the $30^\circ$ lattice.
-* **Bending / Elevation Inside Hats, Sub-Clusters & Metahats:**
+* **Bending / Elevation Inside Hats, Sub-Clusters, Metatiles & Supertiles:**
   * **Hat & internal kite/sub-cluster level:** Apply local $Z$ offsets, crowns, or slopes across constituent kites/sub-parts while keeping shared edges consistent where continuity is desired.
-  * **Metahat / meta-metahat level:** Evaluate a smooth elevation curve, mound, or terrace profile across a metahat's local $(X, Y)$ span (or from a shared world-space heightfield) so entire grassy sections rise or bend coherently.
+  * **Metatile / n-supertile level:** Evaluate a smooth elevation curve, mound, or terrace profile across a metatile's or supertile's local $(X, Y)$ span (or from a shared world-space heightfield) so entire grassy sections rise or bend coherently. Metatiles are the level-1 H/T/P/F clusters of hats; n-supertiles are the higher-level clusters (level $n+1$) built recursively from lower-level nodes, starting with metatiles for $n=1$.
 * **Vertical Skirts / Extrusions vs. "Extra Hats":** Rather than squeezing new hats into raised zones (which risks overlap or broken substitution rules), extrude vertical walls/skirts down to a base datum (`BaseZ`) for stepped terraces, or use smooth height functions across adjacent tiles for continuous turf bends.
 
 ---
 
 ## Plans to Extend Further
 
-* `[PLACEHOLDER: Define multi-level metahat (H, T, P, F) 3D height/bend rules and depth caps]`
-* `[PLACEHOLDER: Plan dynamic grass/foliage placement, wind sway, or decal projection over raised metahat sections]`
-* `[PLACEHOLDER: Plan border/seam handling between adjacent meta-metahats with different elevation profiles]`
+* `[PLACEHOLDER: Define multi-level metatile and supertile (H, T, P, F) 3D height/bend rules and depth caps]`
+* `[PLACEHOLDER: Plan dynamic grass/foliage placement, wind sway, or decal projection over raised metatile and supertile sections]`
+* `[PLACEHOLDER: Plan border/seam handling between adjacent metatiles and supertiles with different elevation profiles]`
 * `[PLACEHOLDER: Plan runtime streaming / chunked generation for large worlds in Wasm]`
 
 ---
@@ -87,12 +95,12 @@ To extend the 2D monotiling into a **3D story** without breaking aperiodic tesse
 ## Possibilities & Believed Limitations
 
 ### Possibilities
-* **Coherent 3D Landforms & Architecture:** Smooth heightfields create rolling grassy mounds across meta-metahats, while discrete $Z$ steps/skirts create terraced ruins, mesas, or modular 3D blocks from one shared mesh family.
-* **Compact Hierarchical Encoding:** Combining 2-bit corner alphabets, substitution grammar IDs, and 24-variant transforms keeps memory small even when scaling up to higher metahat levels.
+* **Coherent 3D Landforms & Architecture:** Smooth heightfields create rolling grassy mounds across metatiles and supertiles, while discrete $Z$ steps/skirts create terraced ruins, mesas, or modular 3D blocks from one shared mesh family.
+* **Compact Hierarchical Encoding:** Combining 2-bit corner alphabets, substitution grammar IDs, and 24-variant transforms keeps memory small even when scaling up to higher supertile levels.
 * **Unified Rendering Path:** Reusing one master material and instanced static meshes avoids 24× asset/shader duplication across both flat and 3D-extruded modes.
 
 ### Believed Limitations
-* **Hard Cliff Stitching Complexity:** Sharp elevation jumps between neighboring hats or meta-metahats create stepped walls or require non-trivial boundary stitching if you try to force a single continuous bent surface across mismatched heights.
+* **Hard Cliff Stitching Complexity:** Sharp elevation jumps between neighboring hats, metatiles, or supertiles create stepped walls or require non-trivial boundary stitching if you try to force a single continuous bent surface across mismatched heights.
 * **3D Mirror Winding Order:** Reflecting across an axis in 3D can flip triangle winding or normals; mirrored variants need outward-consistent normals or two-sided/winding-aware handling.
 * **Wasm & Browser Constraints:** High triangle counts from tall extruded skirts, dense 3D meshes, or heavy per-pixel shader math can pressure Wasm linear memory and frame budgets—requiring LOD gating and lean shaders.
 
@@ -119,7 +127,7 @@ Configure the Unreal actor/component and material to pass compact per-instance a
 
 ### Unreal Engine — Manual Workflow
 1. Create or import the base hat static mesh (2D hat or 3D extruded/beveled hat) and assign the master material.
-2. Place/configure the `EinsteinHatTiler` actor in the level, set metahat depth, `VariantIndex` (`0..23`), fill/region IDs, and `Z`/bend parameters, and verify LOD switching.
+2. Place/configure the `EinsteinHatTiler` actor in the level, set hierarchy depth (how many metatile/supertile levels to generate), `VariantIndex` (`0..23`), fill/region IDs, and `Z`/bend parameters, and verify LOD switching.
 3. `[PLACEHOLDER: Add project-specific Unreal editor steps, data assets, or world partition/level notes]`
 
 ### Unreal Engine — MCP (Model Context Protocol) Workflow
@@ -128,11 +136,11 @@ Configure the Unreal actor/component and material to pass compact per-instance a
 
 ### Blender — Manual Workflow
 1. Author or inspect the canonical hat / kite / 3D extruded hat mesh and test $30^\circ$ Z-axis rotations and mirror states in edit/object mode (verifying face normals and UVs).
-2. Prototype metahat bending/terracing or export clean reference meshes/masks for Unreal.
+2. Prototype metatile/supertile bending and terracing, or export clean reference meshes/masks for Unreal.
 3. `[PLACEHOLDER: Add Blender scale/unit conventions, axis conventions, and export settings for Unreal]`
 
 ### Blender — MCP Workflow
-* Use Blender MCP tools to automate hat/kite mesh generation, verify $30^\circ$ rotational symmetry and normal orientation, batch-generate test metahat/bend variants, and export assets to the Unreal pipeline.
+* Use Blender MCP tools to automate hat/kite mesh generation, verify $30^\circ$ rotational symmetry and normal orientation, batch-generate test metatile and supertile bend variants, and export assets to the Unreal pipeline.
 * `[PLACEHOLDER: List exact Blender MCP tool calls, scripting hooks, and round-trip export steps to Unreal]`
 
 ---
@@ -141,11 +149,11 @@ Configure the Unreal actor/component and material to pass compact per-instance a
 
 ### LOD (Level of Detail)
 * **Close / Near View:** `[PLACEHOLDER: Define full leaf-hat rendering, crisp borders, and high-detail fills]`
-* **Mid-Range / Metahat Clusters:** `[PLACEHOLDER: Define metahat/supertile grouping rules and when sub-hat detail simplifies]`
+* **Mid-Range / Metatile and Supertile Clusters:** `[PLACEHOLDER: Define metatile/supertile grouping rules and when sub-hat detail simplifies]`
 * **Far / Zoomed-Out View:** `[PLACEHOLDER: Define coarse proxies, chunk bounds, or LOD switch distances for Wasm]`
 
 ### Procedural Generation
-* **Substitution & Metahat Expansion:** `[PLACEHOLDER: Reference C++/Wasm generator rules, archetype IDs (H, T, P, F), and expansion depth limits]`
+* **Substitution & Supertile Expansion:** `[PLACEHOLDER: Reference C++/Wasm generator rules, H/T/P/F metatile and supertile type IDs, and expansion depth limits]`
 * **Programmatic Maps & Borders:** `[PLACEHOLDER: Describe heightmaps, region ID maps, or contour generation feeding RegionOrBorderId]`
 * **Randomized Fills (e.g., Grass / Terrain):** `[PLACEHOLDER: Describe how SectionIndex / seeds map to grass patches or procedural noise without 24x texture bloat]`
 
@@ -156,150 +164,563 @@ Configure the Unreal actor/component and material to pass compact per-instance a
 
 
 
-## MISC: Thoughts on coordinate systems
-// 64-bit substitution hierarchy: m20Hat -> ... -> m1Hat -> hat
-// [63..62] Unused / Reserved (2 bits)
-// [61..59] m20Hat (3 bits) | [58..56] m19Hat (3 bits) | [55..53] m18Hat (3 bits)
-// [52..50] m17Hat (3 bits) | [49..47] m16Hat (3 bits) | [46..44] m15Hat (3 bits)
-// [43..41] m14Hat (3 bits) | [40..38] m13Hat (3 bits) | [37..35] m12Hat (3 bits)
-// [34..32] m11Hat (3 bits) | [31..29] m10Hat (3 bits) | [28..26] m9Hat  (3 bits)
-// [25..23] m8Hat  (3 bits) | [22..20] m7Hat  (3 bits) | [19..17] m6Hat  (3 bits)
-// [16..14] m5Hat  (3 bits) | [13..11] m4Hat  (3 bits) | [10..8]  m3Hat  (3 bits)
-// [7..5]   m2Hat  (3 bits) | [4..2]   m1Hat  (3 bits) | [1..0]   hat    (2 bits)
+## C++ Architecture: Mixed-Radix IDs and Lossless Exact Coordinates
 
-struct HatHierarchyId {
-    uint64_t raw;
+This section is the authoritative C++ design for hierarchy identity and tiling geometry. It replaces the earlier fixed-bit-field sketches. All tiling logic uses integer arithmetic only. Floating point appears only at two engine boundaries: `ExactToWorldFTransform` (exact -> Unreal) and `WorldToExactLattice` (Unreal query -> quantized exact grid point).
 
-    static constexpr uint64_t pack(const uint32_t mLevels[20], uint32_t hatSlot) {
-        uint64_t id = uint64_t(hatSlot & 0x3u);
-        for (uint32_t i = 0; i < 20; ++i) {
-            id |= uint64_t(mLevels[i] & 0x7u) << (2u + i * 3u);
-        }
-        return id;
-    }
+### 1. Shared H/T/P/F type and radices
 
-    constexpr uint32_t hat() const {
-        return uint32_t(raw & 0x3u);
-    }
+`ESupertileType` is the 2-bit H/T/P/F type code shared by both metatiles and supertiles: at level 1 it is the metatile type, and at level 2 and above it is the supertile type. Hat is not an H/T/P/F type; it is the level-0 child selected by a metatile's radix.
 
-    // level 1 = m1Hat ... level 20 = m20Hat
-    constexpr uint32_t level(uint32_t lvl) const {
-        return uint32_t((raw >> (2u + (lvl - 1u) * 3u)) & 0x7u);
-    }
-
-    constexpr uint32_t m1Hat()  const { return level(1);  }
-    constexpr uint32_t m2Hat()  const { return level(2);  }
-    constexpr uint32_t m3Hat()  const { return level(3);  }
-    constexpr uint32_t m4Hat()  const { return level(4);  }
-    constexpr uint32_t m5Hat()  const { return level(5);  }
-    constexpr uint32_t m6Hat()  const { return level(6);  }
-    constexpr uint32_t m7Hat()  const { return level(7);  }
-    constexpr uint32_t m8Hat()  const { return level(8);  }
-    constexpr uint32_t m9Hat()  const { return level(9);  }
-    constexpr uint32_t m10Hat() const { return level(10); }
-    constexpr uint32_t m11Hat() const { return level(11); }
-    constexpr uint32_t m12Hat() const { return level(12); }
-    constexpr uint32_t m13Hat() const { return level(13); }
-    constexpr uint32_t m14Hat() const { return level(14); }
-    constexpr uint32_t m15Hat() const { return level(15); }
-    constexpr uint32_t m16Hat() const { return level(16); }
-    constexpr uint32_t m17Hat() const { return level(17); }
-    constexpr uint32_t m18Hat() const { return level(18); }
-    constexpr uint32_t m19Hat() const { return level(19); }
-    constexpr uint32_t m20Hat() const { return level(20); }
-};
-
-// Pure 64-bit substitution hierarchy: m19Hat -> ... -> m1Hat -> hat
-// DragonInHat and flags live in separate variables/structs, not inside this key.
-//
-// [63..56] m19Hat slot (8 bits -> 0..255)
-// [55..53] m18Hat slot (3 bits -> 0..7)
-// [52..50] m17Hat slot (3 bits -> 0..7)
-// [49..47] m16Hat slot (3 bits -> 0..7)
-// [46..44] m15Hat slot (3 bits -> 0..7)
-// [43..41] m14Hat slot (3 bits -> 0..7)
-// [40..38] m13Hat slot (3 bits -> 0..7)
-// [37..35] m12Hat slot (3 bits -> 0..7)
-// [34..32] m11Hat slot (3 bits -> 0..7)
-// [31..29] m10Hat slot (3 bits -> 0..7)
-// [28..26] m9Hat  slot (3 bits -> 0..7)
-// [25..23] m8Hat  slot (3 bits -> 0..7)
-// [22..20] m7Hat  slot (3 bits -> 0..7)
-// [19..17] m6Hat  slot (3 bits -> 0..7)
-// [16..14] m5Hat  slot (3 bits -> 0..7)
-// [13..11] m4Hat  slot (3 bits -> 0..7)
-// [10..8]  m3Hat  slot (3 bits -> 0..7)
-// [7..5]   m2Hat  slot (3 bits -> 0..7)
-// [4..2]   m1Hat  slot (3 bits -> 0..7)
-// [1..0]   hat    slot (2 bits -> 0..3: H=4, T=1, P=2, F=2)
-
-struct HatHierarchyId {
-    uint64_t raw;
-
-    // level 0 = hat (2 bits), level 1..18 = m1Hat..m18Hat (3 bits each), level 19 = m19Hat (8 bits)
-    static constexpr uint32_t slotOffset(uint32_t level) {
-        if (level == 0) return 0;
-        if (level <= 18) return 2u + (level - 1u) * 3u;
-        return 56u;
-    }
-
-    static constexpr uint32_t slotMask(uint32_t level) {
-        if (level == 0) return 0x3u;
-        if (level <= 18) return 0x7u;
-        return 0xFFu;
-    }
-
-    constexpr uint32_t getLevel(uint32_t level) const {
-        return uint32_t((raw >> slotOffset(level)) & slotMask(level));
-    }
-
-    static constexpr uint64_t packLevels(const uint32_t slots[20]) {
-        uint64_t id = uint64_t(slots[0] & 0x3u);
-        for (uint32_t lvl = 1; lvl <= 18; ++lvl) {
-            id |= uint64_t(slots[lvl] & 0x7u) << slotOffset(lvl);
-        }
-        id |= uint64_t(slots[19] & 0xFFu) << 56;
-        return id;
-    }
-
-    uint32_t hat()   const { return getLevel(0); }
-    uint32_t m1Hat() const { return getLevel(1); }
-    uint32_t m2Hat() const { return getLevel(2); }
-    uint32_t m3Hat() const { return getLevel(3); }
-    uint32_t m4Hat() const { return getLevel(4); }
-    uint32_t m5Hat() const { return getLevel(5); }
-    uint32_t m6Hat() const { return getLevel(6); }
-    uint32_t m7Hat() const { return getLevel(7); }
-    uint32_t m8Hat() const { return getLevel(8); }
-};
-
-// and/or maybe
-uint32_t dragonInHat, flags = 0
-
-//and/or
-// 64-bit hierarchy ID with metaHat -> mmHat -> m3Hat -> m4Hat -> m5Hat
-// [63..56] Region / Chunk Id      (8 bits  -> 0..255)
-// [55..50] m5Hat Slot             (6 bits  -> 0..63)
-
-//possibly
-// [32..29] Corner / Edge / Kite     (4 bits  -> 0..15: 0..12 corners/edges, 0..7 kites)
-// [28..21] Prop / Entity Slot       (8 bits  -> 0..255)
-
-// Maybe
-
-// Precomputed LUTs in .ush or uniform buffer: COS30[12], SIN30[12]
-float2 ApplyVariant2D(float2 p, uint variant, float cos30[12], float sin30[12])
+```cpp
+enum class ESupertileType : uint8_t
 {
-    uint rot = variant % 12u;
-    bool mirrored = variant >= 12u;
+    H = 0,
+    T = 1,
+    P = 2,
+    F = 3
+};
 
-    // Mirror across X before rotating (flip winding in index buffer if solid 3D)
-    p.x = mirrored ? -p.x : p.x;
-
-    float c = cos30[rot];
-    float s = sin30[rot];
-    return float2(p.x * c - p.y * s, p.x * s + p.y * c);
+// Level L >= 2 -> level L - 1: number of children of a supertile parent.
+constexpr uint32_t SupertileRadix(ESupertileType ParentType)
+{
+    switch (ParentType)
+    {
+    case ESupertileType::H: return 10;
+    case ESupertileType::T: return 1;   // single child: multiply by 1, consume 0 bits
+    case ESupertileType::P: return 5;
+    case ESupertileType::F: return 6;
+    }
+    return 0;
 }
+
+// Level 1 -> level 0: number of hats in a metatile parent.
+constexpr uint32_t MetatileRadix(ESupertileType ParentType)
+{
+    switch (ParentType)
+    {
+    case ESupertileType::H: return 4;
+    case ESupertileType::T: return 1;
+    case ESupertileType::P: return 2;
+    case ESupertileType::F: return 2;
+    }
+    return 0;
+}
+
+// Level is the hierarchy level of the parent node.
+constexpr uint32_t RadixForParent(ESupertileType ParentType, int32_t ParentLevel)
+{
+    return ParentLevel >= 2 ? SupertileRadix(ParentType)
+                            : MetatileRadix(ParentType);
+}
+```
+
+A validated substitution table must supply the children in a fixed slot order `0 .. Radix-1`:
+
+```cpp
+struct ExactLatticeVec2; // defined in Section 3
+
+struct FExactChildPlacement
+{
+    ESupertileType ChildType;         // type at the child level (unused for a hat child)
+    uint8_t RelativeVariant;          // 0..23: child frame expressed in the parent frame
+    ExactLatticeVec2 OriginInParent;  // exact child origin in parent canonical coordinates
+};
+
+class FExactSubstitutionTable
+{
+public:
+    uint32_t NumChildren(ESupertileType ParentType, int32_t ParentLevel) const;
+    const FExactChildPlacement& Get(ESupertileType ParentType, int32_t ParentLevel, uint32_t Slot) const;
+};
+```
+
+For a parent at level `>= 2`, the entry counts are H = 10, T = 1, P = 5, F = 6, and `ChildType` is the metatile/supertile type of the selected child. For a parent at level 1, the entry counts are H = 4, T = 1, P = 2, F = 2, and the selected child is a hat whose orientation/placement is in `RelativeVariant` / `OriginInParent`.
+
+### 2. Mixed-radix 64-bit `HatHierarchyId`
+
+`HatHierarchyId` is one `uint64_t raw` with this layout:
+
+```text
+bits [1:0]    RootType    2 bits   ESupertileType of the root node
+bit  [2]      bEndsAtHat  1 bit    1 = final digit is metatile->hat; 0 = path stops at level >= 1
+bits [7:3]    Depth       5 bits   number of encoded mixed-radix digits (0..31)
+bits [63:8]   Payload     56 bits  mixed-radix digits, root choice least-significant
+```
+
+The payload is 56 bits (`MaxPayload = (1ULL << 56) - 1`). Two interpretations share this one representation:
+
+- **Full leaf address:** root at hierarchy level `N >= 1`, `Depth = N`, `bEndsAtHat = 1`. The `N` digits select the child at each step from the root down to a hat at level 0. `EvaluateHierarchyToExact` accepts only full leaf addresses.
+- **Partial node address:** root at level `RootLevel` down to `TargetLevel >= 1`, `Depth = RootLevel - TargetLevel`, `bEndsAtHat = 0`. All steps are supertile->child steps (the last parent is at level 2 selecting a level-1 metatile). `Depth = 0` addresses the root node itself.
+
+The `Depth` limit is 31. The payload capacity is path-dependent because T contributes radix 1: a T step consumes zero payload bits. An all-H leaf path fits 17 digits in 56 bits (`4 * 10^16 = 40000000000000000`); mixed H/T/P/F paths fit 22+ levels, and T-heavy paths can use the full 31-level depth field with little or no payload. The encoder must reject overflow instead of wrapping, so every representable ID decodes with zero overflow.
+
+#### Encoding and decoding order
+
+Because the radix at each step depends on the parent type, and the parent type is determined by the slot chosen at that step, the root-child choice must be the least-significant mixed-radix digit. Over digits `Slot[0]` (root step) through `Slot[D-1]` (deepest step), with radices `R[0..D-1]`:
+
+```cpp
+// Top-down place-value form:
+uint64_t Key = 0;
+uint64_t Place = 1;
+for (uint32_t i = 0; i < Depth; ++i)
+{
+    if (Radix[i] > 1 && Place > (MaxPayload - Slot[i]) / Radix[i]) return false; // overflow
+    Key += uint64_t(Slot[i]) * Place;
+    Place *= uint64_t(Radix[i]);
+}
+
+// Equivalent Horner form, folding from the deepest step back to the root:
+// for (int32_t i = Depth - 1; i >= 0; --i) Key = Key * Radix[i] + Slot[i];
+```
+
+Decoding top-down is then exactly the requested rule:
+
+```cpp
+uint64_t Key = Payload;
+for each step from root down:
+    if (Radix > 1)
+    {
+        Slot = uint32_t(Key % Radix);
+        Key  /= Radix;
+    }
+    else
+    {
+        Slot = 0; // T: multiply by 1 and consume 0 bits; Key unchanged
+    }
+```
+
+This gives root-first slots without needing a type table for the lower levels, and leaves `Key == 0` after the final step of a valid ID.
+
+#### `HatHierarchyId` interface
+
+```cpp
+struct HatHierarchyId
+{
+    uint64_t raw = kInvalidRaw;
+
+    static constexpr uint64_t kInvalidRaw = ~uint64_t(0);
+    static constexpr uint32_t kPayloadBits = 56;
+    static constexpr uint64_t kMaxPayload = (uint64_t(1) << kPayloadBits) - 1;
+
+    constexpr ESupertileType RootType() const { return ESupertileType(raw & 0x3u); }
+    constexpr bool bEndsAtHat() const { return ((raw >> 2) & 0x1u) != 0; }
+    constexpr uint32_t Depth() const { return uint32_t((raw >> 3) & 0x1Fu); }
+    constexpr uint64_t Payload() const { return raw >> 8; }
+    constexpr bool IsValid() const { return raw != kInvalidRaw; }
+
+    static constexpr HatHierarchyId Pack(ESupertileType RootType, bool bEndsAtHat,
+                                         uint32_t Depth, uint64_t Payload)
+    {
+        return HatHierarchyId{
+            uint64_t(RootType) | (uint64_t(bEndsAtHat) << 2) |
+            (uint64_t(Depth) << 3) | (Payload << 8)};
+    }
+};
+```
+
+### 3. Exact lattice coordinates: half-step counts with a parity invariant
+
+All tile vertices, child origins, edge vectors, and polygon tests live in the ring `Z[zeta]`, `zeta = exp(i*pi/6) = sqrt(3)/2 + i/2`, which is closed under 30-degree rotation and reflection. It is represented losslessly by integer half-step counts:
+
+```cpp
+struct ExactLatticeVec2
+{
+    int64_t hx, kx, hy, ky;
+    // x = (hx + kx*sqrt(3)) / 2
+    // y = (hy + ky*sqrt(3)) / 2
+};
+```
+
+A valid canonical coordinate must satisfy the parity invariant
+
+```cpp
+constexpr bool IsCanonical(const ExactLatticeVec2& P)
+{
+    return ((P.hx - P.ky) % 2 == 0) && ((P.hy - P.kx) % 2 == 0);
+}
+```
+
+The invariant is mandatory, not optional. It reflects that `x` and `y` are coupled components of one point in `Z[zeta]`. If the four integers were independent, `Z + Z*sqrt(3)` would be dense in the plane and would not be a discrete lattice at all. Together with the parity invariant, the representation is a genuine exact lattice closed under all 12 rotations and reflections. Quarter-step counts are equivalent (multiply all four integers by 2); the half-step form is kept because it matches the Unreal boundary formula directly.
+
+Exact addition and subtraction are component-wise integer operations. Variant application rotates by repeated exact 30-degree steps:
+
+```cpp
+inline ExactLatticeVec2 AddExact(const ExactLatticeVec2& A, const ExactLatticeVec2& B)
+{
+    return {A.hx + B.hx, A.kx + B.kx, A.hy + B.hy, A.ky + B.ky};
+}
+
+inline ExactLatticeVec2 SubExact(const ExactLatticeVec2& A, const ExactLatticeVec2& B)
+{
+    return {A.hx - B.hx, A.kx - B.kx, A.hy - B.hy, A.ky - B.ky};
+}
+
+// All intermediates use Wide (boost::multiprecision::int256_t) or checked 128-bit
+// arithmetic so no int64 overflow can occur; division by 2 is exact by IsCanonical.
+inline ExactLatticeVec2 Rotate30Exact(const ExactLatticeVec2& P)
+{
+    // cos(30) = sqrt(3)/2, sin(30) = 1/2.
+    // Numerators are always even when IsCanonical(P) holds.
+    const int64_t N_hx = 3 * P.kx - P.hy;
+    const int64_t N_kx = P.hx - P.ky;
+    const int64_t N_hy = P.hx + 3 * P.ky;
+    const int64_t N_ky = P.kx + P.hy;
+    return {N_hx / 2, N_kx / 2, N_hy / 2, N_ky / 2};
+}
+
+// Mirror across the Y axis: (x, y) -> (-x, y), matching the existing Variant>=12 convention.
+inline ExactLatticeVec2 MirrorYExact(const ExactLatticeVec2& P)
+{
+    return {-P.hx, -P.kx, P.hy, P.ky};
+}
+
+// Variant 0..11: R(30*k) counter-clockwise. Variant 12..23: mirror Y, then R(30*k).
+inline ExactLatticeVec2 ApplyVariantExact(ExactLatticeVec2 P, uint8_t Variant)
+{
+    if (Variant >= 12) P = MirrorYExact(P);
+    const uint8_t K = Variant % 12;
+    for (uint8_t i = 0; i < K; ++i) P = Rotate30Exact(P);
+    return P;
+}
+```
+
+For `x = (hx + kx*sqrt(3))/2`, `y = (hy + ky*sqrt(3))/2`, the 30-degree step above expands to `x' = x*sqrt(3)/2 - y/2`, `y' = x/2 + y*sqrt(3)/2`; the `sqrt(3)*sqrt(3) = 3` terms resolve to the integer numerators shown, and parity guarantees exact halving. No `float`, `double`, `sin`, or `cos` occurs anywhere in this code.
+
+Variant composition is the dihedral group `D12` (12 rotations x 2 mirror states). With `v = k + 12*m`, `k in 0..11`, `m in {0,1}`:
+
+```cpp
+inline uint8_t ComposeVariant(uint8_t A, uint8_t B) // A after B
+{
+    const int ka = A % 12, kb = B % 12;
+    const bool ma = A >= 12, mb = B >= 12;
+    int k = (ka + (ma ? -kb : kb)) % 12;
+    if (k < 0) k += 12;
+    return uint8_t(k + ((ma ^ mb) ? 12 : 0));
+}
+
+inline uint8_t InverseVariant(uint8_t V)
+{
+    const int k = V % 12;
+    return V >= 12 ? V : uint8_t((12 - k) % 12);
+}
+```
+
+### 4. Exact arithmetic for half-plane tests
+
+Containment tests compare exact quantities in `Q(sqrt(3))`. For vectors `U` and `V` in half-step coordinates:
+
+```text
+cross(U, V) = Ux*Vy - Uy*Vx = (A + B*sqrt(3)) / 4
+A = U.hx*V.hy + 3*U.kx*V.ky - U.hy*V.hx - 3*U.ky*V.kx
+B = U.hx*V.ky + U.kx*V.hy - U.hy*V.kx - U.ky*V.hx
+```
+
+The positive denominator 4 is irrelevant to the sign. Use wide integers for `A` and `B`, then an exact sign test for `A + B*sqrt(3)`:
+
+```cpp
+using Wide = boost::multiprecision::int256_t;
+
+inline int SignExact(Wide A, Wide B)
+{
+    if (A == 0 && B == 0) return 0;
+    if (A >= 0 && B >= 0) return 1;
+    if (A <= 0 && B <= 0) return -1;
+    const Wide AA = A * A;
+    const Wide BB3 = 3 * B * B;
+    if (A > 0) return (AA > BB3) ? 1 : -1; // A > 0, B < 0
+    return (AA < BB3) ? 1 : -1;            // A < 0, B > 0
+}
+
+inline int CrossSignExact(const ExactLatticeVec2& U, const ExactLatticeVec2& V)
+{
+    const Wide A = Wide(U.hx) * V.hy + Wide(3) * U.kx * V.ky
+                 - Wide(U.hy) * V.hx - Wide(3) * U.ky * V.kx;
+    const Wide B = Wide(U.hx) * V.ky + Wide(U.kx) * V.hy
+                 - Wide(U.hy) * V.kx - Wide(U.ky) * V.hx;
+    return SignExact(A, B);
+}
+```
+
+`SignExact` is exact because `sqrt(3)` is irrational: when `A` and `B` have opposite signs, `A + B*sqrt(3)` has the sign of `A^2 - 3B^2` (flipped when `A < 0`). This is the only numeric predicate needed for exact point-in-polygon tests. No epsilon tolerance is used.
+
+Every canonical polygon (Hat, H/T/P/F metatile, or supertile) is stored as exact `ExactLatticeVec2` vertices and pre-triangulated into counter-clockwise exact triangles:
+
+```cpp
+struct FExactTriangle { ExactLatticeVec2 A, B, C; };
+struct FExactPolygon { TArray<FExactTriangle> Triangles; };
+
+inline bool ContainsExactCCW(const FExactTriangle& T, const ExactLatticeVec2& P)
+{
+    return CrossSignExact(SubExact(T.B, T.A), SubExact(P, T.A)) >= 0 &&
+           CrossSignExact(SubExact(T.C, T.B), SubExact(P, T.B)) >= 0 &&
+           CrossSignExact(SubExact(T.A, T.C), SubExact(P, T.C)) >= 0;
+}
+
+inline bool ContainsExact(const FExactPolygon& Poly, const ExactLatticeVec2& P)
+{
+    for (const FExactTriangle& T : Poly.Triangles)
+        if (ContainsExactCCW(T, P)) return true;
+    return false;
+}
+```
+
+Boundary points belong to several polygons; the inverse lookup resolves them deterministically by choosing the lowest slot index (or by layering the movement-direction/previous-node tie-break described in the navigation sections).
+
+### 5. `EvaluateHierarchyToExact` - deterministic top-down forward evaluation
+
+World positions are never stored per tile. The exact leaf origin and orientation are derived directly from the root-to-leaf `HatHierarchyId` by walking top-down and accumulating the precomputed child origins from the substitution table.
+
+```cpp
+bool EvaluateHierarchyToExact(const HatHierarchyId& Id,
+                              ExactLatticeVec2& OutPos,
+                              uint8_t& OutVariant)
+{
+    if (!Id.IsValid() || !Id.bEndsAtHat()) return false;
+
+    const uint32_t N = Id.Depth();
+    if (N == 0 || N > 31) return false;
+
+    uint64_t Key = Id.Payload();
+    ESupertileType Parent = Id.RootType();
+
+    ExactLatticeVec2 Pos{0, 0, 0, 0}; // canonical root origin
+    uint8_t Orient = 0;               // canonical root frame, variant identity
+
+    for (int32_t Level = int32_t(N); Level >= 1; --Level)
+    {
+        const uint32_t Radix = RadixForParent(Parent, Level);
+
+        uint32_t Slot = 0;
+        if (Radix > 1)
+        {
+            Slot = uint32_t(Key % Radix);
+            Key /= Radix;
+        }
+        // Radix == 1 (T): Slot is 0, multiply by 1, consume 0 bits.
+
+        const FExactChildPlacement& Child = SubstitutionTable.Get(Parent, Level, Slot);
+
+        // Child origin is expressed in the parent's canonical frame; rotate it by the
+        // accumulated parent orientation, then add it in the root frame.
+        Pos = AddExact(Pos, ApplyVariantExact(Child.OriginInParent, Orient));
+        Orient = ComposeVariant(Orient, Child.RelativeVariant);
+
+        if (Level > 1)
+            Parent = Child.ChildType; // level-1 children are terminal hats
+    }
+
+    if (Key != 0) return false; // malformed payload for this depth
+
+    OutPos = Pos;
+    OutVariant = Orient; // 0..23
+    return true;
+}
+```
+
+Properties:
+
+- **Deterministic:** starts at the canonical root origin and identity orientation, and each level uses the fixed child order from the validated substitution table.
+- **Top-down:** the root-child slot is peeled with `Key % Radix` first; `T` steps leave `Key` unchanged.
+- **Storage-free:** no world-space or per-tile position cache is needed. Only the fixed per-level substitution placements (`OriginInParent`, `RelativeVariant`) are precomputed.
+- **Leaf-kite extension:** when kite-level detail is required, the final hat's canonical kite list is stored as exact child placements too; the same walk continues for the extra kite sub-level, returning `OutPos`/`OutVariant` of that kite. `Variant` still describes the containing hat orientation.
+
+### 6. `ExactToWorldFTransform` - the only exact-to-real boundary
+
+This is the only place where real arithmetic and Unreal types are allowed. It converts the exact root-frame origin to Unreal world units and builds the transform for `UInstancedStaticMeshComponent`.
+
+```cpp
+FTransform ExactToWorldFTransform(const ExactLatticeVec2& Pos,
+                                  uint8_t Variant,
+                                  double BaseScale)
+{
+    static constexpr double kSqrt3 = 1.7320508075688772935274463415058723669;
+    const double Half = 0.5 * BaseScale;
+    const double HalfSqrt3 = 0.5 * kSqrt3 * BaseScale;
+
+    const double X = double(Pos.hx) * Half + double(Pos.kx) * HalfSqrt3;
+    const double Y = double(Pos.hy) * Half + double(Pos.ky) * HalfSqrt3;
+
+    const uint32_t K = Variant % 12;
+    const bool bMirrored = Variant >= 12;
+
+    const FQuat Rotation(FVector::UpVector, (UE_PI / 6.0) * double(K));
+    const FVector Translation(X, Y, 0.0);
+    const FVector Scale(bMirrored ? -1.0 : 1.0, 1.0, 1.0); // negative X scale = mirror Y before rotation
+
+    return FTransform(Rotation, Translation, Scale);
+}
+```
+
+`FTransform` composition applies scale, then rotation, then translation, which reproduces `R(30*k) * MirrorY` for `Variant = 12 + k`. Negative scale reverses winding/normal orientation; use the mirrored mesh variant or winding-aware material handling already described for chirality. All loss of exactness is confined to this function.
+
+### 7. `WorldToExactLattice` - quantization boundary for Unreal query points
+
+`ExactLatticeVec2` is the exact representation of tiling vertices and origins. An arbitrary `FVector2D` from Unreal is a floating-point value; it is not an element of `Q(sqrt(3))` and cannot be recovered losslessly as one. `WorldToExactLattice` is therefore a documented quantization boundary, not an inverse of `ExactToWorldFTransform`.
+
+The canonical kite grid is the discrete triangular lattice `Lambda = Z*e0 + Z*e60`, with `e0 = (1, 0)` and `e60 = (1/2, sqrt(3)/2)` in lattice units. Snapping is done to the nearest vertex of `Lambda`, using double only to choose the integer grid vertex; the returned coordinate is exact and satisfies the parity invariant.
+
+```cpp
+ExactLatticeVec2 WorldToExactLattice(const FVector2D& WorldXY, double BaseScale)
+{
+    static constexpr double kSqrt3 = 1.7320508075688772935274463415058723669;
+    const double InvScale = 1.0 / BaseScale;
+    const double X = double(WorldXY.X) * InvScale;
+    const double Y = double(WorldXY.Y) * InvScale;
+
+    // Oblique coordinates: (X,Y) = a*e0 + b*e60 = (a + b/2, b*sqrt(3)/2)
+    const double bReal = (2.0 / kSqrt3) * Y;
+    const double aReal = X - 0.5 * bReal;
+    const int64_t a0 = std::llround(aReal);
+    const int64_t b0 = std::llround(bReal);
+
+    // Check the 3x3 neighbourhood to obtain the true nearest Euclidean vertex.
+    double BestDist2 = DBL_MAX;
+    int64_t BestA = 0, BestB = 0;
+    for (int64_t da = -1; da <= 1; ++da)
+    for (int64_t db = -1; db <= 1; ++db)
+    {
+        const int64_t a = a0 + da, b = b0 + db;
+        const double dx = (double(a) + 0.5 * double(b)) - X;
+        const double dy = (0.5 * kSqrt3 * double(b)) - Y;
+        const double D2 = dx * dx + dy * dy;
+        // lexicographic tie-break makes the result deterministic
+        if (D2 < BestDist2 || (D2 == BestDist2 &&
+            (a < BestA || (a == BestA && b < BestB))))
+        {
+            BestDist2 = D2; BestA = a; BestB = b;
+        }
+    }
+
+    // Exact half-step form of a*e0 + b*e60:
+    // x = a + b/2 = (2a + b)/2, y = b*sqrt(3)/2 = (0 + b*sqrt(3))/2
+    return ExactLatticeVec2{2 * BestA + BestB, 0, 0, BestB};
+}
+```
+
+Important properties and limits:
+
+- The returned `ExactLatticeVec2` is exact and canonical; from this point onward every operation is lossless integer arithmetic.
+- This is a nearest-vertex snap to the canonical kite grid, not an arbitrary point in `Z[zeta]`. The full ring `Z[zeta]` is dense in the plane, so "nearest element of `Z[zeta]`" is not well-defined; quantization must always target a chosen discrete grid such as `Lambda`.
+- A world query that is not exactly a grid vertex loses its sub-vertex offset at this boundary. For continuous movement or interior point interaction, keep the exact containing-kite origin plus a local offset (e.g. rational barycentric coordinates inside that kite triangle) instead of pretending one snapped vertex preserves arbitrary real precision.
+- For queries issued in a rotated/reflected local frame, rotate the snapped exact vector back to that frame with `ApplyVariantExact`; do not re-snap in floating point.
+
+### 8. `ExactToHierarchyId` - top-down inverse recognition in exact integers
+
+This is the inverse of `EvaluateHierarchyToExact` restricted to exact lattice points. It assumes `ExactPos` is expressed in the canonical frame of the root `(RootLevel, RootType)` and lies in the tiling region addressed by that root. It never uses epsilon tests: every containment test is an exact integer sign check from Section 4.
+
+```cpp
+std::optional<HatHierarchyId> TryExactToHierarchyId(const ExactLatticeVec2& ExactPos,
+                                                    int32_t RootLevel,
+                                                    ESupertileType RootType,
+                                                    int32_t TargetLevel)
+{
+    if (RootLevel < 1 || RootLevel > 31 || TargetLevel < 0 || TargetLevel > RootLevel)
+        return std::nullopt;
+
+    const uint32_t NumDigits = uint32_t(RootLevel - TargetLevel);
+    const bool bEndsAtHat = (TargetLevel == 0);
+
+    uint8_t Slots[32];
+    uint8_t Radices[32];
+    uint32_t DigitCount = 0;
+
+    ExactLatticeVec2 PLocal = ExactPos; // point in current parent's canonical frame
+    ESupertileType Parent = RootType;
+
+    for (int32_t Level = RootLevel; Level > TargetLevel; --Level)
+    {
+        const uint32_t Radix = RadixForParent(Parent, Level);
+        int32_t ChosenSlot = -1;
+        ExactLatticeVec2 ChosenLocal{0, 0, 0, 0};
+        ESupertileType ChosenType = Parent;
+
+        for (uint32_t Slot = 0; Slot < Radix; ++Slot)
+        {
+            const FExactChildPlacement& Child = SubstitutionTable.Get(Parent, Level, Slot);
+
+            // Exact transform of the query point into the child's canonical frame:
+            // P_child = R_child^-1 * (P_parent - OriginInParent)
+            const ExactLatticeVec2 Delta = SubExact(PLocal, Child.OriginInParent);
+            const ExactLatticeVec2 PInChild =
+                ApplyVariantExact(Delta, InverseVariant(Child.RelativeVariant));
+
+            // Test against the child's canonical exact polygon (triangulated, no epsilon).
+            // Level == 1 selects a hat child; otherwise the child is a metatile/supertile.
+            const FExactPolygon& Poly = (Level == 1)
+                ? CanonicalHatPolygon()
+                : CanonicalTilePolygon(Level - 1, Child.ChildType);
+
+            if (ContainsExact(Poly, PInChild))
+            {
+                ChosenSlot = int32_t(Slot);
+                ChosenLocal = PInChild;
+                ChosenType = Child.ChildType;
+                break; // deterministic lowest-slot tie-break on shared boundaries
+            }
+        }
+
+        if (ChosenSlot < 0) return std::nullopt; // query point is not in this root
+
+        Slots[DigitCount] = uint8_t(ChosenSlot);
+        Radices[DigitCount] = uint8_t(Radix);
+        ++DigitCount;
+
+        PLocal = ChosenLocal;
+        if (Level > 1) Parent = ChosenType;
+    }
+
+    // Mixed-radix encode root choice as least-significant digit, with overflow check.
+    uint64_t Key = 0;
+    uint64_t Place = 1;
+    for (uint32_t i = 0; i < DigitCount; ++i)
+    {
+        if (Radices[i] > 1)
+        {
+            if (Slots[i] >= Radices[i]) return std::nullopt;
+            if (Place > (HatHierarchyId::kMaxPayload - Slots[i]) / Radices[i]) return std::nullopt;
+            Key += uint64_t(Slots[i]) * Place;
+            Place *= uint64_t(Radices[i]);
+        }
+        else if (Slots[i] != 0)
+        {
+            return std::nullopt; // T has only slot 0
+        }
+    }
+
+    return HatHierarchyId::Pack(RootType, bEndsAtHat, DigitCount, Key);
+}
+
+// Required convenience signature: returns an invalid ID when recognition fails.
+HatHierarchyId ExactToHierarchyId(const ExactLatticeVec2& ExactPos,
+                                  int32_t RootLevel,
+                                  ESupertileType RootType,
+                                  int32_t TargetLevel)
+{
+    const auto Result = TryExactToHierarchyId(ExactPos, RootLevel, RootType, TargetLevel);
+    return Result.value_or(HatHierarchyId{HatHierarchyId::kInvalidRaw});
+}
+```
+
+Recognition logic:
+
+1. Start at the given root `(RootLevel, RootType)` with the point in the root's canonical frame.
+2. At each level compute the parent's radix from `ESupertileType` and the level.
+3. For each child slot `0 .. Radix-1`, subtract the child origin, apply the exact inverse child variant, and test the point against the child's canonical triangulated exact polygon.
+4. Record the first containing slot (lowest-slot deterministic tie-break on shared boundaries), descend one level, and continue until `TargetLevel`.
+5. Encode the root-to-target slot sequence with the same mixed-radix scheme. `TargetLevel == 0` produces a full leaf address with `bEndsAtHat = 1`; `TargetLevel >= 1` produces a partial node address with `bEndsAtHat = 0`.
+
+For a point on a shared edge or vertex, the lowest-slot result is deterministic but may differ from the movement-dependent choice; navigation callers can apply the previous-node/direction tie-break on top of the exact candidate set (collect all containing slots rather than stopping at the first). The exact candidate set has no numerical ambiguity.
+
+### 9. Precision rules summary
+
+1. `HatHierarchyId::raw` is the mixed-radix `uint64_t` above; do not use fixed 2/3-bit fields or separate duplicate bit-layout structs.
+2. `ExactLatticeVec2` is the only internal coordinate type; all origins, offsets, rotations, reflections, edge matching, and containment tests are exact integer operations.
+3. Variants are composed with exact dihedral-group arithmetic; no trigonometry is used in tiling math.
+4. World positions are never stored per tile. `EvaluateHierarchyToExact` reconstructs them top-down from `HatHierarchyId` and the validated substitution table.
+5. `double` exists only in `ExactToWorldFTransform` and `WorldToExactLattice`; those are conversion/quantization boundaries, not internal representations.
+6. `WorldToExactLattice` snaps to a discrete kite-grid vertex; sub-vertex real precision is not recoverable from a single exact vertex.
+7. Polygons are pre-triangulated and tested with exact `Q(sqrt(3))` sign predicates; never use an epsilon tolerance for tiling adjacency or containment.
 
 
 How the Pieces Split in Unreal EngineMaterial Editor (Nodes $\rightarrow$ HLSL): When you build a material graph in Unreal, the engine translates those nodes into HLSL and compiles that into target GPU/web shader bytecode. You can use a Custom node to drop raw HLSL directly inside a material (or #include a .ush file from a mapped shader directory).   HLSL (.usf / .ush): The actual GPU code that runs per vertex, pixel, or compute thread.   C++ (Glue, Parameters & Render Passes): C++ does not become the per-pixel GPU program. Instead, C++ (and your Wasm/tiler logic) feeds instance data/parameters into materials or registers Global Shaders / Render Dependency Graph (RDG) passes when you want custom compute or render-pass scheduling beyond standard materials.   
@@ -316,183 +737,193 @@ Use a single Material Graph (plus a small Custom HLSL node / .ush include if nee
 
 ## Hierarchical Coordinate Transforms for the Einstein Hat
 
-### 1. Local Coordinate Systems
+> The authoritative C++ types and functions are in **C++ Architecture: Mixed-Radix IDs and Lossless Exact Coordinates** above. This section states the exact mathematics behind them. No planar tiling coordinate in this document is a floating-point value.
 
-We work with three nested frames:
+### 1. Local Coordinate Frames
 
-- **Local hat frame** \( \mathbf{p}_\ell = (x_\ell, y_\ell) \)  
-  Canonical coordinates of a single hat (or its kite decomposition).
+We work with three nested exact frames:
 
-- **Metatile frame** at level \( n \)  
-  Local coordinates of a metatile of type \( \tau \in \{H,T,P,F\} \) (or higher-order analogues \( m_n \)).
+- **Local hat frame** at level 0  
+  Canonical exact coordinates of a single hat (or of a kite from its level -1 decomposition).
 
-- **World frame** \( \mathbf{p}_w = (x_w, y_w) \)  
-  Final embedding in the plane.
+- **Metatile / supertile frame** at hierarchy level \( n \)  
+  Local exact coordinates of the node of type \( \tau \in \{H,T,P,F\} \) at level \( n \): a **metatile** when \( n=1 \), and an **\((n-1)\)-supertile** when \( n \ge 2 \) (the paper’s “level-\((n-1)\) supertile”).
 
-All orientation changes occur in multiples of \( 30^\circ \) about the \( z \)-axis, optionally combined with a reflection.
+- **Root frame**  
+  Canonical frame of the root node addressed by `HatHierarchyId`; the root origin is fixed and anchored once. There is no per-tile world-space storage.
 
-### 2. Elementary Orientation Map (Variant \( 0\dots 23 \))
-
-Let \( v \in \{0,1,\dots,23\} \).  
-Decompose
+Every planar coordinate in every frame is an `ExactLatticeVec2`:
 \[
-k = v \bmod 12, \qquad
-\mu = \begin{cases}
-0 & \text{if } v < 12,\\
-1 & \text{if } v \ge 12.
-\end{cases}
+x=\frac{h_x+k_x\sqrt{3}}{2},\qquad y=\frac{h_y+k_y\sqrt{3}}{2},\qquad h_x,k_x,h_y,k_y\in\mathbb{Z},
 \]
+subject to the canonical parity invariant
+\[
+h_x\equiv k_y\pmod 2,\qquad h_y\equiv k_x\pmod 2.
+\]
+This is the exact lattice \( \mathbb{Z}[\zeta] \) with \( \zeta=e^{i\pi/6}=\frac{\sqrt{3}}{2}+\frac{i}{2} \). The invariant is what makes the representation closed under \(30^\circ\) rotations and reflections.
 
-The elementary orientation operator is the affine map
-\[
-R_v(\mathbf{p}) =
-\begin{pmatrix}
-\cos\theta_k & -\sin\theta_k \\
-\sin\theta_k &  \cos\theta_k
-\end{pmatrix}
-\begin{pmatrix}
-(-1)^\mu & 0 \\
-0 & 1
-\end{pmatrix}
-\mathbf{p},
-\]
-where
-\[
-\theta_k = 30^\circ\cdot k = \frac{\pi k}{6}.
-\]
+### 2. Elementary Orientation Map (Variant \(0\dots 23\))
 
-Equivalently, in complex form with \( z = x + iy \),
+Let \(v\in\{0,\dots,23\}\). Decompose
 \[
-R_v(z) = e^{i\theta_k}\, \overline{z}^\mu\, z^{1-\mu}.
+k=v\bmod 12,\qquad m=\begin{cases}0&v<12\\1&v\ge 12.\end{cases}
 \]
+Variant \(v\) applies the reflection \(M_y:(x,y)\mapsto(-x,y)\) when \(m=1\), followed by a counter-clockwise rotation by \(k\cdot30^\circ\).
+
+On exact lattice coefficient vectors \(P=(h_x,k_x,h_y,k_y)\), one exact \(30^\circ\) step is
+\[
+\begin{aligned}
+h_x' &= (3k_x-h_y)/2,\\
+k_x' &= (h_x-k_y)/2,\\
+h_y' &= (h_x+3k_y)/2,\\
+k_y' &= (k_x+h_y)/2.
+\end{aligned}
+\]
+These expressions follow from \(\cos30^\circ=\sqrt{3}/2\), \(\sin30^\circ=1/2\), and \(\sqrt{3}\cdot\sqrt{3}=3\). When \(P\) satisfies the parity invariant every numerator is even, so the division is exact integer division with zero rounding. The reflection is
+\[
+M_y(h_x,k_x,h_y,k_y)=(-h_x,-k_x,h_y,k_y).
+\]
+`ApplyVariantExact(P,v)` applies the reflection and then the exact 30-degree step \(k\) times. No floating-point trigonometry occurs.
+
+Variants compose in the exact dihedral group \(D_{12}\): with \(v=k+12m\),
+\[
+(k_a,m_a)\circ(k_b,m_b)=\bigl(k_a+(-1)^{m_a}k_b \bmod 12,\ m_a\oplus m_b\bigr).
+\]
+This is `ComposeVariant(A,B)` (A after B). The inverse is `InverseVariant(v)`.
 
 ### 3. Hierarchical Composition
 
-A hierarchy identifier encodes a sequence of slots
+A full leaf hierarchy identifier encodes a root-to-leaf sequence of slots
 \[
-(s_N, s_{N-1}, \dots, s_1, s_0),
+(s_{N-1}, s_{N-2}, \dots, s_1, s_0),
 \]
-where \( s_0 \) selects the leaf hat inside its parent metatile and \( s_n \) selects the child of type \( \tau_n \) inside the parent of type \( \tau_{n+1} \).
+where \(N\) is the root hierarchy level (`Depth = N`, `bEndsAtHat = 1` for a full leaf address). Each slot selects a child in the validated substitution table:
 
-Associate to each pair \( (\tau,s) \) a fixed affine transform
+- the root is a node of type `RootType` at level \(N\);
+- for parent level \(L\ge2\), \(s_{L-1}\) selects a child of type \(c=\text{ChildType}[L,\tau,s]\) using radix `SupertileRadix(τ)`; the child is a metatile when \(L=2\) and an \((L-2)\)-supertile when \(L>2\);
+- the final slot \(s_0\) is selected from a level-1 metatile using radix `MetatileRadix(τ)`; its child is a hat orientation/placement at level 0.
+
+Each table entry stores a precomputed exact child transform relative to its parent:
 \[
-A_{\tau,s}(\mathbf{p}) = M_{\tau,s}\,\mathbf{p} + \mathbf{t}_{\tau,s},
+C=(\text{OriginInParent}\in\text{ExactLatticeVec2},\ \text{RelativeVariant}\in0..23).
 \]
-with linear part \( M_{\tau,s}\in\mathrm{O}(2) \) (rotation or reflection) and translation \( \mathbf{t}_{\tau,s} \).
-
-The full map from the canonical local hat to world coordinates is the ordered composition
+There is no affine matrix of floats. The exact top-down recurrence is:
 \[
-\mathbf{p}_w
-=
-A_{\tau_N,s_N}
-\circ
-A_{\tau_{N-1},s_{N-1}}
-\circ
-\cdots
-\circ
-A_{\tau_1,s_1}
-\circ
-R_v
-(\mathbf{p}_\ell).
+\begin{aligned}
+\mathbf{P}_{\text{root}}&=(0,0,0,0), & O_{\text{root}}&=0,\\
+\mathbf{P}_{L-1}&=\mathbf{P}_{L}+\operatorname{ApplyVariantExact}(\text{OriginInParent},O_L),\\
+O_{L-1}&=\operatorname{ComposeVariant}(O_L,\text{RelativeVariant}).
+\end{aligned}
 \]
+Here \(\mathbf{P}_L\) and \(O_L\) are the accumulated exact root-frame origin and orientation of the current parent. The leaf result is \(\mathbf{P}_0\) and \(O_0\). This is the deterministic accumulation of precomputed level basis offsets performed by `EvaluateHierarchyToExact`; no world positions are stored per tile.
 
-In matrix form this is a single \( 3\times 3 \) homogeneous matrix
-\[
-T = A_{\tau_N,s_N}\cdots A_{\tau_1,s_1}\, R_v.
-\]
+### 4. Inverse Direction (Exact Root Frame \(\to\) Hierarchy)
 
-### 4. Inverse Direction (World \(\to\) Hierarchy)
+Given an exact root-frame lattice point \(\mathbf{p}\):
 
-Given a world point \( \mathbf{p}_w \) that is known to be the origin of a leaf hat, recover the hierarchy by successive recognition:
+1. Start at the root node `(RootLevel, RootType)` with \(\mathbf{p}\) in the root canonical frame.
+2. At each level, for each child slot in `0 .. Radix-1`, subtract the child's `OriginInParent` and apply `InverseVariant(RelativeVariant)` to the point. This expresses the point exactly in the child's canonical frame.
+3. Test the exact point against the child's canonical triangulated polygon using the integer `Q(sqrt(3))` orientation predicates (`CrossSignExact`), with no epsilon tolerance.
+4. Select the containing child deterministically (lowest slot on shared boundaries), record its slot, and descend until `TargetLevel`.
+5. Encode the slot sequence with the mixed-radix `HatHierarchyId`. This is `ExactToHierarchyId`.
 
-1. Identify the unique highest-level metatile that contains \( \mathbf{p}_w \).  
-2. Apply the inverse of the corresponding child transform \( A_{\tau,s}^{-1} \).  
-3. Descend one level and repeat until the leaf is reached.  
-
-Because every legal tiling admits a unique hierarchical decomposition, the sequence of slots \( (s_N,\dots,s_0) \) is well-defined. The final residual orientation after all parent transforms have been removed yields the variant index \( v \).
+Because every legal tiling admits a unique hierarchical decomposition, the sequence of slots is well-defined away from shared boundaries, and boundary ownership is resolved by the deterministic tie-break rule.
 
 ### 5. Compact 64-bit Encoding
 
-A practical packing stores the hierarchy as a single machine word:
+The old independent 2-bit/3-bit fixed fields are replaced by the mixed-radix layout defined in the architecture section:
 \[
-\begin{align*}
-&\text{bits }[1:0] &&\text{leaf slot }s_0\ (2\text{ bits}),\\
-&\text{bits }[4:2],\ [7:5],\ \dots &&\text{successive }3\text{-bit slots }s_1,s_2,\dots,\\
-&\text{highest bits} &&\text{top-level type / region identifier}.
-\end{align*}
+\text{raw}_{64}=(\text{Payload}\ll8)\;|\;(\text{Depth}\ll3)\;|\;(\text{bEndsAtHat}\ll2)\;|\;\text{RootType}.
 \]
-
-The forward evaluation then becomes a pure bit-field walk:
-\[
-T \leftarrow I,
-\quad
-\text{for } n = N \dots 1:
-\quad
-T \leftarrow T\cdot A_{\tau_n,\, \mathrm{extract}(s_n)}.
-\]
+`RootType` is 2 bits, `bEndsAtHat` is 1 bit, `Depth` is 5 bits, and `Payload` is 56 bits. The payload is a mixed-radix integer driven by the parent `ESupertileType` with supertile radices H=10, T=1, P=5, F=6 and metatile-to-hat radices H=4, T=1, P=2, F=2. T steps multiply by 1 and consume zero payload bits. Encoding checks for overflow; no valid ID can wrap or alias another ID. The root choice is the least-significant mixed-radix digit so that top-down decoding peels it first with `slot = key % radix; key /= radix;`.
 
 ### 6. Z-Elevation (Optional)
 
-Once the planar transform \( T \) is known, a height function may be applied independently:
+The planar hierarchy is exact and independent of height. Once the planar placement and orientation are known, height may be applied separately for presentation:
 \[
 z = h\bigl(T^{-1}\mathbf{p}_w\bigr)
 \quad\text{or}\quad
-z = h_{\text{meta}}(\text{parent coordinates}).
+z = h_{\text{node}}(\text{parent coordinates}).
 \]
-Vertical skirts or smooth bends are therefore decoupled from the aperiodic planar hierarchy.
+Here the node may be a metatile (level 1) or a supertile (level 2 or above). Any smooth heightfield, bend, or terrace evaluation is a rendering/gameplay boundary operation and must not feed rounded values back into the exact planar tiling math. Vertical skirts or smooth bends are therefore decoupled from the aperiodic planar hierarchy.
 
-## Hierarchical Spatial Representation for Deep Metahat Tilings
+
+## Hierarchical Spatial Representation for Deep Hierarchical Tilings
 
 ### Design Goal
 
-Support arbitrarily deep hierarchies (20+ levels of meta-meta-… hats) while keeping memory and evaluation cost practical.  
+Support arbitrarily deep hierarchies (20+ levels: hats, metatiles, and 1-, 2-, … supertiles) while keeping memory and evaluation cost practical.  
 All geometry is stored **relatively**. World-space positions are never stored for intermediate levels; they are reconstructed by composition.
 
 ### Core Data Model
 
-Every node in the hierarchy (regardless of depth) uses the same structure:
+Every node in the hierarchy (regardless of depth) uses the same substitution-placement structure, with exact integer geometry:
 
-```text
-struct ChildTransform {
-    uint8_t  type;          // node type at this level
-    uint8_t  variant;       // 0..23  (12 rotations × 2 mirror states)
-    float2   translation;   // origin relative to parent
+```cpp
+struct ChildTransform
+{
+    ESupertileType Type;              // child type at the level below (H/T/P/F)
+    uint8_t Variant;                  // 0..23: child orientation relative to parent
+    ExactLatticeVec2 OriginInParent;  // exact child origin in parent canonical coordinates
 };
 
-struct HierarchyNode {
-    ChildTransform children[MAX_CHILDREN];  // MAX_CHILDREN ≈ 32
-    uint8_t        childCount;
-    // optional: AABB / radius / spatial hash for fast inverse queries
+struct HierarchyNode
+{
+    ChildTransform Children[MAX_CHILDREN]; // max radix: 10 for H supertile, 4 for H metatile
+    uint8_t ChildCount;                    // equals RadixForParent(Type, Level)
 };
+```
 
-You can treat the entire (possibly very deep) metahat hierarchy as a navigable coordinate system and freely convert between:
-Discrete hierarchical path (which kite / hat / metahat you are standing on)
-Continuous local coordinates inside the current kite or hat
-World X,Y (and then let the engine supply Z)
-This gives you a clean way to move a character across the aperiodic surface.Practical movement loop
+There are no stored world positions and no stored floating-point transforms. The hierarchy is reconstructed top-down from `HatHierarchyId` with `EvaluateHierarchyToExact`. You can freely convert between:
+
+- **Discrete hierarchy address:** `HatHierarchyId` (mixed-radix root-to-leaf slot sequence, root type, depth).
+- **Exact local coordinates inside a leaf:** `ExactLatticeVec2`, or an exact rational offset within the containing kite/hat when sub-vertex precision is needed.
+- **Exact root-frame placement:** `(ExactLatticeVec2 OutPos, uint8_t OutVariant)` returned by `EvaluateHierarchyToExact`.
+- **Engine world coordinates:** only at the `ExactToWorldFTransform` / `WorldToExactLattice` boundaries, with Z supplied independently by Unreal.
+
+### Practical movement loop
+
 Character state stores:
-Current hierarchy path (the slot sequence)
-Local offset inside the current leaf (kite or hat), usually in $[0,1]^2$ or in the kite’s own metric
+
+- The current mixed-radix hierarchy address.
+- An exact local offset inside the current leaf (kite or hat).
 
 When the character moves:
-Update the local offset
-If the offset leaves the current kite/hat, determine which neighbouring kite/hat it entered
-Update the hierarchy path accordingly (this is the only slightly non-trivial step)
-Re-evaluate the forward transform to obtain the new world X,Y
 
-World position:TextworldXY = ForwardEvaluate(path) * localOffset
-worldZ  = engine height query / terrain / your own height function
-Because the forward evaluation is just a short chain of relative transforms, it is fast enough to run every frame for one (or even many) characters.Key capabilities this enables
-Walk continuously across kite boundaries while the hierarchy quietly updates
-Jump or teleport to any other place in the tiling by setting a new path + local offset
-Query “which metahat am I inside?” at any depth for gameplay logic, LOD, streaming, biomes, etc.
-Keep the character’s feet correctly oriented (you already have the variant / rotation)
-Use the same system for NPCs, projectiles, decals, grass placement, etc.
-What you still need to implement
-Neighbour finding at the leaf level (which kite shares an edge with the current one). This is pure local geometry of the hat/kite and does not require the deep hierarchy.
-A small “exit local bounds → enter neighbour” routine that updates the path.
-Optional: cache the current world transform so you only recompute when the path changes.
-Once those pieces exist, the hierarchical system becomes a full navigation space: you can move a character around on the kites and always recover accurate world X,Y (Z comes from the engine or your height function).So yes — this is directly usable for character movement on the aperiodic tiling.
+1. Update the local offset.
+2. If it leaves the current kite/hat, determine which neighbouring kite/hat it entered using exact edge/crossing predicates.
+3. Update the hierarchy address accordingly.
+4. Re-evaluate `EvaluateHierarchyToExact` to obtain the exact root-frame origin and orientation.
+5. Convert to Unreal presentation coordinates only at `ExactToWorldFTransform`.
+
+World position for rendering is produced only at the boundary:
+
+```cpp
+ExactLatticeVec2 ExactPos; uint8_t Variant;
+EvaluateHierarchyToExact(Id, ExactPos, Variant);
+FTransform World = ExactToWorldFTransform(ExactPos, Variant, BaseScale);
+double WorldZ = EngineHeightQuery(World.GetLocation());
+```
+
+Because forward evaluation is a short top-down chain of exact integer operations, it is fast enough to run every frame for one or many characters.
+
+Key capabilities this enables:
+
+- Walk continuously across kite boundaries while the hierarchy updates exactly.
+- Jump or teleport to another place by setting a new `HatHierarchyId` plus exact local offset.
+- Query which metatile or supertile contains a location at any depth for gameplay logic, LOD, streaming, and biomes.
+- Keep character/feet orientation exact through the variant index.
+- Use the same system for NPCs, projectiles, decals, and grass placement.
+
+What you still need to implement:
+
+- Neighbour finding at the leaf level (which kite shares an edge with the current one); pure local exact geometry.
+- A deterministic “exit local bounds → enter neighbour” routine that updates the mixed-radix address.
+- Optional caching of the last evaluated exact placement, invalidated when the hierarchy ID or local offset changes.
+- Optional exact containing-kite coordinates for sub-vertex world queries; `WorldToExactLattice` is only a vertex-quantization boundary.
+
+Once those pieces exist, the hierarchical system is a full exact navigation space: it recovers lossless root-frame coordinates and orientation from `HatHierarchyId`, with conversion to Unreal world units confined to the transform boundary.
+
 
 # MVP: Hierarchical Neighbour Finding and World-to-Hierarchy Navigation
 
@@ -504,9 +935,9 @@ The system must support:
 
 - Level -1: Kite.
 - Level 0: Hat.
-- Level 1: Meta-hat.
-- Level 2: Meta-meta-hat.
-- Level N: Any further metahat construction.
+- Level 1: Metatile (an H, T, P, or F cluster of hats).
+- Level 2: 1-supertile (a substitution cluster of metatiles).
+- Level N for N ≥ 2: (N−1)-supertile (the paper’s “level-(N−1) supertile”).
 
 The system must allow a character to move continuously across the tiling while maintaining its hierarchical location.
 
@@ -523,88 +954,85 @@ All algorithms must be generic and independent of hierarchy depth.
 
 Every node has:
 
-- A type.
+- An `ESupertileType` type code (H/T/P/F at metatile and supertile levels).
 - A hierarchy level.
-- A list of children.
-- A relative transform for each child.
-- A geometric boundary.
+- A list of children in stable mixed-radix slot order.
+- An exact relative placement (`OriginInParent`, `RelativeVariant`).
+- An exact triangulated boundary polygon.
 - A reference to its parent.
 
-A node is described in its parent's coordinate system.
+A node is described in its parent's exact canonical coordinate system.
 
 ```cpp
-using NodeId = uint64_t;
+using NodeId = uint64_t; // stable table key derived from HatHierarchyId::raw or canonical content hash
 
-struct Transform2D {
-    float tx;
-    float ty;
-    float rotation;
-    bool mirrored;
+struct ExactLatticeTransform
+{
+    ExactLatticeVec2 Translation; // exact origin in parent frame
+    uint8_t Variant;              // 0..23 relative orientation
 };
 
-struct HierarchyNode {
-    NodeId id;
-    int level;
+struct HierarchyNode
+{
+    NodeId Id;
+    int32_t Level;
+    ESupertileType Type;
 
-    NodeId parentId;
+    NodeId ParentId;
+    std::vector<NodeId> Children;
 
-    std::vector<NodeId> children;
-
-    Transform2D relativeTransform;
-
-    Polygon localBoundary;
+    ExactLatticeTransform RelativeTransform;
+    FExactPolygon LocalBoundary; // ExactLatticeVec2 vertices, pre-triangulated
 };
 ```
 
 The same conceptual structure is used at every level.
 
-The hierarchy ID must support arbitrary depth. A fixed 64-bit integer is therefore not a universal solution.
+The canonical hierarchy identifier is the mixed-radix `HatHierarchyId` defined in the architecture section: `RootType` (2 bits), `bEndsAtHat` (1 bit), `Depth` (5 bits), and a 56-bit mixed-radix payload. It uses the parent-type radices H=10, T=1, P=5, F=6 for supertile levels and H=4, T=1, P=2, F=2 for metatile-to-hat steps. Encoding is overflow-checked; it never wraps silently.
 
-Use a variable-length path or a packed identifier with an overflow mechanism.
+For offline tools that need depths beyond the 64-bit payload capacity, keep the same radix rules in a variable-length path:
 
 ```cpp
-struct HierarchyId {
-    std::vector<uint8_t> slots;
+struct DeepHierarchyId
+{
+    ESupertileType RootType;
+    uint32_t RootLevel;
+    std::vector<uint8_t> Slots; // root-first slots, each < RadixForParent(parent type, level)
 };
 ```
 
-Each slot identifies a child within its parent.
+`DeepHierarchyId` is an offline overflow fallback only; runtime tiling evaluation uses `HatHierarchyId` and the functions in the architecture section.
 
 ---
 
 ## 3. Geometry representation
 
-All geometry is defined in local coordinates.
+All geometry is defined in exact local lattice coordinates.
 
-A kite or hat has a polygon describing its boundary.
-
-Higher-level nodes have boundaries derived from their children.
+A kite or hat has an exact polygon boundary. Higher-level nodes have boundaries derived from their exact child placements.
 
 ```cpp
-struct Polygon {
-    std::vector<Vec2> vertices;
-};
+using ExactPolygon = FExactPolygon;
 
-struct NodeGeometry {
-    Polygon boundary;
-
-    Vec2 center;
-
-    float boundingRadius;
+struct NodeGeometry
+{
+    ExactPolygon Boundary;            // exact triangles in canonical local frame
+    ExactLatticeVec2 Center;          // exact if representable, or a rational centroid record
+    int64_t BoundingRadiusUpperBound; // integer broad-phase bound in scalar lattice steps
 };
 ```
 
 The geometry must support:
 
-- Point-in-polygon tests.
-- Point-on-edge tests.
-- Segment intersection tests.
-- Polygon edge matching.
-- Transforming local points into parent or world coordinates.
+- Exact point-in-polygon tests using `CrossSignExact` / `ContainsExact`.
+- Exact point-on-edge tests via exact collinearity and bounding comparisons.
+- Exact segment intersection tests.
+- Exact polygon edge matching by integer endpoints/orientations.
+- Exact transforms between local, parent, and root frames via `ApplyVariantExact` and integer addition.
 
-Use a consistent winding convention for all polygons.
+Use a consistent counter-clockwise winding convention for all polygon triangles.
 
-Shared edges should be represented with a tolerance to accommodate floating-point error.
+Shared edges are compared with exact integer equality of endpoints and exact direction predicates. No epsilon tolerance is used, and no floating-point error can affect adjacency or containment.
 
 ---
 
@@ -612,51 +1040,28 @@ Shared edges should be represented with a tolerance to accommodate floating-poin
 
 Input:
 
-- Hierarchy ID.
-- Local position within the leaf.
+- `HatHierarchyId Id` (full leaf address, `bEndsAtHat = 1`).
 
 Output:
 
-- World XY position.
-- World orientation.
+- Exact root-frame origin `ExactLatticeVec2 OutPos`.
+- Exact accumulated orientation `uint8_t OutVariant` (`0..23`).
 
-Algorithm:
-
-```cpp
-Transform2D world = Identity();
-
-NodeId current = root;
-
-for (uint8_t slot : hierarchyId.slots)
-{
-    NodeId child = GetChild(current, slot);
-
-    Transform2D relative =
-        GetRelativeTransform(child);
-
-    world = Compose(world, relative);
-
-    current = child;
-}
-
-Vec2 worldPosition =
-    Apply(world, localPosition);
-```
-
-The output is:
+Algorithm: `EvaluateHierarchyToExact` peels the mixed-radix digits top-down, accumulates exact child origins rotated by the parent orientation, and composes the exact variants. No local/world floating-point position is needed.
 
 ```cpp
-struct WorldPosition {
-    double x;
-    double y;
-};
+ExactLatticeVec2 ExactPos;
+uint8_t Variant = 0;
+if (!EvaluateHierarchyToExact(Id, ExactPos, Variant)) return false;
+
+// Only at the Unreal presentation boundary:
+FTransform WorldTransform = ExactToWorldFTransform(ExactPos, Variant, BaseScale);
 ```
 
-Use double precision for world coordinates when large hierarchy depths or large world extents make float precision insufficient.
-
-The game engine can independently calculate Z using terrain height, physics, or another height function.
+If a caller needs a local point inside the leaf, keep it as an exact `ExactLatticeVec2` offset and rotate it with `ApplyVariantExact(LocalOffset, Variant)` before adding to `ExactPos`; do not convert intermediate values to float. The engine independently calculates Z from terrain height, physics, or a height function.
 
 ---
+
 
 ## 5. Operation B: Find neighbours
 
@@ -726,7 +1131,7 @@ NodeId FindNeighbour(
 }
 ```
 
-This operation is independent of whether the current node is a kite, hat, meta-hat, or meta-meta-hat.
+This operation is independent of whether the current node is a kite, hat, metatile, or supertile (at any hierarchy level).
 
 ### 5.4 Finding which edge was crossed
 
@@ -842,153 +1247,93 @@ For the MVP, movement can be restricted to a single connected tiling layer. Coll
 
 ---
 
-## 7. Operation D: World XY to hierarchy ID
+## 7. Operation D: Unreal world XY to hierarchy ID (two-stage boundary)
 
-This operation finds the hierarchy node containing a given world position.
+This operation maps an Unreal-space query point to a hierarchy address. It is split at the exact boundary defined in the architecture section:
 
-Input:
+1. **Quantization boundary:** `WorldToExactLattice(WorldXY, BaseScale)` converts the Unreal `FVector2D` into a nearest exact kite-grid vertex `ExactLatticeVec2` (the only real-to-exact step; sub-vertex real precision is intentionally discarded).
+2. **Exact recognition:** `ExactToHierarchyId(ExactPos, RootLevel, RootType, TargetLevel)` performs top-down exact containment against the root's child polygons using `ContainsExact` / `CrossSignExact`, with no epsilon tolerance, and encodes the recovered slots with the mixed-radix `HatHierarchyId`.
 
-```cpp
-Vec2 worldPosition;
-int targetLevel;
-```
-
-Output:
+Convenience wrapper at the engine boundary:
 
 ```cpp
-HierarchyId hierarchy;
-```
-
-### 7.1 Hierarchical point lookup
-
-Start at the root.
-
-At each level:
-
-1. Transform the world position into the current node's local coordinate system.
-2. Examine the children.
-3. Find the child whose polygon contains the point.
-4. Append its slot to the hierarchy ID.
-5. Continue until the requested level is reached.
-
-Pseudocode:
-
-```cpp
-HierarchyId WorldToHierarchy(
-    Vec2 worldPosition,
-    int targetLevel)
+HatHierarchyId WorldToHierarchy(
+    const FVector2D& WorldPosition,
+    double BaseScale,
+    int32_t RootLevel,
+    ESupertileType RootType,
+    int32_t TargetLevel)
 {
-    HierarchyId result;
-
-    NodeId current = root;
-
-    Vec2 localPosition = worldPosition;
-
-    while (GetLevel(current) > targetLevel)
-    {
-        NodeId child =
-            FindContainingChild(
-                current,
-                localPosition
-            );
-
-        if (child == INVALID_NODE)
-            return INVALID_HIERARCHY;
-
-        result.slots.push_back(
-            GetChildSlot(current, child)
-        );
-
-        Transform2D transform =
-            GetRelativeTransform(child);
-
-        localPosition =
-            InverseApply(transform, localPosition);
-
-        current = child;
-    }
-
-    return result;
+    const ExactLatticeVec2 ExactPos = WorldToExactLattice(WorldPosition, BaseScale);
+    return ExactToHierarchyId(ExactPos, RootLevel, RootType, TargetLevel);
 }
 ```
 
-The exact direction of the level comparison depends on the chosen root-level convention. The important property is that traversal continues until the requested level is reached.
+- `TargetLevel == 0` returns a full leaf address (`bEndsAtHat = 1`), directly consumable by `EvaluateHierarchyToExact`.
+- `TargetLevel >= 1` returns a partial node address (`bEndsAtHat = 0`) for the containing metatile/supertile at that level.
+- Kite-level resolution (`level -1`) is performed after the leaf hat is identified, using the hat-local canonical kite table in exact integer arithmetic; `HatHierarchyId` itself addresses the leaf hat.
+
+### 7.1 Exact hierarchical point lookup
+
+Start at the root and descend top-down.
+
+At each level:
+
+1. Convert the root-frame exact point into each candidate child's canonical frame: subtract `OriginInParent`, then apply `InverseVariant(RelativeVariant)` exactly.
+2. Test the result against the child's canonical triangulated polygon using `CrossSignExact` / `ContainsExact`.
+3. Select the containing child in deterministic slot order.
+4. Append its slot to the mixed-radix payload and descend.
+5. Continue until `TargetLevel` is reached, then pack `HatHierarchyId`.
+
+This is exactly `TryExactToHierarchyId` in the architecture section. No floating-point local transform and no tolerance comparison appears in the loop.
 
 ### 7.2 Multiple boundary matches
 
-A point exactly on a shared edge may belong to two nodes.
+A point exactly on a shared edge or vertex may belong to two or more exact child polygons. `CrossSignExact` returns zero for on-boundary predicates, so the exact candidate set is available without ambiguity.
 
-Define a deterministic tie-breaking rule:
+For nested tile sets, use this deterministic tie-breaking rule:
 
-- Prefer the node containing the movement direction.
-- Otherwise prefer the lowest stable node ID.
+- First, collect every child whose exact polygon contains the point.
+- Prefer the candidate containing the movement direction, if a direction is supplied.
+- Otherwise prefer the candidate with the lowest slot index.
 - Preserve the previous node if the character is already standing on that boundary.
 
-This prevents characters from oscillating between neighbouring nodes.
+This prevents oscillation between neighbouring nodes. It never needs an epsilon tolerance because the candidate set itself is exact.
 
 ---
 
 ## 8. Operation E: World movement to destination hierarchy ID
 
-This is the main interface for gameplay.
-
-Input:
+For simple discrete destination queries (teleports, NPC placement, picking), quantize Unreal's destination XY once and recover the exact leaf address:
 
 ```cpp
-HierarchyId currentHierarchy;
-Vec2 worldMovement;
-```
-
-Output:
-
-```cpp
-HierarchyId destinationHierarchy;
-Vec2 destinationLocalPosition;
-```
-
-Implementation:
-
-```cpp
-MovementResult MoveInWorld(
-    HierarchyId current,
-    Vec2 currentWorldPosition,
-    Vec2 movement)
+HatHierarchyId LocateDestinationLeaf(
+    const FVector2D& DestinationWorld,
+    double BaseScale,
+    int32_t RootLevel,
+    ESupertileType RootType)
 {
-    Vec2 destination =
-        currentWorldPosition + movement;
-
-    HierarchyId destinationHierarchy =
-        WorldToHierarchy(
-            destination,
-            -1
-        );
-
-    return {
-        destinationHierarchy,
-        WorldToLocal(
-            destinationHierarchy,
-            destination
-        ),
-        destination
-    };
+    const ExactLatticeVec2 ExactDestination = WorldToExactLattice(DestinationWorld, BaseScale);
+    return ExactToHierarchyId(ExactDestination, RootLevel, RootType, 0); // full leaf address
 }
 ```
 
-For simple movement, this direct world-position lookup is sufficient.
+For continuous character movement, do not re-quantize the character position every frame. Track the character's position as an exact `ExactLatticeVec2` origin plus an exact local offset within the current leaf, use Operation C's exact edge-crossing predicates to update the containing leaf/neighbour address, and call `ExactToWorldFTransform` only when producing the Unreal presentation transform. The engine Z height remains independent.
 
-For continuous collision-aware movement, use Operation C and traverse each boundary crossed.
-
-The destination hierarchy can be returned at any requested level:
+The destination address can be returned at any requested target level:
 
 ```cpp
-WorldToHierarchy(position, -1); // Kite
-WorldToHierarchy(position,  0); // Hat
-WorldToHierarchy(position,  1); // Meta-hat
-WorldToHierarchy(position,  2); // Meta-meta-hat
-WorldToHierarchy(position, 20); // Deep hierarchy
+const ExactLatticeVec2 ExactPos = WorldToExactLattice(worldPosition, BaseScale);
+
+ExactToHierarchyId(ExactPos, RootLevel, RootType, 0);         // Hat leaf (full address)
+ExactToHierarchyId(ExactPos, RootLevel, RootType, 1);         // Metatile (partial address)
+ExactToHierarchyId(ExactPos, RootLevel, RootType, 2);         // 1-supertile
+ExactToHierarchyId(ExactPos, RootLevel, RootType, 3);         // 2-supertile
+ExactToHierarchyId(ExactPos, RootLevel, RootType, RootLevel); // Root node (empty path)
 ```
 
 ---
+
 
 ## 9. Operation F: Generalized parent-level neighbour finding
 
@@ -1002,7 +1347,7 @@ Therefore, neighbour lookup must support two approaches:
 
 1. Find the neighbouring kite.
 2. Read its parent hierarchy.
-3. Derive the neighbouring hat, meta-hat, or higher-level ID.
+3. Derive the neighbouring hat, metatile, or supertile ID at the requested level.
 
 **Approach B: Parent-level**
 
@@ -1047,25 +1392,27 @@ Use lazy generation and caching to avoid expanding the entire infinite hierarchy
 
 ## 11. Numerical robustness
 
-The implementation must address:
+The exact lattice architecture removes numerical tolerances from tiling topology. The implementation must still address:
 
-- Floating-point tolerances.
-- Shared-edge ownership.
+- Wide-integer overflow in rotation, cross-product, and exact-sign intermediates; use `boost::multiprecision::int256_t` or checked 128-bit arithmetic.
+- Exact shared-edge ownership.
 - Corner crossings.
 - Multiple boundaries crossed in one movement step.
 - Partial edge matches.
 - Mirrored transforms.
 - Rotated child coordinate systems.
-- Very deep transform chains.
+- Very deep transform chains and mixed-radix payload capacity.
 
 Recommended rules:
 
-1. Use double precision for world-space position and accumulated transforms where needed.
-2. Use local coordinates for geometric tests.
-3. Normalize coordinates relative to the current node before testing.
-4. Use deterministic edge ownership.
-5. Never rely on exact floating-point equality for polygon edges.
-6. Cache composed transforms and periodically validate them against a full hierarchy evaluation.
+1. Use `ExactLatticeVec2` with its parity invariant for every internal coordinate, origin, offset, rotation, reflection, edge, and polygon test.
+2. Never use `float`, `double`, `sin()`, or `cos()` inside tiling math; `double` is allowed only inside `ExactToWorldFTransform` and `WorldToExactLattice`.
+3. Normalize a point into a candidate child's frame with exact subtraction and `ApplyVariantExact(..., InverseVariant(...))` before testing.
+4. Use `CrossSignExact` / `ContainsExact` for point-in-polygon and edge orientation; never use an epsilon tolerance.
+5. Use deterministic exact ownership for shared edges and vertices (lowest slot, or previous-node/movement-direction tie-break).
+6. Cache exact placements keyed by `HatHierarchyId`; invalidate when the ID changes. Re-evaluate with `EvaluateHierarchyToExact` as the correctness reference.
+7. Check mixed-radix encoding for overflow; return `HatHierarchyId::kInvalidRaw` (or use `TryExactToHierarchyId`) rather than wrapping.
+8. Convert to real numbers only at the `ExactToWorldFTransform` boundary; treat `WorldToExactLattice` as a documented vertex-quantization boundary, not a lossless inverse.
 
 ---
 
@@ -1092,54 +1439,70 @@ Acceptance test: crossing between hats updates the hat hierarchy ID correctly.
 
 ### Milestone 3: Generic higher levels
 
-- Generate meta-hats from hats.
+- Generate metatiles (level 1: H, T, P, F) from hats.
 - Derive their outer boundaries.
 - Generate parent-level neighbour relationships.
-- Repeat the exact same procedure for meta-meta-hats and all further levels.
+- Generate 1-supertiles (level 2) from metatiles, then repeat the exact same procedure for 2-supertiles (level 3) and all further levels.
 
-Acceptance test: identical navigation code works at levels -1, 0, 1, 2, and 20.
+Acceptance test: identical navigation code works at levels -1 (kite), 0 (hat), 1 (metatile), 2 (1-supertile), and 20 (19-supertile).
 
-### Milestone 4: World-coordinate lookup
+### Milestone 4: Exact coordinate lookup
 
-- Implement forward hierarchy evaluation.
-- Implement inverse world-to-hierarchy lookup.
-- Support arbitrary target levels.
-- Validate round-trip accuracy.
+- Implement `EvaluateHierarchyToExact` top-down mixed-radix evaluation.
+- Implement `ExactToHierarchyId` / `TryExactToHierarchyId` with exact `CrossSignExact` containment.
+- Support arbitrary target levels from the root down to hat level.
+- Implement `ExactToWorldFTransform` and `WorldToExactLattice` as the only real-number boundaries.
+- Validate exact round-trip accuracy on grid vertices and tile origins.
 
 Acceptance test:
 
 ```cpp
-HierarchyId id = GenerateTestHierarchy();
+// Build an exact test address whose leaf origin is known.
+HatHierarchyId id = GenerateTestHierarchy();
 
-Vec2 local = { 0.25, 0.40 };
+ExactLatticeVec2 expectedOrigin{ /* known exact (hx,kx,hy,ky) */ };
+ExactLatticeVec2 exactPos; uint8_t variant = 0;
+assert(EvaluateHierarchyToExact(id, exactPos, variant));
+assert(IsCanonical(exactPos));
+assert(exactPos == expectedOrigin);
 
-Vec2 world = HierarchyToWorld(id, local);
+HatHierarchyId recovered =
+    ExactToHierarchyId(expectedOrigin, id.Depth(), id.RootType(), 0);
+assert(recovered.raw == id.raw);
 
-HierarchyId recovered =
-    WorldToHierarchy(world, -1);
-
-assert(recovered == ExpectedLeaf(id));
+// Boundary checks only: real conversion must not be used for adjacency decisions.
+FTransform world = ExactToWorldFTransform(exactPos, variant, BaseScale);
+ExactLatticeVec2 snapped = WorldToExactLattice(FVector2D(world.GetLocation()), BaseScale);
+// snapped is exact; for a grid-vertex origin the original exactPos is expected.
 ```
 
 ### Milestone 5: Game-engine integration
 
-Expose:
+Expose the exact architecture API at the boundary:
 
 ```cpp
-Vec2 HierarchyToWorld(
-    HierarchyId id,
-    Vec2 localPosition
+bool EvaluateHierarchyToExact(
+    const HatHierarchyId& Id,
+    ExactLatticeVec2& OutPos,
+    uint8_t& OutVariant
 );
 
-HierarchyId WorldToHierarchy(
-    Vec2 worldPosition,
-    int targetLevel
+FTransform ExactToWorldFTransform(
+    const ExactLatticeVec2& Pos,
+    uint8_t Variant,
+    double BaseScale
 );
 
-MovementResult MoveInWorld(
-    HierarchyId current,
-    Vec2 currentWorldPosition,
-    Vec2 movement
+ExactLatticeVec2 WorldToExactLattice(
+    const FVector2D& WorldXY,
+    double BaseScale
+);
+
+HatHierarchyId ExactToHierarchyId(
+    const ExactLatticeVec2& ExactPos,
+    int32_t RootLevel,
+    ESupertileType RootType,
+    int32_t TargetLevel
 );
 
 NodeId FindNeighbour(
@@ -1148,7 +1511,7 @@ NodeId FindNeighbour(
 );
 ```
 
-The game engine receives world XY and supplies Z independently.
+The game engine receives Unreal XY only at the conversion boundary and supplies Z independently; all hierarchy, geometry, and containment logic remains integer-exact.
 
 ---
 
@@ -1160,9 +1523,9 @@ A kite is a node.
 
 A hat is a node containing smaller nodes.
 
-A meta-hat is a node containing smaller nodes.
+A metatile (level 1) is a node containing hats: H, T, P, or F.
 
-A meta-meta-hat is a node containing smaller nodes.
+A 1-supertile (level 2) is a node containing metatiles; an n-supertile (level n+1, n ≥ 2) is a node containing (n−1)-supertiles.
 
 There is no maximum conceptual hierarchy level.
 
@@ -1176,7 +1539,7 @@ The same operations are used everywhere:
 - Parent lookup.
 - Child lookup.
 
-The game character does not need to understand what a meta-meta-hat is.
+The game character does not need to understand what a metatile or an n-supertile is.
 
 It only needs:
 
@@ -1197,18 +1560,18 @@ Instead of moving one kite or hat at a time, the character navigates using the l
 
 For example:
 
-- At level 20, jump between neighbouring level-20 supertiles.
-- At level 19, make smaller corrections.
-- Continue descending through levels.
+- At level 20, jump between neighbouring 19-supertiles.
+- At level 19, make smaller corrections using 18-supertiles.
+- Continue descending through n-supertiles (stored at level n+1) until level 2 (1-supertiles), then level 1 (metatiles) and level 0 (hats).
 - At level -1, resolve the exact kite-level destination.
 
 This is coarse-to-fine spatial navigation.
 
-The algorithm must preserve the actual H, T, P and F geometries and their substitution rules. There is no assumed constant scale factor.
+The algorithm must preserve the actual H, T, P, and F metatile geometries and the substitution rules that build supertiles from them. There is no assumed constant scale factor.
 
 ## 2. Store neighbour vectors
 
-For every supertile, store its neighbours and the relative displacement to each neighbour.
+For every node above hat level (metatiles at level 1 and n-supertiles at level n+1), store its neighbours and the relative displacement to each neighbour.
 
 ```cpp
 struct NeighbourLink {
@@ -1229,7 +1592,7 @@ struct HierarchyNode {
     NodeId id;
 
     int level;
-    uint8_t type; // H, T, P, F
+    uint8_t type; // H, T, P, F (metatile/supertile type)
 
     Transform2D localTransform;
 
@@ -1245,11 +1608,11 @@ The displacement is calculated from actual geometry, not estimated from populati
 
 Neighbour vectors should be generated from the substitution geometry.
 
-For each level:
+For each hierarchy level (metatiles at level 1; n-supertiles at level n+1, n ≥ 1):
 
-1. Generate the H, T, P and F supertile configurations.
+1. Generate the H, T, P, and F configurations for that level: metatiles at level 1, and supertiles of the corresponding type at higher levels.
 2. Calculate their actual boundary polygons.
-3. Find which supertiles share boundary segments.
+3. Find which metatiles/supertiles at that level share boundary segments.
 4. Identify corresponding edges and edge orientations.
 5. Calculate the relative displacement between their origins.
 6. Store the neighbour relationship.
@@ -1423,9 +1786,9 @@ NavigationResult Navigate(
 
 Conceptually:
 
-- Level 20 makes large jumps.
-- Level 19 corrects the route.
-- Level 18 makes smaller corrections.
+- Level 20 (19-supertiles) makes large jumps.
+- Level 19 (18-supertiles) corrects the route.
+- Level 18 (17-supertiles) makes smaller corrections.
 - Continue until the destination is resolved at kite level.
 
 **Important:** The level transition is not necessarily a simple change of node ID. When descending, determine the child containing the destination using the actual child polygons and transforms.
@@ -1493,18 +1856,21 @@ A route can therefore look like:
 
 ```text
 Level 20:
-    H20 -> P20 -> F20
+    19-supertiles: H -> P -> F
 
 Level 19:
-    Refine the transition
+    Refine the transition using 18-supertiles
 
 Level 18:
-    Refine further
+    Refine further using 17-supertiles
 
 ...
 
+Level 2:
+    1-supertile transitions
+
 Level 1:
-    Meta-hat transitions
+    Metatile transitions (H, T, P, F)
 
 Level 0:
     Hat transitions
@@ -1538,7 +1904,9 @@ Separate the implementation into four systems:
 
 Stores:
 
-- H/T/P/F geometry.
+- Hat geometry (level 0).
+- H/T/P/F metatile geometry (level 1).
+- Supertile geometry (level 2 and above).
 - Child placements.
 - Relative transforms.
 - Boundary polygons.
@@ -1607,15 +1975,15 @@ This avoids storing large amounts of duplicated geometry.
 
 ## 12. MVP implementation order
 
-1. Generate exact H/T/P/F level-0 geometry.
-2. Generate level-1 substitution configurations.
-3. Extract neighbour relationships and displacement vectors.
+1. Generate exact hat (level 0) geometry from its kite decomposition (level -1).
+2. Generate the H/T/P/F metatiles (level 1) from hats.
+3. Extract neighbour relationships and displacement vectors between metatiles.
 4. Validate that crossing an edge produces the correct neighbouring origin.
-5. Generate level 2 using the same algorithm.
+5. Generate 1-supertiles (level 2) using the same algorithm, then repeat for 2-supertiles (level 3) and higher.
 6. Implement destination lookup.
 7. Implement high-level neighbour navigation.
 8. Implement hierarchical route refinement.
-9. Extend generation and navigation to level 20.
+9. Extend generation and navigation to level 20 (19-supertiles).
 10. Integrate character movement into the game engine.
 
 ## 13. Performance objectives
@@ -1638,7 +2006,9 @@ The character should be able to explore the Einstein Hat tiling at multiple reso
 
 At high levels, it moves between large supertiles.
 
-At intermediate levels, it moves between smaller supertiles.
+At intermediate levels, it moves between smaller supertiles (1-supertiles at level 2, 2-supertiles at level 3, and so on).
+
+At level 1, it moves between metatiles (H, T, P, F).
 
 At level 0, it moves between individual hats.
 
@@ -1656,7 +2026,7 @@ The same vector-based navigation system operates at every level.
 **Project target:** Unreal Engine 5.9  
 **Primary implementation:** C++ and custom HLSL shaders  
 **Browser target:** Unreal Engine 5.9 experimental WebAssembly/WebGPU  
-**Core geometry:** Einstein Hat aperiodic monotile and its hierarchical supertile structure
+**Core geometry:** Einstein Hat aperiodic monotile and its hierarchical metatile and supertile structure
 
 ---
 
@@ -1667,7 +2037,7 @@ Build an interactive Einstein Hat tiling environment in Unreal Engine 5.9.
 The project must support:
 
 1. Constructing and navigating the actual hierarchical Einstein Hat tiling.
-2. Representing H, T, P, and F supertile types and their orientations.
+2. Representing the H, T, P, and F metatile and supertile types and their orientations.
 3. Finding neighbouring tiles and calculating exact geometric displacement vectors.
 4. Navigating between distant regions through hierarchical levels.
 5. Rendering large portions of the tiling using custom GPU shaders.
@@ -1683,7 +2053,7 @@ The implementation is divided into four cooperating systems.
 
 | System | Responsibility |
 |---|---|
-| Geometry and substitution | Actual Hat geometry, supertile construction, orientation, adjacency |
+| Geometry and substitution | Actual Hat geometry, metatile and supertile construction, orientation, adjacency |
 | Hierarchical navigation | Neighbour lookup, displacement vectors, coordinate conversion, routing |
 | GPU rendering | Procedural geometry, custom HLSL, level-of-detail selection |
 | Character and animation | Local movement directions, foot placement, hand placement, body orientation |
@@ -1699,18 +2069,18 @@ The geometry system is authoritative. Navigation and rendering must derive their
 Represent the hierarchy recursively:
 
 - Level -1: individual kite or other underlying geometric component, according to the chosen Hat decomposition.
-- Level 0: Hat.
-- Level 1: first-level supertiles.
-- Level 2: supertiles of supertiles.
-- Level 3 and above: recursively constructed higher-level regions.
+- Level 0: Hat (the 13-sided polykite).
+- Level 1: Metatile — an H, T, P, or F cluster of hats.
+- Level 2: 1-supertile — a substitution cluster of metatiles.
+- Level n ≥ 3: (n−1)-supertile — recursively constructed from (n−2)-supertiles.
 
-The H, T, P, and F supertile types must be represented explicitly.
+The H, T, P, and F types must be represented explicitly. At level 1 they are the four metatile types; at level 2 and above they label the corresponding supertile types. This matches the paper’s terminology, where an n-supertile is called a “level-n supertile”.
 
 Do not assume every level has the same scale ratio, shape, number of children, or orientation pattern.
 
 ### 3.2 Generic node structure
 
-Use a generic recursive node representation. The node type should not contain special-case logic for meta-hats or meta-meta-hats.
+Use a generic recursive node representation. The node type should not contain special-case logic for metatiles or particular supertile depths (1-supertiles, 2-supertiles, …).
 
 Conceptual C++ structure:
 
@@ -1720,7 +2090,7 @@ struct FTileNode
     int64 NodeId;
 
     int32 HierarchyLevel;
-    ESupertileType Type;
+    ETileType Type;
     int32 Orientation;
 
     FTransform LocalTransform;
@@ -1732,7 +2102,7 @@ struct FTileNode
 };
 ```
 
-`ESupertileType` should identify the applicable geometric type, including H, T, P, and F where appropriate.
+`ETileType` should identify the applicable geometric type: H, T, P, or F. At level 1 this is the metatile type; at level 2 and above it is the corresponding supertile type.
 
 The actual child count and child transforms are determined by the substitution rules, not by a fixed array size.
 
@@ -1740,11 +2110,13 @@ The actual child count and child transforms are determined by the substitution r
 
 Keep substitution rules in data-driven definitions rather than hardcoding each hierarchy level.
 
+A substitution definition describes how a node at one hierarchy level is composed of child nodes at the level below. At the first step, the parent is a 1-supertile (level 2) and its children are metatiles (level 1). At each later step, an n-supertile (level n+1, n ≥ 2) has (n−1)-supertiles (level n) as children.
+
 A substitution definition must describe:
 
-- Parent supertile type.
+- Parent type (H, T, P, or F).
 - Parent orientation.
-- Child supertile types.
+- Child types (H, T, P, or F).
 - Child orientations.
 - Child placements relative to the parent.
 - Shared boundaries and edge correspondences.
@@ -1753,9 +2125,9 @@ A substitution definition must describe:
 Conceptual structure:
 
 ```cpp
-struct FSubtilePlacement
+struct FChildPlacement
 {
-    ESupertileType ChildType;
+    ETileType ChildType;
     int32 ChildOrientation;
 
     FTransform2D RelativeTransform;
@@ -1763,10 +2135,10 @@ struct FSubtilePlacement
 
 struct FSubstitutionRule
 {
-    ESupertileType ParentType;
+    ETileType ParentType;
     int32 ParentOrientation;
 
-    TArray<FSubtilePlacement> Children;
+    TArray<FChildPlacement> Children;
 };
 ```
 
@@ -1774,7 +2146,7 @@ The exact data must come from a validated Einstein Hat substitution construction
 
 ### 3.4 Geometry representation
 
-Each tile or supertile needs:
+Each node (hat, metatile, or supertile) needs:
 
 - A canonical polygon boundary.
 - A stable orientation identifier.
@@ -1865,9 +2237,9 @@ struct FNeighbourTransform
 };
 ```
 
-The displacement must be derived from the actual H/T/P/F construction.
+The displacement must be derived from the actual H/T/P/F metatile and supertile construction.
 
-**Important:** A supertile population count, Fibonacci relationship, square root, or estimated scale factor is not a substitute for a geometric displacement calculation.
+**Important:** A metatile or supertile population count, Fibonacci relationship, square root, or estimated scale factor is not a substitute for a geometric displacement calculation.
 
 The authoritative displacement comes from the transformed geometry.
 
@@ -2236,8 +2608,8 @@ Keep the geometry and navigation systems independent of platform-specific render
 ### Milestone 1 — Validate the actual Hat geometry
 
 - Implement canonical Hat geometry.
-- Implement H/T/P/F supertile definitions.
-- Implement validated substitution rules.
+- Implement H/T/P/F metatile definitions (level 1).
+- Implement validated supertile substitution rules (1-supertiles at level 2 and above).
 - Verify child placement and orientation.
 - Render several hierarchy levels.
 - Test shared-edge matching.
@@ -2250,7 +2622,7 @@ Keep the geometry and navigation systems independent of platform-specific render
 - Identify neighbouring nodes.
 - Calculate actual relative transforms.
 - Calculate geometric displacement vectors.
-- Test transformations across multiple supertile types and orientations.
+- Test transformations across multiple metatile (H/T/P/F) and supertile types and orientations.
 
 **Acceptance:** Neighbour transitions and displacement vectors are derived from geometry and pass consistency tests.
 
@@ -2316,7 +2688,7 @@ Keep the geometry and navigation systems independent of platform-specific render
 
 The first deliverable should be a small, independently testable Einstein Hat geometry and adjacency module.
 
-It should generate a known patch of the actual tiling, identify its supertile hierarchy, match shared edges, and calculate neighbour transforms.
+It should generate a known patch of the actual tiling, identify its metatile and supertile hierarchy, match shared edges, and calculate neighbour transforms.
 
 Only after those results are validated should the project build its navigation vectors, GPU renderer, and character movement system on top of them.
 

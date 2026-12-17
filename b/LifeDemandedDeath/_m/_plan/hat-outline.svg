@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2.1 -3 7 5.8" role="img" aria-labelledby="title desc">
+  <title id="title">Einstein Hat monotile outline</title>
+  <desc id="desc">The canonical chiral 13-sided Hat polygon, defined by thirteen vertices on a hexagonal lattice.</desc>
+  <g transform="scale(1,-1)">
+    <polygon points="0,0 -1.5,-0.8660254 -1,-1.7320508 1,-1.7320508 1.5,-0.8660254 3,-1.7320508 4.5,-0.8660254 4,0 3.5,0 3,1.7320508 1.5,2.5980762 1,1.7320508 0,1.7320508" fill="#c8ef73" stroke="#152019" stroke-width="0.065" stroke-linejoin="round"/>
+    <g fill="#152019">
+      <circle cx="0" cy="0" r="0.075"/><circle cx="-1.5" cy="-0.8660254" r="0.075"/><circle cx="-1" cy="-1.7320508" r="0.075"/><circle cx="1" cy="-1.7320508" r="0.075"/><circle cx="1.5" cy="-0.8660254" r="0.075"/><circle cx="3" cy="-1.7320508" r="0.075"/><circle cx="4.5" cy="-0.8660254" r="0.075"/><circle cx="4" cy="0" r="0.075"/><circle cx="3.5" cy="0" r="0.075"/><circle cx="3" cy="1.7320508" r="0.075"/><circle cx="1.5" cy="2.5980762" r="0.075"/><circle cx="1" cy="1.7320508" r="0.075"/><circle cx="0" cy="1.7320508" r="0.075"/>
+    </g>
+  </g>
+</svg>

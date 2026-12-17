@@ -295,8 +295,10 @@ Denne boken er om kvinner og døden. Hva har kvinner med døden å gjøre? Begge
 ### Oppvask
 🎵 [Road to Nowhere; Talking Heads](https://aigap.no/mrtn)
 Det var mer talerkner i skapet, men kummen for oppvask var full. Forrige gang det skjedde endte oppvasken i søpla, men nå hadde jeg for dårlig med penger. Kasta et blikk på papptalerknene. Så på pizza'en i fryseren. Begge løsningene var brukt før for å slippe oppvask. Måtte ta oppvasken.
-Ikke bare sitte på motorsykkel. Ikke bare dykke ned i løsninger for kunstig intelligens. Hygiene, rydding og oppvask. Jeg kom til å sulte ihjel før alt det var ferdig. Oppvasken luktet mindre vondt nå enn i går. Hadde sikkert vendt meg til lukta. Hvor fjern fra normalen det nå enn er.
-Jeg kjørte til Tvedestrand og tok meg en øl. Fort nok til å glemme oppvask og hygiene. Du trenger ikke psykolog, du har mc. Døyve naturlige signaler med endorfininnsprøtning.
+Ikke bare sitte på motorsykkel. Ikke bare dykke ned i løsninger for kunstig intelligens. Teknisk. Hygiene, rydding og oppvask.
+Jeg kom til å sulte ihjel før alt det var ferdig. Oppvasken luktet mindre vondt nå enn i går. Hadde sikkert vendt meg til lukta.
+Hvor fjern fra normalen det nå enn er.
+Jeg kjørte til Tvedestrand og tok meg en øl. Fort nok til å glemme oppvask og hygiene. Du trenger ikke psykolog, du har mc. Døyve naturlige signaler med endorfininnsprøytning.
 #### p. 45
 Det var en vanlig drøm. Jeg stirret fortsatt på oppvasken.
 Tove kom ut fra soverommet og stilte seg mellom meg og kummen. Tove. Æsj. “Tove, går du ut og kjøper en kaffe mens jeg vasker opp?”. Hadde glemt hun var her. Pokkers oppvask.
