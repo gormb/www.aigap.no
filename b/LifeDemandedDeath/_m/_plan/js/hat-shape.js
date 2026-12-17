@@ -75,7 +75,7 @@
     return out;
   }
   function mainHatFor(meta){const hats=leafHats(meta).map(hat=>{const polygon=points.map(p=>apply(hat.matrix,p)),center=polygon.reduce((s,p)=>({x:s.x+p.x/polygon.length,y:s.y+p.y/polygon.length}),{x:0,y:0});return{...hat,center};});const mean=hats.reduce((s,x)=>({x:s.x+x.center.x/hats.length,y:s.y+x.center.y/hats.length}),{x:0,y:0});let best;for(const hat of hats){const distance=(hat.center.x-mean.x)**2+(hat.center.y-mean.y)**2;if(!best||distance<best.distance)best={path:hat.path,center:hat.center,distance};}return{...best,meanCenter:mean};}
-  const levels=[base];for(let n=1;n<=2;n++)levels.push(nextSuperSet(levels[n-1],n));
+  const levels=[base];for(let n=1;n<=3;n++)levels.push(nextSuperSet(levels[n-1],n));
   for(const level of levels)for(const meta of Object.values(level))meta.mainHat=mainHatFor(meta);
   window.HAT_METATILES=base;
   window.HAT_SUPERTILE_LEVELS=levels;
