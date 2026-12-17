@@ -8,13 +8,13 @@
         <meta name="mobile-web-app-capable" content="yes">
         <meta name="apple-mobile-web-app-capable" content="yes">
         <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-        <meta name="apple-mobile-web-app-title" content="Liv Krevde Død">
+        <meta name="apple-n-web-app-title" content="Liv Krevde Død">
         <meta name="theme-color" content="#000000">
-        <script type="module" src="index.js?v=77"></script>
-        <link rel="stylesheet" href="index.css?v=31">
+        <script type="module" src="index.js?v=80"></script>
+        <link rel="stylesheet" href="index.css?v=33">
         <link rel="stylesheet" href="books.map.css?v=9">
         <script src="books.map.js?v=88"></script>
-        <script src="books.book.js?v=4"></script>
+        <script src="books.book.js?v=8"></script>
         <script>
             window.SUPABASE = window.SUPABASE || (typeof SUPABASE !== 'undefined' ? SUPABASE : undefined);
             const uisz=()=>books.book.sz(window.innerWidth,window.innerHeight);
@@ -105,6 +105,7 @@
             });
             const nav={
                 Able:(c, en)=>{c.classList.toggle('disabled', !en);return en;}
+                ,ZoomState:()=>books.book.zoom.Next() // ↔️ fit width → ↕️ fit height → 🔎 manual → ↔️
                 ,UpdButtons:()=>{
                     const canPrev=books.book.pn()>1, canNext=books.book.pn()<books.book.np();
                     nav.Able(nFt, canPrev); nav.Able(nPv, canPrev);
@@ -242,7 +243,7 @@
                     ,_tRatio:3 // touch: horizontal needs |dx|>3·|dy|; anything more diagonal stays native scroll
                     ,ontop:()=>_dBook.scrollTop<=_dBook.clientHeight*nav.gest._edge
                     ,onbottom:()=>_dBook.scrollTop>=nav.maxY()-_dBook.clientHeight*nav.gest._edge
-                    ,suppressed:()=>_dToc.style.display!='none'||_dShare.style.display!='none'||_dExport.style.display!='none'||!!window.books?.map?.Z?.on // TOC/share/export open, or the word map up (it owns the wheel then) → never gesture (native scroll)
+                    ,suppressed:()=>_dToc.style.display!='none'||_dShare.style.display!='none'||_dExport.style.display!='none'||!!window.books?.map?.Z?.on||!!books.book?.zoom?.panX?.() // TOC/share/export open, the word map up (it owns the wheel then), or zoomed wider than the window (native pan) → never gesture
                     ,newState:GEST.NONE
                     ,lastState:GEST.NONE
                     ,_d:0 // last direction key: 'dn'|'up'|'left'|'right' (0=none)
@@ -286,7 +287,8 @@
                     }
                     ,wheel:(e)=>{
                         const g=nav.gest;
-                        if(g.suppressed()){g._hCnt=0;g._d=0;g.setState(GEST.NONE);return;} // TOC/share/export open: no gesture – native scroll (never preventDefault)
+                        if(e.ctrlKey&&_dToc.style.display=='none'&&_dShare.style.display=='none'&&_dExport.style.display=='none'){e.preventDefault();books.book.zoom.Scale(Math.exp(-e.deltaY*.0025));return;} // pinch on a trackpad / Ctrl+wheel → manual zoom
+                        if(g.suppressed()){g._hCnt=0;g._d=0;g.setState(GEST.NONE);return;} // TOC/share/export open / zoomed pan: no gesture – native scroll (never preventDefault)
                         const dx=e.deltaX||0, dy=e.deltaY||0;
                         const ax=Math.abs(dx), ay=Math.abs(dy);
                         const horiz=ax>ay*g._ratio, vert=ay>ax*g._ratio; // 2× rule: horizontal only when |dx|>2·|dy|, vertical only when |dy|>2·|dx|
@@ -631,10 +633,13 @@
                         // nFd: floating 🔍 at 40% (above nTc) – same presentation as the premium button
                         nFd.style.position='fixed';nFd.style.left='0';nFd.style.top='40%';nFd.style.transform='translateY(-50%)';nFd.style.display='inline';nFd.style.filter='grayscale(1)';nFd.classList.add('floatingControl');
                         // nFdTxt: find box continues on the same line, right after the 🔍 button
-                        nFdWrap.style.position='fixed';nFdWrap.style.left='calc(var(--fsMenu)*.75)';nFdWrap.style.top='43%';nFdWrap.style.transform='translateY(-50%)';}
+                        nFdWrap.style.position='fixed';nFdWrap.style.left='calc(var(--fsMenu)*.75)';nFdWrap.style.top='43%';nFdWrap.style.transform='translateY(-50%)';
+                        // nZm: floating zoom button at 60%, same presentation as nTc
+                        nZm.style.position='fixed';nZm.style.left='0';nZm.style.top='60%';nZm.style.transform='translateY(-50%)';nZm.style.display='inline';nZm.style.filter='grayscale(1)';nZm.classList.add('floatingControl');}
                     else{nTc.style.position=nTc.style.right=nTc.style.top=nTc.style.transform=nTc.style.filter='';nTc.classList.remove('floatingControl');
                         nPr.style.position=nPr.style.left=nPr.style.top=nPr.style.transform=nPr.style.filter='';nPr.classList.remove('floatingControl');
                         nFd.style.position=nFd.style.left=nFd.style.top=nFd.style.transform=nFd.style.filter='';nFd.classList.remove('floatingControl');
+                        nZm.style.position=nZm.style.left=nZm.style.top=nZm.style.transform=nZm.style.filter='';nZm.classList.remove('floatingControl');
                         nFdWrap.style.left='50%';nFdWrap.style.top='15%';nFdWrap.style.transform='translate(-50%,-50%)';}
                     if(cBook.page){window.music.Play();cBook.PageNo();} // page moved – move buttons and page number with it
                 }
@@ -713,15 +718,36 @@
                 _dBook.addEventListener('scroll',uiscroll); // the book scrolls, not the page
                 _dBook.addEventListener('wheel',nav.gest.wheel,{passive:false}); // gesture on the book itself: one decision per scroll; swallow momentum after page change
                 // touch (iPhone): iOS gives no wheel on touch-scroll → translate to synthetic wheel events for the same gesture machine
-                let _tX=0,_tY=0,_tA=0,_tSX=0,_tSY=0,_tUi=0,_tDecided=0; // _tA: locked axis (1=horizontal, 0=ambiguous/native, -1=vertical); _tDecided: axis test already done (never re-decide mid-gesture); _tUi: the touch started on a floating control
+                let _tX=0,_tY=0,_tA=0,_tSX=0,_tSY=0,_tUi=0,_tDecided=0,_pD=0,_pK=0; // _tA: locked axis (1=horizontal, 0=ambiguous/native, -1=vertical); _tDecided: axis test already done (never re-decide mid-gesture); _tUi: the touch started on a floating control; _pD/_pK: pinch start distance / manual zoom factor
+                const _pDist=e=>Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY)||1
+                    ,_pBase=()=>{const z=books.book.zoom;return z.mode==='m'?z.k:z.W()/(2*(window.innerWidth||1));};
                 _dBook.addEventListener('touchstart', e=>{
+                    if(e.touches.length===2){ // two fingers → pinch zoom (manual)
+                        _pD=_pDist(e); _pK=_pBase(); _tA=-1; _tDecided=1;
+                        nav.gest._hCnt=0; nav.gest.setState(GEST.NONE);
+                        return;
+                    }
+                    if(e.touches.length>1)return;
                     const t=e.touches[0]; _tX=t.clientX; _tY=t.clientY; _tA=0; _tSX=0; _tSY=0; _tDecided=0;
                     nav.gest._hCnt=0; // fresh touch – the sideways run starts over
                     _tUi=e.target.closest?.('.floatingControl')?Date.now():0; // the floating controls sit exactly where edge swipes start
                 }, {passive:true});
+                const _tEnd=e=>{
+                    if(e.touches.length<2)_pD=0;
+                    if(e.touches.length===1){const t=e.touches[0];_tX=t.clientX;_tY=t.clientY;_tSX=_tSY=0;_tA=0;_tDecided=1;} // one finger left after a pinch: no page flip
+                };
+                _dBook.addEventListener('touchend', _tEnd, {passive:true});
+                _dBook.addEventListener('touchcancel', _tEnd, {passive:true});
                 _dBook.addEventListener('touchmove', e=>{
                     const g=nav.gest;
-                    if(g.suppressed()){_tA=0;_tSX=0;_tSY=0;_tX=e.touches[0].clientX;_tY=e.touches[0].clientY;return;} // TOC/modal open: no gesture – native scroll
+                    if(e.touches.length===2){ // pinch → manual zoom around the start distance
+                        if(!_pD){_pD=_pDist(e);_pK=_pBase();}
+                        if(e.cancelable)e.preventDefault();
+                        books.book.zoom.SetK(_pK*_pDist(e)/_pD);
+                        return;
+                    }
+                    if(e.touches.length!==1)return;
+                    if(g.suppressed()){_tA=0;_tSX=0;_tSY=0;_tX=e.touches[0].clientX;_tY=e.touches[0].clientY;return;} // TOC/modal open / zoomed pan: no gesture – native scroll
                     const t=e.touches[0], dx=t.clientX-_tX, dy=t.clientY-_tY;
                     _tX=t.clientX; _tY=t.clientY;
                     if(_tA===0&&!_tDecided){ _tSX+=dx; _tSY+=dy; if(Math.abs(_tSX)>g._tMin||Math.abs(_tSY)>g._tMin){ _tA=Math.abs(_tSX)>Math.abs(_tSY)*g._tRatio?1:Math.abs(_tSY)>Math.abs(_tSX)*g._tRatio?-1:0; if(_tA===0)_tDecided=1; } } // lock axis once, at 3× dominance and >80px; diagonal/ambiguous → latch native for the whole gesture (never flips mid-scroll)
@@ -739,7 +765,13 @@
                 await nav.Loaded(); // load book, adjust size and update buttons
             }
             let _rsz;
-            window.onresize=()=>{clearTimeout(_rsz);_busy=true;_rsz=setTimeout(()=>{uisz();nav.UpdButtons();_busy=false},250)}; // wait for quiet before resize (iOS)
+            window.onresize=()=>{clearTimeout(_rsz);_busy=true;_rsz=setTimeout(async()=>{
+                const z=books.book.zoom;
+                if(z.mode==='m'&&z._w) z.k=z._w/(2*(window.innerWidth||1)); // manual zoom: keep the same pixel size when the window changes; fit modes re-fit in uisz
+                await uisz();
+                nav.UpdButtons();
+                _busy=false;
+            },250)}; // wait for quiet before resize (iOS)
             window.addEventListener('pagehide',()=>{clearTimeout(_ySave);nav.memSet('Y',_dBook.scrollTop);}); // flush the last position when the page goes away
         </script>
     </head>
@@ -764,6 +796,7 @@
                 <button id="nLg1" style="display:none" onmousedown="books.book.hAlign.L(false)">🇬🇧</button> <!-- set EN (btSimul target) -->
                 <button id="nPr" onmousedown="nav.PremToggle()">🔓</button>
             &nbsp;&nbsp;<button id="nTc" onmousedown="nav.ShowToc()">📚</button>
+                <button id="nZm" onmousedown="nav.ZoomState()" title="Fit width">↔️</button>
         </div>
         <!-- find box: plain page-number style (premium-PIN presentation) – live within-text search; ⏶⏷ step the matches -->
         <span id="nFdWrap" style="display:flex;align-items:center;position:fixed;left:50%;top:15%;transform:translate(-50%,-50%);z-index:120;">
@@ -777,7 +810,7 @@
             <img id="iLoading" src="aigap.webp" style="z-index:4;position:fixed;left:47vw;top:47vh;animation:rotate 2s linear infinite;width:6vw">
             <iframe id="_fBook" frameborder="0" allowfullscreen></iframe>
             <img id="_iBook" style="z-index:3;position:fixed;left:50%;top:50%;translate:-50% -50%;width:98vw">
-            <canvas id="_cBook"></canvas>
+            <div id="_cBookWrap" style="overflow:hidden;margin:0 auto;"><canvas id="_cBook" style="display:block;position:relative;"></canvas></div>
                 <button id="nUp2" onmousedown="nav.ScrollUp()" style="display:none;">&nbsp;☝️&nbsp;</button>
                 <button id="nUp3" onmousedown="nav.ScrollUp()" style="display:none;">&nbsp;☝️&nbsp;</button>
                 <button id="nNt2" onmousedown="nav.ScrollDn()" style="display:none;">&nbsp;🫱</button>

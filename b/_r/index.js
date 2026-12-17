@@ -1,5 +1,5 @@
 import * as _cBookJLib from 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.4.168/pdf.min.mjs';
-import {music} from './music.js?v=10';
+import {music} from './music.js?v=13';
 _cBookJLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.4.168/pdf.worker.min.mjs';
 
 // lazy-load 3rd-party scripts (qr-code-styling, html2pdf, db.js) – never block the book on slow CDNs
@@ -35,7 +35,7 @@ let cBook={ctx:null,pdf:null,page:null,pn:0,viewport:null,scale:null,view:null,p
             cBook.page = await cBook.pdf.getPage(pageNo);
         }
         if (render) 
-            await cBook.Width(window.innerWidth*2, true);
+            await cBook.Width(books.book.zoom.W(), true); // current zoom state (fit width / fit height / manual)
     }
     ,Width:async function(width,doRender) {
         if(!cBook.page)return;
@@ -185,13 +185,16 @@ let cBook={ctx:null,pdf:null,page:null,pn:0,viewport:null,scale:null,view:null,p
     ,PageNo:async function(){ // page number in top margin, centered per half; landscape also in bottom
         const box=document.getElementById('_dPage');
         if(!box)return;
-        if(cBook.view)box.style.width=cBook.view.width+'px';
+        if(cBook.view){ // overlays cover the visible sheet (one language half) – not the full spread canvas
+            box.style.width=(window._cBookWrap?_cBookWrap.offsetWidth:cBook.view.width)+'px';
+            box.style.left=(window._cBookWrap?_cBookWrap.offsetLeft:0)+'px';
+        }
         if(!cBook.page||!cBook.view||_cBook.style.display=='none'){ if(box)box.innerHTML=''; return; }
         const u=window._stateUi||{sym:' '}; // state symbol (from nav.gest)
         const one=`<span class="st">${u.sym}</span>${cBook.pn}<span class="st st2">${u.sym}</span>`; // symbol on both halves keeps the number centered
         const top=_cBook.offsetTop+cBook.view.height*.02, bot=_cBook.offsetTop+cBook.view.height*.98;
         const l=cBook.view.height>_dBook.clientHeight; // landscape: page taller than the book viewport → also show at bottom
-        box.innerHTML=`<span style="top:${top}px;left:25%">${one}</span><span style="top:${top}px;left:75%">${one}</span>`+(l?`<span style="top:${bot}px;left:25%">${one}</span><span style="top:${bot}px;left:75%">${one}</span>`:'');
+        box.innerHTML=`<span style="top:${top}px;left:50%">${one}</span>`+(l?`<span style="top:${bot}px;left:50%">${one}</span>`:'');
     }
     ,Save: async function(el, filename='book.pdf') {
         await loadScript('https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js');
