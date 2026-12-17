@@ -1580,7 +1580,7 @@ struct NeighbourLink {
     uint8_t sourceEdge;
     uint8_t targetEdge;
 
-    Vec2 originDisplacement;
+    ExactLatticeVec2 originDisplacement;
 
     uint8_t targetRotation;
     bool targetMirrored;
@@ -1592,17 +1592,17 @@ struct HierarchyNode {
     NodeId id;
 
     int level;
-    uint8_t type; // H, T, P, F (metatile/supertile type)
+    ESupertileType type; // H, T, P, F (metatile/supertile type)
 
-    Transform2D localTransform;
+    ExactLatticeTransform localTransform;
 
     std::vector<NeighbourLink> neighbours;
 };
 ```
 
-`originDisplacement` is the vector from the current node's origin to the neighbouring node's origin, expressed in the current node's coordinate frame.
+`originDisplacement` is the exact integer vector from the current node's origin to the neighbouring node's origin, expressed in the current node's canonical coordinate frame as an `ExactLatticeVec2`.
 
-The displacement is calculated from actual geometry, not estimated from population counts.
+The displacement is calculated from actual exact geometry, not estimated from population counts and never stored as a float.
 
 ## 3. Generate neighbour vectors recursively
 
@@ -1654,42 +1654,27 @@ For correctness, shared boundaries may consist of multiple segments. Store those
 
 ## 4. Coordinate representation
 
-Use exact coordinates internally wherever possible.
-
-The Einstein Hat tiling has a useful triangular-lattice representation.
-
-A point can be represented as:
+All internal coordinates use the exact `ExactLatticeVec2` representation from the architecture section:
 
 ```cpp
-struct ExactPoint {
-    Rational a;
-    Rational b;
+struct ExactLatticeVec2 {
+    int64_t hx, kx, hy, ky; // x=(hx+kx*sqrt(3))/2, y=(hy+ky*sqrt(3))/2
 };
 ```
 
-Representing the point as:
+The canonical parity invariant `hx == ky (mod 2)`, `hy == kx (mod 2)` is enforced. This is the ring `Z[zeta]`, `zeta = exp(i*pi/6)`, which is closed under 30-degree rotations and reflections. It replaces the earlier `ExactPoint { Rational a,b; }` sketch.
 
-\[
-z=a+b\omega,\qquad \omega=e^{i\pi/3}
-\]
-
-allows exact lattice arithmetic.
-
-Rotations and translations can be composed without accumulating ordinary floating-point errors.
-
-Convert to double-precision XY only when communicating with the game engine.
-
-This is particularly valuable at deep hierarchy levels.
+Exact addition, subtraction, variant rotation/reflection, variant composition, and exact `Q(sqrt(3))` cross-product signs are defined in the architecture section. Rotations and translations are composed with integer operations without accumulating floating-point error. Vector dot products and norm comparisons used for route scoring are likewise evaluated in `Q(sqrt(3))` with wide integers; only the final presentation transform or external query quantization uses `double`, at `ExactToWorldFTransform` / `WorldToExactLattice`.
 
 ## 5. Multiscale movement
 
-The character has a current hierarchy ID and a world-space destination.
+The character has a current hierarchy ID and an exact root-frame destination.
 
 ```cpp
 struct NavigationState {
-    HierarchyId current;
+    HatHierarchyId current;
 
-    ExactPoint position;
+    ExactLatticeVec2 position;
 
     int activeLevel;
 };
@@ -1698,7 +1683,7 @@ struct NavigationState {
 The destination is:
 
 ```cpp
-ExactPoint destination;
+ExactLatticeVec2 destination;
 ```
 
 Calculate the movement vector:
@@ -1743,7 +1728,7 @@ The main navigation procedure:
 ```cpp
 NavigationResult Navigate(
     NavigationState state,
-    ExactPoint destination)
+    ExactLatticeVec2 destination)
 {
     for (int level = MAX_LEVEL;
          level >= -1;
@@ -1772,8 +1757,8 @@ NavigationResult Navigate(
             state.current =
                 next.neighbourId;
 
-            state.position +=
-                next.originDisplacement;
+            state.position =
+                AddExact(state.position, next.originDisplacement);
         }
     }
 
@@ -1802,16 +1787,17 @@ Rather than always choosing a neighbour based on a greedy directional score, fir
 For example:
 
 ```cpp
-HierarchyId target20 =
-    WorldToHierarchy(destination, 20);
+// destination is already an exact root-frame ExactLatticeVec2.
+HatHierarchyId target20 =
+    ExactToHierarchyId(destination, RootLevel, RootType, 20);
 
-HierarchyId target19 =
-    WorldToHierarchy(destination, 19);
+HatHierarchyId target19 =
+    ExactToHierarchyId(destination, RootLevel, RootType, 19);
 
-HierarchyId target18 =
-    WorldToHierarchy(destination, 18);
+HatHierarchyId target18 =
+    ExactToHierarchyId(destination, RootLevel, RootType, 18);
 
-// Continue down to kite level.
+// Continue down to the leaf hat; kite-level sub-resolution uses the hat-local exact table.
 ```
 
 Then navigate towards the target node.
@@ -1965,7 +1951,7 @@ struct TransitionTemplate {
     uint8_t targetType;
     uint8_t targetOrientation;
 
-    ExactPoint displacement;
+    ExactLatticeVec2 displacement;
 };
 ```
 
