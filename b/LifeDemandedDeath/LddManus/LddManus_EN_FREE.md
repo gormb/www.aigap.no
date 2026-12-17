@@ -1,8 +1,9 @@
 #### p. 1
 # Manus
 #### p. 2
-## Winter 26
+## Winter 26, MIR
 As tradition dictates, Svovelstikker arranges Open Mic at Mir scene every December.
+https://aigap.no/vrtn https://aigap.no/vtims
 #### p. 3
 ### Self-hating procrastinator
 🎵 [Time Is on My Side; The Rolling Stones](https://aigap.no/mtims)
@@ -37,15 +38,45 @@ I became happier and happier, appreciating the little quirks Tove has when she a
 "I'm married," she said. I thought she was mine; doesn't matter. The door slammed shut; she was gone. It took two minutes before I ran out into the hallway and looked for her; I haven't seen her since.
 Time to hit the road again. Brønnøysund the day after tomorrow; might as well leave now. The dishes were still there two weeks later when I came home to Oslo.
 #### p. 7
-## Spring 26
-Read at someone else's book launch, open mic
+## Summer 26, MIR
+Gro Dahle-course
 #### p. 8
+### The old is no more
+🎵 [Ohne Dich; Rammstein](https://aigap.no/mod)
+The sound of glass plate shattering into a thousand pieces is the sound you hear when a motorcycle helmet is destroyed on the ground. If you're wearing the helmet.
+The world I knew had gone to hell. I remember the moment I realized it, just before I went into a coma. The world didn't go to hell in an instant, but the realization came like a bang I've only experienced when I smash a motorcycle helmet headfirst into the asphalt. I remember three of the four times I've smashed my helmet, all have left lasting mark on me. I don't know why realization that world is not the same could hit harder than life-threatening accidents, but it did.
+“Ohne Dich” - An hour into a conversation with “J", a far too young, and for her own happiness, brilliant, Ukrainian
+#### p. 9
+romantic interest, we shared musical favorites. My chosen song, a song by Rammstein, is about the loss of a mother. For me, the song is not only about the loss of my own mother, but is also an emotional anchor for many things that are forever lost. Without you, I cannot exist in the same way.
+The young woman I spoke to daily lived in a borrowed holiday cabin in Bordeaux, where she also cared for her mother. The apartments the family owned in Kiev no longer had any full windows, they had all been shattered as a result of the city being bombed. The bright girl needed full windows around her in her international middle management job.
+"Und die Vögel singen nicht mehr". When I first met her I found out she was smarter than me. A bottomless woman who noticed that I registered that she was a multidimensional being. Not oversensitive like Scandinavian gifted ladies, although they too are doomed to a life of more ability than happiness. This woman from war-torn Ukraine was also doomed to a life of cruelty baptized by evil and pain. The underlying nerdy vulnerability is the same in all those women who received books as reward when they were good girls, but those gifted from war and misery lose life's illusions in bottomless pain. The bird sings no more.
+#### p. 10
+"Mit dir bin ich auch allein". There was nothing I could say that changed the fact that the ground beneath her feet was gone. Her home, her mother's and sister's home, and the remains of a gifted family who came from Tsjornobyl were destroyed. I haven't dug into all the hidden stories that must lie there, but they could probably fill a bookshelf full of books. I kept it a secret from J that, driven by anger, I was determined to travel and take up arms in Ukraine, even as a 20 years too old ex Recon soldier, I saw the Russians as the aggressors of all of Europe at that time. But there was something else that almost killed me. J and I enjoyed each other's attention, but were already alone in shared moments.
+"Mit dir stehen die Sekunden". After inviting J to ride my motorcycle when she stopped by Oslo on a work trip, I found out I could do better. After intuitively sensing the fear she was trying to hide, I gave her another break from life. Attention and a conversation with a man who enjoyed her company with bubbles and mussels to the sea breeze under the sun.
+The second hand stopped with her.
+“Doch der Abend wirft ein Tuch aufs Land”. Afterwards we went to the place for bubbles, attention and more break from the hard life. When she stretched her body and the time really came to kiss her, I laughed in a way that could only be understood as offensive. Self-destruction took over from
+#### p. 11
+passion and just an hour later I kissed her goodbye on the forehead like a sibling. The adventure was over and the night on dark roads awaited. The evening cloth over the world had already been thrown.
+In a normal world, I would have married such a woman, but my world was already on fire.
+"Ohne dich zähl ich die Stunden". I gave up on the world. It was the COVID epidemic when I started regularly life-threatening driving at night with a heavy motorcycle.
+Mostly with alcohol in my blood. After I was acting as co-judge in a pedophile case, the pain inside me became so intense that normal fear and pain thresholds disappeared.
+The beauty of the night, survival of mortal danger, the brutality and the encounter with the wild animals of the night drowned out the reasonable horror. In no way did I want to exterminate myself, on the other hand I appreciated life more for each surprising survival. The house keys were lost on a beach in the south, I didn't want to go home, I didn't know that the countdown in hours had begun.
+"Mit dir steh'n die Sekunden". In moments of mortal danger, when seconds stand still, one can be alone, but not lonely.
+The fourth time I smashed a helmet on the asphalt, I felt neither pain nor noise. At first I was hyperfocused on
+#### p. 12
+how to stop, because I was skidding at a sufficiently high speed, head first into the roadway. After stopping I called my daughters and their mother to tell them I had flipped my bike. Finally, I took a break while a veterinarian saved my life.
+She used her blouse to slow the bleeding enough for the ambulance to get me to the emergency room in time. I know this because she got the money back for her blouse on my insurance. Consciousness disappeared; with you, seconds stand still.
+But I have skipped some stories.
+#### p. 13
+## Spring 26, MIR
+Read at someone else's book launch, open mic
+#### p. 14
 ### 200 km/h, and beyond
 🎵 [Battle Without Honor or Humanity; HOTEI](https://aigap.no/mbwhoh)
 When riding motorcycle at top speed through night, you are visible and audible. It is a secret that the rider has a state of absolute, liberating silence.
 Your body enters a state of hyperfocus driven by fear of annihilation. Senses dull, impressions leave after minutes of madness.
 Deafening, monotonous roar of wind against your helmet fades first. Next, any conscious reflection on movements, curves, scenery, wildlife, traffic, and lights disappears. Your existence dissolves into routine motions and actions, patterns and vibrations. Details slip away from every sense.
-#### p. 9
+#### p. 15
 Finally bodily pain and tension vanish. There is no room for strain. Energy is conserved, and breathing shifts downward towards calm, deep rhythm from the belly. Shoulders drop, pain and your brains exhaustion gets filtered out. You enter a hypnotic state that surpasse sitting in lotus position or using drugs.
 All psychological troubles become irrelevant, pain too.
 Ultimate silence lies at heart of a deafening roar, sound audible from afar, unheard when you are sitting where the noise originates. You do not need Freud nor Jung; you are healed. Or die.
