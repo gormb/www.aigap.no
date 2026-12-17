@@ -5,8 +5,11 @@
   function open(id){const module=list.find(x=>x.id===id);if(!module)return;EH.state.active=id;buildNav();stage.innerHTML=module.render();try{module.mount(stage);}catch(err){console.error(`Module ${id} failed`,err);stage.innerHTML=`<div class="empty-state"><b>Module UI error</b><p>${EH.safe(err.message||err)}</p></div>`;}}
   document.querySelector('#roadmap-line').innerHTML=roadmap.map(r=>`<div class="roadmap-step"><small>STEP ${r[0]}</small><b>${r[1]}</b><span>${r[2]}</span></div>`).join('');
   const seed=document.querySelector('#global-seed');
+  const level=document.querySelector('#global-level');
   seed.value=EH.state.seed;
+  level.value=EH.state.activeLevel;
   document.querySelectorAll('[data-meta]').forEach(b=>{b.classList.toggle('selected',b.dataset.meta===EH.state.activeMeta);b.addEventListener('click',()=>{EH.state.activeMeta=b.dataset.meta;EH.state.selected=`${b.dataset.meta}:0`;EH.state.destination=`${b.dataset.meta}:${Math.max(0,HAT_METATILES[b.dataset.meta].children.length-1)}`;EH.state.route=[];document.querySelectorAll('[data-meta]').forEach(x=>x.classList.toggle('selected',x===b));open(EH.state.active);});});
+  level.addEventListener('change',()=>{EH.state.activeLevel=Number(level.value);open(EH.state.active);});
   seed.addEventListener('change',()=>{const value=Math.max(0,Math.min(999999,Number(seed.value)||0));EH.state.seed=value;seed.value=value;open(EH.state.active);});
   document.querySelector('#random-seed').addEventListener('click',()=>{EH.state.seed=Math.floor(Math.random()*1000000);seed.value=EH.state.seed;open(EH.state.active);});
   window.addEventListener('resize',()=>{clearTimeout(window.__ehResizeTimer);window.__ehResizeTimer=setTimeout(()=>open(EH.state.active),120);});

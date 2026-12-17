@@ -10,6 +10,9 @@
   <script defer src="js/core.js"></script>
   <script defer src="js/hat-shape.js"></script>
   <script defer src="js/geometry.js"></script>
+  <script defer src="js/generation.js"></script>
+  <script defer src="js/spectre.js"></script>
+  <script defer src="js/hierarchy.js"></script>
   <script defer src="js/adjacency.js"></script>
   <script defer src="js/coordinates.js"></script>
   <script defer src="js/navigation.js"></script>
@@ -44,7 +47,8 @@
       </div>
       <div class="global-controls">
         <div class="global-control meta-control"><span>INSPECT</span><div class="segmented" id="global-meta"><button data-meta="H" class="selected">H</button><button data-meta="T">T</button><button data-meta="P">P</button><button data-meta="F">F</button></div></div>
-        <label class="global-control seed-control"><span>DETERMINISTIC SEED</span><input id="global-seed" type="number" min="0" max="999999" value="27"></label>
+        <label class="global-control"><span>VIEW LEVEL</span><select id="global-level"><option value="0">Hat</option><option value="1" selected>Metatile</option><option value="2">1-supertile</option><option value="3">2-supertile</option><option value="4">3-supertile</option></select></label>
+        <label class="global-control seed-control"><span>DETERMINISTIC SEED</span><input id="global-seed" type="number" min="0" max="999999" value="0"></label>
         <button class="small-button" id="random-seed">New seed ↻</button>
         <span class="global-hint">H/T/P/F are metatiles; higher recursive levels are n-supertiles</span>
       </div>

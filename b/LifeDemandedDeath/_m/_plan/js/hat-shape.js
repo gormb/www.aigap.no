@@ -33,10 +33,10 @@
   const pA=[.5,0,1.5,0,.5,h],pB=multiply(translate(0,2*h),multiply([.5,h,0,-h,.5,0],scale(.5,.5)));
   const fA=[.5,0,1.5,0,.5,h],fB=multiply(translate(0,2*h),multiply([.5,h,0,-h,.5,0],scale(.5,.5)));
   const base={
-    H:{type:'H',level:0,outline:H,children:[{type:'H',matrix:hA},{type:'H',matrix:hB},{type:'H',matrix:hC},{type:'H1',matrix:hD}]},
-    T:{type:'T',level:0,outline:T,children:[{type:'T',matrix:[.5,0,.5,0,.5,h]}]},
-    P:{type:'P',level:0,outline:P,children:[{type:'P',matrix:pA},{type:'P',matrix:pB}]},
-    F:{type:'F',level:0,outline:F,children:[{type:'F',matrix:fA},{type:'F',matrix:fB}]}
+    H:{type:'H',level:0,outline:H,children:[{type:'Hat',matrix:hA},{type:'Hat',matrix:hB},{type:'Hat',matrix:hC},{type:'Hat',matrix:hD}]},
+    T:{type:'T',level:0,outline:T,children:[{type:'Hat',matrix:[.5,0,.5,0,.5,h]}]},
+    P:{type:'P',level:0,outline:P,children:[{type:'Hat',matrix:pA},{type:'Hat',matrix:pB}]},
+    F:{type:'F',level:0,outline:F,children:[{type:'Hat',matrix:fA},{type:'Hat',matrix:fB}]}
   };
 
   function constructPatch(source){
@@ -74,9 +74,15 @@
     meta.children.forEach((child,i)=>out.push(...leafHats(child.definition,multiply(parentMatrix,child.matrix),[...path,i])));
     return out;
   }
+  function centerChildren(meta){
+    const hats=leafHats(meta),centers=hats.map(hat=>{const poly=points.map(p=>apply(hat.matrix,p));return poly.reduce((a,p)=>({x:a.x+p.x/poly.length,y:a.y+p.y/poly.length}),{x:0,y:0});}),mean=centers.reduce((a,p)=>({x:a.x+p.x/centers.length,y:a.y+p.y/centers.length}),{x:0,y:0});
+    const records=meta.children.map((child,index)=>{const sourceIndex=child.sourceIndex??index,childHats=child.definition?leafHats(child.definition,child.matrix):[{matrix:child.matrix}],childCenters=childHats.map(hat=>{const poly=points.map(p=>apply(hat.matrix,p));return poly.reduce((a,p)=>({x:a.x+p.x/poly.length,y:a.y+p.y/poly.length}),{x:0,y:0});}),center=childCenters.reduce((a,p)=>({x:a.x+p.x/childCenters.length,y:a.y+p.y/childCenters.length}),{x:0,y:0});return{child:{...child,sourceIndex},distance:(center.x-mean.x)**2+(center.y-mean.y)**2,sourceIndex};});
+    records.sort((a,b)=>a.distance-b.distance||b.sourceIndex-a.sourceIndex);meta.children=records.map((r,slot)=>({...r.child,slot}));
+  }
   function mainHatFor(meta){const hats=leafHats(meta).map(hat=>{const polygon=points.map(p=>apply(hat.matrix,p)),center=polygon.reduce((s,p)=>({x:s.x+p.x/polygon.length,y:s.y+p.y/polygon.length}),{x:0,y:0});return{...hat,center};});const mean=hats.reduce((s,x)=>({x:s.x+x.center.x/hats.length,y:s.y+x.center.y/hats.length}),{x:0,y:0});let best;for(const hat of hats){const distance=(hat.center.x-mean.x)**2+(hat.center.y-mean.y)**2;if(!best||distance<best.distance)best={path:hat.path,center:hat.center,distance};}return{...best,meanCenter:mean};}
-  const levels=[base];for(let n=1;n<=2;n++)levels.push(nextSuperSet(levels[n-1],n));
-  for(const level of levels)for(const meta of Object.values(level))meta.mainHat=mainHatFor(meta);
+  const levels=[base];
+  for(const level of levels)for(const meta of Object.values(level)){centerChildren(meta);meta.mainHat=mainHatFor(meta);}
+  for(let n=1;n<=3;n++){const level=nextSuperSet(levels[n-1],n);for(const meta of Object.values(level)){centerChildren(meta);meta.mainHat=mainHatFor(meta);}levels.push(level);}
   window.HAT_METATILES=base;
   window.HAT_SUPERTILE_LEVELS=levels;
   window.HAT_SUPERTILES=levels[1];

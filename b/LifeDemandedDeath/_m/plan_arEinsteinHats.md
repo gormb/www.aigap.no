@@ -20,6 +20,28 @@
 * **No per-pixel edge loops:** Pre-bake hat silhouettes, kite masks, or SDFs into textures/masks rather than evaluating 13 edges per pixel in HLSL/material graphs.
 * **Decoupled geometry and fill:** Keep 24-variant orientation/chirality separate from surface fills (textures, noise/patterns, or programmatically generated maps) so memory and Wasm/pak sizes stay small.
 * **LOD-friendly:** Pair with screen-size/LOD gating in C++/Wasm so distant or sub-pixel clusters do not over-expand or waste fragment cycles.
+* **Exact hierarchical core:** Hierarchy addresses use mixed-radix `uint64_t` encoding and all CPU-side tiling geometry uses lossless exact integer lattice coordinates; floats appear only at the Unreal conversion boundaries.
+
+## Optional Spectre Output Backend
+
+The Spectre is a separate output path from the Hat H/T/P/F hierarchy. Do not treat it as a Hat polygon with a cosmetic outline change, and do not apply the H/T/P/F substitution rules to Spectre tiles.
+
+### Conversion and generation stages
+
+1. **Keep the Hat-family canonical model.** Store the Hat's 13-sided polygon and its underlying `Tile(a,b)` edge-family representation separately. The Hat is `Tile(1, sqrt(3))`; it is not already the Spectre.
+2. **Construct the equilateral intermediate.** Build `Tile(1,1)` from the canonical 14-edge boundary representation, including its collinear split vertex. Change the two edge-length classes according to the published Hat/turtle continuum construction; preserve the vertex and edge correspondence instead of applying an arbitrary uniform scale to the Hat.
+3. **Apply a Spectre edge rule.** Replace the 14 unit edges of `Tile(1,1)` with oriented copies of a selected smooth, non-straight curve. The published construction alternates the curve orientation at the two alternating vertex-angle classes (multiples of 90 degrees and multiples of 120 degrees). Reject curves that self-intersect or fail to produce a topological disk. Preserve the 14 distinguished vertices as tiling vertices.
+4. **Switch to the Spectre substitution grammar.** Use two parent kinds: one Spectre (`S`) and the two-Spectre Mystic compound (`M`). The published substitutions are `S -> M + 7 S` and `M -> M + 6 S` (nine and eight individual Spectres respectively when the two Spectres in each Mystic are counted). These are new rules with four key boundary points; they are not H/T/P/F children or H/T/P/F metatiles.
+5. **Generate placement from key points.** Carry the four key points on each Spectre/Mystic parent through substitution. Place the closed chain of neighboring Spectres and Mystics by matching shared key points and their required orientations, then derive the next cluster's four key points. Do not infer a single scale factor or construct higher nodes by uniformly scaling a prior outline: the paper notes these cluster rules are not rigid motions plus uniform scaling.
+6. **Validate the output correspondence.** Check non-overlap and boundary closure; confirm the curved-edge patch has the same tiling vertices as its `Tile(1,1)` proxy; and confirm the resulting tilings correspond to chiral `Tile(1,1)` tilings. A Spectre tiling is strictly chiral: allowing reflections does not introduce mixed-handed tilings.
+
+### Hierarchy and size trade-off
+
+The Spectre grammar has **two substitution parent kinds** (`S` and `M`) compared with the Hat grammar's four (`H`, `T`, `P`, `F`). This reduces the number of parent categories the Spectre backend must represent. It does **not** establish fewer individual tile instances or fewer hierarchy generations: the two substitutions produce different child counts, and the Spectre cluster shapes are not related by one uniform scale. Keep separate type tags, substitution tables, key-point data, and hierarchy-ID encoding for Spectre/Mystic; the existing H/T/P/F 2-bit root type cannot identify them safely.
+
+For rendering, use the `Tile(1,1)` polygon as the topological placement proxy and apply the chosen curved edge profile at the mesh boundary. This keeps hierarchy lookup and shared-vertex checks on a finite canonical representation while allowing the displayed Spectre edge to be curved. The curve/profile identifier and chirality orientation belong in the tile instance data.
+
+**Primary sources:** [Smith, Myers, Kaplan & Goodman-Strauss, *A chiral aperiodic monotile*, especially Sections 2 and Appendix A](https://arxiv.org/abs/2305.17743); [the authors' Spectre resources and source-code link](https://cs.uwaterloo.ca/~csk/spectre/). The Hat-family edge continuum is introduced in [*An aperiodic monotile*](https://arxiv.org/abs/2303.10798).
 
 ---
 
@@ -168,6 +190,8 @@ Configure the Unreal actor/component and material to pass compact per-instance a
 
 This section is the authoritative C++ design for hierarchy identity and tiling geometry. It replaces the earlier fixed-bit-field sketches. All tiling logic uses integer arithmetic only. Floating point appears only at two engine boundaries: `ExactToWorldFTransform` (exact -> Unreal) and `WorldToExactLattice` (Unreal query -> quantized exact grid point).
 
+The snippets assume `<cstdint>`, `<cassert>`, `<cmath>`, `<cfloat>`, `<limits>`, `<optional>`, and `<boost/multiprecision/cpp_int.hpp>` (`boost::multiprecision::int256_t`).
+
 ### 1. Shared H/T/P/F type and radices
 
 `ESupertileType` is the 2-bit H/T/P/F type code shared by both metatiles and supertiles: at level 1 it is the metatile type, and at level 2 and above it is the supertile type. Hat is not an H/T/P/F type; it is the level-0 child selected by a metatile's radix.
@@ -218,7 +242,12 @@ constexpr uint32_t RadixForParent(ESupertileType ParentType, int32_t ParentLevel
 A validated substitution table must supply the children in a fixed slot order `0 .. Radix-1`:
 
 ```cpp
-struct ExactLatticeVec2; // defined in Section 3
+struct ExactLatticeVec2
+{
+    int64_t hx, kx, hy, ky;
+    // x = (hx + kx*sqrt(3)) / 2
+    // y = (hy + ky*sqrt(3)) / 2
+};
 
 struct FExactChildPlacement
 {
@@ -248,12 +277,12 @@ bits [7:3]    Depth       5 bits   number of encoded mixed-radix digits (0..31)
 bits [63:8]   Payload     56 bits  mixed-radix digits, root choice least-significant
 ```
 
-The payload is 56 bits (`MaxPayload = (1ULL << 56) - 1`). Two interpretations share this one representation:
+The payload is 56 bits (`MaxPayload = (1ULL << 56) - 1`). The single `bEndsAtHat` bit disambiguates a complete root-to-hat address from a partial root-to-node prefix (without it, a prefix ending at a metatile could be mistaken for a full leaf address with missing lower digits). Two interpretations share this one representation:
 
 - **Full leaf address:** root at hierarchy level `N >= 1`, `Depth = N`, `bEndsAtHat = 1`. The `N` digits select the child at each step from the root down to a hat at level 0. `EvaluateHierarchyToExact` accepts only full leaf addresses.
 - **Partial node address:** root at level `RootLevel` down to `TargetLevel >= 1`, `Depth = RootLevel - TargetLevel`, `bEndsAtHat = 0`. All steps are supertile->child steps (the last parent is at level 2 selecting a level-1 metatile). `Depth = 0` addresses the root node itself.
 
-The `Depth` limit is 31. The payload capacity is path-dependent because T contributes radix 1: a T step consumes zero payload bits. An all-H leaf path fits 17 digits in 56 bits (`4 * 10^16 = 40000000000000000`); mixed H/T/P/F paths fit 22+ levels, and T-heavy paths can use the full 31-level depth field with little or no payload. The encoder must reject overflow instead of wrapping, so every representable ID decodes with zero overflow.
+The `Depth` limit is 31. The payload capacity is path-dependent because T contributes radix 1: a T step consumes zero payload bits. An all-H leaf path fits 17 digits in 56 bits (`4 * 10^16 = 40000000000000000`); many mixed H/T/P/F paths fit 22+ levels depending on their radix product, and T-heavy paths can use the full 31-level depth field with little or no payload. The encoder must reject overflow instead of wrapping, so every representable ID decodes with zero overflow.
 
 #### Encoding and decoding order
 
@@ -297,11 +326,11 @@ This gives root-first slots without needing a type table for the lower levels, a
 ```cpp
 struct HatHierarchyId
 {
-    uint64_t raw = kInvalidRaw;
-
     static constexpr uint64_t kInvalidRaw = ~uint64_t(0);
     static constexpr uint32_t kPayloadBits = 56;
     static constexpr uint64_t kMaxPayload = (uint64_t(1) << kPayloadBits) - 1;
+
+    uint64_t raw = kInvalidRaw;
 
     constexpr ESupertileType RootType() const { return ESupertileType(raw & 0x3u); }
     constexpr bool bEndsAtHat() const { return ((raw >> 2) & 0x1u) != 0; }
@@ -321,16 +350,10 @@ struct HatHierarchyId
 
 ### 3. Exact lattice coordinates: half-step counts with a parity invariant
 
-All tile vertices, child origins, edge vectors, and polygon tests live in the ring `Z[zeta]`, `zeta = exp(i*pi/6) = sqrt(3)/2 + i/2`, which is closed under 30-degree rotation and reflection. It is represented losslessly by integer half-step counts:
+All tile vertices, child origins, edge vectors, and polygon tests live in the ring `Z[zeta]`, `zeta = exp(i*pi/6) = sqrt(3)/2 + i/2`, which is closed under 30-degree rotation and reflection. It is represented losslessly by the integer half-step counts of `ExactLatticeVec2` (defined above so that `FExactChildPlacement` can store it by value):
 
-```cpp
-struct ExactLatticeVec2
-{
-    int64_t hx, kx, hy, ky;
-    // x = (hx + kx*sqrt(3)) / 2
-    // y = (hy + ky*sqrt(3)) / 2
-};
-```
+- `x = (hx + kx*sqrt(3)) / 2`
+- `y = (hy + ky*sqrt(3)) / 2`
 
 A valid canonical coordinate must satisfy the parity invariant
 
@@ -356,17 +379,31 @@ inline ExactLatticeVec2 SubExact(const ExactLatticeVec2& A, const ExactLatticeVe
     return {A.hx - B.hx, A.kx - B.kx, A.hy - B.hy, A.ky - B.ky};
 }
 
-// All intermediates use Wide (boost::multiprecision::int256_t) or checked 128-bit
-// arithmetic so no int64 overflow can occur; division by 2 is exact by IsCanonical.
+using Wide = boost::multiprecision::int256_t;
+
+inline int64_t ToInt64Checked(const Wide& V)
+{
+    assert(V >= std::numeric_limits<int64_t>::min() &&
+           V <= std::numeric_limits<int64_t>::max());
+    // In production, replace assert with an error/overflow result instead of truncating.
+    return static_cast<int64_t>(V);
+}
+
+inline int64_t HalfExact(const Wide& N)
+{
+    assert(N % 2 == 0); // exact because IsCanonical(P) holds
+    return ToInt64Checked(N / 2);
+}
+
 inline ExactLatticeVec2 Rotate30Exact(const ExactLatticeVec2& P)
 {
     // cos(30) = sqrt(3)/2, sin(30) = 1/2.
     // Numerators are always even when IsCanonical(P) holds.
-    const int64_t N_hx = 3 * P.kx - P.hy;
-    const int64_t N_kx = P.hx - P.ky;
-    const int64_t N_hy = P.hx + 3 * P.ky;
-    const int64_t N_ky = P.kx + P.hy;
-    return {N_hx / 2, N_kx / 2, N_hy / 2, N_ky / 2};
+    const Wide N_hx = Wide(3) * P.kx - P.hy;
+    const Wide N_kx = Wide(P.hx) - P.ky;
+    const Wide N_hy = Wide(P.hx) + Wide(3) * P.ky;
+    const Wide N_ky = Wide(P.kx) + P.hy;
+    return {HalfExact(N_hx), HalfExact(N_kx), HalfExact(N_hy), HalfExact(N_ky)};
 }
 
 // Mirror across the Y axis: (x, y) -> (-x, y), matching the existing Variant>=12 convention.
@@ -419,8 +456,6 @@ B = U.hx*V.ky + U.kx*V.hy - U.hy*V.kx - U.ky*V.hx
 The positive denominator 4 is irrelevant to the sign. Use wide integers for `A` and `B`, then an exact sign test for `A + B*sqrt(3)`:
 
 ```cpp
-using Wide = boost::multiprecision::int256_t;
-
 inline int SignExact(Wide A, Wide B)
 {
     if (A == 0 && B == 0) return 0;
@@ -449,6 +484,10 @@ Every canonical polygon (Hat, H/T/P/F metatile, or supertile) is stored as exact
 ```cpp
 struct FExactTriangle { ExactLatticeVec2 A, B, C; };
 struct FExactPolygon { TArray<FExactTriangle> Triangles; };
+
+// Canonical exact polygons, generated/validated with the substitution data.
+const FExactPolygon& CanonicalHatPolygon();                              // level 0 hat (or kite sub-triangles)
+const FExactPolygon& CanonicalTilePolygon(int32_t Level, ESupertileType Type); // level 1 metatile, level >= 2 supertile
 
 inline bool ContainsExactCCW(const FExactTriangle& T, const ExactLatticeVec2& P)
 {
@@ -1580,7 +1619,7 @@ struct NeighbourLink {
     uint8_t sourceEdge;
     uint8_t targetEdge;
 
-    Vec2 originDisplacement;
+    ExactLatticeVec2 originDisplacement;
 
     uint8_t targetRotation;
     bool targetMirrored;
@@ -1592,17 +1631,17 @@ struct HierarchyNode {
     NodeId id;
 
     int level;
-    uint8_t type; // H, T, P, F (metatile/supertile type)
+    ESupertileType type; // H, T, P, F (metatile/supertile type)
 
-    Transform2D localTransform;
+    ExactLatticeTransform localTransform;
 
     std::vector<NeighbourLink> neighbours;
 };
 ```
 
-`originDisplacement` is the vector from the current node's origin to the neighbouring node's origin, expressed in the current node's coordinate frame.
+`originDisplacement` is the exact integer vector from the current node's origin to the neighbouring node's origin, expressed in the current node's canonical coordinate frame as an `ExactLatticeVec2`.
 
-The displacement is calculated from actual geometry, not estimated from population counts.
+The displacement is calculated from actual exact geometry, not estimated from population counts and never stored as a float.
 
 ## 3. Generate neighbour vectors recursively
 
@@ -1654,42 +1693,27 @@ For correctness, shared boundaries may consist of multiple segments. Store those
 
 ## 4. Coordinate representation
 
-Use exact coordinates internally wherever possible.
-
-The Einstein Hat tiling has a useful triangular-lattice representation.
-
-A point can be represented as:
+All internal coordinates use the exact `ExactLatticeVec2` representation from the architecture section:
 
 ```cpp
-struct ExactPoint {
-    Rational a;
-    Rational b;
+struct ExactLatticeVec2 {
+    int64_t hx, kx, hy, ky; // x=(hx+kx*sqrt(3))/2, y=(hy+ky*sqrt(3))/2
 };
 ```
 
-Representing the point as:
+The canonical parity invariant `hx == ky (mod 2)`, `hy == kx (mod 2)` is enforced. This is the ring `Z[zeta]`, `zeta = exp(i*pi/6)`, which is closed under 30-degree rotations and reflections. It replaces the earlier `ExactPoint { Rational a,b; }` sketch.
 
-\[
-z=a+b\omega,\qquad \omega=e^{i\pi/3}
-\]
-
-allows exact lattice arithmetic.
-
-Rotations and translations can be composed without accumulating ordinary floating-point errors.
-
-Convert to double-precision XY only when communicating with the game engine.
-
-This is particularly valuable at deep hierarchy levels.
+Exact addition, subtraction, variant rotation/reflection, variant composition, and exact `Q(sqrt(3))` cross-product signs are defined in the architecture section. Rotations and translations are composed with integer operations without accumulating floating-point error. Vector dot products and norm comparisons used for route scoring are likewise evaluated in `Q(sqrt(3))` with wide integers; only the final presentation transform or external query quantization uses `double`, at `ExactToWorldFTransform` / `WorldToExactLattice`.
 
 ## 5. Multiscale movement
 
-The character has a current hierarchy ID and a world-space destination.
+The character has a current hierarchy ID and an exact root-frame destination.
 
 ```cpp
 struct NavigationState {
-    HierarchyId current;
+    HatHierarchyId current;
 
-    ExactPoint position;
+    ExactLatticeVec2 position;
 
     int activeLevel;
 };
@@ -1698,7 +1722,7 @@ struct NavigationState {
 The destination is:
 
 ```cpp
-ExactPoint destination;
+ExactLatticeVec2 destination;
 ```
 
 Calculate the movement vector:
@@ -1743,7 +1767,7 @@ The main navigation procedure:
 ```cpp
 NavigationResult Navigate(
     NavigationState state,
-    ExactPoint destination)
+    ExactLatticeVec2 destination)
 {
     for (int level = MAX_LEVEL;
          level >= -1;
@@ -1772,8 +1796,8 @@ NavigationResult Navigate(
             state.current =
                 next.neighbourId;
 
-            state.position +=
-                next.originDisplacement;
+            state.position =
+                AddExact(state.position, next.originDisplacement);
         }
     }
 
@@ -1802,16 +1826,17 @@ Rather than always choosing a neighbour based on a greedy directional score, fir
 For example:
 
 ```cpp
-HierarchyId target20 =
-    WorldToHierarchy(destination, 20);
+// destination is already an exact root-frame ExactLatticeVec2.
+HatHierarchyId target20 =
+    ExactToHierarchyId(destination, RootLevel, RootType, 20);
 
-HierarchyId target19 =
-    WorldToHierarchy(destination, 19);
+HatHierarchyId target19 =
+    ExactToHierarchyId(destination, RootLevel, RootType, 19);
 
-HierarchyId target18 =
-    WorldToHierarchy(destination, 18);
+HatHierarchyId target18 =
+    ExactToHierarchyId(destination, RootLevel, RootType, 18);
 
-// Continue down to kite level.
+// Continue down to the leaf hat; kite-level sub-resolution uses the hat-local exact table.
 ```
 
 Then navigate towards the target node.
@@ -1965,7 +1990,7 @@ struct TransitionTemplate {
     uint8_t targetType;
     uint8_t targetOrientation;
 
-    ExactPoint displacement;
+    ExactLatticeVec2 displacement;
 };
 ```
 
@@ -1992,8 +2017,9 @@ The system should aim for:
 
 - No expansion of the entire tiling.
 - No iteration over all original hats during high-level navigation.
-- Exact or controlled-precision coordinate calculations.
-- Reuse of substitution templates.
+- Exact integer coordinate calculations with no floating-point drift.
+- Mixed-radix `HatHierarchyId` encoding with overflow checks and zero wraparound.
+- Reuse of substitution templates and precomputed exact child placements.
 - Lazy generation of deeper levels.
 - Cached neighbour vectors.
 - Route refinement only where necessary.
@@ -2090,11 +2116,11 @@ struct FTileNode
     int64 NodeId;
 
     int32 HierarchyLevel;
-    ETileType Type;
-    int32 Orientation;
+    ESupertileType Type;
+    uint8_t Orientation; // variant 0..23 relative to parent
 
-    FTransform LocalTransform;
-    FBox2D LocalBounds;
+    ExactLatticeVec2 RelativeOrigin; // exact placement in parent canonical frame
+    FExactPolygon LocalBoundary;     // exact triangulated polygon
 
     TArray<int64> ChildNodeIds;
 
@@ -2102,9 +2128,9 @@ struct FTileNode
 };
 ```
 
-`ETileType` should identify the applicable geometric type: H, T, P, or F. At level 1 this is the metatile type; at level 2 and above it is the corresponding supertile type.
+`ESupertileType` identifies the applicable H, T, P, or F type: at level 1 it is the metatile type; at level 2 and above it is the corresponding supertile type.
 
-The actual child count and child transforms are determined by the substitution rules, not by a fixed array size.
+The actual child count and child transforms are determined by the substitution rules, not by a fixed array size. The child count equals `RadixForParent(Type, HierarchyLevel)`: H=10, T=1, P=5, F=6 for a supertile parent and H=4, T=1, P=2, F=2 for a metatile parent. No floating-point transform is stored on the node; exact placement is reconstructed top-down by `EvaluateHierarchyToExact`.
 
 ### 3.3 Substitution data
 
@@ -2127,22 +2153,23 @@ Conceptual structure:
 ```cpp
 struct FChildPlacement
 {
-    ETileType ChildType;
-    int32 ChildOrientation;
-
-    FTransform2D RelativeTransform;
+    ESupertileType ChildType;
+    uint8_t RelativeVariant;          // 0..23: child orientation in parent frame
+    ExactLatticeVec2 OriginInParent;  // exact child origin in parent canonical frame
 };
 
 struct FSubstitutionRule
 {
-    ETileType ParentType;
+    ESupertileType ParentType;
     int32 ParentOrientation;
 
+    // Ordered by mixed-radix slot 0..RadixForParent(ParentType, ParentLevel)-1.
+    // Length is 10/1/5/6 for H/T/P/F supertiles and 4/1/2/2 for H/T/P/F metatiles.
     TArray<FChildPlacement> Children;
 };
 ```
 
-The exact data must come from a validated Einstein Hat substitution construction.
+The exact data must come from a validated Einstein Hat substitution construction. Slot order is part of the ID contract: changing the order changes every encoded `HatHierarchyId`.
 
 ### 3.4 Geometry representation
 
@@ -2157,9 +2184,9 @@ Each node (hat, metatile, or supertile) needs:
 
 Use a consistent winding order for polygon boundaries.
 
-Where the geometry permits it, retain exact or symbolic coordinates for construction and adjacency. Use floating-point transforms for rendering and runtime presentation.
+Represent all construction and adjacency coordinates as `ExactLatticeVec2` half-step integers with the parity invariant. Exact geometry is authoritative through the entire hierarchy and adjacency system; convert to `double` only at `ExactToWorldFTransform` for rendering/runtime presentation and at `WorldToExactLattice` for incoming world queries.
 
-Avoid allowing accumulated floating-point error to determine whether two edges match.
+Never allow accumulated floating-point error to determine whether two edges match; edge matching is exact integer endpoint/orientation equality.
 
 ## 4. Adjacency and neighbour system
 
@@ -2178,8 +2205,8 @@ struct FTileEdge
 
     int32 EdgeIndex;
 
-    FVector2D Start;
-    FVector2D End;
+    ExactLatticeVec2 Start;
+    ExactLatticeVec2 End;
 
     int64 NeighbourNodeId;
     int32 NeighbourEdgeIndex;
@@ -2188,7 +2215,7 @@ struct FTileEdge
 };
 ```
 
-The final implementation may use canonical edge identifiers instead of repeatedly comparing floating-point endpoints.
+Edges and endpoints are exact lattice vectors. Canonical edge identifiers may be used for fast lookup, but equality and orientation are always exact integer comparisons; no floating-point endpoint comparison is permitted.
 
 ### 4.2 Neighbour lookup
 
@@ -2228,7 +2255,7 @@ struct FNeighbourTransform
     int64 SourceNodeId;
     int64 DestinationNodeId;
 
-    FTransform2D RelativeTransform;
+    ExactLatticeTransform RelativeTransform; // exact translation + variant
 
     int32 SourceEdgeIndex;
     int32 DestinationEdgeIndex;
@@ -2257,21 +2284,13 @@ The navigation system must support:
 
 ### 5.2 Hierarchical identity
 
-A hierarchy location can be represented by a root identifier and a sequence of child selections.
+A hierarchy location is represented by the mixed-radix `HatHierarchyId` defined in the architecture section:
 
-Conceptually:
+- `RootType` (2 bits) and `Depth` (5 bits) plus the `bEndsAtHat` flag identify the root node type, path length, and whether the address is a full leaf address.
+- The 56-bit mixed-radix payload encodes the root-to-leaf child selections with parent-type radices H=10, T=1, P=5, F=6 (supertiles) and H=4, T=1, P=2, F=2 (metatile-to-hat).
+- `EvaluateHierarchyToExact` and `ExactToHierarchyId` provide the forward and inverse mappings.
 
-```cpp
-struct FHierarchyAddress
-{
-    int64 RootNodeId;
-    TArray<int32> ChildPath;
-};
-```
-
-This path identifies a node through the recursive substitution tree.
-
-A production implementation should also support stable node IDs and efficient lookup, so it does not need to traverse the entire tree for every query.
+A production implementation may also keep stable node IDs/cache keys derived from the exact `HatHierarchyId::raw` and spatial indices to avoid traversing the tree for every query.
 
 ### 5.3 World-to-hierarchy lookup
 
@@ -2280,18 +2299,21 @@ Provide:
 ```cpp
 bool FindHierarchyNodeAtPosition(
     const FVector2D& WorldPosition,
-    int32 TargetLevel,
-    FHierarchyAddress& OutAddress
+    double BaseScale,
+    int32_t RootLevel,
+    ESupertileType RootType,
+    int32_t TargetLevel,
+    HatHierarchyId& OutAddress
 );
 ```
 
 The lookup should:
 
-1. Find a suitable high-level region using a spatial index.
-2. Transform the position into the candidate region's local coordinates.
-3. Test containment against its actual child geometry.
-4. Descend through the hierarchy.
-5. Stop at the requested level or the finest available geometry.
+1. Quantize the Unreal query once at the boundary: `const ExactLatticeVec2 P = WorldToExactLattice(WorldPosition, BaseScale);`.
+2. Find a suitable high-level root region using a spatial index (exact bounds).
+3. Descend with `TryExactToHierarchyId(P, RootLevel, RootType, TargetLevel)`, which subtracts each child origin and applies the exact inverse child variant before testing the child's canonical exact polygon.
+4. Test containment with `CrossSignExact` / `ContainsExact` (zero epsilon).
+5. Stop at `TargetLevel` or the finest available geometry and return the mixed-radix `HatHierarchyId`.
 
 Use spatial indexing to avoid testing every tile.
 
@@ -2454,8 +2476,9 @@ Conceptually:
 ```cpp
 struct FLocalMovementDirection
 {
-    FVector2D Direction;
-    float AvailableDistance;
+    ExactLatticeVec2 Direction;        // exact direction derived from neighbour/edge geometry
+    ExactLatticeVec2 NeighbourOffset;  // exact centre/edge displacement
+    int64_t AvailableSteps;            // integer steps available along the local edge/chain
 
     int64 NeighbourNodeId;
     int32 SourceEdgeIndex;
@@ -2466,23 +2489,24 @@ The movement controller can combine valid local directions, subject to collision
 
 ### 7.3 Character state
 
-Track both world-space and hierarchy-space state.
+Track exact hierarchy-space state as the source of truth and Unreal presentation state only as a derived cache.
 
 ```cpp
 struct FTilingCharacterState
 {
-    FHierarchyAddress CurrentLocation;
+    HatHierarchyId CurrentLocation; // exact mixed-radix hierarchy address
 
+    ExactLatticeVec2 ExactLocalOffset; // exact offset inside the current leaf/local frame
+
+    // Presentation cache only; always produced through ExactToWorldFTransform.
     FVector WorldPosition;
     FRotator WorldOrientation;
-
-    FVector2D LocalPosition;
 
     TArray<FLocalMovementDirection> LocalDirections;
 };
 ```
 
-The local movement directions should be refreshed when the character enters a new relevant region or when nearby geometry changes.
+The local movement directions should be refreshed when the character enters a new relevant region or when nearby geometry changes. World-space cache values must never be fed back into containment, edge-crossing, or ID decisions; use exact local coordinates and `WorldToExactLattice` at the query boundary instead.
 
 ### 7.4 Root movement
 
@@ -2572,16 +2596,18 @@ Cache keys should include the relevant tile type, orientation, hierarchy level, 
 
 ### 8.3 Precision
 
-Use a consistent coordinate strategy.
+Use the exact lattice architecture throughout the CPU-side tiling system.
 
 Recommended approach:
 
-- Exact or symbolic geometry for substitution and edge matching wherever feasible.
-- Double-precision CPU calculations for large-scale world transforms where needed.
-- Camera-relative or local coordinates for GPU rendering.
-- Unreal's large-world coordinate facilities where appropriate.
+- `ExactLatticeVec2` (int64 half-step counts plus canonical parity invariant) is the only representation for tile vertices, child origins, translations, rotations/reflections, edge endpoints, and containment tests.
+- Variant transformations use exact integer rotation/reflection formulas; variants compose with the exact dihedral group. No `float`, `double`, `sin()`, or `cos()` appears in tiling math.
+- Geometry, adjacency, and inverse lookup use exact `Q(sqrt(3))` sign predicates with wide integers (`int256_t` or checked 128-bit intermediates), never epsilon tolerances.
+- `ExactToWorldFTransform` is the single exact-to-real boundary for GPU/Unreal presentation. Convert only the final leaf origin and orientation there; use the resulting `FTransform` values only as presentation data.
+- `WorldToExactLattice` is the incoming real-to-exact quantization boundary. It snaps a query to the nearest canonical kite-grid vertex and documents the discarded sub-vertex precision.
+- Use camera-relative or local coordinates for GPU rendering and Unreal's large-world coordinate facilities for presentation only.
 
-Avoid using ordinary single-precision world coordinates as the only source of truth for a very large hierarchical world.
+Never make single-precision or double-precision world coordinates the source of truth for hierarchy identity, containment, or adjacency.
 
 ## 9. WebAssembly and WebGPU target
 
@@ -2695,11 +2721,28 @@ Only after those results are validated should the project build its navigation v
 This avoids building the rendering and animation systems around an incorrect assumption about the underlying geometry.
 
 
-How to Keep Halves Exact Without Rounding
-Count half-steps directly as integers (h, k): If 1 step in your counter equals 0.5 (for h) or 0.5 * sqrt(3) (for k), then h = 3 means $\frac{3}{2} = 1.5$ with zero rounding—no division needed during addition, subtraction, or exact equality checks (h1 == h2 && k1 == k2).
-Watch the parity when multiplying/rotating: Because $\sqrt{3} \cdot \sqrt{3} = 3$, multiplying two expressions with half-$\sqrt{3}$ terms produces integer multiples of $\frac{3}{2}$ or $\frac{1}{4}$ if you aren't careful with denominators. Keeping the denominator fixed (e.g., half-units vs. quarter-units if needed) prevents accidental truncation.
-Convert once at the FTransform boundary: Only when building the float transform for UInstancedStaticMeshComponent do you scale into Unreal world units:
-float coord = (0.5f * h + 0.5f * k * Sqrt3) * BaseScale; (or precompute 0.5f * BaseScale and 0.5f * Sqrt3 * BaseScale).
+## How to Keep Halves Exact Without Rounding
 
-#Important note about coordinates:
-Remember this! Keep the number of halves and sqrt3 halves to keep the lossless precision. Either pack some ints or on a bit level to ensure this happens!
+The authoritative design is **C++ Architecture: Mixed-Radix IDs and Lossless Exact Coordinates** at the top of this document. The practical rules are:
+
+- **Store half-step counts as integers:** an `ExactLatticeVec2` stores `hx, kx, hy, ky` with
+  `x = (hx + kx*sqrt(3))/2` and `y = (hy + ky*sqrt(3))/2`.
+  Addition and subtraction are component-wise integer operations with zero rounding.
+
+- **Enforce the parity invariant:** a canonical point must satisfy
+  `hx == ky (mod 2)` and `hy == kx (mod 2)`. This is the ring `Z[zeta]`, `zeta = exp(i*pi/6)`, which is closed under all 30-degree rotations and reflections. Without the invariant the four integers would describe a dense non-discrete set, not a lattice.
+
+- **Use exact rotation/reflection formulas:** for `Rotate30Exact`,
+  `hx'=(3*kx-hy)/2`, `kx'=(hx-ky)/2`, `hy'=(hx+3*ky)/2`, `ky'=(kx+hy)/2`.
+  The parity invariant guarantees every numerator is even, so division by 2 is exact and never truncates. Because `sqrt(3)*sqrt(3)=3`, all `sqrt(3)` terms resolve to integers; no `float`, `double`, `sin()`, or `cos()` occurs. Variants compose with `ComposeVariant` (the exact D12 dihedral group).
+
+- **Derive, do not store, world positions:** `EvaluateHierarchyToExact(Id, OutPos, OutVariant)` walks the mixed-radix `HatHierarchyId` top-down and accumulates precomputed exact `OriginInParent` values rotated by the accumulated variant. `ExactToHierarchyId` performs the inverse top-down recognition with exact integer containment predicates (`CrossSignExact`, no epsilon).
+
+- **Pack the hierarchy as mixed radix, not fixed bit fields:** `HatHierarchyId::raw` stores 2-bit `RootType`, 1-bit `bEndsAtHat`, 5-bit `Depth` (number of digits), and a 56-bit mixed-radix payload. Supertile parent radices are H=10, T=1, P=5, F=6; metatile-to-hat radices are H=4, T=1, P=2, F=2. Encoding checks overflow; T multiplies by 1 and consumes zero payload bits.
+
+- **Convert only at the boundaries:** `ExactToWorldFTransform` is the only place where exact coordinates become real Unreal units:
+  `double X = (0.5*Pos.hx + 0.5*Pos.kx*Sqrt3) * BaseScale;`
+  `double Y = (0.5*Pos.hy + 0.5*Pos.ky*Sqrt3) * BaseScale;`
+  and the transform rotation is built from `Variant` (30-degree steps plus mirror state). `WorldToExactLattice` is the incoming real-to-exact quantization boundary: it snaps an Unreal query to the nearest canonical kite-grid vertex and returns exact integers. Neither boundary may feed rounded values back into hierarchy, adjacency, or containment logic.
+
+Remember: keep the half-step and half-sqrt3 counts as integers with the parity invariant, and keep all real arithmetic outside the tiling math.
