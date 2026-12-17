@@ -38,8 +38,8 @@ I became happier and happier, appreciating the little quirks Tove has when she a
 "I'm married," she said. I thought she was mine; doesn't matter. The door slammed shut; she was gone. It took two minutes before I ran out into the hallway and looked for her; I haven't seen her since.
 Time to hit the road again. Brønnøysund the day after tomorrow; might as well leave now. The dishes were still there two weeks later when I came home to Oslo.
 #### p. 7
-## Summer 26, MIR
-Gro Dahle-course
+## Summer 26, course
+Gro Dahle
 #### p. 8
 ### The old is no more
 🎵 [Ohne Dich; Rammstein](https://aigap.no/mod)

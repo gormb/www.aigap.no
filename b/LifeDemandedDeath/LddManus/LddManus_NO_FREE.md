@@ -37,8 +37,8 @@ Jeg ble gladere og gladere, satte pris på de små særhetene Tove har når hun 
 “Jeg er gift” sa hun. Trodde hun var min. Samma det. Døra smalt igjen, hun var borte. Det tok to minutter før jeg løp ut i gangen og så etter henne.
 Komme seg på veien igjen. Brønnøysund i overmorgen, kan like godt dra nå. Oppvasken var der da jeg kom tilbake til Oslo.
 #### p. 7
-## Sommer 26, MIR
-Gro Dahle-kurs
+## Sommer 26, kurs
+Gro Dahle
 #### p. 8
 ### Det gamle finnes ikke mer
 🎵 [Ohne Dich; Rammstein](https://aigap.no/mod)
