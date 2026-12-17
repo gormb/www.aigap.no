@@ -3,7 +3,6 @@
 #### p. 2
 ## Winter 26, MIR
 As tradition dictates, Svovelstikker arranges Open Mic at Mir scene every December.
-https://aigap.no/vrtn https://aigap.no/vtims
 #### p. 3
 ### Self-hating procrastinator
 🎵 [Time Is on My Side; The Rolling Stones](https://aigap.no/mtims)

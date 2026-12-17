@@ -3,7 +3,6 @@
 #### p. 2
 ## Vinter 26, MIR
 Tradisjonen tro arrangerer Svovelstikker Åpen mikrofon på Mir scene hver desember.
-https://aigap.no/vrtn https://aigap.no/vtims
 #### p. 3
 ### Selvhatende prokrastinerer
 🎵 [Time Is on My Side; The Rolling Stones](https://aigap.no/mtims)
