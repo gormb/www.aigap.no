@@ -108,23 +108,25 @@ Jeg lyktes nok med å finne det lille livet mange ganger uansett.
 #### p. 16
 ### MC til Middelhavet og en flamme
 🎵 [Wanted Dead or Alive; Bon Jovi](https://aigap.no/mwdoa)
-Tung MC. Det er desember 2022 og sesongen er slutt. Om det var trygt å kjøre eller ikke, vurderte jeg basert på om værmeldingen hadde vist kuldegrader i løpet av natten, nå var det ikke trygt lenger. Kjører man på is med tung mc glipper forhjulet og man deiser umiddelbart rett i bakken uten muligheter for å påvirke. Det var slik jeg ødela min første Ducati og min første hjelm.
-Jeg fant fram et europakart og så på hvor jeg kunne oppholde meg fra desember til mars der det var varmegrader, Italia sto høyt på listen.
+Tung MC. Det er desember 2022 og sesongen er slutt. Om det var trygt å kjøre eller ikke, vurderte jeg basert på om værmeldingen hadde vist kuldegrader i løpet av natten, nå var det ikke trygt lenger. Kjører man på is med tung mc glipper forhjulet og man deiser umiddelbart rett i bakken uten muligheter for å påvirke. Det var slik jeg hadde ødelagt min første Ducati og knust min første hjelm.
+Jeg fant fram et europakart og så etter hvor jeg kunne oppleve varmegrader fra desember til mars. Italia sto høyt på listen.
 "It's all the same, only the names will change". Jeg så på kartet; Middelhavet så bra ut, Italia, Spania, kanskje Marokko eller Tyrkia. Landet var uviktig, det som var viktig var flukten
 #### p. 17
 fra et Norge med isolasjon, kuldegrader og stillstand.
 Drivkraften var urokkelig. Alt er det samme, byer, mennesker og verdisyn. Det finnes mange forskjellige navn på friheten jeg søkte.
-Plutselig husket jeg min tidligere kjæreste og samboer fra første halvdel av 20-årene, “C”, som hadde flyttet til Alicante for å skrive bok om Francisco Franco. C er et herlig overbegavet vesen fra Oslo Vest som har vært en god venn fra jeg møtte henne, og vi har beholdt et vennskap etter at det ble slutt mellom oss. C er gøy.
-"Every day it seems we're wastin' away". Etter en uke på vinterlagring var tålmodigheten slutt; følelsen av å kaste bort verdifull tid drev meg til å handle. Å sitte fast i Oslo mens livet og verden brant med COVID-frykt og depresjon, var mer skadelig enn fysisk fare, folks meninger om meg, karriere eller penger. Hver dag i vinter-Oslo var en dag bortkastet.
-Jeg ringte C og spurte om jeg kunne ha base hos henne i Spania mens jeg kjørte MC langs Middelhavet denne vinteren? Hun svarte bekreftende og ønsket meg velkommen, losji var i boks.
+Plutselig husket jeg min tidligere kjæreste og samboer fra første halvdel av 20-årene, “C”, som hadde flyttet til Alicante for å skrive bok om Francisco Franco. C,  et herlig overbegavet vesen fra Oslo Vest, har vært god venn fra jeg møtte henne. Vi beholdt vennskapet etter at det ble slutt mellom oss. C er gøy.
+"Every day it seems we're wastin' away". Etter en uke med motorsykkelen på vinterlagring var tålmodigheten slutt.Følelsen av å kaste bort verdifull tid drev meg til å handle. Å sitte fast i et Oslo der livet og verden brant med COVID-frykt og depresjon, var mer skadelig enn fysisk fare. Folks meninger om deg, din karriere, makt eller kjøpekraft. Hver dag i vinter-Oslo var en dag bortkastet.
+Jeg ringte C. “Kan jeg ha base hos deg i Spania mens jeg kjører MC langs middelhavet?”. Hun svarte bekreftende og ønsket meg velkommen, losji var i boks.
 Igjen skulle jeg oppleve personligheten mellom C og meg selv.
 Personlighet finnes etter manges mening ikke i personer like viktig som mellom personer. C og jeg er kompatible, og kunne
 #### p. 18
 godt ha vært gift livet ut. Noen samhold er bygget på løgn eller urealistiske forhåpninger, men koblingen mellom oss var god og ekte, alt for god til å vare i en nullsumverden.
-"I'd drive all night just to get back home". Jeg har fornektet hjemmet mitt, mitt nye hjem var å være på reisefot, først symbolisert av Middelhavet med Alicante med besøk hos varme C og en ny start. Søvn og sikkerhet var ikke del av mitt nye hjem, de var illusjoner likevel. Jeg var vant til å kjøre hele natten, og veien var allerede mitt nye hjem.
-Så skulle det praktiske løses, snøen var kommet, og transport gjennom vinter-Europa på MC er hverken ukomplisert eller billig. Jeg bestemte meg for å ta Kiel-fergen så fort som mulig og kjøre gjennom kontinentet mens det var en lomme av plussgrader.
-Grunnet COVID var alle i direktoratet jeg fikk lønn fra påbudt hjemmekontor, og jeg så ikke noe behov for å fråtse i sannheten, den sannheten at mitt hyttekontor kom til å bli “langs middelhavet” en periode, det var ingen andres sak. Arbeidet med nasjonale utredninger hadde innsyn og arkivplikt og ingen sikkerhetsgrunn til at jeg måtte oppholde meg i Norge.
-Utarbeiding av fremtidens fellesløsninger for innbyggeres beste hadde ingen reell nytte av at jeg satt på norsk jord. Her trosset jeg byråkrati og fagforeningers klamme hender, det skulle vise seg å ikke lønne seg, men det er en annen sak.
+"I'd drive all night just to get back home". Jeg fornektet hjemmet mitt, mitt nye hjem var på reisefot. Først symbolisert av Middelhavet med Alicante med besøk hos varme C, deretter videre. Søvn og sikkerhet var ikke del av mitt nye hjem, de var illusjoner.Vant til å kjøre hele natten var veien mitt nye hjem.
+Så skulle det praktiske løses, snøen gjorde transport gjennom vinter-Europa på MC er enten komplisert eller dyrt. Jeg bestemte meg for å ta Kiel-fergen så fort som mulig og kjøre gjennom kontinentet mens det var en lomme av plussgrader.
+Grunnet COVID var alle i direktoratet jeg fikk lønn fra påbudt hjemmekontor, og jeg så ikke noe behov for å fråtse i sannheten.
+Den sannheten at mitt hyttekontor kom til å bli “langs middelhavet” en periode. Det var ingen andres sak. Arbeid med nasjonale utredninger hadde innsyn og arkivplikt og ingen sskjemingsbehoc som tilsa at jeg burde oppholde meg i Norge.
+Utarbeiding av fremtidens fellesløsninger for innbyggeres beste hadde ingen reell nytte av at jeg satt på norsk jord.
+Her trosset jeg byråkrati og fagforeningers klamme hender, det skulle vise seg å ikke lønne seg, men det er en annen sak.
 #### p. 19
 Jeg planla tre ruter gjennom Europa, den optimistiske, den vakre og den realistiske.
 Optimistisk rute innebar høy hastighet over lang tid, vakker rute maksimerte opplevelser og kjøreglede mens realistisk rute tok høyde for værforandringer og utmattelse. Alle tre rutene ble “prosjektert” med kalenderoppføringer, kartreferanser og lenker til værmeldinger mellom Kiel og Alicante. Så var det bare å vente på første fergetransport etter lock-down, det skulle vise seg å ta ukevis, men 3. januar var jeg på vei! MC ble flyttet til Oslo kai med kranbil, den første av tre kranbilturer for eventyret.
@@ -155,7 +157,7 @@ Luksusen med å lege den ekstreme utmattelsen for kroppen og nervesystemet kom f
 "The people I meet always go their separate ways".
 Motorsykkelen sikret mikrorelasjoner, midlertidige; jeg var forpliktet til veien, faren og farten. Opplevelsen av Frankrike ble dårligere og dårligere jo nærmere jeg kom Spania, noe som gav voldsom kontrast til ferieparadiset San Sebastian, en oase rett innenfor grensen til Spania. Jeg hadde passert J, min ukrainske kjærlighetsinteresse i Sør-Frankrike uten å rikke på gassen, adrenalinet var altoppslukende og jeg var på vei til C. Hadde jeg visst at jeg bare var noen timers villmannskjøring unna Alicante hadde jeg fortsatt, men fordi jeg antok at veiene var like farlig i Spania som i Norge stoppet jeg og nøt paradiset noen timer. I det fasjonable strøket rundt stranden i San Sebastian fikk jeg
 #### p. 24
-oppleve et måltid sammen med to fargede overklassedamer jeg møtte i køen. Maten var preget av ekstraordinære råvarer, men samtalen bare om shopping og klær. Jeg gledet meg allerede til landeveien og dro til hotellet for å snakke med J. Folkene jeg møter går alltid hver til sitt.
+oppleve et måltid sammen med to fargede overklassedamer jeg møtte i køen. Maten var preget av ekstraordinære råvarer, men samtalen bare om shopping og klær. Jeg gledet meg allerede til landeveien og dro til hotellet for å snakke med Anna. Folkene jeg møter går alltid hver til sitt.
 "I still drive, dead or alive". På veiene i Tyskland, Frankrike og Spania kunne man for det meste ligge på toppfart med motorsykkelen. Nedstenging grunnet COVID, lite trafikk og lite synlig politi, la rammer for kjøring som ellers hadde blitt stoppet. Gjennom andre land gikk det litt langsommere, så det ble ikke toppfart hele veien. Gjennomsnittshastigheten ble derfor, ifølge kartapplikasjonen, 170 km/t for hele strekningen fra Kiel til Alicante. Inkludert omveier 3400 km gjennomført med 20 timer aktiv kjøring og 15-20 stopp for å fylle bensin.
 Den forholdsvis høye hastigheten får meg fortsatt noen ganger til å gråte av skam, da jeg har barn som fortjener at jeg i det minste holder meg i live. Før erkjennelsen av faren, og lenge før skammen, fortsatte jeg. Den eneste sannheten var bevegelsen.
 Uansett utfall, overlevelse eller død, var jeg drevet til å fortsette ferden. Jeg kjører fortsatt, men endelig mer levende enn død.
@@ -911,7 +913,7 @@ Gamle veier dør eller vi dør med dem.
 ### Blanke ark
 🎵 [Little Wing; Jimi Hendrix](https://aigap.no/mlw)
 Da jeg våknet, hadde jeg fått plass. Plass til å puste, plass til å se. Koma hadde ryddet vekk en del av det gamle livet, den tunge, selvødeleggende fortiden, og gitt rom for et helt nytt liv med helt nye muligheter. Forstanden døde, jeg hadde på en måte utryddet meg selv, men et tomrom var skapt for å bygge et helt nytt liv. Morfin og Delir.
-Jeg var hennes første pasient på det elitistiske rikshospitalet, der hun fortalte meg om turene hun ville ta i fjellet. Jeg fortalte om min planlagt til Pyreneene med Julia.
+Jeg var hennes første pasient på det elitistiske rikshospitalet, der hun fortalte meg om turene hun ville ta i fjellet. Jeg fortalte om min planlagt til Pyreneene med Anna.
 Jeg overtalte henne til å dra på Ramsteinkonsert, derfor husket hun meg og det vi hadde delt godt, to år senere på kontroll.
 Året etter fikk jeg nummeret hennes, men ikke. Eventyret var ikke lenger hennes virkelighet. Det er greit.
 #### p. 140

@@ -108,8 +108,8 @@ Jeg lyktes nok med å finne det lille livet mange ganger uansett.
 #### p. 16
 ### MC til Middelhavet og en flamme
 🎵 [Wanted Dead or Alive; Bon Jovi](https://aigap.no/mwdoa)
-Tung MC. Det er desember 2022 og sesongen er slutt. Om det var trygt å kjøre eller ikke, vurderte jeg basert på om værmeldingen hadde vist kuldegrader i løpet av natten, nå var det ikke trygt lenger. Kjører man på is med tung mc glipper forhjulet og man deiser umiddelbart rett i bakken uten muligheter for å påvirke. Det var slik jeg ødela min første Ducati og min første hjelm.
-Jeg fant fram et europakart og så på hvor jeg kunne oppholde meg fra desember til mars der det var varmegrader, Italia sto høyt på listen.
+Tung MC. Det er desember 2022 og sesongen er slutt. Om det var trygt å kjøre eller ikke, vurderte jeg basert på om værmeldingen hadde vist kuldegrader i løpet av natten, nå var det ikke trygt lenger. Kjører man på is med tung mc glipper forhjulet og man deiser umiddelbart rett i bakken uten muligheter for å påvirke. Det var slik jeg hadde ødelagt min første Ducati og knust min første hjelm.
+Jeg fant fram et europakart og så etter hvor jeg kunne oppleve varmegrader fra desember til mars. Italia sto høyt på listen.
 "It's all the same, only the names will change". Jeg så på kartet; Middelhavet så bra ut, Italia, Spania, kanskje Marokko eller Tyrkia. Landet var uviktig, det som var viktig var flukten
 #### p. 17
 fra et Norge med isolasjon, kuldegrader og stillstand.
@@ -645,7 +645,7 @@ Gamle veier dør eller vi dør med dem.
 ### Blanke ark
 🎵 [Little Wing; Jimi Hendrix](https://aigap.no/mlw)
 Da jeg våknet, hadde jeg fått plass. Plass til å puste, plass til å se. Koma hadde ryddet vekk en del av det gamle livet, den tunge, selvødeleggende fortiden, og gitt rom for et helt nytt liv med helt nye muligheter. Forstanden døde, jeg hadde på en måte utryddet meg selv, men et tomrom var skapt for å bygge et helt nytt liv. Morfin og Delir.
-Jeg var hennes første pasient på det elitistiske rikshospitalet, der hun fortalte meg om turene hun ville ta i fjellet. Jeg fortalte om min planlagt til Pyreneene med Julia.
+Jeg var hennes første pasient på det elitistiske rikshospitalet, der hun fortalte meg om turene hun ville ta i fjellet. Jeg fortalte om min planlagt til Pyreneene med Anna.
 Jeg overtalte henne til å dra på Ramsteinkonsert, derfor husket hun meg og det vi hadde delt godt, to år senere på kontroll.
 Året etter fikk jeg nummeret hennes, men ikke. Eventyret var ikke lenger hennes virkelighet. Det er greit.
 #### p. 140
