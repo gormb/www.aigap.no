@@ -256,6 +256,8 @@ const music={
             const a=document.createElement('a');
             a.className=right?'play right':'play';a.id=`${s.key}_${right?'r':'l'}`;a.dataset.u=s.url;a.dataset.mk=s.key;a.dataset.x=s.xl??.095;
             a.dataset.top=((top0+(s.y??s.fr)*b.view.height)/h)*100;a.style.setProperty('--top',a.dataset.top+'%');
+            const vx=s.link?s.xl+s.link.w:(s.xl??.095)+.36;
+            a.dataset.vx=(Math.min(.94,Math.max(0,vx))*100)+'%';
             a.href='#';a.textContent='\u266A';
             a.addEventListener('mousedown',ev=>{ev.preventDefault();ev.stopPropagation();music.Tgl(a);});
             a.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();});
@@ -278,10 +280,11 @@ const music={
                 const mk=a.dataset.mk||'',vk=music.VideoKey(mk),vu=vk&&music.Redir&&music.Redir[vk.toLowerCase()];
                 if(!vu)continue;
                 const v=document.createElement('a');
-                v.className='vplay'+(right?' right':'');v.id=`${mk}_v_${right?'r':'l'}`;v.href='#';
+                v.className='vplay';v.id=`${mk}_v_${right?'r':'l'}`;v.href='#';
                 v.dataset.u=map[mk]||a.dataset.u||a.href;v.dataset.v=vu;v.dataset.mk=mk;v.dataset.x=a.dataset.x;v.dataset.top=a.dataset.top;
-                v.style.setProperty('--top',a.dataset.top+'%'); // CSS puts it straight under the note
-                v.title='Other media';v.setAttribute('aria-label','Other media');v.textContent='\u{1F4FA}';
+                v.style.setProperty('--top',a.dataset.top+'%');
+                v.style.setProperty('--vx',a.dataset.vx||'45%'); // right of the printed URL
+                v.title='Other media';v.setAttribute('aria-label','Other media');v.textContent='\u221E';
                 v.addEventListener('mousedown',ev=>{ev.preventDefault();ev.stopPropagation();music.Media(v);});
                 v.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();});
                 box.appendChild(v);

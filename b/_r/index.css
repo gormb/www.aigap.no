@@ -32,11 +32,11 @@ button { font-size:var(--fsMenu); padding:var(--padMenu);}
 #_dExport { position:fixed;inset:0;overflow:auto;background:#fff;}
 .qr { width:var(--qrWidth);}
 #_dPlay{position:absolute;inset:0;z-index:3;pointer-events:none;
-    a.play,a.vplay{position:absolute;left:calc(var(--fsMenu) + 1vw);top:var(--top,0%);pointer-events:auto;display:block;
-        line-height:1;text-decoration:none;filter:grayscale(1);cursor:pointer;
-        &.right{left:auto;right:calc(var(--fsMenu) + 1vw)}}
-    a.play{font-size:calc(var(--fsMenu)*.55);color:#555;transform:translateY(-50%)}
-    a.vplay{font-size:calc(var(--fsMenu)*.5);top:calc(var(--top,0%) + .6em);z-index:1}
+    a.play,a.vplay{position:absolute;top:var(--top,0%);pointer-events:auto;display:block;
+        line-height:1;text-decoration:none;filter:grayscale(1);cursor:pointer;transform:translateY(-50%)}
+    a.play{left:5.8vw;font-size:2.6vw;color:#555;
+        &.right{left:auto;right:5.8vw}}
+    a.vplay{left:calc(var(--vx,45%) + .15em);top:calc(var(--top,0%) + .06em);font-size:5.4vw;z-index:1}
     a.mlink{position:absolute;left:var(--lx);top:var(--ly);width:var(--lw);height:var(--lh);pointer-events:auto;display:block;border-radius:.2vw}
     a.mlink:hover{background:rgba(0,0,0,.06)}}
 #_spPlayer.onpage{position:absolute;left:var(--fx,9.5%);top:calc(var(--fy,0%) + var(--fsMenu)*.8 + 1vw);width:50vw;height:28.125vw;z-index:4;border:0;border-radius:1vw;background:#000;display:block;pointer-events:auto}
