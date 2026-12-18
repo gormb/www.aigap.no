@@ -1,90 +1,83 @@
 # Play_LifeDemandDeath — WASM on GitHub Pages
 
-KISS plan. Work is done in small steps; each step ends with something that runs.
+Short action plan for **UE 5.9 release** (installed at `C:\UE_5.9`, project `C:\doc\LifeDemandDeath\LifeDemandDeath.uproject`).
 
-**Facts on disk:**
-- Game project: `C:\doc\LifeDemandDeath\LifeDemandDeath.uproject` (module `LifeDemandDeath`; UE 5.9 at `C:\UE_5.9`; emsdk at `C:\emsdk`).
-- `Config\Wasm\WasmEngine.ini` starts with a stray `qwe` before `[/Script/Engine.RendererSettings]` — delete it.
-- `Play_LifeDemandDeath.bat` serves `_m\Wasm\` with `serve.py` and opens `index.html?ue-session=1`. `_m\Wasm\` does not exist yet.
-- `Build_LifeDemandDeath.cmd` uses `-skipbuild -installed`, archives to `Wasm_ASTC` (not `Wasm`), has no `-iostore`, and copies `Build_Overwrite\index.html` which is missing from `_m\Build_Overwrite` (only `wasm-br-worker.js` and `coi-serviceworker.js` are there).
-- **Manual handling (owner's):** `Build_LifeDemandDeath_Clean.cmd` deletes `Wasm_ASTC` + `Wasm_ASTC-Debug` before a clean build. Keep it in sync when output folder names change. Never remove or rewrite `REM`/`@REM` lines in the build `.cmd` files — they are the owner's manual switches. Any automated clean must go through a separate script, not by editing them out.
-- Working reference: `b\Ue\` (LddMin): `LddMin.cmd`, `publish_wasm.ps1`, `Build\Wasm\Template\wasm-*.js`, `LddMin_Pack\Wasm2\index.html`. Published `.wasm.gz` ≈ 26 MB (raw `.wasm` 140 MB > GitHub's 100 MB limit).
-- GitHub Pages: repo `gormb/www.aigap.no`, domain `aigap.no`, `.nojekyll` present, no custom headers, 100 MB per-file hard limit, no Git LFS.
+Two build files (keep it that way):
+- **Build:** `Build_LifeDemandDeath.cmd` (currently `-skipbuild -installed`, archives `Wasm_ASTC` to `_m`, copies `Build_Overwrite\*.js|html`).
+- **Clean:** `Build_LifeDemandDeath_Clean.cmd` (`rd /s /q Wasm_ASTC` + `Wasm_ASTC-Debug`; add `rd /s /q Wasm` when the publish folder exists).
+- **Play:** `Play_LifeDemandDeath.bat` serves `_m\Wasm\` and opens `index.html?ue-session=1`.
+- **Reference:** `b\Ue\` (LddMin) — `LddMin.cmd`, `publish_wasm.ps1`, `LddMin_Pack\Wasm2\index.html`, `wasm-*.js`, `wasm-gzshim.js`.
+- **Publish:** manual check-in to GitHub Pages via GitHub Desktop/web (for now).
 
-**Reality check (older iPhones):** UE 5.9 Wasm uses WebGPU. Apple only has WebGPU from iOS 26 / Safari 26, and every iOS browser is WebKit. So iOS ≤ 18 cannot run a stock UE 5.9 build. Ship iOS 26+ (Shipping build, Memory64 lowered) with a clear "needs iOS 26" message for older phones, and decide separately whether to add a non-UE fallback for older iPhones.
+**Old iPhones:** UE 5.9's Wasm renderer is WebGPU → iOS 26+. iOS ≤ 18 gets a clear "needs iOS 26" message.
 
 ---
 
-## Step 1 — Make UE build, bake and package
+## Step 0 — Configure and verify the project inside UE 5.9 (via Unreal Engine MCP)
 
-1. Fix `Config\Wasm\WasmEngine.ini`: remove `qwe`; keep `MobileDevices=Allow`, `RequiredTextureFeatures=`; start single-threaded (`DesktopThreadingMode=SingleThreaded`, `AndroidThreadingMode=SingleThreaded`, `IOSThreadingMode=SingleThreaded`) so GitHub Pages needs no COOP/COEP; set `bInjectIsolationHeaders=True` anyway as a safety net.
-2. Check prerequisites: `C:\emsdk\upstream\emscripten\emscripten-version.txt` must read `6.0.10`; `EMSDK` or `WASM_EMSDK_ROOT` must point at `C:\emsdk`. Restart the terminal after activating. MSVC + Python 3 needed.
-3. Run the build (compile → cook/bake → stage → pak/iostore → package → archive):
+Do this **first**, using the Unreal Engine MCP server (`http://localhost:8000/mcp`). Start the UE editor with the project and make sure the MCP server is up; if the tools cannot connect, nothing else here can be automated. *(At the time this step was added, the MCP endpoint refused connection — start it before running Step 0.)*
 
-```bat
-"C:\UE_5.9\Engine\Build\BatchFiles\RunUAT.bat" BuildCookRun ^
- -project="C:\doc\LifeDemandDeath\LifeDemandDeath.uproject" -noP4 ^
- -platform=Wasm -clientconfig=Shipping -serverconfig=Shipping -cookflavor=ASTC ^
- -build -cook -allmaps -stage -pak -iostore -package -nodebuginfo ^
- -archive -archivedirectory="C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_archive" ^
- -unattended -utf8output
-```
+Using the MCP toolsets (list/describe the available tools first and use those, not blind ini edits):
+1. **Inspect the project via MCP:** engine version, modules, plugins, maps, game modes, assets, current project settings. Confirm UE reports 5.9 release.
+2. **Configure content/maps via MCP:**
+   - Game default map + editor startup map = the LDD level(s) that ship; `GlobalDefaultGameMode` set; no missing map references.
+   - Trim plugins not needed for web (e.g. editor-only/AI tools), keep the module `LifeDemandDeath`.
+   - Set renderer options for the web/mobile renderer: no Lumen, no ray tracing, no virtual shadow maps, no Nanite; clean up content if any map/assets rely on them.
+3. **Configure Wasm platform settings via MCP** (Project Settings → Platforms → Wasm, persisted to `Platforms\Wasm\Config\WasmEngine.ini`):
+   - `PageTitle=LDD`, `AppShortName=LDD`, `MobileDevices=Allow`, `bInjectIsolationHeaders=True`.
+   - Single-threaded for first deploy: `DesktopThreadingMode=SingleThreaded`, `AndroidThreadingMode=SingleThreaded`, `IOSThreadingMode=SingleThreaded` (plain iframes + GitHub Pages without custom headers).
+   - Clear `RequiredTextureFeatures`, sensible `MinLogicalCpus`/`MinDeviceMemoryGB` (0 = don't block devices), `BrotliQualityRelease=0/5` as desired.
+   - Remove the stray `qwe` before `[/Script/Engine.RendererSettings]` in `Config\Wasm\WasmEngine.ini` (or make the MCP write fix it) so only the correct Wasm config applies.
+4. **Compile and run inside UE:**
+   - Build `LifeDemandDeathEditor Win64 Development` and the game target `LifeDemandDeath Wasm Shipping` (MCP build/compile tool or `Build.bat`), fix compile errors.
+   - Open the project in UE 5.9, play in editor/standalone: level loads, content renders, player controls work, no errors in the log.
+   - Only after it works in UE do the packaging steps below.
 
-- `-cook` is the bake: cooks maps/assets, translates shaders to WGSL (`ShaderArchive-*WEBGPU*`), ASTC textures, IoStore containers.
-- No `-skipbuild`, no `-installed` (project is built from source).
-- Output: `_m\_archive\Wasm\` (index.html, wasm-*.js, sw.js, `LifeDemandDeath\Binaries\Wasm\*.js|.wasm`, `LifeDemandDeath\Content\Paks\*.ucas|.utoc|.pak`, manifests). Keep `_archive` and `Wasm-Debug` out of git.
-- First build is slow (incremental afterwards). If emscripten/cook fails, fix that before step 2.
+## Step 1 — Fix the build command (`Build_LifeDemandDeath.cmd`, minimal line edits only)
+- Change `-skipbuild` → `-build`; remove `-installed`; add `-iostore -unattended -utf8output`.
+- Archive to `_m\_archive` instead of `_m`, so the raw `.wasm` never lands in the site folder.
+- Keep the three `copy` lines but remove `>nul` so missing files are visible; fix `Build_Overwrite\index.html` (currently missing — take LddMin's page and point it at LifeDemandDeath) or drop that copy line.
+- Prereqs already checked: `C:\emsdk` is 6.0.10, `EMSDK`/`WASM_EMSDK_ROOT` set, `C:\UE_5.9\Engine\Build\BatchFiles\RunUAT.bat` exists.
 
-## Step 2 — Redeploy cmd (build + bake + compress + publish)
+## Step 2 — Build once and run locally
+1. Run `Build_LifeDemandDeath_Clean.cmd`.
+2. Run `Build_LifeDemandDeath.cmd` (first cook 15+ min).
+3. Check `_m\_archive\Wasm\` has `index.html`, `wasm-*.js`, `sw.js`, `LifeDemandDeath\Binaries\Wasm\*.js|.wasm`, `LifeDemandDeath\Content\Paks\*.ucas|.utoc|.pak`, `wasm-manifest.json`, `wasm-cache.json`.
+4. Put it in `_m\Wasm\`, run `Play_LifeDemandDeath.bat`, confirm it starts in desktop Chrome.
 
-Create `Build_And_Publish.cmd` + adapted `publish_wasm.ps1`:
+## Step 3 — `publish_wasm.ps1` (compress + stage `_m\Wasm`)
+- Mirror `_m\_archive\Wasm` → `_m\Wasm` (`robocopy /MIR`); delete `Wasm-Debug`, `*.symbols`, `*.psym`, `*.lock`, `*.tmp`, `*.br`.
+- Gzip the `.wasm` to single-member `.wasm.gz`, then **delete the raw `.wasm`** (GitHub limit 100 MB/file; LddMin gz ≈ 26 MB vs 140 MB raw).
+- Copy `index.html` + all `wasm-*.js` (with `wasm-gzshim.js` **before** `wasm-loader.js`) + `sw.js` + manifest/icons.
+- Print size report; fail if any file ≥ 100 MB.
 
-- Modes: `full` (default: UAT build/cook/package + publish), `publish` (skip UAT, republish existing stage), `recook` (add `-AdditionalCookerOptions=-forcerecook`), `local` (publish then run `Play_LifeDemandDeath.bat`), `--push` (git add/commit/push `_m\Wasm` after gate passes).
-- Publish: robocopy `_archive\Wasm` → `_m\Wasm` /MIR; drop `Wasm-Debug`, `*.symbols`, `*.psym`, `*.lock`, `*.tmp`, `*.br`.
-- Compress: gzip `.wasm` to a single-member `.wasm.gz` (and other big text files if lazy), then delete raw `.wasm`. Reuse `wasm-gzshim.js` (`b\Ue\LddMin_Pack\Wasm2\wasm-gzshim.js`) on the page so the browser decodes `.gz`; load it before the loader. No file in `_m\Wasm` over 100 MB.
-- Page: reuse LddMin's proven `index.html` + `wasm-*.js` set, pointed at `LifeDemandDeath` (or copy the template into `Build\Wasm\Template\`). Fix `Build_Overwrite` (add `index.html` or drop the copy) and fail loudly if a copy source is missing.
-- Extend `.gitignore` for `_archive`, logs, raw `*.wasm`, `*.br`, `Wasm-Debug`.
-- End with a size report (top 10 files, compressed total).
-- `--push`: `git pull --rebase` first (tree was 1 behind), commit, push `main`.
+## Step 4 — `release_check.py` (before every check-in)
+Fails if:
+- any file in `_m\Wasm` ≥ 100 MB (warn ≥ 50 MB);
+- raw `*.wasm`, `*.br`, `*.symbols`, `*.psym`, `Wasm-Debug`, logs or `C:\` paths present;
+- required files/manifest entries missing or sha1/size mismatch;
+- `.gz` not a single valid gzip member, or `.wasm.gz` not starting with `\0asm`;
+- `index.html` references missing files, gzshim after loader, or not Shipping.
 
-## Step 3 — Test (no >100 MB, no incompatible device)
+## Step 5 — Test locally, then check in to GitHub Pages manually
+- Local: `Play_LifeDemandDeath.bat`; Chrome `?sw=0` and normal; no console errors; reaches ready state; canvas not black; phone sizes 852×393, 393×852, iPad 1024×768.
+- Copy `_m\Wasm` into the repo; verify no file > 100 MB; commit/push via GitHub Desktop/web.
+- Live `https://aigap.no/b/LifeDemandedDeath/Wasm/`: 200 for every file, correct MIME, `.nojekyll` works, range on containers 206, boots in Chrome.
+- Real devices: iPhone iOS 26+ Safari (landscape, Shipping), iPad, Android Chrome 121+, Mac, Windows. Older iPhone shows the "needs iOS 26" message.
 
-`tools\release_check.py` runs in the cmd before any commit; fails the build on:
-- Any file in `_m\Wasm` ≥ 100,000,000 bytes (or already tracked at ≥ 100 MB); warn ≥ 50 MB.
-- Raw `*.wasm`, `*.br`, `*.symbols`, `*.psym`, `Wasm-Debug`, `*.lock`, logs, build-machine paths in public files.
-- Missing required files (index.html, scripts, sw.js, binaries, Paks, wasm-manifest.json, wasm-cache.json); manifest sha1/size mismatch.
-- `.gz` not a single valid gzip member, or not decompressing to `\0asm` / valid JS/JSON.
-- `index.html` references missing files; `wasm-gzshim.js` not before loader; not Shipping; no absolute `C:\`/`file://` paths.
+## Step 6 — iframe prototype
+- Static `_m\proto\index.html` (+css/js) published at `.../proto/` with `proto/Wasm/`.
+- Buttons: **iPhone** 852×393 / 393×852, **iPad** 1024×768, **VR-set** 1280×720 (sizing simulation only; no WebXR), **Mac** 1440×900, **PC** 1920×1080.
+- Button sets iframe size, shows `W×H CSS px, DPR, aspect`; scale-to-fit via CSS `transform`, rotate, reload, background picker (solid/dark/checker/image/HTML behind).
+- One live iframe at a time (load on click); pass `?tier=forward`, `?debug=1`, `?sw=0` through.
+- Single-threaded = plain iframe. Test transparency over HTML; expect UE WebGPU canvas opaque → default rounded opaque frame over HTML and mark GO/NO-GO after testing.
 
-After push, check the live URL `https://aigap.no/b/LifeDemandedDeath/Wasm/`:
-- Every file 200, correct MIME, none >100 MB, `.nojekyll` working (underscore dirs served), HTTPS ok.
-- Byte range on a container returns `206` with `Content-Range` (if host returns 200 body, loader must handle it — verify).
-- Real boot in Chrome (Playwright or engine's `webrun.py`, `?sw=0` and cached); no console errors, reaches ready state, canvas not black.
-- Mobile emulation: iPhone landscape/portrait (393×852, 852×393), iPad (1024×768) — touch reaches canvas, correct aspect, no stretch.
-- Real devices: iPhone on iOS 26+ Safari (Shipping; home-screen too), iPad, Android Chrome 121+, Mac Safari/Chrome, Windows Chrome/Edge. Older iPhone (iOS ≤ 18) must show the branded "needs iOS 26" message, not hang/black screen. Update compat minimums from results.
+## Next actions
+1. **Step 0:** start UE + MCP, configure project via MCP, compile, run in UE.
+2. Step 1 + Step 2: fix cmd lines, Clean → Build → inspect `_m\_archive\Wasm`.
+3. Step 3 + Step 4: `publish_wasm.ps1` + `release_check.py` → `_m\Wasm` → run locally.
+4. Manual GitHub check-in → live URL + iPhone test.
+5. Step 6 prototype.
 
-## Step 4 — Prototype iframe harness
-
-Static page in `_m\proto\index.html` (+css/js), published at `https://aigap.no/b/LifeDemandedDeath/proto/` with the game under `proto/Wasm/` so one scope covers both.
-
-- Buttons: **iPhone** (852×393 landscape, 393×852 portrait), **iPad** (1024×768), **VR-set** (1280×720 sizing sim only; UE Wasm has no WebXR), **Mac** (1440×900), **PC** (1920×1080). Each button sets iframe CSS width/height and shows `W×H CSS px, DPR, aspect`.
-- Fit-to-window: CSS `transform: scale()` when the frame is bigger than the page; rotation toggle; reload; maximize; background picker (solid / dark / checker / image / HTML text page behind).
-- One live iframe at a time — creating it only on button click/reload, so mobile memory and WebGPU contexts don't pile up.
-- Pass-through query (`?tier=forward`, `?debug=1`, `?threads=0`) for diagnosis; status line from frame `postMessage`.
-- Threading: single-threaded build runs in a plain iframe. If threaded is needed later, parent page must be cross-origin isolated too (service worker at `proto/` scope, `iframe allow="cross-origin-isolated"`), verified via `window.crossOriginIsolated` inside the frame.
-- Transparency over HTML: try `background: transparent` on the iframe/canvas first; UE's WebGPU canvas is expected to be opaque, so default to an opaque rounded device frame over HTML content and mark true transparency GO/NO-GO after testing. Don't promise it.
-- Done when every button shows the game at the right size/aspect, switching devices 5× leaks nothing, and it works from the GitHub Pages URL.
-
-## Order
-
-1. Fix ini + verify emsdk → Step 1 build.
-2. `Build_And_Publish.cmd` + publish → run locally with `Play_LifeDemandDeath.bat`.
-3. Release gate + Playwright smoke → push → check live URL.
-4. Real-device check (iOS 26+ playable; older iPhone shows message) → tune compat settings.
-5. Prototype iframe page with device buttons + transparency test.
-
-## Decisions (only these block work)
-
-1. Older iPhones: OK to support iOS 26+ only with a clear message on iOS ≤ 18, or want a non-UE fallback (video page / pixel streaming needs its own server)?
-2. Forward-only cook (smaller, phone-first) vs both forward+deferred tiers?
-3. Auto `--push` in the cmd, or build/publish locally and push manually?
+## Only decision needed now
+- Forward-only cook (smaller, phone-first) or both forward+deferred tiers? Default: both until size/perf shows otherwise.
