@@ -326,7 +326,7 @@ Døden bla Ernst Hemmingway Død gir mening til livet, ved å oppleve død opple
 #### p. 70
 ### Fysisk hierarki
 🎵 [Magic Arrow; Timber Timbre](https://aigap.no/ma)
-På julebord. Hjemmefest etter at jeg begynte å trene for et halvt år siden. Jeg er høyere enn de andre, 185 cm nå sterk, ikke bare høyest. Plutselig vil en ledes av meg. “Jeg fulgte deg hit” sier noen. “Jeg gjør som du sier”, interessert i sikkerhet.
+På julebord. Hjemmefest etter at jeg begynte å trene for et halvt år siden. Jeg er høyere enn de andre, 185 cm nå sterk, ikke bare høyest. Plutselig vil en ledes av meg. “Jeg fulgte deg hit” sier noen. “Jeg gjør som du sier”, han logrer med halen.
 Veien hjem i natten med hannbikkjer og aggresjon jeg ikke ser, men han gjør det. Han er redd.
 “Hvorfor henger de etter deg for trygghet?” spurte jeg for to måneder siden min venn på 199 cm. Han ristet på hodet.
 “Du er ikke så skremmende” sier en gjest på fotballpuben.
