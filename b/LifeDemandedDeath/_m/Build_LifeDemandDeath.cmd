@@ -1,5 +1,4 @@
 cd /d "%~dp0"
-@REM  rd /s /q Wasm_ASTC & rd /s /q Wasm_ASTC-Debug
 
 call "C:\UE_5.9\Engine\Build\BatchFiles\RunUAT.bat" BuildCookRun ^
  -project="C:\doc\LifeDemandDeath\LifeDemandDeath.uproject" -noP4 -installed ^
