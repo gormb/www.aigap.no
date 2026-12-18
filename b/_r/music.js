@@ -258,12 +258,14 @@ const music={
             a.dataset.top=((top0+(s.y??s.fr)*b.view.height)/h)*100;a.style.setProperty('--top',a.dataset.top+'%');
             a.href='#';a.textContent='\u266A';
             a.addEventListener('mousedown',ev=>{ev.preventDefault();ev.stopPropagation();music.Tgl(a);});
+            a.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();});
             if(s.link){ // pressing the printed URL does the same as pressing the note
                 const l=document.createElement('a');
                 l.className='mlink';l.href='#';l.dataset.u=s.url;l.dataset.mk=s.key;l.dataset.x=a.dataset.x;l.dataset.top=a.dataset.top;
                 l.style.setProperty('--lx',(s.xl*100)+'%');l.style.setProperty('--ly',(((top0+s.link.y0)/h)*100)+'%');
                 l.style.setProperty('--lw',(s.link.w*100)+'%');l.style.setProperty('--lh',((s.link.h/h)*100)+'%');
                 l.addEventListener('mousedown',ev=>{ev.preventDefault();ev.stopPropagation();music.Tgl(l);});
+                l.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();});
                 box.appendChild(l);
             }
             box.appendChild(a);
@@ -281,6 +283,7 @@ const music={
                 v.style.setProperty('--top',a.dataset.top+'%'); // CSS puts it straight under the note
                 v.title='Other media';v.setAttribute('aria-label','Other media');v.textContent='\u{1F4FA}';
                 v.addEventListener('mousedown',ev=>{ev.preventDefault();ev.stopPropagation();music.Media(v);});
+                v.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();});
                 box.appendChild(v);
             }
             const f=document.getElementById('_spPlayer'); // an open frame follows the re-laid-out buttons on resize/zoom
