@@ -11,7 +11,7 @@
         <meta name="apple-n-web-app-title" content="Liv Krevde Død">
         <meta name="theme-color" content="#000000">
         <script type="module" src="index.js?v=80"></script>
-        <link rel="stylesheet" href="index.css?v=33">
+        <link rel="stylesheet" href="index.css?v=34">
         <link rel="stylesheet" href="books.map.css?v=9">
         <script src="books.map.js?v=88"></script>
         <script src="books.book.js?v=8"></script>
@@ -338,6 +338,17 @@
                 ,TocPage:async n=>{
                     nav.ShowToc();
                     nav.Page(n, 0);
+                }
+                ,RandSub:async()=>{ // 🎲 → a random sub chapter of the current book (not this page if there is another)
+                    const P=books.map.book.model(), cp=books.book.pn();
+                    const cur=(P.chapters[books.map.book.at(cp).ch]?.subs||[])[books.map.book.at(cp).su];
+                    const all=P.chapters.flatMap(c=>(c.subs||[]).filter(s=>!(s.t===c.t&&s.page===c.page)));
+                    const pick=a=>a[Math.floor(Math.random()*a.length)];
+                    const other=all.filter(s=>s!==cur), away=other.filter(s=>s.page!==cp);
+                    const s=pick(away.length?away:other.length?other:all);
+                    if(!s)return;
+                    await nav.Page(s.page, 0);
+                    nav.ShowToc(false);
                 }
                 ,Toc:async ()=>{ // the chapter list, read from the .md sidecar that says what is where in the .pdf – never from the pdf's own text
                     await books.map.book.load(books.map.book.file());
@@ -836,7 +847,7 @@
             </center>
         </div>
         <div id="_dToc" class="tocParent" style="display:none;">
-                <h1><a id="_dTocTitle" href="javascript:nav.Books();" title="Bytte bok / switch book">"Liv Krevde Død"</a></h1>
+                <h1><a id="_dTocTitle" href="javascript:nav.Books();" title="Bytte bok / switch book">"Liv Krevde Død"</a><button id="_dTocRnd" type="button" onmousedown="nav.RandSub()" title="Tilfeldig underkapittel / random subchapter" aria-label="Random subchapter">🎲</button></h1>
                 <div style="display:flex;align-items:center;"> <!-- 2nd TOC filter: further narrow by chapter content / sound (wired later) -->
                     <input id="_dTc2Txt" class="pageNo findBox" type="text" maxlength="40" placeholder="Filter chapter content / sound – later" onkeydown="if(event.key=='Escape'){nav.tcClear();nav.find()}" style="display:none;flex:1;min-width:0;margin:.2em 0 .5em 0;"/>
                 </div>

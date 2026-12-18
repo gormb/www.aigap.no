@@ -8,6 +8,7 @@ Kartlagt fra `index.html` (struktur + all logikk i inline `<script>`, `nav`-obje
 ### Velg bok
 Både i TOC og som parameter kan man velkge bok
 - Tittel i TOC (`#_dTocTitle`) er lenke → `nav.Books()`: samme `#_dTocList` bytter fra kapittelliste til bokvelger (`dataset.bk='1'`), og tilbake igjen.
+- 🎲 til høyre for TOC-tittelen (`#_dTocRnd`) → `nav.RandSub()`: hopper til et tilfeldig underkapittel i gjeldende bok, og unngår gjeldende side når det finnes andre.
 - Bokvelgeren leser `books` (publiserte PDF-er) og `book_versions` (lokaliserte navn) direkte fra Supabase; PDF-stien tas fra `books.deployed`, ikke gjettet.
 - Hver bok får to rader (🇳🇴 og 🇬🇧) som dyp-lenker til `https://aigap.no/b/_r?book=…&page=…&c=w,1000,nLg0|nLg1`.
 - Valgt bok huskes i `localStorage` (`LdD.book`) og kan overstyres med `?book=<sti>`.
