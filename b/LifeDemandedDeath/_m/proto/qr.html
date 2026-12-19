@@ -119,7 +119,7 @@ body.opened #page{filter:saturate(.7) brightness(.72)}
     placeAtSlot(); portal.classList.remove('live', 'busy');
     B.engine({ force: $('engine').value, mode: 'qr', q: { seed: SEED } }).then(function (r) {
       state.engine = r.kind;
-      var url = r.url + (r.kind === 'demo' ? '&seed=' + encodeURIComponent(SEED) : '');
+      var url = r.url;
       var frame = document.createElement('iframe');
       frame.title = 'LifeDemandedDeath stage'; frame.allow = 'autoplay; fullscreen; gamepad; cross-origin-isolated';
       state.frame = frame; state.bridge = null; frame.style.opacity = '0'; frame.style.transition = 'opacity .35s';
