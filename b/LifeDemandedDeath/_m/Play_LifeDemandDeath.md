@@ -3,11 +3,10 @@
 Short action plan for **UE 5.9 release** (installed at `C:\UE_5.9`, project `C:\doc\LifeDemandDeath\LifeDemandDeath.uproject`).
 
 Two build files (keep it that way):
-- **Build:** `Build_LifeDemandDeath.cmd` (currently `-skipbuild -installed`, archives `Wasm_ASTC` to `_m`, copies `Build_Overwrite\*.js|html`).
-- **Clean:** `Build_LifeDemandDeath_Clean.cmd` (`rd /s /q Wasm_ASTC` + `Wasm_ASTC-Debug`; add `rd /s /q Wasm` when the publish folder exists).
-- **Play:** `Play_LifeDemandDeath.bat` serves `_m\Wasm\` and opens `index.html?ue-session=1`.
-- **Reference:** `b\Ue\` (LddMin) — `LddMin.cmd`, `LddMin_Pack\Wasm2\index.html`, `wasm-*.js`; `.br` files are served locally by `serve.py` (`Content-Encoding: br`) and decoded on GitHub Pages by `wasm-br-worker.js` / a `br` shim.
-- **Publish:** manual check-in to GitHub Pages via GitHub Desktop/web (for now).
+- **Build:** `Build_LifeDemandDeath.cmd` — full rerunnable build: BC Shipping compile/cook/stage/package → ASTC cook/stage/package (`-cookflavor=ASTC`, same binaries) → `patch_astc_meta.ps1` marks ASTC stage as `texture-compression-astc` → merge via `-WasmAddTextureSet` → `publish_wasm.ps1` → `release_check.py`. Writes `_dual\Bc`, `_dual\Astc`, `_m\Wasm`, `..\Wasm`.
+- **Clean:** `Build_LifeDemandDeath_Clean.cmd` — removes only generated outputs (`_m\Wasm`, `_m\Wasm_ASTC*`, `_m\_archive`, `_m\_dual`, `..\Wasm`, project `Saved\Cooked\Wasm*`, `Saved\StagedBuilds\Wasm*`, `Saved\Temp\Wasm`, locks and `_build_run.log`). Leaves scripts, docs, `_plan`, `proto`, Config and Content alone.
+- **Play:** `Play_LifeDemandDeath.bat` serves `_m\Wasm\` and opens `index.html?ue-session=1` (local full stage: raw `.wasm` + `.br`).
+- **Publish:** site folder `b\LifeDemandedDeath\Wasm` is checked in manually (GitHub Desktop/web); no auto-push.
 
 **Old iPhones:** UE 5.9's Wasm renderer is WebGPU → iOS 26+. iOS ≤ 18 gets a clear "needs iOS 26" message.
 
@@ -26,31 +25,30 @@ Using the MCP toolsets (list/describe the available tools first and use those, n
 3. **Configure Wasm platform settings via MCP** (Project Settings → Platforms → Wasm, persisted to `Platforms\Wasm\Config\WasmEngine.ini`):
    - `PageTitle=LDD`, `AppShortName=LDD`, `MobileDevices=Allow`, `bInjectIsolationHeaders=True`.
    - Single-threaded for first deploy: `DesktopThreadingMode=SingleThreaded`, `AndroidThreadingMode=SingleThreaded`, `IOSThreadingMode=SingleThreaded` (plain iframes + GitHub Pages without custom headers).
-   - Clear `RequiredTextureFeatures`, sensible `MinLogicalCpus`/`MinDeviceMemoryGB` (0 = don't block devices), `BrotliQualityRelease=11` (final Brotli quality; keep `BrotliQualityDevelopment=0`).
+   - `RequiredTextureFeatures=texture-compression-bc` for the base page (the dual stage carries both BC and ASTC via merge), sensible `MinLogicalCpus`/`MinDeviceMemoryGB` (0 = don't block devices), `BrotliQualityRelease=11` (final Brotli quality; keep `BrotliQualityDevelopment=0`).
    - Remove the stray `qwe` before `[/Script/Engine.RendererSettings]` in `Config\Wasm\WasmEngine.ini` (or make the MCP write fix it) so only the correct Wasm config applies.
 4. **Compile and run inside UE:**
    - Build `LifeDemandDeathEditor Win64 Development` and the game target `LifeDemandDeath Wasm Shipping` (MCP build/compile tool or `Build.bat`), fix compile errors.
    - Open the project in UE 5.9, play in editor/standalone: level loads, content renders, player controls work, no errors in the log.
    - Only after it works in UE do the packaging steps below.
 
-## Step 1 — Fix the build command (`Build_LifeDemandDeath.cmd`, minimal line edits only)
-- Change `-skipbuild` → `-build`; remove `-installed`; add `-iostore -unattended -utf8output`.
-- Archive to `_m\_archive` instead of `_m`, so the raw `.wasm` never lands in the site folder.
-- Keep the three `copy` lines but remove `>nul` so missing files are visible; fix `Build_Overwrite\index.html` (currently missing — take LddMin's page and point it at LifeDemandDeath) or drop that copy line.
+## Step 1 — Build and clean scripts (current state)
+- `Build_LifeDemandDeath.cmd` uses the fixed `BuildCookRun` flags (`-build`, `-iostore`, `-unattended`, `-utf8output`, `-map=/Game/FirstPerson/Lvl_FirstPerson`, no `-installed`), runs both texture-set cooks, patches the ASTC stage meta, merges with `-WasmAddTextureSet`, then calls publish and release check. Any failed step exits non-zero.
+- `Build_LifeDemandDeath_Clean.cmd` deletes only generated outputs; `_dual` is recreated by the build script before cooking so reruns never reuse old stages.
 - Prereqs already checked: `C:\emsdk` is 6.0.10, `EMSDK`/`WASM_EMSDK_ROOT` set, `C:\UE_5.9\Engine\Build\BatchFiles\RunUAT.bat` exists.
 
 ## Step 2 — Build once and run locally
 1. Run `Build_LifeDemandDeath_Clean.cmd`.
-2. Run `Build_LifeDemandDeath.cmd` (first cook 15+ min).
-3. Check `_m\_archive\Wasm\` has `index.html`, `wasm-*.js`, `sw.js`, `LifeDemandDeath\Binaries\Wasm\*.js|.wasm`, `LifeDemandDeath\Content\Paks\*.ucas|.utoc|.pak`, `wasm-manifest.json`, `wasm-cache.json`.
-4. Put it in `_m\Wasm\`, run `Play_LifeDemandDeath.bat`, confirm it starts in desktop Chrome.
+2. Run `Build_LifeDemandDeath.cmd` (full clean build; BC cook ~10 min, ASTC cook ~8 min, merge ~8 min).
+3. Check `_m\_dual\Bc\Wasm\` (dual stage: BC + ASTC containers), `_m\Wasm\` (local raw/br), `b\LifeDemandedDeath\Wasm\` (site with `.wasm.gz` + `wasm-gzshim.js`).
+4. Run `Play_LifeDemandDeath.bat` or serve the site folder with a plain static server and confirm desktop boot.
 
 ## Step 3 — `publish_wasm.ps1` (publish site folder)
 - Mirrors `_m\_dual\Bc\Wasm` (dual texture-set stage: BC for desktop + ASTC for phones in `Content/Paks/ASTC`) → `_m\Wasm` (full local stage for `Play_LifeDemandDeath.bat` / `serve.py`, raw `.wasm` kept) and → `..\Wasm` (GitHub Pages folder).
 - GitHub Pages cannot send `Content-Encoding: br`, and browser `DecompressionStream` supports **gzip, not brotli** (tested: `DecompressionStream('br')` throws in Chrome). So the site copy gzips `LifeDemandDeath-Wasm-Shipping.wasm` to a single-member `.wasm.gz` (129.8 MB → 36.3 MB), removes raw `.wasm` and `.wasm.br`, copies `Build_Overwrite\wasm-gzshim.js`, and patches `index.html` to load the shim before `wasm-loader.js`.
 - Local `serve.py` serves raw `.wasm` (with `Content-Encoding: br`) so `Play_LifeDemandDeath.bat` uses `_m\Wasm`; the site folder `b\LifeDemandedDeath\Wasm` is what to check in (no raw >100 MB `.wasm`).
 - `release_check.py` validates the site folder: every file <100 MB, no raw `.wasm`/debug/symbols, required files, gzshim before loader, `.wasm.gz` decompresses to `\0asm` and matches manifest size/sha1.
-- Dual texture sets: an ASTC-only stage fails on desktop GPUs without `texture-compression-astc` (verified: Windows NVIDIA Turing gets "This page hosts the phone build..."), and an ASTC stage with empty `RequiredTextureFeatures` defaults to BC and fails on iPhone. The site stage is the merged dual stage: BC cook → `_dual\Bc`, ASTC cook (`-cookflavor=ASTC`) → `_dual\Astc`, patch `_dual\Astc\Wasm_ASTC\index.html` `ue-texture-formats` to `texture-compression-astc`, then merge `-skipbuild -skipcook -stagingdirectory=_dual\Bc -WasmAddTextureSet=_dual\Astc\Wasm_ASTC`. Site: 150 files, 146.3 MiB, largest 36.3 MiB; verified boot in Chromium 150 on Windows (BC set).
+- Dual texture sets (now scripted in `Build_LifeDemandDeath.cmd`): an ASTC-only stage fails on desktop GPUs without `texture-compression-astc`, and an ASTC stage with empty `RequiredTextureFeatures` defaults to BC and fails on iPhone. Site stage: BC cook → `_dual\Bc`, ASTC cook (`-cookflavor=ASTC`) → `_dual\Astc`, patch `_dual\Astc\Wasm_ASTC\index.html` `ue-texture-formats` to `texture-compression-astc`, merge `-skipbuild -skipcook -stagingdirectory=_dual\Bc -WasmAddTextureSet=_dual\Astc\Wasm_ASTC`. The page carries `<meta name="ue-texture-sets" content="bc=texture-compression-bc;astc=texture-compression-astc">`; phones/Apple GPUs select ASTC, desktop GPUs select BC. Site: 150 files, 146.3 MiB, largest 36.3 MiB; verified boot on plain static serve in Chrome 159 (BC set) to rendered level.
 
 ## Step 4 — `release_check.py` (before check-in)
 Run `py -3 _m\release_check.py` (default site `..\Wasm`). Current result: PASS — 150 files, 146.3 MiB, largest 36.3 MiB (warning: `UECommandLine.txt` is public: `-project="../../../LifeDemandDeath/LifeDemandDeath.uproject"`).
@@ -111,11 +109,10 @@ Publish `_m\proto\` → `.../proto/` and the Wasm stage → `.../proto/Wasm/` (s
 - Real stage in `proto/`: set engine `ue` (or publish `proto/Wasm/`); expect `ue · no bridge yet` in the console until `wasm-ldd-bridge.js` exists; `poke click` should trigger the UE “Tap to start” gate because the frame is same-origin.
 
 ## Next actions
-1. **Step 0:** start UE + MCP, configure project via MCP, compile, run in UE.
-2. Step 1 + Step 2: fix cmd lines, Clean → Build → inspect `_m\_archive\Wasm`.
-3. Step 3 + Step 4: `publish_wasm.ps1` (local `_m\Wasm` + site `b\LifeDemandedDeath\Wasm` with `.wasm.gz` + `wasm-gzshim.js`) + `release_check.py` → PASS (99 files, 97.9 MiB).
-4. Manual GitHub check-in of `b\LifeDemandedDeath\Wasm` (no raw `.wasm`) → GitHub Pages test list + iPhone test.
-5. Step 6 prototype.
+1. Run `Build_LifeDemandDeath_Clean.cmd` → `Build_LifeDemandDeath.cmd`; both exit 0; release check PASS (150 files, 146.3 MiB, dual BC+ASTC).
+2. Check in the updated `b\LifeDemandedDeath\Wasm` (no raw `.wasm`) via GitHub Desktop/web; confirm Pages URL loads.
+3. Real-device check: iPhone iOS 26+ Safari (ASTC set), iPad, Android Chrome 121+, Windows/desktop GPU, Mac with WebGPU-capable GPU. A Mac reporting `nvidia kepler / WEBGPU ERROR device lost (4): Device creation failed` has no usable WebGPU device — not a site config issue.
+4. Step 6 prototype, then ongoing iterations.
 
 ## Only decision needed now
 - Forward-only cook (smaller, phone-first) or both forward+deferred tiers? Default: both until size/perf shows otherwise.
