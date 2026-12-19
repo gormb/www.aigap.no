@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LifeDemandDeath — Wasm settings gap report (UE 5.9)</title>
+<style>
+:root{
+  --bg:#0e1116; --panel:#161b22; --panel2:#1b222c; --border:#2b3440; --text:#e6edf3; --muted:#9aa7b4;
+  --blocker:#ff5f56; --high:#ff9f43; --medium:#f2cc60; --low:#58a6ff; --code:#0b0f14;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.wrap{max-width:1280px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:1.75rem;line-height:1.2;margin:0 0 6px}
+h2{font-size:1.25rem;margin:36px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+h3{font-size:1.02rem;margin:22px 0 8px}
+p{margin:8px 0}
+.sub{color:var(--muted);margin:0 0 18px}
+a{color:#79c0ff}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 8px}
+nav a{background:var(--panel);border:1px solid var(--border);border-radius:6px;padding:5px 10px;text-decoration:none;color:var(--text);font-size:.9rem}
+nav a:hover{border-color:#58a6ff}
+.legend{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 0}
+.badge{display:inline-block;white-space:nowrap;border-radius:999px;padding:2px 8px;font-size:.76rem;font-weight:700;letter-spacing:.02em}
+.blocker{background:#4a1515;color:#ffb4ae;border:1px solid #a33}
+.high{background:#4a2c0b;color:#ffd0a1;border:1px solid #a66011}
+.medium{background:#40370b;color:#f6e08a;border:1px solid #8a7619}
+.low{background:#102a4a;color:#a8d5ff;border:1px solid #245a99}
+.ok{background:#14351d;color:#a7e8b4;border:1px solid #2c6e3e}
+code,pre{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace}
+code{background:var(--code);border:1px solid #26303b;border-radius:4px;padding:1px 5px;font-size:.9em;color:#d6e7ff;overflow-wrap:anywhere}
+pre{background:var(--code);border:1px solid var(--border);border-radius:8px;padding:14px;overflow:auto;font-size:.88rem;line-height:1.5;color:#d6e7ff}
+.tablewrap{overflow-x:auto;border:1px solid var(--border);border-radius:8px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;min-width:920px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--border)}
+th{background:var(--panel2);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+td:first-child{width:36px;color:var(--muted)}
+td.b{width:106px}
+td.file{min-width:200px}
+td.current{min-width:190px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:14px 0}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:8px;padding:12px 14px}
+.card .n{font-size:1.35rem;font-weight:750;line-height:1.2}
+.card .t{color:var(--muted); font-size:.86rem;margin-top:3px}
+ul.clean{margin:6px 0 0;padding-left:20px}
+ul.clean li{margin:4px 0}
+.small{font-size:.88rem;color:var(--muted)}
+.note{background:var(--panel);border-left:3px solid #58a6ff;border-radius:0 6px 6px 0;padding:10px 14px;margin:12px 0}
+footer{margin-top:40px;color:var(--muted);font-size:.85rem}
+@media print{body{background:#fff;color:#000}.tablewrap{overflow:visible}th{position:static}code,pre{background:#f4f4f4;color:#000}a{color:#000}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>LifeDemandDeath — Wasm settings gap report</h1>
+<p class="sub">Target: <strong>UE 5.9 release</strong> (<code>C:\UE_5.9</code>) · project <code>C:\doc\LifeDemandDeath\LifeDemandDeath.uproject</code> · Wasm/WebGPU → GitHub Pages (<code>aigap.no</code>: 100 MB per-file limit, no custom headers) · iPhone/iPad (iOS 26+), iframe prototype, phone-first download size. Values below were read from the project's INI, source and content files. Only settings that are wrong, risky or need an explicit decision are listed as gaps; defaults that are already fine are not presented as work.</p>
+
+<nav>
+  <a href="#summary">Short version</a>
+  <a href="#project">Project settings</a>
+  <a href="#wasm">Wasm platform</a>
+  <a href="#content">Content / size</a>
+  <a href="#plugins">Plugins / source</a>
+  <a href="#already-ok">Already OK</a>
+  <a href="#runuat">RunUAT settings</a>
+</nav>
+
+<div class="legend" aria-label="Severity legend">
+  <span class="badge blocker">Blocker</span><span class="small">breaks or invalidates this deploy</span>
+  <span class="badge high">High</span><span class="small">phone/size/compat risk; fix before first release</span>
+  <span class="badge medium">Medium</span><span class="small">decide or verify; costs size/performance/fidelity</span>
+  <span class="badge low">Low / verify</span><span class="small">clean-up or test before keeping</span>
+</div>
+
+<h2 id="summary">Short version</h2>
+<div class="cards">
+  <div class="card"><div class="n">2</div><div class="t">blocking config faults: <code>qwe</code> prefix + split Wasm INI</div></div>
+  <div class="card"><div class="n">138.5 MB</div><div class="t">raw Content; <code>Characters</code> alone is 125.3 MB (90%)</div></div>
+  <div class="card"><div class="n">Lumen + Path Tracing</div><div class="t">still enabled in <code>DefaultEngine.ini</code></div></div>
+  <div class="card"><div class="n">No touch input</div><div class="t"><code>DefaultTouchInterface=None</code>, mouse-for-touch off</div></div>
+  <div class="card"><div class="n">2 maps</div><div class="t"><code>Lvl_FirstPerson</code> is default; <code>Lvl_Horror</code> also exists</div></div>
+</div>
+<p>The fastest path to a phone-ready Wasm build: fix the Wasm INI location/contents (<code>Platforms\Wasm\Config\WasmEngine.ini</code>), remove the <code>qwe</code>, turn off Lumen/path tracing/VT/DF in the renderer, set <code>bUseIoStore=True</code>, decide the map list, fix touch controls, then run the corrected RunUAT command in the last section.</p>
+
+<h2 id="project">1. Project settings that are not ideal</h2>
+<div class="tablewrap">
+<table>
+<thead><tr><th>#</th><th>Severity</th><th>File / key</th><th>Current value</th><th>Why it hurts this project</th><th>Change to</th></tr></thead>
+<tbody>
+<tr><td>1</td><td class="b"><span class="badge high">High</span></td><td class="file"><code>Config\DefaultEngine.ini</code><br><code>[/Script/Engine.RendererSettings]</code></td><td class="current"><code>r.DynamicGlobalIlluminationMethod=1</code><br><code>r.ReflectionMethod=1</code><br><code>r.PathTracing=True</code></td><td>Lumen GI and Lumen reflections are on, and Path Tracing is enabled. The UE 5.9 Wasm renderer is WebGPU mobile forward/deferred — Lumen and path tracing are not the target path. They add cook time, shader work and asset dependencies (distance fields) and make desktop editor visuals differ from what the web build can draw.</td><td>Set <code>r.DynamicGlobalIlluminationMethod=0</code>, <code>r.ReflectionMethod=0</code>, <code>r.PathTracing=False</code>. If the desktop editor still needs Lumen, put the Wasm overrides in the <em>correct</em> Wasm INI (see #3) instead of leaving Lumen on globally.</td></tr>
+
+<tr><td>2</td><td class="b"><span class="badge blocker">Blocker</span></td><td class="file"><code>Config\Wasm\WasmEngine.ini</code> line 1</td><td class="current"><code>qwe[/Script/Engine.RendererSettings]</code> followed by Wasm overrides (<code>r.DynamicGlobalIlluminationMethod=0</code>, <code>r.ReflectionMethod=0</code>, <code>r.RayTracing=False</code>, <code>r.Shadow.Virtual.Enable=0</code>)</td><td>The stray <code>qwe</code> is glued to the section header. INI parsers do not recognise that as <code>[/Script/Engine.RendererSettings]</code>, so the overrides in that section are not reliable. The same malformed file is already copied to <code>Saved\Temp\Wasm\LifeDemandDeath\Config\Wasm\WasmEngine.ini</code>, so this is the content UAT has been staging.</td><td>Delete <code>qwe</code>. More importantly, move these settings into the canonical platform file and remove the duplicate (see #3).</td></tr>
+
+<tr><td>3</td><td class="b"><span class="badge blocker">Blocker</span></td><td class="file">Two Wasm INIs:<br><code>Platforms\Wasm\Config\WasmEngine.ini</code><br><code>Config\Wasm\WasmEngine.ini</code><br>plus duplicate in <code>DefaultEngine.ini</code> under <code>[/Script/WasmPlatformEditor.WasmTargetSettings]</code></td><td class="current">Platforms file has only:<br><code>[WasmTargetPlatform.WasmTargetSettings]<br>bInjectIsolationHeaders=True</code><br>Config file has <code>PageTitle</code>, <code>AppShortName</code>, <code>MobileDevices</code>, <code>BrotliQualityRelease</code>, etc.</td><td>UE 5.9 writes project Wasm settings to <code>Platforms\Wasm\Config\WasmEngine.ini</code> under <code>[/Script/WasmTargetPlatform.WasmTargetSettings]</code>. Settings are split across two files and an editor-class duplicate in <code>DefaultEngine.ini</code>. Changing a file the engine does not load silently does nothing.</td><td>Put every Wasm project setting in <code>Platforms\Wasm\Config\WasmEngine.ini</code> under the correct section. Remove the duplicate block in <code>DefaultEngine.ini</code> and the stale <code>Config\Wasm\WasmEngine.ini</code>. Then run Clean and recook.</td></tr>
+
+<tr><td>4</td><td class="b"><span class="badge high">High</span></td><td class="file"><code>Config\DefaultEngine.ini</code><br><code>r.AllowStaticLighting</code></td><td class="current"><code>r.AllowStaticLighting=False</code></td><td>With baked/static lighting disabled and Lumen also off in the intended Wasm config, every light is dynamic. Dynamic shadows and local lights are the expensive path on phone GPUs and on WebGPU mobile tiers; it also makes lighting quality differ between editor and web.</td><td>Decide the lighting model for Wasm: either enable static lighting for baked/stationary lights, or consciously budget a small number of fully dynamic lights. Verify on the iPhone target.</td></tr>
+
+<tr><td>5</td><td class="b"><span class="badge high">High</span></td><td class="file"><code>Config\DefaultEngine.ini</code><br>Virtual texture + mesh paint VT block</td><td class="current"><code>r.VirtualTextures=True</code><br><code>r.VirtualTexturedLightmaps=False</code><br><code>r.VT.*</code>, <code>r.MeshPaintVirtualTexture.*</code><br><code>r.StaticMesh.DefaultMeshPaintTextureSupport=True</code><br><code>r.vt.rvt.*</code><br><code>bEnableVirtualTextureOpacityMask=True</code></td><td>A large virtual-texture / runtime-VT / mesh-paint VT configuration is enabled. These paths add shader permutations and streaming texture dependencies and are not part of the documented Wasm mobile feature set. If LDD content does not deliberately use runtime VT/mesh paint, this is wasted cook size and risk on phones.</td><td>If unused: set <code>r.VirtualTextures=False</code>, <code>r.MeshPaintVirtualTexture.Support=False</code>, <code>r.StaticMesh.DefaultMeshPaintTextureSupport=False</code>. Keep only if a shipped LDD material actually needs VT; test on device.</td></tr>
+
+<tr><td>6</td><td class="b"><span class="badge medium">Medium</span></td><td class="file"><code>Config\DefaultEngine.ini</code><br>Mesh distance fields</td><td class="current"><code>r.GenerateMeshDistanceFields=True</code><br><code>r.Mobile.AllowDistanceFieldShadows=True</code></td><td>Mesh distance fields primarily support Lumen and distance-field shadows. With Lumen off on Wasm they mostly add cook/build data and shader variants unless distance-field shadows are explicitly used.</td><td>Set <code>r.GenerateMeshDistanceFields=False</code> and <code>r.Mobile.AllowDistanceFieldShadows=False</code> if no shipped material/light needs them; otherwise verify cost on phone.</td></tr>
+
+<tr><td>7</td><td class="b"><span class="badge medium">Medium</span></td><td class="file"><code>Config\DefaultEngine.ini</code><br>Transparency / alpha</td><td class="current"><code>r.PostProcessing.PropagateAlpha=False</code><br><code>r.Mobile.PropagateAlpha=False</code><br><code>r.DefaultBackBufferPixelFormat=4</code></td><td>The iframe prototype asks for transparent-over-HTML if feasible. With alpha propagation off on both post-processing and mobile, the rendered backbuffer is opaque; a transparent iframe/canvas cannot show the HTML behind it. WebGPU swapchain alpha may still be unsupported by the engine even if these are turned on.</td><td>For the transparency spike set both PropagateAlpha values to <code>True</code> and test on desktop Chrome/Safari; if the canvas is still opaque, mark transparency NO-GO and ship the rounded opaque device frame. Do not turn this on for the phone release unless measured.</td></tr>
+
+<tr><td>8</td><td class="b"><span class="badge medium">Medium</span></td><td class="file"><code>Config\DefaultEngine.ini</code><br><code>[/Script/AndroidFileServerEditor.AndroidFileServerRuntimeSettings]</code></td><td class="current"><code>bEnablePlugin=True</code><br><code>bAllowNetworkConnection=True</code><br><code>SecurityToken=36D8C49F484CC0A85BD600ABA3DC6D35</code></td><td>Android File Server is enabled with network connection and a plaintext security token in the project config. It is unrelated to the Wasm build, adds an unused plugin surface, and the token sits in source control.</td><td>Disable/remove the Android File Server runtime settings from the project config (or at minimum <code>bEnablePlugin=False</code>). Rotate/remove the token from history if this repo is public.</td></tr>
+
+<tr><td>9</td><td class="b"><span class="badge medium">Medium</span></td><td class="file"><code>Config\DefaultGame.ini</code><br><code>[/Script/UnrealEd.ProjectPackagingSettings]</code></td><td class="current"><code>bUseIoStore=False</code><br><code>bUseZenStore=False</code></td><td>UE 5.9's Wasm pipeline and the known-good LddMin build stage IoStore containers (<code>.ucas/.utoc</code>) via <code>-iostore</code>. Leaving the project packaging setting at the legacy pak-only default means any editor/package run without the CLI flag, or any tool reading project settings, disagrees with the deployment command.</td><td>Set <code>bUseIoStore=True</code> and keep <code>-iostore</code> in RunUAT. Leave <code>bUseZenStore=False</code> unless the cook is explicitly moved to Zen.</td></tr>
+
+<tr><td>10</td><td class="b"><span class="badge low">Low</span></td><td class="file"><code>Config\DefaultGame.ini</code><br>template leftovers</td><td class="current"><code>ProjectName=First Person BP Game Template</code><br><code>DirectoriesToAlwaysCook=(Path="/NNEDenoiser")</code><br><code>bSkipMovies=False</code><br><code>IncludePrerequisites=True</code></td><td>The project still names itself after the template. <code>/NNEDenoiser</code> is an always-cook path tied to path-tracing/denoiser content that is not needed for Wasm; if present it is extra cook content. Movies/prerequisites are not needed for a web stage.</td><td>Set <code>ProjectName=LifeDemandDeath</code> (and description if desired). Remove <code>/NNEDenoiser</code> if the project does not use it. Set <code>bSkipMovies=True</code> if any Movies content exists; prerequisites are not relevant to Wasm.</td></tr>
+
+<tr><td>11</td><td class="b"><span class="badge medium">Medium</span></td><td class="file"><code>Config\DefaultEngine.ini</code><br>secondary renderer toggles likely unused on Wasm</td><td class="current"><code>r.SkinCache.CompileShaders=1</code><br><code>r.SkinCache.DefaultBehavior=1</code><br><code>r.MorphTarget.Mode=True</code><br><code>r.CustomDepth=1</code><br><code>r.VRS.Support=True</code><br><code>r.DBuffer=True</code> / <code>r.Mobile.DBuffer=False</code></td><td>Each of these can expand shader permutations, GPU passes or cooked data. Some are template defaults; on the WebGPU mobile path they may be ignored, unsupported, or pure overhead. They are worth an explicit keep/turn-off decision before measuring cook size and phone frame time.</td><td>Keep only what LDD gameplay actually uses: test with SkinCache off, MorphTarget off if no morphs, CustomDepth off if no custom-depth materials, VRS off. Leave DBuffer alone unless the materials depend on decals in deferred; mobile DBuffer is already false.</td></tr>
+
+<tr><td>12</td><td class="b"><span class="badge high">High</span></td><td class="file"><code>Config\DefaultInput.ini</code><br><code>[/Script/Engine.InputSettings]</code></td><td class="current"><code>DefaultTouchInterface=None</code><br><code>bAlwaysShowTouchInterface=False</code><br><code>bUseMouseForTouch=False</code><br><code>bCaptureMouseOnLaunch=True</code><br><code>DefaultViewportMouseCaptureMode=CapturePermanently_IncludingInitialMouseDown</code><br><code>DefaultViewportMouseLockMode=LockOnCapture</code></td><td>The project has no touch interface and does not turn touch into mouse input; mouse is captured/locked permanently. On an iPhone (first-person template designed for mouse/keyboard) there are no on-screen controls, so the game cannot be played even once it loads. Pointer lock/capture also behaves badly inside an iframe on desktop and is meaningless on iOS Safari.</td><td>Add a touch UI / Enhanced Input touch mapping contexts for look and movement. For web, set <code>bCaptureMouseOnLaunch=False</code> or gate capture per platform/device so the iframe does not trap the pointer. Keep mouse capture only for the desktop full-window experience if needed.</td></tr>
+
+<tr><td>13</td><td class="b"><span class="badge low">Low</span></td><td class="file"><code>Config\DefaultInput.ini</code><br>iframe keyboard escapes</td><td class="current"><code>bAltEnterTogglesFullscreen=True</code><br><code>bF11TogglesFullscreen=True</code><br><code>bShowConsoleOnFourFingerTap=True</code><br><code>ConsoleKeys=Tilde</code></td><td>Inside the prototype iframe, Alt+Enter/F11 can break out to fullscreen instead of staying in the device frame; the four-finger console gesture is unnecessary on phones. This is polish/prototype safety rather than a build blocker.</td><td>For the embedded prototype set <code>bAltEnterTogglesFullscreen=False</code>, <code>bF11TogglesFullscreen=False</code>, <code>bShowConsoleOnFourFingerTap=False</code> (or override those keys in the page if the engine supports it). Keep Tilde only if desktop debugging needs the console.</td></tr>
+
+<tr><td>14</td><td class="b"><span class="badge low">Low</span></td><td class="file"><code>Config\DefaultEditorPerProjectUserSettings.ini</code></td><td class="current"><code>ContentBrowserTab1.SelectedPaths=/Game/FirstPersonBP</code></td><td>Stale template path (<code>/Game/FirstPersonBP</code> does not exist; content is under <code>/Game/FirstPerson</code>). Editor-only and harmless at runtime, but it makes the project look half-renamed and can confuse content audits.</td><td>Change to <code>/Game/FirstPerson</code> or remove the stale tab entry. Editor-only.</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="wasm">2. Wasm platform settings that are not ideal</h2>
+<p class="small">Canonical file (after fixing #3): <code>Platforms\Wasm\Config\WasmEngine.ini</code>, section <code>[/Script/WasmTargetPlatform.WasmTargetSettings]</code>. Current values below are from <code>Config\Wasm\WasmEngine.ini</code>; the Platforms file currently has only <code>bInjectIsolationHeaders=True</code>.</p>
+<div class="tablewrap">
+<table>
+<thead><tr><th>#</th><th>Severity</th><th>Key</th><th>Current value</th><th>Why it hurts this project</th><th>Change to</th></tr></thead>
+<tbody>
+<tr><td>W1</td><td class="b"><span class="badge high">High</span></td><td><code>DesktopThreadingMode</code><br><code>AndroidThreadingMode</code><br><code>IOSThreadingMode</code></td><td class="current">Not set. UE 5.9 defaults: desktop threaded, Android threaded, iOS single-threaded.</td><td>GitHub Pages cannot send COOP/COEP headers. Threaded Wasm needs <code>crossOriginIsolated</code>/SharedArrayBuffer. The project does set <code>bInjectIsolationHeaders=True</code> (service-worker fallback), but an iframe is isolated only when the parent page is isolated too. For a first phone-first deploy and the prototype, threading defaults make the page fragile.</td><td>Set all three to <code>SingleThreaded</code> for first deploy and the prototype. Re-enable threaded later only with the service-worker injection + isolated parent, and measure phone memory.</td></tr>
+
+<tr><td>W2</td><td class="b"><span class="badge medium">Medium</span></td><td><code>bTargetMobileDeferredTier</code></td><td class="current">Not set → default <code>True</code>: both mobile forward and mobile deferred tiers are cooked.</td><td>Cooks an extra shader platform/tier (<code>SP_WEBGPU_ES3_1_DEFERRED</code>), enlarges shader archives/containers and cook time. On phones the forward tier is used anyway. If desktop deferred quality is not required for the first release, both tiers are wasted bytes toward the 100 MB limit.</td><td>Set <code>bTargetMobileDeferredTier=False</code> for forward-only phone-first if acceptable; keep <code>True</code> only if desktop deferred is a requirement. Re-cook after changing.</td></tr>
+
+<tr><td>W3</td><td class="b"><span class="badge medium">Medium</span></td><td><code>BrotliQualityRelease</code></td><td class="current"><code>5</code></td><td>UAT writes <code>.br</code> siblings for big files. GitHub Pages does not serve Brotli <code>Content-Encoding</code>; these files are dead weight in the archive/site and can confuse publish checks. The plan's own compression is a single-member <code>.wasm.gz</code> via the shim.</td><td>Set <code>BrotliQualityRelease=0</code> (and <code>BrotliQualityDevelopment=0</code>) if supported to avoid generating Brotli siblings; regardless, the publish script must strip <code>*.br</code> from <code>_m\Wasm</code>.</td></tr>
+
+<tr><td>W4</td><td class="b"><span class="badge low">Low</span></td><td><code>bInstallable</code></td><td class="current"><code>False</code></td><td>No <code>manifest.webmanifest</code>, app icons or <code>apple-touch-icon</code> are staged, so iPhone users cannot Add to Home Screen as a standalone game. Not required to run, but it is valuable for an iPhone-hosted Wasm game and costs only a few small files.</td><td>Optional: set <code>bInstallable=True</code> for the PWA/home-screen path. Keep <code>False</code> for the absolute smallest first build.</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="content">3. Content, maps and phone download size</h2>
+<div class="tablewrap">
+<table>
+<thead><tr><th>#</th><th>Severity</th><th>Where</th><th>Current value</th><th>Why it hurts this project</th><th>Change to</th></tr></thead>
+<tbody>
+<tr><td>C1</td><td class="b"><span class="badge high">High</span></td><td><code>Content\Characters</code></td><td class="current">128 files · <strong>125.3 MB</strong> of the 138.5 MB Content tree (90%). Includes <code>Mannequins\Anims\Death\*.uasset</code> etc.</td><td>This is the single biggest driver of cooked container size and memory/download on iPhones. If all of it is referenced by the first-person map or by cooked content, the staged containers risk approaching or exceeding the GitHub 100 MB per-file limit even after gzip; even if smaller, it is heavy for older phones. Template animation libraries often contain unused clips.</td><td>Audit what <code>Lvl_FirstPerson</code> and the LDD character actually reference (Reference Viewer / Size Map / Cook log); remove unused mannequin animations, variants and template assets before cooking. Confirm final cooked containers with the release gate.</td></tr>
+
+<tr><td>C2</td><td class="b"><span class="badge high">High</span></td><td><code>Content\Variant_Horror\Lvl_Horror.umap</code> and <code>-allmaps</code></td><td class="current">Second project map exists (Horror variant: <code>BP_HorrorCharacter</code>, <code>BP_HorrorGameMode</code>, UI, NS_DustMote, etc.). Current RunUAT uses <code>-cook -allmaps</code>.</td><td><code>-allmaps</code> cooks both <code>Lvl_FirstPerson</code> and <code>Lvl_Horror</code>, pulling Horror blueprint/particle/UI dependencies into the cook even though the default map and GameMode are FirstPerson. That is unnecessary container and shader size for a phone-first Web build.</td><td>Cook only the shipped map(s). If LDD ships only <code>Lvl_FirstPerson</code>, use <code>-map=/Game/FirstPerson/Lvl_FirstPerson</code> instead of <code>-allmaps</code> (UAT adds <code>-map</code> to <code>MapsToCook</code>). If the Horror variant is a real shipped mode, keep both cooked and document it.</td></tr>
+
+<tr><td>C3</td><td class="b"><span class="badge low">Low</span></td><td><code>Content\LevelPrototyping</code>, <code>Content\_LifeDemandsDeath</code></td><td class="current">LevelPrototyping 2.7 MB; <code>_LifeDemandsDeath</code> 7.4 MB; <code>FirstPerson</code> 0.6 MB. Default map is <code>/Game/FirstPerson/Lvl_FirstPerson</code>; <code>GlobalDefaultGameMode=BP_FirstPersonGameMode</code>.</td><td>These are small compared with Characters, but any assets referenced by a cooked map still land in containers. Verify that the shipped map's dependency closure only includes what LDD needs.</td><td>After the first cook inspect the cook/stage size report and remove anything not used by the shipped map. Do not delete assets blindly if Blueprints reference them by soft path.</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="plugins">4. Plugins, project descriptor and source</h2>
+<div class="tablewrap">
+<table>
+<thead><tr><th>#</th><th>Severity</th><th>Where</th><th>Current value</th><th>Why it hurts this project</th><th>Change to</th></tr></thead>
+<tbody>
+<tr><td>P1</td><td class="b"><span class="badge medium">Medium</span></td><td><code>LifeDemandDeath.uproject</code></td><td class="current"><code>"AIAssistant" Enabled: true</code> (no <code>TargetAllowList</code>)<br><code>"GameplayStateTree" Enabled: true</code></td><td>Both are enabled for every target. AIAssistant is editor tooling and should not be part of the Shipping game/cook; GameplayStateTree adds runtime module/cook surface if no StateTree assets are used. The more plugins enabled, the more module code and cook dependencies can enter the Wasm build.</td><td>Remove AIAssistant from Shipping or restrict it with <code>"TargetAllowList":["Editor"]</code>. Disable <code>GameplayStateTree</code> if no shipped asset uses it. Keep editor-only plugins out of the Wasm stage.</td></tr>
+
+<tr><td>P2</td><td class="b"><span class="badge medium">Medium</span></td><td><code>LifeDemandDeath.uproject</code></td><td class="current"><code>ModelingToolsEditorMode</code>, <code>GameplayStateTree</code>, <code>AIAssistant</code> enabled; <code>OnlineSubsystem*</code>, <code>ChaosCloth</code>, <code>AllToolsets</code> disabled.</td><td>The disabled list is good. The engine still has many default plugins not listed here; installed-engine Wasm links prebuilt modules, but enabled project plugins still affect cook and staging. Do not assume "not in the .uproject" means "not staged"; inspect the cook log/stage.</td><td>After the first Wasm cook, review staged size per module/plugin and disable any plugin not used. Keep the current disabled online/cloth/tool plugins as-is.</td></tr>
+
+<tr><td>P3</td><td class="b"><span class="badge low">Low / verify</span></td><td><code>Source\LifeDemandDeath.Target.cs</code><br><code>Source\LifeDemandDeathEditor.Target.cs</code><br><code>Source\LifeDemandDeath\LifeDemandDeath.Build.cs</code></td><td class="current">Target: <code>DefaultBuildSettings=BuildSettingsVersion.V8</code>, module <code>LifeDemandDeath</code>. Module: dependencies Core, CoreUObject, Engine, InputCore; source has empty <code>MyClassIsEmpty</code> only.</td><td>No Wasm-specific target tuning is present. That is acceptable with the installed UE 5.9 engine (installed-engine shared build environment rejects several Wasm compile option changes). The C++ module is essentially empty, so gameplay is Blueprint/content; compile should be quick, but the module still must build for Wasm with <code>-build</code>.</td><td>Do not tune Wasm compile flags in Target.cs with the installed engine; use the supported RunUAT/project settings. If touch gameplay is implemented in C++, add the <code>EnhancedInput</code> module to Build.cs. Confirm editor and Wasm game targets compile before cooking.</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="already-ok">5. Already OK — do not change these</h2>
+<ul class="clean">
+<li><code>DefaultEngine.ini</code>: <code>r.RayTracing=False</code>, <code>r.RayTracing.Shadows=False</code>, <code>r.Shadow.Virtual.Enable=0</code>, <code>r.Nanite.ProjectEnabled=False</code>, <code>r.MegaLights.EnableForProject=False</code>, <code>r.Substrate=False</code> — right for Wasm/WebGPU.</li>
+<li><code>DefaultEngine.ini</code>: <code>GameDefaultMap=/Game/FirstPerson/Lvl_FirstPerson</code> and <code>GlobalDefaultGameMode=...BP_FirstPersonGameMode_C</code> — correct Shipping default map/game mode (set in project config, not via CLI, since Shipping ignores map overrides).</li>
+<li><code>WasmEngine</code>: <code>MobileDevices=Allow</code>, <code>RequiredTextureFeatures=</code> empty, <code>MinLogicalCpus=0</code>, <code>MinDeviceMemoryGB=0</code>, <code>bInjectIsolationHeaders=True</code>, <code>PageTitle=LDD</code>, <code>AppShortName=LDD</code>, and the default <code>PageArgs</code> — keep. <code>RequiredTextureFeatures=</code> empty is intentional: the default <code>texture-compression-bc</code> would reject many phones.</li>
+<li><code>DefaultGame.ini</code>: <code>bCompressed=True</code>, Oodle/Kraken, <code>bShareMaterialShaderCode=True</code>, <code>bSkipEditorContent=True</code>, <code>IncludeDebugFiles=False</code>, <code>BuildConfiguration=PPBC_Shipping</code> — good for a Shipping Wasm stage.</li>
+<li><code>DefaultInput.ini</code>: Enhanced Input classes (<code>EnhancedPlayerInput</code>/<code>EnhancedInputComponent</code>) — keep; add touch mappings on top (see #12).</li>
+<li><code>HardwareTargeting</code>: Mobile / Scalable — keep for phone-first.</li>
+</ul>
+
+<h2 id="runuat">6. RunUAT build settings — what is necessary and why</h2>
+<p>Current command in <code>Build_LifeDemandDeath.cmd</code>:</p>
+<pre>call "C:\UE_5.9\Engine\Build\BatchFiles\RunUAT.bat" BuildCookRun ^
+ -project="C:\doc\LifeDemandDeath\LifeDemandDeath.uproject" -noP4 -installed ^
+ -platform=Wasm -cookflavor=ASTC -clientconfig=Shipping -serverconfig=Shipping ^
+ -skipbuild -cook -allmaps -stage -pak -package -nodebuginfo ^
+ -archive -archivedirectory="C:\doc\www.aigap.no\b\LifeDemandedDeath\_m" || exit /b 1</pre>
+
+<div class="tablewrap">
+<table>
+<thead><tr><th>#</th><th>Flag</th><th>Current</th><th>Needed for</th><th>Why it is relevant / necessary for this deploy</th></tr></thead>
+<tbody>
+<tr><td>R1</td><td><code>-project="C:\doc\LifeDemandDeath\LifeDemandDeath.uproject"</code></td><td><span class="badge ok">Keep</span></td><td>Project</td><td>This is the real game project with module <code>LifeDemandDeath</code>, default map <code>Lvl_FirstPerson</code> and the LDD content. Do not point at the separate <code>b\Ue</code> LddMin project.</td></tr>
+<tr><td>R2</td><td><code>-noP4</code></td><td><span class="badge ok">Keep</span></td><td>Source control</td><td>No Perforce in this checkout; avoids UAT trying to query/check out files.</td></tr>
+<tr><td>R3</td><td><code>-platform=Wasm</code></td><td><span class="badge ok">Keep</span></td><td>Target platform</td><td>Selects the UE 5.9 WebAssembly/WebGPU platform. Without it UAT builds the host Win64 game, not the web stage.</td></tr>
+<tr><td>R4</td><td><code>-cookflavor=ASTC</code></td><td><span class="badge ok">Keep</span></td><td>Cooked texture format</td><td>iPhones/iPads need ASTC textures; this is the phone-targeted cook flavor. It also affects container size. Keep for a phone-hosted Wasm build.</td></tr>
+<tr><td>R5</td><td><code>-clientconfig=Shipping</code></td><td><span class="badge ok">Keep</span></td><td>Game configuration</td><td>Public/phone build must be Shipping: smallest module, no debug console/source paths, and the configuration that works for phones with the installed engine. Development stages are larger and blocked for public release.</td></tr>
+<tr><td>R6</td><td><code>-serverconfig=Shipping</code></td><td><span class="badge ok">Keep</span></td><td>Consistency</td><td>Matches the client config; harmless for a standalone Wasm stage. Could be omitted only if deliberately simplifying; keep it to match the LddMin reference pipeline.</td></tr>
+<tr><td>R7</td><td><code>-build</code></td><td><span class="badge blocker">Change: replace <code>-skipbuild</code></span></td><td>Compile</td><td>Actually compiles the <code>LifeDemandDeath</code> Wasm Shipping target (and the editor target when UAT needs it for cooking). <code>-skipbuild</code> only packages whatever old binaries exist; a clean machine produces no Wasm module or ships stale code.</td></tr>
+<tr><td>R8</td><td><code>-installed</code></td><td><span class="badge high">Remove</span></td><td>UAT mode</td><td>Not needed for this project and can conflict with building/packaging a source project against the installed UE 5.9 engine. The known-good LddMin Wasm command on this machine uses the same installed engine without <code>-installed</code>.</td></tr>
+<tr><td>R9</td><td><code>-cook</code></td><td><span class="badge ok">Keep</span></td><td>Bake</td><td>Runs the cooker: cooks map/assets, bakes WGSL shader archives for the WebGPU tiers, compresses ASTC textures and builds IoStore containers. Without cooking there are no baked shaders/content for the web stage.</td></tr>
+<tr><td>R10</td><td><code>-allmaps</code> → <code>-map=/Game/FirstPerson/Lvl_FirstPerson</code></td><td><span class="badge high">Change</span></td><td>Map list / size</td><td><code>-allmaps</code> cooks <code>Lvl_Horror</code> too. If only <code>Lvl_FirstPerson</code> ships, use <code>-map=/Game/FirstPerson/Lvl_FirstPerson</code> (UAT adds it to <code>MapsToCook</code>). Keep <code>-allmaps</code> only if every map is intentionally shipped; otherwise it is wasted container/shader size toward 100 MB.</td></tr>
+<tr><td>R11</td><td><code>-stage</code></td><td><span class="badge ok">Keep</span></td><td>Stage</td><td>Assembles the static web site (page scripts, binaries, containers, manifests) in the staged folder. Required before packaging/archiving.</td></tr>
+<tr><td>R12</td><td><code>-pak</code></td><td><span class="badge ok">Keep</span></td><td>Packaging</td><td>Packs cooked content into the runtime container files the web build loads.</td></tr>
+<tr><td>R13</td><td><code>-iostore</code></td><td><span class="badge blocker">Add</span></td><td>Packaging format</td><td>Generates IoStore container files (<code>.ucas/.utoc</code>), the format UE 5.9's Wasm stage/loader expects and the LddMin reference uses. Add this and set project <code>bUseIoStore=True</code> (#9) so CLI and project settings agree. Without it you get the legacy pak layout instead of IoStore.</td></tr>
+<tr><td>R14</td><td><code>-package</code></td><td><span class="badge ok">Keep</span></td><td>Web package outputs</td><td>Writes <code>wasm-manifest.json</code>, <code>wasm-cache.json</code> and prunes non-public files. The page/loader needs these lists; a stage made without <code>-package</code> stops with "The game files are missing".</td></tr>
+<tr><td>R15</td><td><code>-nodebuginfo</code></td><td><span class="badge ok">Keep</span></td><td>Release size/safety</td><td>Keeps debug symbols/info out of the Shipping stage; smaller download and less build-path/debug leakage in a public GitHub Pages site.</td></tr>
+<tr><td>R16</td><td><code>-archive -archivedirectory="...\_m\_archive"</code></td><td><span class="badge high">Change path</span></td><td>Output isolation</td><td>Archiving straight into <code>_m</code> puts raw staging there, including the uncompressed Wasm (likely &gt;100 MB for a UE 5.9 Shipping build) and unused <code>.br</code> files. Archive under <code>_archive</code>; the publish step mirrors/packages only <code>_m\Wasm</code> after gzip and cleanup.</td></tr>
+<tr><td>R17</td><td><code>-unattended</code></td><td><span class="badge blocker">Add</span></td><td>Batch/CI</td><td>Stops UAT waiting on dialogs/prompts and follows a batch-friendly path; needed for an unattended redeploy script. Pair with checking <code>%ERRORLEVEL%</code>.</td></tr>
+<tr><td>R18</td><td><code>-utf8output</code></td><td><span class="badge ok">Add</span></td><td>Logs</td><td>Writes UAT logs as UTF-8 so build errors/paths are readable and capture correctly in the build log. Low risk, standard for automation.</td></tr>
+<tr><td>R19</td><td><code>-AdditionalCookerOptions=-forcerecook</code></td><td><span class="badge low">Optional / occasional</span></td><td>Stale cook recovery</td><td>Only when renderer/INI/texture rules changed (for example after fixing the Wasm config). Forces a full recook instead of a possibly stale incremental cook. Not needed on every redeploy.</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>Corrected reference command (for <code>Build_LifeDemandDeath.cmd</code> — keep your clean script separate)</h3>
+<pre>call "C:\UE_5.9\Engine\Build\BatchFiles\RunUAT.bat" BuildCookRun ^
+ -project="C:\doc\LifeDemandDeath\LifeDemandDeath.uproject" -noP4 ^
+ -platform=Wasm -cookflavor=ASTC -clientconfig=Shipping -serverconfig=Shipping ^
+ -build -cook -map=/Game/FirstPerson/Lvl_FirstPerson -stage -pak -iostore -package -nodebuginfo ^
+ -archive -archivedirectory="C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_archive" ^
+ -unattended -utf8output</pre>
+<p class="small">If both maps are intentionally shipped, replace <code>-map=/Game/FirstPerson/Lvl_FirstPerson</code> with <code>-allmaps</code>. Keep <code>-map=</code>/<code>-allmaps</code> as a single choice. After changing the Wasm INI/tier rules, run <code>Build_LifeDemandDeath_Clean.cmd</code> then this command; clean remains a separate manual file.</p>
+
+<div class="note"><strong>Result to verify after the build:</strong> stage contains Shipping <code>LifeDemandDeath\Binaries\Wasm\*.js|.wasm</code>, <code>LifeDemandDeath\Content\Paks\*.ucas|.utoc|*.pak</code>, <code>index.html</code>/<code>wasm-*.js</code>/<code>sw.js</code>, <code>wasm-manifest.json</code>/<code>wasm-cache.json</code>; no file in the published <code>_m\Wasm</code> is ≥100 MB; gzipped <code>.wasm.gz</code> is a single valid member; page boots in Chrome; iPhone iOS 26+ reaches gameplay; iOS ≤18 gets the clear "needs iOS 26" message; iframe prototype runs at the device presets.</div>
+
+<footer>Generated from the on-disk project configuration and UE 5.9 Wasm documentation. References: <code>Config\DefaultEngine.ini</code>, <code>Config\DefaultGame.ini</code>, <code>Config\DefaultInput.ini</code>, <code>Config\Wasm\WasmEngine.ini</code>, <code>Platforms\Wasm\Config\WasmEngine.ini</code>, <code>LifeDemandDeath.uproject</code>, <code>Source\*</code>, <code>Content\*</code>, <code>Build_LifeDemandDeath.cmd</code>.</footer>
+</div>
+</body>
+</html>
