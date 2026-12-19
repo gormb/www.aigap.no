@@ -45,21 +45,15 @@ Using the MCP toolsets (list/describe the available tools first and use those, n
 3. Check `_m\_archive\Wasm\` has `index.html`, `wasm-*.js`, `sw.js`, `LifeDemandDeath\Binaries\Wasm\*.js|.wasm`, `LifeDemandDeath\Content\Paks\*.ucas|.utoc|.pak`, `wasm-manifest.json`, `wasm-cache.json`.
 4. Put it in `_m\Wasm\`, run `Play_LifeDemandDeath.bat`, confirm it starts in desktop Chrome.
 
-## Step 3 — `publish_wasm.ps1` (stage + convert to `.br` before check-in)
-- Mirror `_m\_archive\Wasm` → `_m\Wasm` (`robocopy /MIR`); delete `Wasm-Debug`, `*.symbols`, `*.psym`, `*.lock`, `*.tmp`, logs. Keep raw files locally for `serve.py`.
-- **Convert to `.br` before check-in:** Brotli-compress at quality 11 (set `BrotliQualityRelease=11` so UAT's own `.br` is final quality, or recompress in the publish script and overwrite UAT's quality-5 `.br`). Required: `LifeDemandDeath-Wasm-Shipping.wasm` → `.wasm.br` (single Brotli stream). Also compress large `.js/.json/.html/.ucas/.pak` where the decoder/server supports it.
-- **Check-in rule:** track `.wasm.br`, **not** the raw >100 MB `.wasm` (add raw `*.wasm` to `.gitignore`; keep raw locally). Raw small page files (`index.html`, `wasm-*.js`, `sw.js`, JSON, icons) stay raw for Pages — a `.js.br` alone cannot be loaded on Pages without an HTTP header or JS loader. Any file ≥100 MB must be compressed + client-decoded or trimmed.
-- **Wire the decoder:** local `serve.py` already serves `<file>.br` with `Content-Encoding: br` to Brotli-capable browsers (and refuses raw `.br` URLs), so `Play_LifeDemandDeath.bat` works unchanged. GitHub Pages sends no custom headers → register `_m\Build_Overwrite\wasm-br-worker.js` in the page (it intercepts `.wasm`, fetches `.wasm.br`, decompresses via `DecompressionStream('br')`, returns `application/wasm`) or adapt `wasm-gzshim.js` to `.br`. `Build_Overwrite\index.html` is currently missing, so this registration is not wired yet.
-- **Validate every `.br`:** decompress and compare size/hash with the raw file; `.wasm.br` must start with `\0asm` (WebAssembly magic). Fail if any file in `_m\Wasm` is ≥100 MB.
-- Copy `index.html` + all `wasm-*.js` (`br` shim/worker registration before `wasm-loader.js`) + `sw.js` + manifest/icons. Print a size report (top 10 files).
+## Step 3 — `publish_wasm.ps1` (publish site folder)
+- Mirrors `_m\_archive\Wasm_ASTC` → `_m\Wasm` (full local stage for `Play_LifeDemandDeath.bat` / `serve.py`, raw `.wasm` kept) and → `..\Wasm` (GitHub Pages folder).
+- GitHub Pages cannot send `Content-Encoding: br`, and browser `DecompressionStream` supports **gzip, not brotli** (tested: `DecompressionStream('br')` throws in Chrome). So the site copy gzips `LifeDemandDeath-Wasm-Shipping.wasm` to a single-member `.wasm.gz` (129.8 MB → 36.3 MB), removes raw `.wasm` and `.wasm.br`, copies `Build_Overwrite\wasm-gzshim.js`, and patches `index.html` to load the shim before `wasm-loader.js`.
+- Local `serve.py` serves raw `.wasm` (with `Content-Encoding: br`) so `Play_LifeDemandDeath.bat` uses `_m\Wasm`; the site folder `b\LifeDemandedDeath\Wasm` is what to check in (no raw >100 MB `.wasm`).
+- `release_check.py` validates the site folder: every file <100 MB, no raw `.wasm`/debug/symbols, required files, gzshim before loader, `.wasm.gz` decompresses to `\0asm` and matches manifest size/sha1.
+- Verified: site served with a plain static server (raw `.wasm` 404, no COOP/COEP headers) booted in Chromium 150 with WebGPU; UAT `sw.js` isolated the page; game rendered. Site: 99 files, 97.9 MiB, largest 36.3 MiB.
 
-## Step 4 — `release_check.py` (before every check-in)
-Fails if:
-- any file in `_m\Wasm` ≥ 100 MB (warn ≥ 50 MB), or raw `*.wasm` is tracked;
-- `.wasm.br` missing, not valid Brotli, or does not decompress to the staged `.wasm` (magic `\0asm`, same size/hash);
-- `.br` files are stale (older mtime than raw) or `*.symbols`, `*.psym`, `Wasm-Debug`, logs or `C:\` paths are present;
-- required files/manifest entries are missing or sha1/size mismatch;
-- `index.html` references missing files, the `.br` decoder/worker is not registered before the loader, or the build is not Shipping.
+## Step 4 — `release_check.py` (before check-in)
+Run `py -3 _m\release_check.py` (default site `..\Wasm`). Current result: PASS (warning: `UECommandLine.txt` is public: `-project="../../../LifeDemandDeath/LifeDemandDeath.uproject"`).
 
 ## Step 5 — View the Wasm and test inside GitHub Pages
 **Local ways:**
@@ -85,7 +79,7 @@ Fails if:
 - `proto/music.html` — **Wasm as music player / visualiser**: the stage is the album art under CSS cover typography + track title; parent owns the clock and posts `music`, the frame answers `beat`/`ended`.
 - `proto/reader.html?page=2` — **book + music + Wasm together**: flipping pages posts `page`+`theme` and starts the song printed on that page; clicking the stage hotspot posts `goto` and turns the book; “Wasm behind the text” overlays the transparent stage under the page text.
 - `proto/demo-frame.html`, `proto/ldd-bridge.js` — shared transparent demo stage and bridge used by all `proto/` pages until `proto/Wasm/index.html` is published (auto-detected per request; force with `?engine=demo|ue`). The demo stage implements the protocol; the real UE page has no bridge yet, so `proto/` also offers a same-origin DOM `poke` fallback for an opaque frame.
-- Direct payload/manifests: `…/LifeDemandDeath/Binaries/Wasm/LifeDemandDeath-Wasm-Shipping.wasm.br`, `wasm-manifest.json`, `wasm-cache.json`, `sw.js`; containers under `…/LifeDemandDeath/Content/Paks/` (Range test 206).
+- Direct payload/manifests: `…/LifeDemandDeath/Binaries/Wasm/LifeDemandDeath-Wasm-Shipping.wasm.gz`, `wasm-manifest.json`, `wasm-cache.json`, `sw.js`; containers under `…/LifeDemandDeath/Content/Paks/` (Range test 206).
 - Query switches come from the LddMin `wasm-*.js` template that must be brought over with `index.html`; if not copied they are ignored.
 
 **Real devices:** iPhone iOS 26+ Safari (landscape, Shipping), iPad, Android Chrome 121+, Mac, Windows. Older iPhone shows the "needs iOS 26" message, not a black screen.
@@ -113,14 +107,14 @@ Publish `_m\proto\` → `.../proto/` and the Wasm stage → `.../proto/Wasm/` (s
 
 **GO/NO-GO checks (real stage, once `_m\Wasm` is published)**
 - Opaque UE canvas: overlaid text is hidden → keep the side-panel layouts (music/reader) and the QR portal's “grow out of the slot” end state; mark transparency NO-GO until #7 (`PropagateAlpha`) is tested.
-- Single-threaded build → plain iframe works on Pages; no `crossOriginIsolated` needed for the demo engine.
+- Real UE build is linked with `-pthread`/shared memory even when runtime threading is `single` (`wasm-compat.js` checks shared memory; `bInjectIsolationHeaders=True` + `sw.js` provide COOP/COEP on Pages). A plain iframe works only if the parent page is also cross-origin isolated (or the reader provides `allow="cross-origin-isolated"` and is isolated itself). The demo engine needs no isolation.
 - Real stage in `proto/`: set engine `ue` (or publish `proto/Wasm/`); expect `ue · no bridge yet` in the console until `wasm-ldd-bridge.js` exists; `poke click` should trigger the UE “Tap to start” gate because the frame is same-origin.
 
 ## Next actions
 1. **Step 0:** start UE + MCP, configure project via MCP, compile, run in UE.
 2. Step 1 + Step 2: fix cmd lines, Clean → Build → inspect `_m\_archive\Wasm`.
-3. Step 3 + Step 4: `publish_wasm.ps1` (+ `.br` q11) + `release_check.py` → `_m\Wasm` → run locally (Play bat).
-4. Manual GitHub check-in (`.wasm.br` tracked) → GitHub Pages test list + iPhone test.
+3. Step 3 + Step 4: `publish_wasm.ps1` (local `_m\Wasm` + site `b\LifeDemandedDeath\Wasm` with `.wasm.gz` + `wasm-gzshim.js`) + `release_check.py` → PASS (99 files, 97.9 MiB).
+4. Manual GitHub check-in of `b\LifeDemandedDeath\Wasm` (no raw `.wasm`) → GitHub Pages test list + iPhone test.
 5. Step 6 prototype.
 
 ## Only decision needed now

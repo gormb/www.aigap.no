@@ -2,31 +2,32 @@
 
 ## What is controllable today
 
-[`generate_hat_shapes.py`](./generate_hat_shapes.py) exposes the tile type (`H`, `T`, `P`, `F`), maximum hierarchy depth, 30° whole-node rotation, and optional requested width/height. It emits centered JSON coordinates; level 0 is a Hat, level 1 a metatile, level 2 a 1-supertile, and so on. Its current composite placements are **experimental, not approved geometry**.
+[`generate_hat_shapes.py`](./generate_hat_shapes.py) exposes the tile type (`H`, `T`, `P`, `F`), maximum hierarchy depth, 30° whole-node rotation, and optional requested width/height. It emits JSON coordinates; level 0 is a Hat, level 1 a metatile, level 2 a 1-supertile, and so on. Centering follows the recursively selected slot-0 child anchor down to the central Kite, not a bounding box. Composite placements remain **experimental, not all approved geometry**.
 
 [`build_hat_blender_scene.py`](./build_hat_blender_scene.py) is the Blender `bpy` consumer. It creates a `.blend`, labels objects with hierarchy/type/child IDs, and stores numerical validation results as custom properties. Run it from this folder with Blender 5.3+:
 
 ```powershell
 & 'D:\p\Blender 5.3\blender.exe' --background --python 'build_hat_blender_scene.py' -- `
-  --hat-variants-only --out 'verified_hat_variants.blend' --render 'verified_hat_variants.png'
+  --center-stack --out 'hat_center_stack.blend' --render 'hat_center_stack.png'
 ```
 
-For a composite diagnostic scene, omit `--hat-variants-only`; `--include-2-super` adds the 2-supertile sample. These samples are intentionally marked PASS/FAIL in their object names and metadata. A future Blender MCP can run this same script or inspect/import its `.blend`; no Blender MCP connection is currently exposed in this workspace.
+The scene puts the central Kite above the Hat, then H/T/P/F metatiles below, all at shared XY `(0,0)` with display-only Z offsets. For Hat orientations, run `--hat-variants-only --rotation-step N` (0–11). This creates [`hat_variants_origin.blend`](./hat_variants_origin.blend) and puts all twelve alternatives in separate collections with pivots at the same world origin; the selected step is visible/rendered. The eight Kite objects use the manually verified local X offset `-0.5` (Kite 05 was the reference); the Hat outline uses that same offset. This preview also places the generated H metatile at `(0,0,-10)`. The H child-union boundary currently fails recovery, so no H outline is drawn or presented as valid. The preview is not a side-by-side geometry layout. `--include-2-super` adds a 2-supertile only in the diagnostic layout. A future Blender MCP can run this same script or inspect/import its `.blend`; no Blender MCP connection is currently exposed in this workspace.
 
 ## Current validation result — base unions partly recoverable, hierarchy still blocked
 
-The isolated canonical Hat and its rigid rotations pass numerical checks. Recovering a boundary loop from the actual Hat children (instead of trusting the recipe's outline) also gives a single, non-overlapping union for T, P, and F. Their stored source outlines do not agree with those child unions, so the scene labels those recovered boundaries explicitly. H and H 1-super do not even produce a single simple boundary loop and remain failures:
+The published eight-Kite decomposition recovers the canonical 13-edge Hat with equal total area and a single boundary loop. Kite index 4 is the central Kite under the current midpoint-of-long-diagonal / nearest-to-mean rule. Rigid rotations pass numerical checks. Recovering a boundary loop from the actual Hat children (instead of trusting the recipe's outline) also gives a single, non-overlapping union for T, P, and F. Their stored source outlines do not agree with those child unions, so the scene labels those recovered boundaries explicitly. H and H 1-super do not produce a single simple boundary loop and remain failures:
 
 | Sample | Current result |
 | --- | --- |
-| Hat + rotations | PASS (rigid transforms of the canonical 13-vertex polygon) |
+| Eight Kites → Hat | PASS (area, containment, non-overlap, single boundary loop) |
+| Hat rotations | PASS (rigid transforms of the canonical polygon) |
 | H metatile | FAIL — child edges do not recover one simple boundary loop |
 | T metatile | PASS as a one-Hat union; source outline disagrees |
 | P metatile | PASS as a two-Hat union; source outline disagrees |
 | F metatile | PASS as a two-Hat union; source outline disagrees |
 | H 1-supertile | FAIL — child edges do not recover one simple boundary loop |
 
-These are numerical float checks, not a formal exact-arithmetic proof. The preview shows the recovered T/P/F unions and makes failed H/supertile samples visibly say FAIL. Do not use H or any higher hierarchy for gameplay, baking, collision, or UE assets yet. The isolated [`verified_hat_variants.png`](./verified_hat_variants.png) is the clean Hat-only preview. The Blender scene records metric scene units; its Hat edge is 1 source lattice unit and the base lattice spacing is `sqrt(3)/2`.
+These are numerical float checks, not a formal exact-arithmetic proof. The centered stack [`hat_center_stack.png`](./hat_center_stack.png) uses Z = Kite +3, Hat 0, H -4, T -8, P -12, F -16; these offsets only separate layers visually. Its object metadata stores each center path and union status. Do not use H or any higher hierarchy for gameplay, baking, collision, or UE assets yet. The Blender scene records metric units; source lattice edge length is 1 and the base lattice spacing is `sqrt(3)/2`.
 
 The next implementation step should replace the current composite recipe with a verified exact-coordinate substitution implementation, then convert its polygons to Blender meshes and rerun containment/edge/area validation at every recursive level. A useful reference implementation is [`einstein-tiling`](https://pypi.org/project/einstein-tiling/), which documents exact integer lattice coordinates and a `label_violations` check; its upstream rules are adapted from Kaplan's `hatviz`. This is a reference to port/compare, not yet wired into this workspace.
 

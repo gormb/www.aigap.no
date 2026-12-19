@@ -40,3 +40,8 @@ __pycache__/
 /b/RiemannsHypotese/_adm/generated/
 
 *.wasm
+
+# LifeDemandDeath local Wasm build outputs (the publish site folder b/LifeDemandedDeath/Wasm is tracked)
+/b/LifeDemandedDeath/_m/Wasm/
+/b/LifeDemandedDeath/_m/_archive/
+/b/LifeDemandedDeath/_m/_build_run.log

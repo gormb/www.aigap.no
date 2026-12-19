@@ -8,6 +8,23 @@
 >
 > “Metahat”/“meta-hat”, “meta-metahat”/“meta-meta-hat”, and “m\(_n\)Hat” are not used: **metatile** is reserved for level 1 and **supertile** for levels 2 and above.
 
+## Center anchors and Blender inspection stack
+
+The origin of a Hat-family node is **not** its bounding-box midpoint, polygon centroid, or the mean of all its descendant vertices. It is chosen recursively from its children:
+
+1. A **Kite center** is the midpoint of the Kite's two opposite tip vertices (the longer diagonal in the canonical four-vertex Kite). The Hat's eight Kite polygons and their stable local indices are the canonical level -1 data.
+2. For any node, compute the arithmetic mean of its **immediate child centers**. Its center child is the child whose center is nearest to that mean. Equal-distance ties use the stable source child index in descending order for the H construction, preserving `H4 → H0`, `H3 → H1`, `H2 → H2`, `H1 → H3`.
+3. The node's own center anchor is the center of that selected child; repeat down the tree. Thus a Hat's anchor is the center of its most-central Kite, a metatile's anchor is the recursively selected Hat anchor, and an n-supertile's anchor is recursively selected through its child tiles down to a Kite. Slot 0 denotes this center child at each level.
+4. Translate the entire node by the negative of that recursive anchor so its anchor is exactly `(0,0)` in its local XY frame. Do not recenter separately by each level's outline or bounding box. Keep all planar child transforms unchanged relative to one another.
+
+**Variant/rotation invariant:** every canonical Hat variant is expressed in this same anchor-relative frame. Its recursive center must be `(0,0)` before any orientation is applied. Apply rotation about that local origin (equivalently, rotate each child offset about `(0,0)`); never rotate around the world origin and then compensate with a bounding-box/centroid translation, and never lay alternative variants out at different X coordinates in the geometry asset. A preview may use a camera or separate display layer, but the geometry pivot remains at `(0,0,0)` for every variant. Store the discrete orientation as the transform/variant ID, rather than baking an unrelated translation into its vertices.
+
+The Blender inspection stack is a visualization of that one shared XY anchor: show the selected Kite above its Hat at `(0,0,+3)`, the Hat at `(0,0,0)`, then H, T, P, and F metatiles at `(0,0,-4)`, `(0,0,-8)`, `(0,0,-12)`, and `(0,0,-16)` respectively. These are display-only separations; parent/child geometry remains 2D and Z does not participate in tiling, adjacency, or hierarchy math. In the scene, mark each recursive center path and show a vertical guide through XY `(0,0)`.
+
+`E` is not one of the four Hat metatile types defined here; the fourth type is **F**. If a scene uses `E`, it must be explicitly documented as an alias or a new tile family, never silently substituted for F.
+
+The eight Kite coordinates are adapted from the [Hat-from-kites SVG](https://github.com/christianp/aperiodic-monotile/blob/main/hat-monotile-kites.svg) and rotated 180° to match the local Hat vertex order. The current Python/Blender scene is a development asset: it must pass exact child-union/edge checks before any H or supertile is described as a valid tiling. Centering correctness does not certify a parent's outline or substitution placement.
+
 ## Overview
 
 `EinsteinHatTiler` renders aperiodic Einstein hat monotilings in **Unreal Engine** targeting **WebAssembly (Wasm)** with a single master material and per-instance custom data. Instead of compiling 24 material permutations or pre-baking 24× texture sets, the shader reads a compact per-instance state (`variant` `0..23`, fill/section IDs, and flags) and applies shared textures, procedural fills, or baked masks cleanly.
