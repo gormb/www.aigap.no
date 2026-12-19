@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate centered Hat, metatile, and recursive n-supertile geometry.
+"""Experimental generator for centered Hat/metatile/n-supertile geometry.
 
 Coordinates use the canonical hatviz lattice units: unit edges have length 1
 and the basic diagonal is sqrt(3)/2.  Output is JSON; each node's bbox center is
@@ -14,7 +14,9 @@ Examples:
 
 Hierarchy levels: 0 Hat, 1 metatile, 2 1-supertile, 3 2-supertile, etc.
 The source plan does not yet define the eight local kite placements, so this
-generator stops at the Hat polygon and does not invent kite geometry.
+generator stops at the Hat polygon and does not invent kite geometry. IMPORTANT:
+the encoded composite outlines/placements have not passed union validation and
+must not be treated as certified metatiles or supertiles. See BLENDER_HANDOFF.md.
 """
 
 import argparse
@@ -292,7 +294,8 @@ def main():
         for tile_type,node in levels[level-1].items():
             if args.width is not None and tile_type!=selected_type:continue
             shapes[f'{level}:{tile_type}']=export_node(node,args.rotation_step)
-    result={"units":{"edge":1,"diagonal":"sqrt(3)/2"},"center":"bbox midpoint translated to (0,0)",
+    result={"validationStatus":"EXPERIMENTAL_UNVERIFIED: composite child unions are known to fail geometric checks",
+            "units":{"edge":1,"diagonal":"sqrt(3)/2"},"center":"bbox midpoint translated to (0,0)",
             "slot0":"child nearest average leaf-Hat center; distance ties use descending constructor index",
             "maxHierarchyLevel":args.max_level,"selectedHierarchyLevel":first_level if first_level==last_level else None,
             "shapes":shapes}
