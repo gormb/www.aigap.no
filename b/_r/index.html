@@ -10,8 +10,8 @@
         <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
         <meta name="apple-n-web-app-title" content="Liv Krevde Død">
         <meta name="theme-color" content="#000000">
-        <script type="module" src="index.js?v=80"></script>
-        <link rel="stylesheet" href="index.css?v=34">
+        <script type="module" src="index.js?v=83"></script>
+        <link rel="stylesheet" href="index.css?v=37">
         <link rel="stylesheet" href="books.map.css?v=9">
         <script src="books.map.js?v=88"></script>
         <script src="books.book.js?v=8"></script>
@@ -356,10 +356,10 @@
                     _dTocTitle.textContent=P.t||'"Liv Krevde Død"'; nav._tocTitle=_dTocTitle.textContent; // cache title (book picker restores it)
                     const spotMap=await window.music.Load();
                     const resolveSpot=url=>!url||!window.music.Re.test(url)?url:(spotMap[window.music.Key(url)]||url);
-                    const row=(n,t,u,isCur)=>`<a class="toc-nav${isCur?' cur':''}" href="javascript:nav.Page(${n},0);nav.ShowToc()"><span>${t}</span><i></i></a>`+(u?`<a class="toc-play" id="${new URL(u,location.href).search.slice(1)}_${want==='no'?'l':'r'}" data-u="${u}" onmousedown="window.music.Tgl(this);return false;" href="#">\u266B</a>`:'')+`<a class="toc-num" href="javascript:nav.Page(${n},0);nav.ShowToc()">${n}</a>`;
+                    const row=(n,t,u,isCur,k)=>`<a class="toc-nav${isCur?' cur':''}" href="javascript:nav.Page(${n},0);nav.ShowToc()"><span>${t}</span><i></i></a>`+(u?`<a class="toc-play" id="${k}_${want==='no'?'l':'r'}" data-u="${u}" onmousedown="window.music.Tgl(this);return false;" onclick="return false;" href="#">\u266B</a>`:'')+`<a class="toc-num" href="javascript:nav.Page(${n},0);nav.ShowToc()">${n}</a>`;
                     const html='<ul>'+P.chapters.map(c=>{
                         const subs=(c.subs||[]).filter(s=>!(s.t===c.t&&s.page===c.page)); // the heading's own stand-in is not a sub chapter
-                        return `<li class="chap" data-p="${c.page}">${row(c.page,c.t,resolveSpot(c.mus),c.page===cur.page)}</li>`+(subs.length?'<ul>'+subs.map(s=>`<li data-p="${s.page}">${row(s.page,s.t,resolveSpot(s.mus),s.page===cur.page)}</li>`).join('')+'</ul>':'');
+                        return `<li class="chap" data-p="${c.page}">${row(c.page,c.t,resolveSpot(c.mus),c.page===cur.page,window.music.Key(c.mus))}</li>`+(subs.length?'<ul>'+subs.map(s=>`<li data-p="${s.page}">${row(s.page,s.t,resolveSpot(s.mus),s.page===cur.page,window.music.Key(s.mus))}</li>`).join('')+'</ul>':'');
                     }).join('')+'</ul>';
                     nav._tocHtml=html; // cache chapter TOC (book picker shows over it)
                     return html;
