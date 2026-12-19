@@ -10342,3 +10342,148 @@
 	    New File  		    2857	WorldTreeItem.h100%  
 	  New Dir          1	C:\UE_5.9\Engine\Source\Editor\SceneOutliner\Public\Columns\
 	    New File  		    1859	SceneOutlinerColumns.h100%  
+	  New Dir          1	C:\UE_5.9\Engine\Source\Editor\ScriptableEditorWidgets\
+	    New File  		     710	ScriptableEditorWidgets.Build.cs100%  
+	  New Dir          1	C:\UE_5.9\Engine\Source\Editor\ScriptableEditorWidgets\Private\
+	    New File  		     534	ScriptableEditorWidgetsModule.cpp100%  
+	  New Dir          5	C:\UE_5.9\Engine\Source\Editor\ScriptableEditorWidgets\Private\Components\
+	    New File  		    7809	DetailsView.cpp100%  
+	    New File  		    2273	PropertyViewBase.cpp100%  
+	    New File  		    1433	PropertyViewHelper.cpp100%  
+	    New File  		     639	PropertyViewHelper.h100%  
+	    New File  		    5144	SinglePropertyView.cpp100%  
+	  New Dir          1	C:\UE_5.9\Engine\Source\Editor\ScriptableEditorWidgets\Public\
+	    New File  		     496	ScriptableEditorWidgetsModule.h100%  
+	  New Dir          3	C:\UE_5.9\Engine\Source\Editor\ScriptableEditorWidgets\Public\Components\
+	    New File  		    4643	DetailsView.h100%  
+	    New File  		    2422	PropertyViewBase.h100%  
+	    New File  		    2182	SinglePropertyView.h100%  
+	  New Dir          1	C:\UE_5.9\Engine\Source\Editor\Sequencer\
+	    New File  		    2413	Sequencer.Build.cs100%  
+	  New Dir         96	C:\UE_5.9\Engine\Source\Editor\Sequencer\Private\
+	    New File  		    8510	ActorObjectSchema.cpp100%  
+	    New File  		    1158	ActorObjectSchema.h100%  
+	    New File  		   19243	IKeyArea.cpp100%  
+	    New File  		    4341	ISequencer.cpp100%  
+	    New File  		    1722	ISequencerDecorationEditor.cpp100%  
+	    New File  		    1017	ISequencerNumericTypeInterface.cpp100%  
+	    New File  		    2142	ISequencerObjectSchema.cpp100%  
+	    New File  		    9401	ISequencerSection.cpp100%  
+	    New File  		    7097	KeyPropertyParams.cpp100%  
+	    New File  		   61557	LevelEditorSequencerIntegration.cpp100%  
+	    New File  		    1958	MovieSceneCopyableBinding.h100%  
+	    New File  		     673	MovieSceneCopyableTrack.h100%  
+	    New File  		    1870	MovieSceneSequenceEditor.cpp100%  
+	    New File  		   15313	MovieSceneTrackEditor.cpp100%  
+	    New File  		    7456	ScopedMarkedFrameLayout.cpp100%  
+	    New File  		    4658	ScopedMarkedFrameLayout.h100%  
+	    New File  		  482444	Sequencer.cpp100%  
+	    New File  		   79244	Sequencer.h100%  
+	    New File  		   10671	SequencerAddKeyOperation.cpp100%  
+	    New File  		    1819	SequencerBakingSetupRestore.cpp100%  
+	    New File  		    1510	SequencerChannelTraits.cpp100%  
+	    New File  		    7167	SequencerClipboardReconciler.cpp100%  
+	    New File  		   37294	SequencerCommands.cpp100%  
+	    New File  		   47932	SequencerCommonHelpers.cpp100%  
+	    New File  		   94377	SequencerContextMenus.cpp100%  
+	    New File  		   13249	SequencerContextMenus.h100%  
+	    New File  		    3877	SequencerCustomizationManager.cpp100%  
+	    New File  		    1965	SequencerDragUpdateCoalescer.cpp100%  
+	    New File  		   38700	SequencerEdMode.cpp100%  
+	    New File  		    6991	SequencerEdMode.h100%  
+	    New File  		   25280	SequencerHotspots.cpp100%  
+	    New File  		    8664	SequencerHotspots.h100%  
+	    New File  		    4635	SequencerInfoColumn.cpp100%  
+	    New File  		    2624	SequencerInfoColumn.h100%  
+	    New File  		   13981	SequencerKeyCollection.cpp100%  
+	    New File  		    7188	SequencerKeyParams.cpp100%  
+	    New File  		    7292	SequencerKeyStructGenerator.cpp100%  
+	    New File  		     337	SequencerLog.h100%  
+	    New File  		   30959	SequencerMarkedFrameHelper.cpp100%  
+	    New File  		   34438	SequencerModule.cpp100%  
+	    New File  		    4824	SequencerNodeSortingMethods.h100%  
+	    New File  		   11177	SequencerNodeTree.cpp100%  
+	    New File  		    5988	SequencerNodeTree.h100%  
+	    New File  		   24044	SequencerObjectChangeListener.cpp100%  
+	    New File  		    5490	SequencerObjectChangeListener.h100%  
+	    New File  		    4743	SequencerOutlinerItemDragDropOp.cpp100%  
+	    New File  		    1739	SequencerOutlinerItemDragDropOp.h100%  
+	    New File  		   15160	SequencerPropertyKeyedStatus.cpp100%  
+	    New File  		    3803	SequencerPropertyKeyedStatus.h100%  
+	    New File  		    2434	SequencerSectionPainter.cpp100%  
+	    New File  		    1962	SequencerSelectabilityTool.cpp100%  
+	    New File  		     978	SequencerSelectabilityTool.h100%  
+	    New File  		    6397	SequencerSelectedKey.cpp100%  
+	    New File  		    4691	SequencerSelectedKey.h100%  
+	    New File  		    1916	SequencerSelectionCurveFilter.h100%  
+	    New File  		    2919	SequencerSelectionPreview.cpp100%  
+	    New File  		    2560	SequencerSelectionPreview.h100%  
+	    New File  		   40297	SequencerSettings.cpp100%  
+	    New File  		    3104	SequencerSpawnableColumn.cpp100%  
+	    New File  		    1278	SequencerSpawnableColumn.h100%  
+	    New File  		    2618	SequencerTimeChangeUndoRedoProxy.cpp100%  
+	    New File  		    1832	SequencerTimeChangeUndoRedoProxy.h100%  
+	    New File  		  180746	SequencerTimeSliderController.cpp100%  
+	    New File  		  211591	SequencerUtilities.cpp100%  
+	    New File  		     903	SExposeBindingWidget.h100%  
+	    New File  		    8505	SkeletalMeshComponentSchema.cpp100%  
+	    New File  		    1238	SkeletalMeshComponentSchema.h100%  
+	    New File  		    5040	SKeyAreaEditorSwitcher.cpp100%  
+	    New File  		    2327	SKeyAreaEditorSwitcher.h100%  
+	    New File  		   13681	SObjectBindingTagManager.cpp100%  
+	    New File  		    1579	SObjectBindingTagManager.h100%  
+	    New File  		  164621	SSequencer.cpp100%  
+	    New File  		   34618	SSequencer.h100%  
+	    New File  		   21377	SSequencerDebugVisualizer.cpp100%  
+	    New File  		    5359	SSequencerDebugVisualizer.h100%  
+	    New File  		   24901	SSequencerGroupManager.cpp100%  
+	    New File  		    2616	SSequencerGroupManager.h100%  
+	    New File  		    9036	SSequencerHierarchyBrowser.cpp100%  
+	    New File  		    1375	SSequencerHierarchyBrowser.h100%  
+	    New File  		   29572	SSequencerPlayRateCombo.cpp100%  
+	    New File  		    2458	SSequencerPlayRateCombo.h100%  
+	    New File  		   84511	SSequencerSection.cpp100%  
+	    New File  		    9006	SSequencerSection.h100%  
+	    New File  		    1154	SSequencerSectionOverlay.cpp100%  
+	    New File  		    2224	SSequencerSectionOverlay.h100%  
+	    New File  		    3422	SSequencerShotFilterOverlay.cpp100%  
+	    New File  		    1841	SSequencerShotFilterOverlay.h100%  
+	    New File  		    4104	SSequencerSplitterOverlay.h100%  
+	    New File  		    5545	SSequencerStretchBox.cpp100%  
+	    New File  		    2281	SSequencerStretchBox.h100%  
+	    New File  		   13840	SSequencerTimePanel.cpp100%  
+	    New File  		    1877	SSequencerTimePanel.h100%  
+	    New File  		    6607	SSequencerTransformBox.cpp100%  
+	    New File  		    2359	SSequencerTransformBox.h100%  
+	    New File  		    5547	SSequencerTreeFilterStatusBar.cpp100%  
+	    New File  		    1511	SSequencerTreeFilterStatusBar.h100%  
+	  New Dir          2	C:\UE_5.9\Engine\Source\Editor\Sequencer\Private\Capabilities\
+	    New File  		     408	CameraCutViewTargetCacheCapability.cpp100%  
+	    New File  		     699	CameraCutViewTargetCacheCapability.h100%  
+	  New Dir          2	C:\UE_5.9\Engine\Source\Editor\Sequencer\Private\CurveEditor\
+	    New File  		    7063	SequencerCurveEditorApp.cpp100%  
+	    New File  		    4086	SequencerCurveEditorApp.h100%  
+	  New Dir          2	C:\UE_5.9\Engine\Source\Editor\Sequencer\Private\CurveEditor\Integration\
+	    New File  		    9484	CurveEditorCommandBinder.cpp100%  
+	    New File  		    2093	CurveEditorCommandBinder.h100%  
+	  New Dir          6	C:\UE_5.9\Engine\Source\Editor\Sequencer\Private\CurveEditor\Integration\Selection\
+	    New File  		   18079	CurveModelSyncer.cpp100%  
+	    New File  		    6251	CurveModelSyncer.h100%  
+	    New File  		    4300	SelectionSyncRootLogic.cpp100%  
+	    New File  		    3425	SelectionSyncRootLogic.h100%  
+	    New File  		    2789	SequencerSelectionSyncer.cpp100%  
+	    New File  		    2511	SequencerSelectionSyncer.h100%  
+	  New Dir          6	C:\UE_5.9\Engine\Source\Editor\Sequencer\Private\CurveEditor\Specializations\
+	    New File  		    3436	SequencerCurveEditor.h100%  
+	    New File  		    2409	SequencerCurveEditorBounds.h100%  
+	    New File  		    1585	SequencerCurveEditorToolbarExtender.h100%  
+	    New File  		    1837	SequencerCurveModelUtils.cpp100%  
+	    New File  		     762	SequencerCurveModelUtils.h100%  
+	    New File  		    2366	SequencerTimeCurveEditorAxis.h100%  
+	  New Dir          6	C:\UE_5.9\Engine\Source\Editor\Sequencer\Private\CurveEditor\Views\
+	    New File  		    8204	CurveEditorWidgetOwner.cpp100%  
+	    New File  		    2691	CurveEditorWidgetOwner.h100%  
+	    New File  		    1494	CurveEditorWidgetOwnerArgs.h100%  
+	    New File  		    1259	CurveEditorWidgets.h100%  
+	    New File  		    7460	SelectionSyncUtils.cpp100%  
+	    New File  		    1295	SelectionSyncUtils.h100%  
