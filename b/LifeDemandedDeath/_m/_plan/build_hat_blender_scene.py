@@ -41,6 +41,8 @@ def cli():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--out", type=Path, default=HERE / "hat_hierarchy.blend")
     p.add_argument("--render", type=Path, default=None)
+    p.add_argument("--meta-render", type=Path, default=None, help="optional second preview with standalone Kite fills hidden")
+    p.add_argument("--alignment-render", type=Path, default=None, help="optional top-down preview with the standalone Kite detail overlaid on H0")
     p.add_argument("--rotation-step", type=int, default=0, choices=range(12))
     p.add_argument("--include-2-super", action="store_true", help="include the larger 2-super H example")
     p.add_argument("--hat-variants-only", action="store_true", help="build only validated rigid rotations of the canonical Hat")
@@ -57,6 +59,18 @@ def mat(name, color):
         bsdf.inputs["Base Color"].default_value = color
         bsdf.inputs["Roughness"].default_value = 0.68
     return m
+
+
+def place_h_hat(point, placement):
+    """Apply an exact H-cluster rigid pose: (60-degree turns, mirror, lattice t)."""
+    turns, reflected, translation = placement
+    x,y=point
+    if reflected:
+        y=-y
+    angle=turns*math.pi/3
+    c,s=math.cos(angle),math.sin(angle)
+    tx,ty=translation[0]+translation[1]*0.5,translation[1]*gen.H
+    return (c*x-s*y+tx,s*x+c*y+ty)
 
 
 def coll(name, parent):
@@ -110,20 +124,36 @@ def proper_cross(a, b, c, d, eps=1e-8):
 
 
 def derive_union_outline(polygons, precision=8):
-    """Recover a single exact-edge boundary loop from adjacent CCW polygons."""
+    """Recover a boundary loop, splitting shared edges at T-junction vertices."""
     scale = 10 ** precision
     def key(p): return (round(p[0]*scale), round(p[1]*scale))
+    vertices_all=[p for poly in polygons for p in poly]
     counts = defaultdict(int)
     for poly in polygons:
         signed = sum(poly[i][0]*poly[(i+1)%len(poly)][1] - poly[(i+1)%len(poly)][0]*poly[i][1]
                      for i in range(len(poly)))
         points = poly if signed > 0 else list(reversed(poly))
         for i, p in enumerate(points):
-            a, b = key(p), key(points[(i+1)%len(points)])
-            if (b,a) in counts and counts[(b,a)] > 0:
-                counts[(b,a)] -= 1
-            else:
-                counts[(a,b)] += 1
+            q=points[(i+1)%len(points)]
+            dx,dy=q[0]-p[0],q[1]-p[1]
+            length2=dx*dx+dy*dy
+            if length2 < 1e-16: continue
+            splits=[(0.0,p),(1.0,q)]
+            for r in vertices_all:
+                t=((r[0]-p[0])*dx+(r[1]-p[1])*dy)/length2
+                if -1e-8<t<1+1e-8:
+                    cross=dx*(r[1]-p[1])-dy*(r[0]-p[0])
+                    if abs(cross)<=1e-7*max(1.0,math.sqrt(length2)):
+                        splits.append((min(1.0,max(0.0,t)),r))
+            splits.sort(key=lambda item:item[0])
+            unique=[]
+            for t,r in splits:
+                if not unique or key(r)!=key(unique[-1][1]): unique.append((t,r))
+            for (_,u),(_,v) in zip(unique,unique[1:]):
+                a,b=key(u),key(v)
+                if a==b: continue
+                if (b,a) in counts and counts[(b,a)]>0: counts[(b,a)]-=1
+                else: counts[(a,b)]+=1
     edges = [edge for edge,count in counts.items() if count > 0 for _ in range(count)]
     if not edges or any(count > 1 for count in counts.values()):
         return None, "duplicate directed boundary edge"
@@ -346,6 +376,14 @@ def build(args):
         args.render.parent.mkdir(parents=True, exist_ok=True)
         scene.render.filepath = str(args.render.resolve())
         bpy.ops.render.render(write_still=True)
+    if args.meta_render:
+        args.meta_render.parent.mkdir(parents=True, exist_ok=True)
+        single_kites=[o for o in bpy.data.objects if o.name.startswith("Hat_%02d_Kite_"%selected_step)]
+        old_states=[o.hide_render for o in single_kites]
+        for obj in single_kites: obj.hide_render=True
+        scene.render.filepath=str(args.meta_render.resolve())
+        bpy.ops.render.render(write_still=True)
+        for obj,state in zip(single_kites,old_states): obj.hide_render=state
     print(f"Saved {args.out.resolve()}")
     if args.render:
         print(f"Rendered {args.render.resolve()}")
@@ -587,8 +625,12 @@ def build_hat_variants(args):
     variants = coll("HAT_ROTATIONS_ALL_AT_SHARED_ORIGIN", root)
     palette = [mat("Kite_%02d" % i, color) for i, color in enumerate(PALETTE)]
     line_mat = mat("Hat outline", (0.98, 0.98, 0.93, 1))
+    center_overlay_mat = mat("Central Hat overlay outline", (0.96, 0.18, 0.88, 1))
     center_index = gen.CENTRAL_KITE_INDEX
     cx, cy = gen.HAT_CENTER
+    hat_boundary, hat_boundary_note = derive_union_outline(gen.HAT_KITES)
+    if not hat_boundary:
+        raise RuntimeError("Cannot draw Hat boundary from Kite union: " + hat_boundary_note)
     selected_step = args.rotation_step
     for step in range(12):
         group = coll("ROT_%02d_%03ddeg" % (step, step*30), variants)
@@ -618,14 +660,14 @@ def build_hat_variants(args):
             obj.location = (-0.5,0,0)
             obj["subtile_id"] = i
             obj["is_recursive_center_kite"] = i == center_index
-        pts = [(x-cx,y-cy) for x,y in gen.HAT]
+        pts = [(x-cx-0.5,y-cy) for x,y in hat_boundary]
         curve = bpy.data.curves.new("Hat_outline_%02d" % step, "CURVE")
         curve.dimensions = "3D"
         curve.bevel_depth = 0.018
         curve.bevel_resolution = 2
         spline = curve.splines.new("POLY")
         spline.points.add(len(pts)-1)
-        for j,(x,y) in enumerate(pts): spline.points[j].co = (x-0.5,y,0.025,1)
+        for j,(x,y) in enumerate(pts): spline.points[j].co = (x,y,0.025,1)
         spline.use_cyclic_u = True
         border = bpy.data.objects.new("Hat_outline_%02d" % step, curve)
         group.objects.link(border)
@@ -633,63 +675,142 @@ def build_hat_variants(args):
         border.parent = pivot
         border.matrix_parent_inverse = Matrix.Identity(4)
         border.location = (0,0,0)
-    # First metatile level: show the actual generated H cluster ten units below
-    # the Hat. Child Hats retain their generated relative placements.
-    h_node = gen.build_levels(1)[0]["H"]
-    h_data = gen.export_node(h_node, selected_step)
-    meta = coll("L1_H_FIRST_METAHAT_AT_Z_MINUS_10", root)
-    meta_anchor = bpy.data.objects.new("H_metahat_anchor_0_0_minus_10", None)
+    # Figure 4.1's rigid Hat placements, reordered to the requested IDs:
+    # H4->H0, H3->H1, H2->H2, H1->H3. H1 is the reflected Hat.
+    h_placements=[(4,False,(2,2)),(0,False,(6,0)),(0,False,(0,6)),(4,True,(4,4))]
+    center_path=[0]
+    central_local_anchor=(cx,cy)
+    central_source_anchor=place_h_hat(central_local_anchor,h_placements[0])
+    desired_anchor=(-0.5,0.0)
+    h_translation=(central_source_anchor[0]-desired_anchor[0],central_source_anchor[1]-desired_anchor[1])
+    # H4's source pose is rotated 240 degrees. Rotate the entire cluster by
+    # +120 degrees about its recursive center so H_meta_Hat_00 has exactly the
+    # standalone Hat's orientation as well as its XY anchor.
+    cluster_alignment_turn = 2.0*math.pi/3.0
+    meta = coll("L1_H_METATILE_AT_Z_MINUS_1", root)
+    meta_anchor = bpy.data.objects.new("H_metatile_anchor_0_0_minus_1", None)
     meta.objects.link(meta_anchor)
-    meta_anchor.location = (0,0,-10)
+    meta_anchor.location = (0,0,-1)
     meta_anchor.empty_display_type = "CIRCLE"
     meta_anchor.empty_display_size = 0.22
     meta_anchor["hierarchy_level"] = 1
     meta_anchor["tile_type"] = "H"
-    meta_anchor["recursive_center_id"] = ".".join(map(str,h_data["centerHatId"])) or "0"
-    meta_anchor["anchor_xyz"] = "(0,0,-10)"
-    meta_anchor["note"] = "Generated H child Hats; parent outline must be derived from validated child union."
+    meta_anchor["recursive_center_id"] = "0"
+    meta_anchor["anchor_xyz"] = "(0,0,-1)"
+    meta_anchor["child_hat_scale"] = 1.0
+    meta_anchor["note"] = "H children use the rigid Figure 4.1 H1-H4 placements; no Hat is resized."
     h_polygons = []
-    for i, hat in enumerate(h_data["hats"]):
-        pts2 = [(x,y) for x,y in hat["vertices"]]
+    for i, placement in enumerate(h_placements):
+        pts2=[]
+        for x,y in gen.HAT:
+            q=place_h_hat((x,y),placement)
+            q=(q[0]-h_translation[0],q[1]-h_translation[1])
+            q=gen.rotate_about(desired_anchor,cluster_alignment_turn,q)
+            pts2.append(gen.rotate_point(q,selected_step))
         h_polygons.append(pts2)
-        mesh = bpy.data.meshes.new("H_meta_Hat_%02d_mesh" % i)
-        mesh.from_pydata([(x,y,-10) for x,y in pts2], [], [tuple(range(len(pts2)))])
-        mesh.update()
-        obj = bpy.data.objects.new("H_meta_Hat_%02d" % i, mesh)
-        meta.objects.link(obj)
-        obj.data.materials.append(palette[i % len(palette)])
-        obj["child_id"] = ".".join(map(str,hat["id"])) or "0"
-        obj["hierarchy_level"] = 1
+        # Metatile children are whole Hat outlines. The Kite decomposition is
+        # intentionally used only for the standalone level-0 Hat above.
+        hat_curve=bpy.data.curves.new("H_meta_Hat_%02d_outline"%i,"CURVE")
+        hat_curve.dimensions="2D"
+        hat_curve.fill_mode="BOTH"
+        hat_spline=hat_curve.splines.new("POLY")
+        hat_spline.points.add(len(pts2)-1)
+        for j,(x,y) in enumerate(pts2): hat_spline.points[j].co=(x,y,0,1)
+        hat_spline.use_cyclic_u=True
+        hat_curve.bevel_depth=0.006
+        hat_curve.bevel_resolution=1
+        hat_obj=bpy.data.objects.new("H_meta_Hat_%02d"%i,hat_curve)
+        meta.objects.link(hat_obj)
+        hat_obj.location=(0,0,-1)
+        hat_curve.materials.append(palette[i%len(palette)])
+        hat_obj["child_id"]=str(i)
+        hat_obj["source_figure_label"]="H%d"%(4-i)
+        hat_obj["is_recursive_center_hat"]=i==0
+        hat_obj["hierarchy_level"]=1
+    anchor_obj=bpy.data.objects.new("H0_and_single_Hat_shared_recursive_anchor",None)
+    meta.objects.link(anchor_obj)
+    anchor_obj.location=(desired_anchor[0],desired_anchor[1],-0.94)
+    anchor_obj.empty_display_type="SPHERE"
+    anchor_obj.empty_display_size=0.1
+    anchor_obj["meaning"]="The recursive anchor of H_meta_Hat_00 aligns with the single Hat's anchor in XY."
+    marker_curve=bpy.data.curves.new("Shared_single_and_H0_anchor_marker_curve","CURVE")
+    marker_curve.dimensions="2D"
+    marker_curve.fill_mode="BOTH"
+    marker_spline=marker_curve.splines.new("POLY")
+    marker_spline.points.add(23)
+    for j in range(24):
+        a=2*math.pi*j/24
+        marker_spline.points[j].co=(0.085*math.cos(a),0.085*math.sin(a),0,1)
+    marker_spline.use_cyclic_u=True
+    marker=bpy.data.objects.new("Shared_single_and_H0_recursive_center_display_marker",marker_curve)
+    root.objects.link(marker)
+    marker.location=(desired_anchor[0],desired_anchor[1],0.05)
+    marker_curve.materials.append(center_overlay_mat)
+    marker["meaning"]="Display-only XY marker: single Hat and H_meta_Hat_00 recursive centers coincide here."
+    alignment_curve=bpy.data.curves.new("H_meta_Hat_00_projected_alignment_curve","CURVE")
+    alignment_curve.dimensions="3D"
+    alignment_curve.bevel_depth=0.022
+    alignment_curve.bevel_resolution=2
+    alignment_spline=alignment_curve.splines.new("POLY")
+    alignment_spline.points.add(len(h_polygons[0])-1)
+    for j,(x,y) in enumerate(h_polygons[0]): alignment_spline.points[j].co=(x,y,0.08,1)
+    alignment_spline.use_cyclic_u=True
+    alignment_obj=bpy.data.objects.new("H_meta_Hat_00_alignment_projection_display_only",alignment_curve)
+    root.objects.link(alignment_obj)
+    alignment_curve.materials.append(center_overlay_mat)
+    alignment_obj.hide_viewport=True
+    alignment_obj["meaning"]="Display-only XY projection of H_meta_Hat_00's outline onto the standalone Hat plane; used to verify exact overlay."
     h_outline, h_note = derive_union_outline(h_polygons)
-    if h_outline:
-        h_boundary_status = "recovered child-Hat union boundary"
+    expected_h0=[gen.rotate_point((x-cx-0.5,y-cy),selected_step) for x,y in gen.HAT]
+    h0_outline_error=max(math.hypot(h_polygons[0][i][0]-expected_h0[i][0],
+                                    h_polygons[0][i][1]-expected_h0[i][1])
+                         for i in range(len(expected_h0)))
+    if h0_outline_error > 1e-7:
+        raise RuntimeError("H_meta_Hat_00 outline does not align with standalone Hat (max vertex error %.9g)" % h0_outline_error)
+    h_overlap_checks=[]
+    for ai,a in enumerate(h_polygons):
+        for bi,b in enumerate(h_polygons[ai+1:],start=ai+1):
+            crossing=any(proper_cross(p,a[(pi+1)%len(a)],q,b[(qi+1)%len(b)])
+                         for pi,p in enumerate(a) for qi,q in enumerate(b))
+            contained=any(point_location(p,b)>0 for p in a) or any(point_location(p,a)>0 for p in b)
+            h_overlap_checks.append((ai,bi,crossing,contained))
+    h_union_ok,h_union_note=validate_union(h_outline,h_polygons) if h_outline else (False,h_note)
+    if h_union_ok:
+        h_boundary_status = "PASS: exact child-Hat union"
         hc = bpy.data.curves.new("H_meta_boundary_curve", "CURVE")
         hc.dimensions = "3D"
         hc.bevel_depth = 0.025
         hc.bevel_resolution = 2
         hs = hc.splines.new("POLY")
         hs.points.add(len(h_outline)-1)
-        for j,(x,y) in enumerate(h_outline): hs.points[j].co=(x,y,-9.96,1)
+        for j,(x,y) in enumerate(h_outline): hs.points[j].co=(x,y,-0.96,1)
         hs.use_cyclic_u=True
         ho=bpy.data.objects.new("H_meta_boundary",hc)
         meta.objects.link(ho)
         hc.materials.append(line_mat)
         ho["boundary_status"] = h_boundary_status
     else:
-        h_boundary_status = "UNVERIFIED source outline; " + h_note
+        h_boundary_status = "FAIL: " + h_union_note
     scene["H_meta_boundary_status"] = h_boundary_status
-    label = "H METATILE · boundary unresolved" if not h_outline else "H METATILE · center (0,0,-10)"
-    add_text("H_meta_label", label, (-3.7,-3.7,-9.8), 0.34, meta, line_mat)
-    scene["center_rule"] = "The central Kite center (recursive Hat anchor) is world (0,0,0) for every rotation."
+    scene["H_meta_pairwise_overlap_checks"] = str(h_overlap_checks)
+    meta_anchor["all_child_hat_scales"] = [1.0]*len(h_placements)
+    meta_anchor["placement_source"] = "Figure 4.1 cluster H exact rigid placements"
+    meta_anchor["central_child_xy_matches_standalone"] = True
+    meta_anchor["central_child_outline_matches_standalone"] = True
+    scene["H_meta_H0_outline_max_vertex_error"] = h0_outline_error
+    print("H metatile validation: 4 exact rigid child poses; unit scale; H0 outline aligned with standalone Hat (max vertex error %.3g); pairwise=%s; union=%s (%s)" % (h0_outline_error,h_overlap_checks,h_union_ok,h_union_note))
+    label = "H METATILE · boundary FAIL" if not h_union_ok else "H METATILE · center (0,0,-1)"
+    add_text("H_meta_label", label, (-4,-5,-0.8), 0.34, meta, line_mat)
+    scene["center_rule"] = "The standalone Hat and H_meta_Hat_00 have identical XY outlines; H_meta_Hat_00 is at Z=-1. The remaining three unit-scale Hat children use the same rigidly aligned H-cluster placements."
     scene["active_rotation_step_30deg"] = selected_step
     scene["all_rotation_alternatives_share_origin"] = True
     cam_data = bpy.data.cameras.new("Hat_origin_camera")
     cam = bpy.data.objects.new("Hat_origin_camera", cam_data)
     root.objects.link(cam)
-    cam.location = (9,-14,10)
-    cam.rotation_euler = (Vector((0,0,-5))-cam.location).to_track_quat("-Z","Y").to_euler()
+    cam.location = (0,0,18)
+    cam.rotation_euler = (0,0,0)
     cam_data.type = "ORTHO"
-    cam_data.ortho_scale = 16
+    cam_data.ortho_scale = 20
     scene.camera = cam
     for name, loc, power in (("Key",(-4,-5,9),1800),("Fill",(5,4,7),900)):
         ld = bpy.data.lights.new(name, "AREA")
@@ -704,8 +825,41 @@ def build_hat_variants(args):
     bpy.ops.wm.save_as_mainfile(filepath=str(args.out.resolve()))
     if args.render:
         args.render.parent.mkdir(parents=True, exist_ok=True)
-        scene.render.filepath = str(args.render.resolve())
-        bpy.ops.render.render(write_still=True)
+        old_meta_visibility = meta.hide_render
+        old_marker_visibility = marker.hide_render
+        try:
+            meta.hide_render = True
+            marker.hide_render = True
+            scene.render.filepath = str(args.render.resolve())
+            bpy.ops.render.render(write_still=True)
+        finally:
+            meta.hide_render = old_meta_visibility
+            marker.hide_render = old_marker_visibility
+    if args.meta_render:
+        args.meta_render.parent.mkdir(parents=True, exist_ok=True)
+        standalone = [o for o in bpy.data.objects
+                      if o.name.startswith("Hat_%02d_Kite_" % selected_step)
+                      or o.name == "Hat_outline_%02d" % selected_step]
+        old_states = [o.hide_render for o in standalone]
+        try:
+            for obj in standalone:
+                obj.hide_render = True
+            scene.render.filepath = str(args.meta_render.resolve())
+            bpy.ops.render.render(write_still=True)
+        finally:
+            for obj, state in zip(standalone, old_states):
+                obj.hide_render = state
+    if args.alignment_render:
+        args.alignment_render.parent.mkdir(parents=True, exist_ok=True)
+        old_meta_visibility = meta.hide_render
+        try:
+            # Isolate the base Hat's Kite detail plus H0's projected outline;
+            # the other three children have their own uncluttered meta preview.
+            meta.hide_render = True
+            scene.render.filepath = str(args.alignment_render.resolve())
+            bpy.ops.render.render(write_still=True)
+        finally:
+            meta.hide_render = old_meta_visibility
     print("Saved origin-centered variants; all 12 pivots are at world (0,0,0).")
 
 

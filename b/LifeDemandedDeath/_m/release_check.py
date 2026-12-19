@@ -19,7 +19,7 @@ MAX_BYTES = 100_000_000
 WARN_BYTES = 50_000_000
 REQUIRED = [
     "index.html", "wasm-loader.js", "wasm-compat.js", "wasm-play.js", "wasm-gzshim.js",
-    "sw.js", "wasm-cache.json", "wasm-manifest.json", "wasm-tiers.json",
+    "sw.js", "wasm-cache.json", "wasm-manifest.json", "wasm-tiers.json", "wasm-texture-sets.json",
 ]
 FORBIDDEN_EXT = {".symbols", ".psym", ".lock", ".tmp"}
 FORBIDDEN_DIRS = {"Wasm-Debug", "Wasm_ASTC-Debug"}
