@@ -59,6 +59,8 @@ footer{margin-top:40px;color:var(--muted);font-size:.85rem}
 <h1>LifeDemandDeath — Wasm settings gap report</h1>
 <p class="sub">Target: <strong>UE 5.9 release</strong> (<code>C:\UE_5.9</code>) · project <code>C:\doc\LifeDemandDeath\LifeDemandDeath.uproject</code> · Wasm/WebGPU → GitHub Pages (<code>aigap.no</code>: 100 MB per-file limit, no custom headers) · iPhone/iPad (iOS 26+), iframe prototype, phone-first download size. Values below were read from the project's INI, source and content files. Only settings that are wrong, risky or need an explicit decision are listed as gaps; defaults that are already fine are not presented as work.</p>
 
+<div class="note"><strong>Fix log:</strong> 2026-12-19 — #1 Lumen GI + Lumen Reflections + Path Tracing fixed. MCP set GI/Reflection to 0 and verified; PathTracing persisted as False (read-only CVar) and verified as 0 via MCP after UE restart.</div>
+
 <nav>
   <a href="#summary">Short version</a>
   <a href="#project">Project settings</a>
@@ -83,18 +85,18 @@ footer{margin-top:40px;color:var(--muted);font-size:.85rem}
 <div class="cards">
   <div class="card"><div class="n">2</div><div class="t">blocking config faults: <code>qwe</code> prefix + split Wasm INI</div></div>
   <div class="card"><div class="n">138.5 MB</div><div class="t">raw Content; <code>Characters</code> alone is 125.3 MB (90%)</div></div>
-  <div class="card"><div class="n">Lumen + Path Tracing</div><div class="t">still enabled in <code>DefaultEngine.ini</code></div></div>
+  <div class="card"><div class="n">Fixed: Lumen + Path Tracing</div><div class="t">now off; verified via MCP after UE restart</div></div>
   <div class="card"><div class="n">No touch input</div><div class="t"><code>DefaultTouchInterface=None</code>, mouse-for-touch off</div></div>
   <div class="card"><div class="n">2 maps</div><div class="t"><code>Lvl_FirstPerson</code> is default; <code>Lvl_Horror</code> also exists</div></div>
 </div>
-<p>The fastest path to a phone-ready Wasm build: fix the Wasm INI location/contents (<code>Platforms\Wasm\Config\WasmEngine.ini</code>), remove the <code>qwe</code>, turn off Lumen/path tracing/VT/DF in the renderer, set <code>bUseIoStore=True</code>, decide the map list, fix touch controls, then run the corrected RunUAT command in the last section.</p>
+<p>The fastest path to a phone-ready Wasm build: Lumen/path tracing is fixed (#1, verified after UE restart); next fix the Wasm INI location/contents (<code>Platforms\Wasm\Config\WasmEngine.ini</code>), remove the <code>qwe</code>, verify VT/DF renderer toggles, set <code>bUseIoStore=True</code>, decide the map list, fix touch controls, then run the corrected RunUAT command in the last section.</p>
 
 <h2 id="project">1. Project settings that are not ideal</h2>
 <div class="tablewrap">
 <table>
 <thead><tr><th>#</th><th>Severity</th><th>File / key</th><th>Current value</th><th>Why it hurts this project</th><th>Change to</th></tr></thead>
 <tbody>
-<tr><td>1</td><td class="b"><span class="badge high">High</span></td><td class="file"><code>Config\DefaultEngine.ini</code><br><code>[/Script/Engine.RendererSettings]</code></td><td class="current"><code>r.DynamicGlobalIlluminationMethod=1</code><br><code>r.ReflectionMethod=1</code><br><code>r.PathTracing=True</code></td><td>Lumen GI and Lumen reflections are on, and Path Tracing is enabled. The UE 5.9 Wasm renderer is WebGPU mobile forward/deferred — Lumen and path tracing are not the target path. They add cook time, shader work and asset dependencies (distance fields) and make desktop editor visuals differ from what the web build can draw.</td><td>Set <code>r.DynamicGlobalIlluminationMethod=0</code>, <code>r.ReflectionMethod=0</code>, <code>r.PathTracing=False</code>. If the desktop editor still needs Lumen, put the Wasm overrides in the <em>correct</em> Wasm INI (see #3) instead of leaving Lumen on globally.</td></tr>
+<tr><td>1</td><td class="b"><span class="badge ok">Fixed</span></td><td class="file"><code>Config\DefaultEngine.ini</code><br><code>[/Script/Engine.RendererSettings]</code></td><td class="current">before: <code>r.DynamicGlobalIlluminationMethod=1</code>, <code>r.ReflectionMethod=1</code>, <code>r.PathTracing=True</code><br>now: <code>r.DynamicGlobalIlluminationMethod=0</code>, <code>r.ReflectionMethod=0</code>, <code>r.PathTracing=False</code></td><td><strong>Fixed 2026-12-19.</strong> Via Unreal Engine MCP <code>Engine.ConsoleSubsystem.SetCVarValue</code>: <code>r.DynamicGlobalIlluminationMethod</code> and <code>r.ReflectionMethod</code> set 1→0 and verified with <code>GetCVarValue</code>. <code>r.PathTracing</code> is read-only through the console tool, so it was persisted in <code>DefaultEngine.ini</code> as <code>False</code>; after UE restart, MCP <code>GetCVarValue</code> reports <code>0</code>. The Wasm WebGPU path no longer carries Lumen/path-tracing work from these project settings.</td><td>Done. Keep <code>r.DynamicGlobalIlluminationMethod=0</code>, <code>r.ReflectionMethod=0</code>, <code>r.PathTracing=False</code> for Wasm; if the desktop editor needs Lumen later, scope overrides to Wasm in the canonical Wasm config instead of re-enabling globally.</td></tr>
 
 <tr><td>2</td><td class="b"><span class="badge blocker">Blocker</span></td><td class="file"><code>Config\Wasm\WasmEngine.ini</code> line 1</td><td class="current"><code>qwe[/Script/Engine.RendererSettings]</code> followed by Wasm overrides (<code>r.DynamicGlobalIlluminationMethod=0</code>, <code>r.ReflectionMethod=0</code>, <code>r.RayTracing=False</code>, <code>r.Shadow.Virtual.Enable=0</code>)</td><td>The stray <code>qwe</code> is glued to the section header. INI parsers do not recognise that as <code>[/Script/Engine.RendererSettings]</code>, so the overrides in that section are not reliable. The same malformed file is already copied to <code>Saved\Temp\Wasm\LifeDemandDeath\Config\Wasm\WasmEngine.ini</code>, so this is the content UAT has been staging.</td><td>Delete <code>qwe</code>. More importantly, move these settings into the canonical platform file and remove the duplicate (see #3).</td></tr>
 
