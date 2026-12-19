@@ -80,17 +80,41 @@ Fails if:
 - `?startgate=off|auto|tap|focus` — start-gate control.
 - `?harness=1` — no cover/no hint harness page (automated smoke; when LddMin template is carried over).
 - `index_notest.html` — start-up list hidden + compat gate neutralized; **test only**, don't make it the public entry page.
-- `proto/index.html` — iframe prototype with iPhone/iPad/VR-set/Mac/PC buttons (Step 6).
+- `proto/index.html` — device-frame hub with iPhone/iPad/VR-set/Mac/PC buttons, transparent-over-HTML toggle, query-switch pass-through and a postMessage **bridge console** (Step 6).
+- `proto/qr.html` — **tap-the-QR portal**: the frame lives exactly where the QR is printed on a book page; no load until tapped, transparent over the paper, then the QR dissolves into a world and the frame grows out of the slot.
+- `proto/music.html` — **Wasm as music player / visualiser**: the stage is the album art under CSS cover typography + track title; parent owns the clock and posts `music`, the frame answers `beat`/`ended`.
+- `proto/reader.html?page=2` — **book + music + Wasm together**: flipping pages posts `page`+`theme` and starts the song printed on that page; clicking the stage hotspot posts `goto` and turns the book; “Wasm behind the text” overlays the transparent stage under the page text.
+- `proto/demo-frame.html`, `proto/ldd-bridge.js` — shared transparent demo stage and bridge used by all `proto/` pages until `proto/Wasm/index.html` is published (auto-detected per request; force with `?engine=demo|ue`). The demo stage implements the protocol; the real UE page has no bridge yet, so `proto/` also offers a same-origin DOM `poke` fallback for an opaque frame.
 - Direct payload/manifests: `…/LifeDemandDeath/Binaries/Wasm/LifeDemandDeath-Wasm-Shipping.wasm.br`, `wasm-manifest.json`, `wasm-cache.json`, `sw.js`; containers under `…/LifeDemandDeath/Content/Paks/` (Range test 206).
 - Query switches come from the LddMin `wasm-*.js` template that must be brought over with `index.html`; if not copied they are ignored.
 
 **Real devices:** iPhone iOS 26+ Safari (landscape, Shipping), iPad, Android Chrome 121+, Mac, Windows. Older iPhone shows the "needs iOS 26" message, not a black screen.
-## Step 6 — iframe prototype
-- Static `_m\proto\index.html` (+css/js) published at `.../proto/` with `proto/Wasm/`.
-- Buttons: **iPhone** 852×393 / 393×852, **iPad** 1024×768, **VR-set** 1280×720 (sizing simulation only; no WebXR), **Mac** 1440×900, **PC** 1920×1080.
-- Button sets iframe size, shows `W×H CSS px, DPR, aspect`; scale-to-fit via CSS `transform`, rotate, reload, background picker (solid/dark/checker/image/HTML behind).
-- One live iframe at a time (load on click); pass `?tier=forward`, `?debug=1`, `?sw=0` through.
-- Single-threaded = plain iframe. Test transparency over HTML; expect UE WebGPU canvas opaque → default rounded opaque frame over HTML and mark GO/NO-GO after testing.
+## Step 6 — iframe prototype (device frame + creative embedding cases)
+Publish `_m\proto\` → `.../proto/` and the Wasm stage → `.../proto/Wasm/` (same-origin; a `proto/Wasm/index.html` relative to the prototype folder). The prototypes are static HTML/JS, open them locally with any static server (`python -m http.server --directory _m` → `http://127.0.0.1:8000/proto/`), no build step.
+
+**Files**
+- `proto/index.html` — device-frame hub. Buttons: **iPhone** 393×852 / 852×393, **iPad** 1024×768, **VR-set** 1280×720 (sizing only; no WebXR), **Mac** 1440×900, **PC** 1920×1080, **Fit window**. Shows `W×H CSS px, DPR, aspect × scale`, rotate, reload, background picker (dark/checker/paper/none), **Transparent over HTML** (rounded clear frame over an HTML page behind), query pass-through (`tier=forward`, `debug=1`, `sw=0`, `compat=1`) and a **bridge console**: send `hello/activate/pause/resume/mute/volume/music/page/theme/ping`, see every `p2f`/`f2i` message and the ping RTT; `poke click` / `poke Esc` synthesize DOM events into a same-origin opaque UE frame.
+- `proto/qr.html` — QR portal (see below).
+- `proto/music.html` — music player / visualiser (see below).
+- `proto/reader.html?page=2` — reader + music + Wasm (see below).
+- `proto/demo-frame.html` — transparent canvas **demo stage** implementing the child side of the bridge in three modes: `qr` (pseudo-QR tile that dissolves into a starfield + heartbeat), `viz` (radial spectrum from `music` messages, posts `beat`), `page` (mood-tinted embers + heartbeat; click posts `goto`), `idle` (ambient heartbeat).
+- `proto/ldd-bridge.js` — the shared bridge (`LddBridge.parent(frame)` / `LddBridge.child()` / `LddBridge.engine({mode})`), deterministic pseudo-QR tile drawing, and `passKeys`.
+- `proto/Wasm/` — the real UE stage copied from `_m\Wasm\` when it exists. **Engine auto-detect:** each page does a `HEAD` on `../Wasm/index.html`; if it is published the page loads the real stage (passing `tier/debug/sw/compat/...` through), otherwise it loads `demo-frame.html`. Force with `?engine=ue|demo` or the engine dropdown.
+
+**Bridge protocol** (flat objects, `{ldd:1, type, ...}`; everything is `postMessage(…,'*')` so it works cross-origin on Pages):
+- parent → frame: `hello`, `activate{x,y}`, `pause`, `resume`, `mute{on}`, `volume{v}`, `music{playing,pos,dur,track{id,title,artist,bpm,hue,vol}}`, `page{book,page,total,mood,accent,hot,line,song}`, `theme{alpha,accent,seed}`, `command`, `ping{id,t}`.
+- frame → parent: `ready{engine,caps}`, `progress{p,label}`, `started`, `state{…}`, `beat{pos}`, `ended{manual}`, `goto{page,song}`, `log`, `pong{re,t}`.
+- **UE integration still to add (not built):** the stock UE page has no bridge. Until a tiny `wasm-ldd-bridge.js` (≈30 lines: `window.addEventListener('message', …)` mapping to the game's start/look/audio hooks and `parent.postMessage({ldd:1,type:'ready',…})`) is appended to the stage `index.html`, the real stage only works in the hub via `poke` (same-origin DOM events) or as a plain embedded frame. The prototype pages already speak the protocol, so the real stage becomes interactive as soon as that shim exists.
+
+**Creative cases the prototypes implement**
+1. **QR opens a door (`qr.html`).** The iframe sits exactly over the QR printed in the book page (slot rect), transparent, loaded only when tapped (no autoplay, no 40 MB download before the reader asks). Tap → frame fades in over the printed code → `activate` → the QR dissolves into particles and a world (demo) → `started` → the frame grows out of the QR slot into a centered stage while the rest of the page dims. `goto` from the frame turns the page; page turns send `page` + `theme{accent,mood}` back. Reset returns to the printed poster and destroys the iframe. This is the book-integrated version of the QR codes the real reader (`b/_r`) already shows in its Share panel.
+2. **Wasm as a music player (`music.html`).** Square art area = transparent iframe (`mode=viz`). The parent owns the player clock and posts `music` four times a second; the frame posts `beat` (dot pulse) and `ended` when the art is clicked (→ play/pause). CSS cover art with big “Life Demanded Death” typography sits **under** the canvas and the track title **over** it; with **partly transparent** the visualizer glows over the HTML cover — the same layering the real build gets if alpha propagation works (see gap #7). Real audio source = `spotify-music.js` Spotify embed (or an `<audio>` track) added to the bar by the same code.
+3. **Book + music + Wasm (`reader.html`).** A page flip posts `page{book,page,mood,accent,hot,line,song}` + `theme{accent}` and starts the song printed on that page (♪ line title is clickable); the stage posts `goto{page}` from its pulsing hotspot and the book turns to that page and starts its song. **“Wasm behind the text”** moves the transparent stage under the page text so the heartbeat/embers glow through as living ink (demo only; the opaque UE canvas is the GO/NO-GO test). Keyboard ◀ ▶ / Space.
+
+**GO/NO-GO checks (real stage, once `_m\Wasm` is published)**
+- Opaque UE canvas: overlaid text is hidden → keep the side-panel layouts (music/reader) and the QR portal's “grow out of the slot” end state; mark transparency NO-GO until #7 (`PropagateAlpha`) is tested.
+- Single-threaded build → plain iframe works on Pages; no `crossOriginIsolated` needed for the demo engine.
+- Real stage in `proto/`: set engine `ue` (or publish `proto/Wasm/`); expect `ue · no bridge yet` in the console until `wasm-ldd-bridge.js` exists; `poke click` should trigger the UE “Tap to start” gate because the frame is same-origin.
 
 ## Next actions
 1. **Step 0:** start UE + MCP, configure project via MCP, compile, run in UE.
