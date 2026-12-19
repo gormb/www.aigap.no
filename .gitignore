@@ -44,4 +44,5 @@ __pycache__/
 # LifeDemandDeath local Wasm build outputs (the publish site folder b/LifeDemandedDeath/Wasm is tracked)
 /b/LifeDemandedDeath/_m/Wasm/
 /b/LifeDemandedDeath/_m/_archive/
+/b/LifeDemandedDeath/_m/_dual/
 /b/LifeDemandedDeath/_m/_build_run.log

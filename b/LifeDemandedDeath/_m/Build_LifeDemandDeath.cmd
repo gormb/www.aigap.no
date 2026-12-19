@@ -1,11 +1,71 @@
-cd /d "%~dp0"
+@echo off
+@REM Full rerunnable LifeDemandDeath Wasm build:
+@REM   compile Shipping -> cook BC stage -> cook ASTC stage -> patch ASTC meta -> merge dual texture set -> publish site -> release check
+setlocal EnableExtensions
+set "ERRORLEVEL="
+cd /d "%~dp0" || exit /b 1
 
-call "C:\UE_5.9\Engine\Build\BatchFiles\RunUAT.bat" BuildCookRun ^
- -project="C:\doc\LifeDemandDeath\LifeDemandDeath.uproject" -noP4 ^
- -platform=Wasm -cookflavor=ASTC -clientconfig=Shipping -serverconfig=Shipping ^
- -build -cook -map=/Game/FirstPerson/Lvl_FirstPerson -stage -pak -iostore -package -nodebuginfo ^
- -archive -archivedirectory="C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_archive" -unattended -utf8output || exit /b 1
+set "DIR=%~dp0"
+set "UAT=C:\UE_5.9\Engine\Build\BatchFiles\RunUAT.bat"
+set "PROJECT=C:\doc\LifeDemandDeath\LifeDemandDeath.uproject"
+set "MAP=/Game/FirstPerson/Lvl_FirstPerson"
+set "DUAL=%DIR%_dual"
+set "BC=%DUAL%\Bc"
+set "ASTC=%DUAL%\Astc"
 
-if exist "Build_Overwrite\index.html" copy /Y "Build_Overwrite\index.html" "_archive\Wasm_ASTC\"
-copy /Y "Build_Overwrite\wasm-br-worker.js" "_archive\Wasm_ASTC\"
-copy /Y "Build_Overwrite\coi-serviceworker.js" "_archive\Wasm_ASTC\"
+if not exist "%UAT%" (
+  echo Build: RunUAT not found: "%UAT%"
+  exit /b 1
+)
+if not exist "%PROJECT%" (
+  echo Build: project not found: "%PROJECT%"
+  exit /b 1
+)
+
+@REM A rerunnable build never reuses a previous cook/merge output.
+if exist "%DUAL%" rd /s /q "%DUAL%"
+if errorlevel 1 exit /b 1
+if not exist "%DUAL%" mkdir "%DUAL%"
+if errorlevel 1 exit /b 1
+
+echo Build: [1/5] BC Shipping build + cook + stage + package
+call "%UAT%" BuildCookRun -project="%PROJECT%" -noP4 ^
+ -platform=Wasm -clientconfig=Shipping -serverconfig=Shipping ^
+ -build -cook -map=%MAP% -stage -pak -iostore -package -nodebuginfo ^
+ -stagingdirectory="%BC%" -unattended -utf8output
+if errorlevel 1 exit /b 1
+if not exist "%BC%\Wasm\index.html" (
+  echo Build: BC stage missing: "%BC%\Wasm\index.html"
+  exit /b 1
+)
+
+echo Build: [2/5] ASTC cook + stage + package from the same binaries
+call "%UAT%" BuildCookRun -project="%PROJECT%" -noP4 ^
+ -platform=Wasm -clientconfig=Shipping -serverconfig=Shipping -cookflavor=ASTC ^
+ -skipbuild -cook -map=%MAP% -stage -pak -iostore -package -nodebuginfo ^
+ -stagingdirectory="%ASTC%" -unattended -utf8output
+if errorlevel 1 exit /b 1
+if not exist "%ASTC%\Wasm_ASTC\index.html" (
+  echo Build: ASTC stage missing: "%ASTC%\Wasm_ASTC\index.html"
+  exit /b 1
+)
+
+echo Build: [3/5] mark ASTC stage as texture-compression-astc
+powershell -NoProfile -ExecutionPolicy Bypass -File "%DIR%patch_astc_meta.ps1" -Index "%ASTC%\Wasm_ASTC\index.html"
+if errorlevel 1 exit /b 1
+
+echo Build: [4/5] merge ASTC texture set into BC stage
+call "%UAT%" BuildCookRun -project="%PROJECT%" -noP4 ^
+ -platform=Wasm -clientconfig=Shipping -serverconfig=Shipping ^
+ -skipbuild -skipcook -stage -pak -iostore -package -nodebuginfo ^
+ -stagingdirectory="%BC%" -WasmAddTextureSet="%ASTC%\Wasm_ASTC" -unattended -utf8output
+if errorlevel 1 exit /b 1
+
+echo Build: [5/5] publish local/site folders and release check
+powershell -NoProfile -ExecutionPolicy Bypass -File "%DIR%publish_wasm.ps1"
+if errorlevel 1 exit /b 1
+py -3 "%DIR%release_check.py"
+if errorlevel 1 exit /b 1
+
+echo Build: SUCCESS
+endlocal

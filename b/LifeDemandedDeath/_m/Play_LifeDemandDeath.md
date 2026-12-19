@@ -46,14 +46,14 @@ Using the MCP toolsets (list/describe the available tools first and use those, n
 4. Put it in `_m\Wasm\`, run `Play_LifeDemandDeath.bat`, confirm it starts in desktop Chrome.
 
 ## Step 3 — `publish_wasm.ps1` (publish site folder)
-- Mirrors `_m\_archive\Wasm_ASTC` → `_m\Wasm` (full local stage for `Play_LifeDemandDeath.bat` / `serve.py`, raw `.wasm` kept) and → `..\Wasm` (GitHub Pages folder).
+- Mirrors `_m\_dual\Bc\Wasm` (dual texture-set stage: BC for desktop + ASTC for phones in `Content/Paks/ASTC`) → `_m\Wasm` (full local stage for `Play_LifeDemandDeath.bat` / `serve.py`, raw `.wasm` kept) and → `..\Wasm` (GitHub Pages folder).
 - GitHub Pages cannot send `Content-Encoding: br`, and browser `DecompressionStream` supports **gzip, not brotli** (tested: `DecompressionStream('br')` throws in Chrome). So the site copy gzips `LifeDemandDeath-Wasm-Shipping.wasm` to a single-member `.wasm.gz` (129.8 MB → 36.3 MB), removes raw `.wasm` and `.wasm.br`, copies `Build_Overwrite\wasm-gzshim.js`, and patches `index.html` to load the shim before `wasm-loader.js`.
 - Local `serve.py` serves raw `.wasm` (with `Content-Encoding: br`) so `Play_LifeDemandDeath.bat` uses `_m\Wasm`; the site folder `b\LifeDemandedDeath\Wasm` is what to check in (no raw >100 MB `.wasm`).
 - `release_check.py` validates the site folder: every file <100 MB, no raw `.wasm`/debug/symbols, required files, gzshim before loader, `.wasm.gz` decompresses to `\0asm` and matches manifest size/sha1.
-- Verified: site served with a plain static server (raw `.wasm` 404, no COOP/COEP headers) booted in Chromium 150 with WebGPU; UAT `sw.js` isolated the page; game rendered. Site: 99 files, 97.9 MiB, largest 36.3 MiB.
+- Dual texture sets: an ASTC-only stage fails on desktop GPUs without `texture-compression-astc` (verified: Windows NVIDIA Turing gets "This page hosts the phone build..."), and an ASTC stage with empty `RequiredTextureFeatures` defaults to BC and fails on iPhone. The site stage is the merged dual stage: BC cook → `_dual\Bc`, ASTC cook (`-cookflavor=ASTC`) → `_dual\Astc`, patch `_dual\Astc\Wasm_ASTC\index.html` `ue-texture-formats` to `texture-compression-astc`, then merge `-skipbuild -skipcook -stagingdirectory=_dual\Bc -WasmAddTextureSet=_dual\Astc\Wasm_ASTC`. Site: 150 files, 146.3 MiB, largest 36.3 MiB; verified boot in Chromium 150 on Windows (BC set).
 
 ## Step 4 — `release_check.py` (before check-in)
-Run `py -3 _m\release_check.py` (default site `..\Wasm`). Current result: PASS (warning: `UECommandLine.txt` is public: `-project="../../../LifeDemandDeath/LifeDemandDeath.uproject"`).
+Run `py -3 _m\release_check.py` (default site `..\Wasm`). Current result: PASS — 150 files, 146.3 MiB, largest 36.3 MiB (warning: `UECommandLine.txt` is public: `-project="../../../LifeDemandDeath/LifeDemandDeath.uproject"`).
 
 ## Step 5 — View the Wasm and test inside GitHub Pages
 **Local ways:**
