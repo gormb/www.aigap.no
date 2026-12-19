@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QR opens a door — LifeDemandedDeath in an iframe</title>
+<!-- qr.html — the Wasm iframe lives exactly where the QR code is printed on the book page.
+     Initially the slot only shows a cheap QR poster (no 40 MB download, no autoplay).
+     Tap the code: the frame loads transparent on top of the paper, the QR dissolves into a world,
+     the frame grows out of the QR slot, and parent <-> frame talk through ldd-bridge.js. -->
+<style>
+:root{--ink:#2a241b;--paper:#f4efe4;--ac:#ff9f43;--ac2:#58a6ff;--bg:#0b0e13}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%}
+body{background:radial-gradient(1100px 600px at 50% 0%,#18202b,#0a0d12 70%);color:#e6edf3;font:15px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;display:flex;flex-direction:column;align-items:center;padding:22px 14px 120px;overflow-x:hidden}
+h1{font-size:17px;margin:0 0 4px;font-weight:700;letter-spacing:.01em}
+h1 small{color:#93a1b0;font-weight:400;margin-left:8px}
+.hint{color:#93a1b0;font-size:12.5px;margin:0 0 16px;text-align:center;max-width:720px}
+#page{position:relative;width:min(860px,96vw);background:var(--paper);color:var(--ink);border-radius:6px 10px 10px 6px;box-shadow:0 30px 70px rgba(0,0,0,.55),inset 26px 0 40px -30px rgba(60,40,10,.55);padding:44px 52px 56px 66px;font:17px/1.72 Georgia,"Iowan Old Style","Times New Roman",serif;transition:filter .6s,opacity .6s}
+#page::before{content:"";position:absolute;left:22px;top:0;bottom:0;width:1px;background:rgba(120,90,50,.25)}
+body.opened #page{filter:saturate(.7) brightness(.72)}
+.chap{font-variant:small-caps;letter-spacing:.14em;font-size:13px;color:#8a7a62;margin:0 0 4px}
+#page h2{font-size:26px;line-height:1.2;margin:0 0 16px;font-weight:600}
+#page p{margin:0 0 14px}
+.lyric{margin:18px 0 6px;padding:8px 12px;border-left:3px solid #c98d2b;background:rgba(201,141,43,.1);font-style:italic;font-size:15.5px}
+.lyric a{color:#8a5a12;text-decoration:none;border-bottom:1px dotted #8a5a12}
+.qrslot{float:right;width:176px;height:176px;margin:6px 0 12px 26px;position:relative;border-radius:12px;background:#fff;padding:10px;box-shadow:0 2px 0 rgba(0,0,0,.06),0 10px 26px rgba(60,40,10,.16);cursor:pointer;border:0;text-align:center}
+.qrslot canvas{width:100%;height:100%;display:block}
+.qrslot .cap{position:absolute;left:-34px;right:-34px;top:100%;margin-top:7px;font:11.5px/1.3 system-ui,sans-serif;color:#8a7a62;letter-spacing:.02em}
+.qrslot .tapring{position:absolute;inset:-7px;border-radius:16px;border:2px solid #c98d2b;opacity:0;animation:tap 2.4s ease-out infinite;pointer-events:none}
+.qrslot.hidden{visibility:hidden}
+@keyframes tap{0%{transform:scale(.96);opacity:.75}70%{transform:scale(1.12);opacity:0}100%{opacity:0}}
+#portal{position:absolute;z-index:20;border-radius:14px;overflow:hidden;background:transparent;pointer-events:none;transition:left .9s cubic-bezier(.2,.75,.2,1),top .9s cubic-bezier(.2,.75,.2,1),width .9s cubic-bezier(.2,.75,.2,1),height .9s cubic-bezier(.2,.75,.2,1),box-shadow .6s}
+#portal.live{box-shadow:0 30px 90px rgba(0,0,0,.75),0 0 0 1px rgba(255,159,67,.35);background:#05070b;pointer-events:auto}
+#portal iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:transparent;display:block;pointer-events:auto}
+#portal .loading{position:absolute;inset:0;display:none;align-items:center;justify-content:center;color:#ffd08a;font:12px/1.4 ui-monospace,Consolas,monospace;background:rgba(6,8,12,.86);text-align:center;padding:8px;pointer-events:none}
+#portal.busy .loading{display:flex}
+#toast{position:fixed;left:50%;bottom:78px;transform:translate(-50%,20px);opacity:0;background:#141a22;border:1px solid #2b3643;border-left:3px solid var(--ac);border-radius:8px;padding:9px 14px;font-size:13.5px;transition:.35s;pointer-events:none;max-width:90vw;z-index:40}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+#bar{position:fixed;left:0;right:0;bottom:0;display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;padding:9px 12px;background:rgba(11,14,19,.9);border-top:1px solid #2b3643;backdrop-filter:blur(6px);z-index:30}
+#bar button,#bar select{background:#1a222d;color:#e6edf3;border:1px solid #2b3643;border-radius:7px;padding:5px 10px;font:12.5px system-ui,sans-serif;cursor:pointer}
+#bar button:hover{border-color:var(--ac2)}
+#bar button.primary{background:#3b2a0d;border-color:#8a5a12;color:#ffd08a}
+#msg{color:#93a1b0;font:11.5px ui-monospace,Consolas,monospace;margin-left:8px;max-width:46vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:620px){#page{padding:28px 22px 40px 34px;font-size:16px}.qrslot{width:132px;height:132px;margin-left:14px}}
+</style>
+</head>
+<body>
+<h1>Tap the code <small>the QR on the page is the Wasm iframe’s front door</small></h1>
+<p class="hint">The frame is loaded <b>only after</b> the tap, sits over the printed code with a transparent background, then grows out of the QR slot into a stage. Demo stage until <code>../Wasm/index.html</code> is published; parent ↔ frame messages are logged at the bottom.</p>
+
+<article id="page">
+  <p class="chap">Chapter 3 · The Demand</p>
+  <h2>The room was quiet in the way a held breath is quiet.</h2>
+  <button class="qrslot" id="slot" aria-label="Tap the QR code">
+    <canvas id="poster"></canvas>
+    <span class="tapring"></span>
+    <span class="cap">tap the code — the page opens a door</span>
+  </button>
+  <p>Mara had been told the house was empty. It was not empty. It was <em>waiting</em>, and waiting is a kind of occupation that no surveyor records and no letter of intent cancels.</p>
+  <p>She set the lamp on the table and watched the paper on the wall: a square of ink that had been printed there long before she was born, and which now seemed to lean towards her, the way a plant leans towards a window.</p>
+  <p class="lyric">♪ <a href="#" id="songlink">“Pulse”</a> — Life Demanded Death Radio</p>
+  <p>You do not scan a door like this. You <strong>touch</strong> it. The code does not send you somewhere else; it unpacks the room you are already standing in, one small square at a time, until the ink has somewhere to go.</p>
+  <p>Somewhere above her, the house took its first breath of the evening.</p>
+  <div style="clear:both"></div>
+</article>
+
+<div id="portal" aria-live="polite"><div class="loading">booting the stage…<br>QR → world</div></div>
+<div id="toast" role="status"></div>
+
+<div id="bar">
+  <button class="primary" id="reset">⟲ Back to the printed QR</button>
+  <button id="pause">⏸ pause frame</button>
+  <button id="resume">▶ resume frame</button>
+  <button id="turn">turn book page ▸</button>
+  <label>engine <select id="engine"><option value="">auto</option><option value="ue">ue (../Wasm)</option><option value="demo">demo</option></select></label>
+  <span id="msg">idle</span>
+</div>
+
+<script src="ldd-bridge.js"></script>
+<script>
+(function () {
+  'use strict';
+  var B = window.LddBridge, $ = function (id) { return document.getElementById(id); };
+  var page = $('page'), slot = $('slot'), portal = $('portal'), poster = $('poster'), msg = $('msg'), toastEl = $('toast');
+  var SEED = 'https://aigap.no/b/_r?book=LifeDemandedDeath&page=42';
+  var state = { live: false, expanded: false, engine: 'demo', bookPage: 1, mood: 'grief', bridge: null, frame: null };
+  var PAGES = [
+    { page: 1, mood: 'grief', accent: '#7aa2ff', hot: 3 },
+    { page: 2, mood: 'fear', accent: '#ff5f56', hot: 3 },
+    { page: 3, mood: 'love', accent: '#ff7ab6', hot: 1 }
+  ];
+
+  function msgSet(t) { msg.textContent = t; }
+  function toast(t) { toastEl.textContent = t; toastEl.classList.add('on'); clearTimeout(toast._t); toast._t = setTimeout(function () { toastEl.classList.remove('on'); }, 2600); }
+  function drawPoster() {
+    var dpr = Math.min(window.devicePixelRatio || 1, 2), r = poster.getBoundingClientRect();
+    poster.width = Math.round(r.width * dpr); poster.height = Math.round(r.height * dpr);
+    var ctx = poster.getContext('2d'); ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    B.drawQrTile(ctx, SEED, r.width / 2, r.height / 2, Math.min(r.width, r.height) * 0.985, { round: false });
+  }
+  function slotRect() {
+    var pr = page.getBoundingClientRect(), sr = slot.getBoundingClientRect();
+    return { left: sr.left - pr.left + page.scrollLeft, top: sr.top - pr.top, w: sr.width, h: sr.height };
+  }
+  function placeAtSlot() {
+    var r = slotRect();
+    portal.style.left = r.left + 'px'; portal.style.top = r.top + 'px'; portal.style.width = r.w + 'px'; portal.style.height = r.h + 'px'; portal.style.borderRadius = '12px';
+  }
+  function placeExpanded() {
+    var pr = page.getBoundingClientRect(), tw = Math.min(window.innerWidth * 0.92, 880), th = Math.min(window.innerHeight * 0.74, 520);
+    portal.style.left = (window.innerWidth / 2 - pr.left - tw / 2) + 'px';
+    portal.style.top = (Math.max(70, window.innerHeight / 2 - th / 2) - pr.top) + 'px';
+    portal.style.width = tw + 'px'; portal.style.height = th + 'px'; portal.style.borderRadius = '18px';
+  }
+
+  function open() {
+    if (state.live) return;
+    state.live = true; slot.classList.add('hidden'); page.classList.remove('opened');
+    placeAtSlot(); portal.classList.remove('live', 'busy');
+    B.engine({ force: $('engine').value, mode: 'qr', q: { seed: SEED } }).then(function (r) {
+      state.engine = r.kind;
+      var url = r.url + (r.kind === 'demo' ? '&seed=' + encodeURIComponent(SEED) : '');
+      var frame = document.createElement('iframe');
+      frame.title = 'LifeDemandedDeath stage'; frame.allow = 'autoplay; fullscreen; gamepad; cross-origin-isolated';
+      state.frame = frame; state.bridge = null; frame.style.opacity = '0'; frame.style.transition = 'opacity .35s';
+      frame.addEventListener('load', function () {
+        state.bridge = B.parent({ frame: frame, onLog: function (dir, m) { msgSet((dir === 'p2f' ? '→ ' : '← ') + m.type + (m.engine ? ' (' + m.engine + ')' : '')); } });
+        wire(state.bridge);
+        state.bridge.send('hello', {});
+        state.bridge.on('ready', function () {
+          frame.style.opacity = '1'; portal.classList.add('live'); portal.classList.remove('busy');
+          state.bridge.send('activate', { x: 0.5, y: 0.5, source: 'qr-tap' });
+          state.bridge.send('page', pageMsg());
+          state.bridge.send('theme', { seed: SEED });
+        });
+        setTimeout(function () {
+          if (state.bridge && state.engine === 'ue' && !state.bridgeReady) {
+            /* opaque UE page: no bridge yet — poke the same-origin frame so its start-gate sees a tap */
+            portal.classList.add('live'); frame.style.opacity = '1'; portal.classList.remove('busy');
+            var ok = state.bridge.poke('click');
+            msgSet('ue frame: no bridge — poked DOM click (' + ok + ')');
+            expand();
+          }
+        }, 1400);
+      });
+      frame.src = url; portal.appendChild(frame); portal.classList.add('busy');
+      msgSet('loading ' + r.kind + ' stage…');
+      state.bridgeReady = false;
+    });
+  }
+  function wire(bridge) {
+    bridge.on('ready', function () { state.bridgeReady = true; });
+    bridge.on('started', function () { expand(); toast('The code became a room.'); });
+    bridge.on('progress', function (d) { if (!state.expanded) msgSet('progress ' + Math.round((d.p || 0) * 100) + '%'); });
+    bridge.on('goto', function (d) { turnTo(d.page || 1, 'the world asked for p. ' + d.page); });
+    bridge.on('state', function () { });
+    bridge.on('pong', function () { });
+  }
+  function expand() {
+    if (state.expanded) return; state.expanded = true;
+    page.classList.add('opened'); placeExpanded(); portal.classList.add('live');
+  }
+  function reset() {
+    if (state.bridge) { state.bridge.destroy(); state.bridge = null; }
+    if (state.frame && state.frame.parentNode) state.frame.parentNode.removeChild(state.frame);
+    state.frame = null; state.live = false; state.expanded = false; state.bridgeReady = false;
+    portal.classList.remove('live', 'busy'); page.classList.remove('opened'); slot.classList.remove('hidden');
+    placeAtSlot(); msgSet('idle — tap the QR'); drawPoster();
+  }
+  function pageMsg() { var p = PAGES[(state.bookPage - 1) % PAGES.length]; return { book: 'LifeDemandedDeath', page: p.page, total: PAGES.length, mood: p.mood, accent: p.accent, hot: p.hot, line: 'Pulse' }; }
+  function turnTo(n, why) {
+    state.bookPage = ((n - 1 + PAGES.length) % PAGES.length) + 1;
+    var pm = pageMsg();
+    if (state.bridge) { state.bridge.send('page', pm); state.bridge.send('theme', { accent: pm.accent }); }
+    msgSet('page ' + pm.page + ' · mood ' + pm.mood + (why ? ' · ' + why : ''));
+    if (why) toast('Page ' + pm.page + ' — ' + why);
+  }
+
+  $('slot').addEventListener('click', open);
+  $('reset').addEventListener('click', reset);
+  $('pause').addEventListener('click', function () { if (state.bridge) state.bridge.send('pause', {}); msgSet('→ pause'); });
+  $('resume').addEventListener('click', function () { if (state.bridge) state.bridge.send('resume', {}); msgSet('→ resume'); });
+  $('turn').addEventListener('click', function () { turnTo(state.bookPage + 1, 'turned by reader'); });
+  $('engine').addEventListener('change', function () { if (state.live) { reset(); } });
+  $('songlink').addEventListener('click', function (e) { e.preventDefault(); toast('♪ “Pulse” — the song line is a deep link (m…) in the real reader'); });
+  window.addEventListener('resize', function () { if (state.expanded) placeExpanded(); else if (!state.live) { placeAtSlot(); drawPoster(); } });
+  window.addEventListener('keydown', function (e) { if (e.key === 'Escape' && state.live) reset(); });
+
+  placeAtSlot(); drawPoster();
+})();
+</script>
+</body>
+</html>

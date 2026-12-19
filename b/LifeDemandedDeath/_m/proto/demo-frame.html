@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LDD demo stage</title>
+<!-- demo-frame.html — transparent canvas stand-in for the UE 5.9 Wasm stage.
+     Implements the child side of ldd-bridge.js so every prototype URL works before ../Wasm/ exists.
+       ?mode=qr    pseudo-QR tile that dissolves into a world when the parent sends "activate"
+       ?mode=viz   music visualiser driven by "music" messages; posts "beat" and "ended"
+       ?mode=page  book-page-reactive backdrop; click posts "goto"
+       ?mode=idle  ambient heartbeat
+     Query: ?seed=<text>  ?alpha=1 (start translucent) -->
+<style>
+html,body{margin:0;height:100%;background:transparent;overflow:hidden}
+canvas{display:block;width:100vw;height:100vh;touch-action:manipulation;cursor:pointer}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script src="ldd-bridge.js"></script>
+<script>
+(function () {
+  'use strict';
+  var B = window.LddBridge, q = B.query(), canvas = document.getElementById('c'), ctx = canvas.getContext('2d');
+  var bridge = B.child();
+  var w = 0, h = 0, dpr = 1, now = 0, last = 0;
+  var state = {
+    mode: q.get('mode') || 'idle',
+    seed: q.get('seed') || 'https://aigap.no/b/LifeDemandedDeath',
+    accent: '#ff9f43',
+    accent2: '#58a6ff',
+    alpha: q.get('alpha') ? parseFloat(q.get('alpha')) : 1,
+    paused: false,
+    activated: state0('mode') !== 'qr',
+    actT0: 0, started: false,
+    music: { playing: false, pos: 0, dur: 180, track: { id: 'pulse', title: 'Pulse', artist: 'LDD', bpm: 72, hue: 22 } },
+    page: { book: 'LifeDemandedDeath', page: 1, hot: 2, mood: 'grief', line: '' }
+  };
+  function state0(k) { return q.get('mode') || 'idle'; }
+
+  function fit() {
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    w = window.innerWidth; h = window.innerHeight;
+    canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  window.addEventListener('resize', fit); fit();
+
+  var rnd = B.hashStr(state.seed);
+  var stars = [], embers = [];
+  for (var i = 0; i < 90; i++) stars.push({ x: rnd(), y: rnd() * 0.7, r: 0.4 + rnd() * 1.3, tw: rnd() * 6.28, sp: 0.3 + rnd() });
+  for (i = 0; i < 70; i++) embers.push({ x: rnd(), y: rnd(), r: 0.6 + rnd() * 1.8, sp: 0.01 + rnd() * 0.035, ph: rnd() * 6.28, sw: 0.2 + rnd() * 0.6 });
+
+  var MOODS = {
+    void:  ['#0b0e15', '#1b2233', '#58a6ff'], grief: ['#080d18', '#141f3a', '#7aa2ff'],
+    fear:  ['#150810', '#33101e', '#ff5f56'], love:  ['#170a16', '#33122b', '#ff7ab6'],
+    rage:  ['#160b05', '#2e1508', '#ff9f43'], hope:  ['#07130d', '#10281b', '#7ee787'],
+    wonder:['#0a0d1c', '#1b1a3a', '#b392f0']
+  };
+  function moodCols() { return MOODS[state.page.mood] || MOODS.grief; }
+
+  /* ---------------- qr mode ---------------- */
+  var qrParticles = null;
+  function buildQrParticles() {
+    var m = B.qrMatrix(state.seed, 25), n = m.length, size = Math.min(w, h) * 0.94, cell = size / n;
+    var x0 = w / 2 - size / 2, y0 = h / 2 - size / 2, list = [], y, x;
+    for (y = 0; y < n; y++) for (x = 0; x < n; x++) if (m[y][x]) {
+      var ang = Math.atan2(y - n / 2, x - n / 2) + (rnd() - 0.5) * 0.6;
+      list.push({ x: x0 + (x + 0.5) * cell, y: y0 + (y + 0.5) * cell, vx: Math.cos(ang) * (0.5 + rnd() * 2.4), vy: Math.sin(ang) * (0.5 + rnd() * 2.4) - 0.6, rot: rnd() * 6.28, vr: (rnd() - 0.5) * 8, c: cell, d: rnd() * 0.35 });
+    }
+    return { list: list, cell: cell };
+  }
+  function drawQr() {
+    var t = state.activated ? Math.min(1, (now - state.actT0) / 1300) : 0;
+    if (!state.activated || t < 0.02) { B.drawQrTile(ctx, state.seed, w / 2, h / 2, Math.min(w, h) * 0.94, { alpha: state.alpha }); }
+    if (state.activated && t < 1) {
+      if (!qrParticles) qrParticles = buildQrParticles();
+      var e = 1 - Math.pow(1 - t, 3), f = Math.max(0, (t - 0.25) / 0.75);
+      ctx.save(); ctx.fillStyle = '#14110d';
+      for (var i = 0; i < qrParticles.list.length; i++) {
+        var p = qrParticles.list[i], life = Math.max(0, 1 - Math.max(0, (t - p.d) / (1 - p.d)));
+        if (life <= 0) continue;
+        var dx = p.x + p.vx * e * Math.min(w, h) * 0.55, dy = p.y + p.vy * e * Math.min(w, h) * 0.55 + e * e * 90;
+        ctx.globalAlpha = life * 0.9; ctx.save(); ctx.translate(dx, dy); ctx.rotate(p.rot + p.vr * e);
+        var s = p.c * (0.35 + 0.65 * life); ctx.fillRect(-s / 2, -s / 2, s, s); ctx.restore();
+      }
+      ctx.restore();
+    }
+    if (state.activated && t >= 0.3) drawWorld((t - 0.3) / 0.7);
+    if (state.activated && t >= 1 && !state.started) { state.started = true; bridge.send('started', { ms: 1300 }); bridge.send('state', { mode: 'qr', started: true }); }
+  }
+  function drawWorld(k) {
+    var acc = state.accent || '#ff9f43', g = ctx.createLinearGradient(0, 0, 0, h);
+    g.addColorStop(0, 'rgba(5,7,12,' + (0.86 * k) + ')'); g.addColorStop(0.65, 'rgba(14,17,26,' + (0.9 * k) + ')'); g.addColorStop(1, 'rgba(4,5,9,' + (0.95 * k) + ')');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
+    ctx.save(); ctx.globalAlpha = k;
+    for (var i = 0; i < stars.length; i++) { var s = stars[i]; ctx.globalAlpha = k * (0.35 + 0.65 * (0.5 + 0.5 * Math.sin(now * 0.001 * s.sp + s.tw))); ctx.fillStyle = '#cfe3ff'; ctx.beginPath(); ctx.arc(s.x * w, s.y * h, s.r, 0, 6.28); ctx.fill(); }
+    ctx.globalAlpha = k;
+    var hz = h * 0.74, j;
+    ctx.fillStyle = '#06080d'; ctx.beginPath(); ctx.moveTo(0, h);
+    for (j = 0; j <= 40; j++) { var x = j / 40 * w; var y = hz - Math.sin(j * 0.55 + 1.3) * h * 0.05 - Math.sin(j * 0.21) * h * 0.07 - (j % 7 === 0 ? h * 0.03 : 0); ctx.lineTo(x, y); }
+    ctx.lineTo(w, h); ctx.closePath(); ctx.fill();
+    drawHeartbeat(hz + h * 0.02, h * 0.12, acc, 0.95);
+    ctx.restore();
+  }
+  function drawHeartbeat(cy, amp, col, alpha) {
+    var beat = (now * 0.001) % 1.4 / 1.4;
+    ctx.save(); ctx.globalAlpha = alpha; ctx.strokeStyle = col; ctx.lineWidth = Math.max(1.5, h * 0.006); ctx.lineJoin = 'round'; ctx.lineCap = 'round';
+    ctx.shadowColor = col; ctx.shadowBlur = 18;
+    ctx.beginPath();
+    var x0 = w * 0.06, x1 = w * 0.94, span = x1 - x0, lead = beat * 1.4;
+    for (var i = 0; i <= 180; i++) {
+      var u = i / 180, ph = (u * 4.4 - lead) % 1; if (ph < 0) ph += 1;
+      var y = ph < 0.08 ? -Math.sin(ph / 0.08 * Math.PI) * 0.16 : ph < 0.14 ? (ph - 0.08) / 0.06 * 1 : ph < 0.2 ? 1 - (ph - 0.14) / 0.06 * 2 : ph < 0.26 ? -1 + (ph - 0.2) / 0.06 : 0;
+      var X = x0 + u * span, Y = cy + y * amp * (0.35 + 0.65 * Math.sin(u * Math.PI));
+      if (i === 0) ctx.moveTo(X, Y); else ctx.lineTo(X, Y);
+    }
+    ctx.stroke(); ctx.restore();
+  }
+
+  /* ---------------- viz mode ---------------- */
+  function drawViz() {
+    var tr = state.music.track || {}, hue = tr.hue == null ? 22 : tr.hue, col = 'hsl(' + hue + ' 90% 62%)', col2 = 'hsl(' + ((hue + 60) % 360) + ' 85% 55%)';
+    var g = ctx.createRadialGradient(w / 2, h / 2, 0, w / 2, h / 2, Math.max(w, h) * 0.7);
+    g.addColorStop(0, 'hsla(' + hue + ' 80% 22% / ' + (0.9 * state.alpha) + ')'); g.addColorStop(1, 'rgba(3,4,8,' + (0.95 * state.alpha) + ')');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
+    var cx = w / 2, cy = h / 2, R = Math.min(w, h) * 0.2, N = 72, i;
+    var playing = state.music.playing && !state.paused;
+    if (playing) state.vizPhase = (state.vizPhase || 0) + (last ? (now - last) : 16) * 0.001 * (60 + (tr.bpm || 72)) / 60;
+    var ph = state.vizPhase || 0, env = state.music.playing ? 1 : 0.25;
+    ctx.save();
+    for (i = 0; i < N; i++) {
+      var a = i / N * 6.283, kick = Math.pow(Math.max(0, Math.sin(ph * 6.283)), 8);
+      var v = (0.5 + 0.5 * Math.sin(ph * 6.283 + i * 0.7)) * (0.45 + 0.35 * Math.sin(ph * 2.1 + i * 0.23)) + 0.35 * kick * Math.sin(i * 0.9 + ph * 3);
+      var len = R * (0.18 + Math.max(0.02, v) * 1.15 * env);
+      ctx.strokeStyle = i % 2 ? col : col2; ctx.globalAlpha = state.alpha * (0.55 + 0.45 * v); ctx.lineWidth = Math.max(2, R * 0.045); ctx.lineCap = 'round';
+      ctx.beginPath(); ctx.moveTo(cx + Math.cos(a) * (R + R * 0.14), cy + Math.sin(a) * (R + R * 0.14)); ctx.lineTo(cx + Math.cos(a) * (R + R * 0.14 + len), cy + Math.sin(a) * (R + R * 0.14 + len)); ctx.stroke();
+    }
+    ctx.globalAlpha = state.alpha; ctx.fillStyle = 'rgba(8,10,16,.85)'; ctx.beginPath(); ctx.arc(cx, cy, R, 0, 6.28); ctx.fill();
+    ctx.strokeStyle = col; ctx.lineWidth = Math.max(2, R * 0.03); ctx.globalAlpha = state.alpha * 0.9;
+    ctx.beginPath(); ctx.arc(cx, cy, R, 0, 6.28); ctx.stroke();
+    var dur = state.music.dur || 1, frac = Math.max(0, Math.min(1, (state.music.pos || 0) / dur));
+    ctx.strokeStyle = col2; ctx.lineWidth = Math.max(3, R * 0.06); ctx.lineCap = 'round';
+    ctx.beginPath(); ctx.arc(cx, cy, R, -Math.PI / 2, -Math.PI / 2 + frac * 6.283); ctx.stroke();
+    ctx.fillStyle = col; ctx.globalAlpha = state.alpha * (0.85 + 0.15 * kick);
+    ctx.beginPath(); ctx.arc(cx, cy, R * (0.14 + 0.06 * kick), 0, 6.28); ctx.fill();
+    ctx.restore();
+  }
+
+  /* ---------------- page mode ---------------- */
+  function drawPage() {
+    var cols = moodCols(), acc = cols[2], i;
+    var g = ctx.createLinearGradient(0, 0, w, h);
+    g.addColorStop(0, 'rgba(0,0,0,' + (0.28 * state.alpha) + ')'); g.addColorStop(1, 'rgba(0,0,0,' + (0.42 * state.alpha) + ')');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
+    ctx.save();
+    var rg = ctx.createRadialGradient(w * 0.5, h * 0.55, 0, w * 0.5, h * 0.55, Math.max(w, h) * 0.62);
+    rg.addColorStop(0, hexA(cols[1], 0.55 * state.alpha)); rg.addColorStop(1, hexA(cols[0], 0));
+    ctx.fillStyle = rg; ctx.fillRect(0, 0, w, h);
+    for (i = 0; i < embers.length; i++) {
+      var e = embers[i], y = ((e.y - now * 0.001 * e.sp) % 1 + 1) % 1, x = e.x + Math.sin(now * 0.001 * e.sw + e.ph) * 0.03;
+      ctx.globalAlpha = state.alpha * (0.25 + 0.55 * Math.abs(Math.sin(now * 0.001 + e.ph)));
+      ctx.fillStyle = i % 5 === 0 ? '#ffffff' : acc;
+      ctx.beginPath(); ctx.arc(x * w, y * h, e.r, 0, 6.28); ctx.fill();
+    }
+    ctx.restore();
+    drawHeartbeat(h * 0.62, h * 0.16, acc, state.alpha * 0.85);
+    /* hotspot ring: click posts "goto" to the parent reader */
+    var hx = w * 0.86, hy = h * 0.84, pr = 0.5 + 0.5 * Math.sin(now * 0.004);
+    ctx.save(); ctx.globalAlpha = state.alpha * (0.55 + 0.45 * pr); ctx.strokeStyle = acc; ctx.lineWidth = 2.5;
+    ctx.beginPath(); ctx.arc(hx, hy, 13 + pr * 8, 0, 6.28); ctx.stroke();
+    ctx.fillStyle = acc; ctx.beginPath(); ctx.arc(hx, hy, 4.5, 0, 6.28); ctx.fill();
+    ctx.restore();
+  }
+  function hexA(hex, a) {
+    var m = /^#?([0-9a-f]{6})$/i.exec(hex || ''); if (!m) return 'rgba(120,150,255,' + a + ')';
+    var n = parseInt(m[1], 16); return 'rgba(' + (n >> 16) + ',' + ((n >> 8) & 255) + ',' + (n & 255) + ',' + a + ')';
+  }
+
+  /* ---------------- idle mode ---------------- */
+  function drawIdle() {
+    var g = ctx.createLinearGradient(0, 0, 0, h);
+    g.addColorStop(0, 'rgba(7,9,14,' + (0.9 * state.alpha) + ')'); g.addColorStop(1, 'rgba(14,17,26,' + (0.92 * state.alpha) + ')');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
+    for (var i = 0; i < stars.length; i++) { var s = stars[i]; ctx.globalAlpha = state.alpha * (0.25 + 0.5 * (0.5 + 0.5 * Math.sin(now * 0.001 * s.sp + s.tw))); ctx.fillStyle = '#cfe3ff'; ctx.beginPath(); ctx.arc(s.x * w, s.y * h, s.r, 0, 6.28); ctx.fill(); }
+    drawHeartbeat(h * 0.55, h * 0.18, state.accent, state.alpha * 0.9);
+  }
+
+  function frame(ts) {
+    now = ts || performance.now();
+    if (state.paused) { if (!state.pausedAt) state.pausedAt = now; now = state.pausedAt; } else state.pausedAt = 0;
+    ctx.globalAlpha = 1; ctx.shadowBlur = 0; ctx.lineCap = 'butt';
+    ctx.clearRect(0, 0, w, h);
+    if (state.mode === 'qr') drawQr();
+    else if (state.mode === 'viz') { drawViz(); maybeBeat(); }
+    else if (state.mode === 'page') drawPage();
+    else drawIdle();
+    last = now; requestAnimationFrame(frame);
+  }
+
+  var lastBeat = 0;
+  function maybeBeat() {
+    if (!state.music.playing || state.paused) return;
+    var period = 60000 / Math.max(40, (state.music.track && state.music.track.bpm) || 72) / 2;
+    if (now - lastBeat >= period) { lastBeat = now; bridge.send('beat', { pos: state.music.pos }); }
+  }
+
+  /* ---------------- bridge commands from the parent ---------------- */
+  bridge.on('activate', function (d) {
+    if (state.mode === 'qr' && !state.activated) { state.activated = true; state.actT0 = performance.now(); qrParticles = null; }
+    if (d && d.x != null) state.actPt = d;
+  });
+  bridge.on('pause', function () { state.paused = true; bridge.send('state', { paused: true }); });
+  bridge.on('resume', function () { state.paused = false; bridge.send('state', { paused: false }); });
+  bridge.on('theme', function (d) { if (d.accent) state.accent = d.accent; if (d.accent2) state.accent2 = d.accent2; if (d.alpha != null) state.alpha = d.alpha; if (d.seed) { state.seed = d.seed; rnd = B.hashStr(state.seed); qrParticles = null; } canvas.dataset.alpha = String(state.alpha); });
+  bridge.on('music', function (d) {
+    if (d.track) state.music.track = d.track;
+    if (d.playing != null) state.music.playing = !!d.playing;
+    if (d.pos != null) state.music.pos = d.pos; if (d.dur != null) state.music.dur = d.dur;
+    bridge.send('state', { music: state.music });
+  });
+  bridge.on('page', function (d) {
+    for (var k in d) if (k !== 'ldd' && k !== 'type') state.page[k] = d[k];
+    bridge.send('state', { page: state.page });
+  });
+  bridge.on('command', function (d) {
+    if (d.name === 'toggle' && state.mode === 'viz') bridge.send('ended', { manual: true });
+  });
+  bridge.on('hello', function () { bridge.send('ready', { engine: 'demo', version: B.VERSION, mode: state.mode, caps: { transparent: true, bridge: true } }); });
+
+  canvas.addEventListener('click', function (e) {
+    if (state.mode === 'page') bridge.send('goto', { page: state.page.hot || 1, song: state.page.song || null, reason: 'hotspot' });
+    else if (state.mode === 'viz') bridge.send('ended', { manual: true });
+    else bridge.send('command', { name: 'pulse' });
+  });
+
+  /* say hello + simulate a short boot */
+  bridge.send('ready', { engine: 'demo', version: B.VERSION, mode: state.mode, caps: { transparent: true, bridge: true } });
+  bridge.send('progress', { p: 0.35, label: 'demo stage' });
+  setTimeout(function () { bridge.send('progress', { p: 1, label: 'ready' }); }, 350);
+  if (state.mode === 'qr') state.activated = false;
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
