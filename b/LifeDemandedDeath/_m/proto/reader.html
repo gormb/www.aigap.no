@@ -1,10 +1,10 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Reader + music + Wasm â€” LifeDemandedDeath</title>
-<!-- reader.html â€” the three-way case: book reading + music + Wasm stage in one page.
+<title>Reader + music + Wasm — LifeDemandedDeath</title>
+<!-- reader.html — the three-way case: book reading + music + Wasm stage in one page.
      Turn the page -> parent posts {page:{book,page,mood,accent,hot,line}} + {theme:{accent}} to the stage,
      and the song printed on that page starts in the music bar ({music:{playing,pos,dur,track}}).
      The stage answers: click its hotspot -> {goto:{page}} -> the reader turns to that page.
@@ -64,31 +64,31 @@ body.ink #stagewrap .cap{display:none}
 </head>
 <body>
 <h1>Book + music + Wasm <small>one page, three voices: flip the page and the world and the song follow</small></h1>
-<p class="hint">Flip pages with â—€ â–¶ (or arrow keys). Each page posts <code>page</code> + <code>theme</code> to the stage and starts the song printed on it; click the pulsing ring inside the stage and it posts <code>goto</code> back to turn the book to the page it wants.</p>
+<p class="hint">Flip pages with ◀ ▶ (or arrow keys). Each page posts <code>page</code> + <code>theme</code> to the stage and starts the song printed on it; click the pulsing ring inside the stage and it posts <code>goto</code> back to turn the book to the page it wants.</p>
 
 <div id="layout">
   <article id="book">
-    <p class="chap" id="pChap">â€”</p>
-    <h2 id="pTitle">â€”</h2>
+    <p class="chap" id="pChap">—</p>
+    <h2 id="pTitle">—</h2>
     <div class="txt" id="pText"></div>
-    <div class="lyric" id="pLyric" style="display:none">â™ª <button id="pSong" title="Play this song">â€”</button> â€” Life Demanded Death Radio</div>
+    <div class="lyric" id="pLyric" style="display:none">♪ <button id="pSong" title="Play this song">—</button> — Life Demanded Death Radio</div>
     <div id="nav">
-      <button id="prev" aria-label="Previous page">â—€ prev</button>
-      <span id="pnum">â€”</span>
-      <button id="next" aria-label="Next page">next â–¶</button>
+      <button id="prev" aria-label="Previous page">◀ prev</button>
+      <span id="pnum">—</span>
+      <button id="next" aria-label="Next page">next ▶</button>
     </div>
   </article>
-  <div id="stagewrap"><span class="cap" id="stagecap">stage Â· demo</span><iframe id="stageframe" title="LifeDemandedDeath stage" allow="autoplay; fullscreen; gamepad; cross-origin-isolated"></iframe></div>
+  <div id="stagewrap"><span class="cap" id="stagecap">stage · demo</span><iframe id="stageframe" title="LifeDemandedDeath stage" allow="autoplay; fullscreen; gamepad; cross-origin-isolated"></iframe></div>
 </div>
 
-<div id="bridge"><span>stage: <b id="bState">â€¦</b></span><span>last msg: <b id="bLast">â€”</b></span><span>page msg: <b id="bPage">â€”</b></span></div>
+<div id="bridge"><span>stage: <b id="bState">…</b></span><span>last msg: <b id="bLast">—</b></span><span>page msg: <b id="bPage">—</b></span></div>
 
 <div id="musicbar">
   <div class="art" id="mart" style="--hue:22"></div>
-  <div class="meta"><b id="mTitle">â€”</b><span id="mArtist">song printed on this page</span></div>
-  <button id="mprev" title="Previous song">â®</button>
-  <button id="mplay" title="Play / pause">â–¶</button>
-  <button id="mnext" title="Next song">â­</button>
+  <div class="meta"><b id="mTitle">—</b><span id="mArtist">song printed on this page</span></div>
+  <button id="mprev" title="Previous song">⏮</button>
+  <button id="mplay" title="Play / pause">▶</button>
+  <button id="mnext" title="Next song">⏭</button>
   <div id="mprog"><span id="mpos">0:00</span><input id="mseek" type="range" min="0" max="1000" value="0" aria-label="Seek"><span id="mdur">0:00</span></div>
   <div id="tools">
     <button id="ink" title="Overlay the transparent stage under the page text">Wasm behind the text</button>
@@ -111,16 +111,16 @@ body.ink #stagewrap .cap{display:none}
     { id: 'only-ink', title: 'Only Ink', artist: 'Life Demanded Death Radio', dur: 176, bpm: 110, hue: 150 }
   ];
   var PAGES = [
-    { chap: 'Chapter 1 Â· Ink', title: 'A square of ink', mood: 'grief', accent: '#7aa2ff', song: null, hot: 3,
+    { chap: 'Chapter 1 · Ink', title: 'A square of ink', mood: 'grief', accent: '#7aa2ff', song: null, hot: 3,
       text: ['Mara had been told the house was empty. It was not empty. It was waiting.', 'On the wall someone had printed a square of ink, older than the wallpaper, older perhaps than the wall.'] },
-    { chap: 'Chapter 1 Â· Ink', title: 'The house that waited', mood: 'fear', accent: '#ff5f56', song: 0, hot: 3,
+    { chap: 'Chapter 1 · Ink', title: 'The house that waited', mood: 'fear', accent: '#ff5f56', song: 0, hot: 3,
       text: ['She set the lamp down. The square on the wall seemed to lean towards it.', 'The radio in the hall cleared its throat and began, very quietly, to keep time with her pulse.'] },
-    { chap: 'Chapter 2 Â· Pulse', title: 'Pulse', mood: 'love', accent: '#ff7ab6', song: 0, hot: 5,
+    { chap: 'Chapter 2 · Pulse', title: 'Pulse', mood: 'love', accent: '#ff7ab6', song: 0, hot: 5,
       text: ['Every house has a heart. Most of them are only pipes and settling wood.', 'This one had a rhythm you could lean on, and a song printed in the margin as if the book had known you would need it here.'] },
-    { chap: 'Chapter 2 Â· Pulse', title: 'A second chair', mood: 'rage', accent: '#ff9f43', song: 1, hot: 5,
+    { chap: 'Chapter 2 · Pulse', title: 'A second chair', mood: 'rage', accent: '#ff9f43', song: 1, hot: 5,
       text: ['There was a chair for her at the table. There was also a chair for someone who had not arrived, and had perhaps never been invited.', 'The radio played louder than the lamp could shine.'] },
-    { chap: 'Chapter 3 Â· The Demand', title: 'Only ink', mood: 'hope', accent: '#7ee787', song: 4, hot: 1,
-      text: ['You do not scan a door like this. You touch it.', 'The code does not send you somewhere else; it unpacks the room you are already standing in â€” and when the ink has somewhere to go, the page turns itself.'] }
+    { chap: 'Chapter 3 · The Demand', title: 'Only ink', mood: 'hope', accent: '#7ee787', song: 4, hot: 1,
+      text: ['You do not scan a door like this. You touch it.', 'The code does not send you somewhere else; it unpacks the room you are already standing in — and when the ink has somewhere to go, the page turns itself.'] }
   ];
   var st = { page: 1, bridge: null, ready: false, kind: 'demo', track: -1, playing: false, pos: 0, vol: 0.8, lastTick: 0, ink: false };
   var frame = $('stageframe');
@@ -134,7 +134,7 @@ body.ink #stagewrap .cap{display:none}
     $('pChap').textContent = p.chap; $('pTitle').textContent = p.title;
     var box = $('pText'); box.textContent = '';
     p.text.forEach(function (t) { var el = document.createElement('p'); el.textContent = t; box.appendChild(el); });
-    if (p.song != null) { $('pLyric').style.display = ''; $('pSong').textContent = 'â€œ' + TRACKS[p.song].title + 'â€'; $('pSong').onclick = function () { setTrack(p.song, true); }; }
+    if (p.song != null) { $('pLyric').style.display = ''; $('pSong').textContent = '“' + TRACKS[p.song].title + '”'; $('pSong').onclick = function () { setTrack(p.song, true); }; }
     else $('pLyric').style.display = 'none';
     $('pnum').textContent = 'page ' + st.page + ' / ' + PAGES.length;
     document.body.style.setProperty('--accent', p.accent);
@@ -143,8 +143,8 @@ body.ink #stagewrap .cap{display:none}
   }
   function paintBar() {
     var t = curTrack();
-    $('mTitle').textContent = t ? t.title : 'â€”'; $('mArtist').textContent = t ? t.artist : 'no song on this page';
-    $('mplay').textContent = st.playing ? 'â¸' : 'â–¶'; $('mpos').textContent = fmt(st.pos); $('mdur').textContent = t ? fmt(t.dur) : '0:00';
+    $('mTitle').textContent = t ? t.title : '—'; $('mArtist').textContent = t ? t.artist : 'no song on this page';
+    $('mplay').textContent = st.playing ? '⏸' : '▶'; $('mpos').textContent = fmt(st.pos); $('mdur').textContent = t ? fmt(t.dur) : '0:00';
     if (t && document.activeElement !== $('mseek')) $('mseek').value = Math.round(st.pos / t.dur * 1000);
   }
   function pushMusic() {
@@ -167,9 +167,9 @@ body.ink #stagewrap .cap{display:none}
     }
     setTrack(p.song == null ? -1 : p.song, p.song != null);
     $('bPage').textContent = JSON.stringify({ page: st.page, mood: p.mood, accent: p.accent, hot: p.hot, song: p.song != null ? TRACKS[p.song].id : null });
-    if (why) toast('Page ' + st.page + ' â€” ' + why);
+    if (why) toast('Page ' + st.page + ' — ' + why);
   }
-  function togglePlay() { if (st.track < 0) { toast('This page has no song â€” turn to one with a â™ª line'); return; } st.playing = !st.playing; st.lastTick = performance.now(); paintBar(); pushMusic(); }
+  function togglePlay() { if (st.track < 0) { toast('This page has no song — turn to one with a ♪ line'); return; } st.playing = !st.playing; st.lastTick = performance.now(); paintBar(); pushMusic(); }
   function nextSong() { setTrack(st.track < 0 ? 0 : (st.track + 1) % TRACKS.length, true); }
   function prevSong() { setTrack(st.track < 0 ? TRACKS.length - 1 : (st.track - 1 + TRACKS.length) % TRACKS.length, true); }
 
@@ -186,8 +186,8 @@ body.ink #stagewrap .cap{display:none}
 
   function wire(b) {
     b.on('ready', function (d) {
-      st.ready = true; $('bState').textContent = 'ready Â· ' + d.engine; $('stagecap').textContent = 'stage Â· ' + d.engine;
-      if (d.engine === 'ue') { $('ink').disabled = true; $('ink').title = 'The real UE canvas is opaque â€” overlay is the GO/NO-GO transparency test'; }
+      st.ready = true; $('bState').textContent = 'ready · ' + d.engine; $('stagecap').textContent = 'stage · ' + d.engine;
+      if (d.engine === 'ue') { $('ink').disabled = true; $('ink').title = 'The real UE canvas is opaque — overlay is the GO/NO-GO transparency test'; }
       if (d.engine === 'demo') b.send('theme', { alpha: st.ink ? 0.3 : 1 });
       var p = PAGES[st.page - 1];
       b.send('page', { book: 'LifeDemandedDeath', page: st.page, total: PAGES.length, mood: p.mood, accent: p.accent, hot: p.hot, line: p.song != null ? TRACKS[p.song].title : '', song: p.song != null ? TRACKS[p.song].id : null });
@@ -201,12 +201,12 @@ body.ink #stagewrap .cap{display:none}
   }
   function load() {
     if (st.bridge) { st.bridge.destroy(); st.bridge = null; }
-    st.ready = false; $('bState').textContent = 'loadingâ€¦';
+    st.ready = false; $('bState').textContent = 'loading…';
     B.engine({ force: $('engine').value, mode: 'page' }).then(function (r) {
       st.kind = r.kind;
-      st.bridge = B.parent({ frame: frame, onLog: function (dir, m) { if (dir === 'p2f' && m.type !== 'ping') $('bLast').textContent = 'â†’ ' + m.type; } });
-      wire(st.bridge); frame.src = r.url; $('bState').textContent = r.kind + ' Â· connecting';
-      setTimeout(function () { if (st.bridge && !st.ready) { st.bridge.send('hello', {}); if (st.kind === 'ue') $('bState').textContent = 'ue Â· no bridge yet (opaque page)'; } }, 900);
+      st.bridge = B.parent({ frame: frame, onLog: function (dir, m) { if (dir === 'p2f' && m.type !== 'ping') $('bLast').textContent = '→ ' + m.type; } });
+      wire(st.bridge); frame.src = r.url; $('bState').textContent = r.kind + ' · connecting';
+      setTimeout(function () { if (st.bridge && !st.ready) { st.bridge.send('hello', {}); if (st.kind === 'ue') $('bState').textContent = 'ue · no bridge yet (opaque page)'; } }, 900);
     });
   }
 
@@ -217,7 +217,7 @@ body.ink #stagewrap .cap{display:none}
   $('ink').onclick = function () {
     st.ink = !st.ink; document.body.classList.toggle('ink', st.ink); this.classList.toggle('on', st.ink);
     if (st.bridge) st.bridge.send('theme', { alpha: st.ink ? 0.3 : 1 });
-    toast(st.ink ? 'Stage moved behind the text â€” demo stage is transparent, the real UE frame is the GO/NO-GO test' : 'Stage back beside the book');
+    toast(st.ink ? 'Stage moved behind the text — demo stage is transparent, the real UE frame is the GO/NO-GO test' : 'Stage back beside the book');
   };
   $('ping').onclick = function () { if (st.bridge) st.bridge.ping(900).then(function (r) { toast(r == null ? 'ping: no pong (frame has no bridge)' : 'pong in ' + r + ' ms'); }); };
   $('engine').onchange = load;
