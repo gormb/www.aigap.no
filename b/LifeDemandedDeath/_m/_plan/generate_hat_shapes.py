@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Generate centered Hat, metatile, and recursive n-supertile geometry.
+"""Experimental generator for recursively centered Hat/metatile/n-supertile geometry.
 
 Coordinates use the canonical hatviz lattice units: unit edges have length 1
-and the basic diagonal is sqrt(3)/2.  Output is JSON; each node's bbox center is
-translated to (0, 0).  Child slot 0 is the child nearest the parent's average
-leaf-Hat center.  Symmetric distance ties use descending constructor index,
+and the basic diagonal is sqrt(3)/2. Output is JSON; each node's recursively
+selected child anchor is translated to (0, 0), never its bbox center. Child slot
+0 is nearest the mean of immediate child anchors; ties use descending constructor index,
 which gives the requested H mapping: source H4,H3,H2,H1 -> slots 0,1,2,3.
 
 Examples:
@@ -13,8 +13,9 @@ Examples:
     python generate_hat_shapes.py --max-level 3 --rotation-step 3
 
 Hierarchy levels: 0 Hat, 1 metatile, 2 1-supertile, 3 2-supertile, etc.
-The source plan does not yet define the eight local kite placements, so this
-generator stops at the Hat polygon and does not invent kite geometry.
+The canonical eight Kite polygons and recursive center anchor are now included. IMPORTANT:
+the encoded composite outlines/placements have not passed union validation and
+must not be treated as certified metatiles or supertiles. See BLENDER_HANDOFF.md.
 """
 
 import argparse
@@ -80,6 +81,36 @@ def intersect(a, b, c, d):
 
 HAT_QR = [(0,0),(-1,-1),(0,-2),(2,-2),(2,-1),(4,-2),(5,-1),(4,0),(3,0),(2,2),(0,3),(0,2),(-1,2)]
 HAT = [(q+r/2.0, r*H) for q,r in HAT_QR]
+# Eight unit-lattice kites from the published hat-monotile-kites.svg
+# construction. Coordinates are rotated 180 degrees to match HAT_QR above.
+_KITE_SVG = [
+    [(-3, SQRT3), (-3, 0), (-4, 0), (-4.5, H)],
+    [(-3, SQRT3), (-3, 0), (-2, 0), (-1.5, H)],
+    [(-3, -SQRT3), (-1.5, -H), (-2, 0), (-3, 0)],
+    [(-3, -SQRT3), (-1.5, -H), (-1, -SQRT3), (-1.5, -1.5*SQRT3)],
+    [(0, 0), (-1.5, H), (-2, 0), (-1.5, -H)],
+    [(0, 0), (0, SQRT3), (-1, SQRT3), (-1.5, H)],
+    [(0, 0), (1.5, H), (1, SQRT3), (0, SQRT3)],
+    [(0, 0), (0, -SQRT3), (-1, -SQRT3), (-1.5, -H)],
+]
+HAT_KITES = [[(-x, -y) for x,y in kite] for kite in _KITE_SVG]
+
+
+def kite_center(points):
+    """Center is the midpoint of the longer (tip-to-tip) kite diagonal."""
+    d02=(points[0][0]-points[2][0])**2+(points[0][1]-points[2][1])**2
+    d13=(points[1][0]-points[3][0])**2+(points[1][1]-points[3][1])**2
+    i,j=(0,2) if d02 >= d13 else (1,3)
+    return ((points[i][0]+points[j][0])/2,(points[i][1]+points[j][1])/2)
+
+
+KITE_CENTERS = [kite_center(kite) for kite in HAT_KITES]
+_KITE_MEAN = (sum(p[0] for p in KITE_CENTERS)/len(KITE_CENTERS),
+              sum(p[1] for p in KITE_CENTERS)/len(KITE_CENTERS))
+CENTRAL_KITE_INDEX = min(range(len(KITE_CENTERS)), key=lambda i:
+                         ((KITE_CENTERS[i][0]-_KITE_MEAN[0])**2 +
+                          (KITE_CENTERS[i][1]-_KITE_MEAN[1])**2, i))
+HAT_CENTER = KITE_CENTERS[CENTRAL_KITE_INDEX]
 H_OUT = [(0,0),(4,0),(4.5,H),(2.5,5*H),(1.5,5*H),(-.5,H)]
 T_OUT = [(0,0),(3,0),(1.5,3*H)]
 P_OUT = [(0,0),(4,0),(3,2*H),(-1,2*H)]
@@ -179,30 +210,26 @@ def leaf_hats(node, parent=IDENTITY, path=()):
     return out
 
 
-def hat_centers(node):
-    centers=[]
-    for hat in leaf_hats(node):
-        poly=[apply(hat["matrix"],p) for p in HAT]
-        centers.append((sum(p[0] for p in poly)/len(poly),sum(p[1] for p in poly)/len(poly)))
-    return centers
+def node_center(node):
+    """Recursive anchor: follow central child (slot 0) down to central Kite."""
+    child=node["children"][0]
+    if "definition" in child:
+        return apply(child["matrix"],node_center(child["definition"]))
+    return apply(child["matrix"],HAT_CENTER)
 
 
 def center_children(node):
-    all_centers=hat_centers(node)
-    target=(sum(p[0] for p in all_centers)/len(all_centers),sum(p[1] for p in all_centers)/len(all_centers))
+    child_centers=[]
+    for index,child in enumerate(node["children"]):
+        center=(apply(child["matrix"],node_center(child["definition"]))
+                if "definition" in child else apply(child["matrix"],HAT_CENTER))
+        child_centers.append((index,center))
+    target=(sum(c[0] for _,c in child_centers)/len(child_centers),
+            sum(c[1] for _,c in child_centers)/len(child_centers))
     ranked=[]
     for index,child in enumerate(node["children"]):
         source_index=child.get("sourceIndex",index)
-        if "definition" in child:
-            hats=leaf_hats(child["definition"],child["matrix"])
-            centers=[]
-            for hat in hats:
-                poly=[apply(hat["matrix"],p) for p in HAT]
-                centers.append((sum(p[0] for p in poly)/len(poly),sum(p[1] for p in poly)/len(poly)))
-        else:
-            poly=[apply(child["matrix"],p) for p in HAT]
-            centers=[(sum(p[0] for p in poly)/len(poly),sum(p[1] for p in poly)/len(poly))]
-        center=(sum(p[0] for p in centers)/len(centers),sum(p[1] for p in centers)/len(centers))
+        center=child_centers[index][1]
         dist=(center[0]-target[0])**2+(center[1]-target[1])**2
         ranked.append((dist,-source_index,dict(child,sourceIndex=source_index)))
     ranked.sort(key=lambda item:(item[0],item[1]))
@@ -210,32 +237,29 @@ def center_children(node):
 
 
 def main_hat(node):
-    centers=hat_centers(node)
-    mean=(sum(p[0] for p in centers)/len(centers),sum(p[1] for p in centers)/len(centers))
-    hats=leaf_hats(node)
-    def distance(hat):
-        poly=[apply(hat["matrix"],p) for p in HAT]
-        center=(sum(p[0] for p in poly)/len(poly),sum(p[1] for p in poly)/len(poly))
-        return (center[0]-mean[0])**2+(center[1]-mean[1])**2
-    best=min(hats,key=lambda hat:(distance(hat),hat["path"]))
-    return {"path":list(best["path"]),"meanCenter":mean}
+    path=[]
+    current=node
+    while current["children"]:
+        child=current["children"][0]
+        path.append(child.get("slot",0))
+        if "definition" not in child: break
+        current=child["definition"]
+    return {"path":path,"center":node_center(node)}
 
 
 def rotate_point(p, step):
     return rotate(p,step*math.pi/6)
 
 
-def centered(points, rotation_step):
+def centered(points, rotation_step, anchor=HAT_CENTER):
     turned=[rotate_point(p,rotation_step) for p in points]
-    xs=[p[0] for p in turned];ys=[p[1] for p in turned]
-    cx=(min(xs)+max(xs))/2;cy=(min(ys)+max(ys))/2
+    cx,cy=rotate_point(anchor,rotation_step)
     return [(x-cx,y-cy) for x,y in turned]
 
 
 def export_node(node, rotation_step):
     turned_outline=[rotate_point(p,rotation_step) for p in node["outline"]]
-    cx=(min(p[0] for p in turned_outline)+max(p[0] for p in turned_outline))/2
-    cy=(min(p[1] for p in turned_outline)+max(p[1] for p in turned_outline))/2
+    cx,cy=rotate_point(node_center(node),rotation_step)
     def in_node_frame(p):
         q=rotate_point(p,rotation_step)
         return (q[0]-cx,q[1]-cy)
@@ -245,15 +269,18 @@ def export_node(node, rotation_step):
         hats.append({"id":list(hat["path"]),"vertices":[in_node_frame(p) for p in polygon]})
     return {"type":node["type"],"level":node["level"]+1,"orientationDegrees":rotation_step*30,
             "outline":[(x-cx,y-cy) for x,y in turned_outline],"hats":hats,
-            "centerHatId":node["mainHat"]["path"]}
+            "centerHatId":node["mainHat"]["path"],"centerMethod":"recursive slot-0 child anchor down to central Kite"}
 
 
 def build_levels(max_level):
     levels=[base_nodes()]
+    for node in levels[0].values():
+        center_children(node)
+        node["mainHat"]=main_hat(node)
     for level in range(1,max_level):
-        levels.append(next_super_set(levels[-1],level))
-    for level in levels:
-        for node in level.values():
+        current=next_super_set(levels[-1],level)
+        levels.append(current)
+        for node in current.values():
             center_children(node)
             node["mainHat"]=main_hat(node)
     return levels
@@ -292,8 +319,9 @@ def main():
         for tile_type,node in levels[level-1].items():
             if args.width is not None and tile_type!=selected_type:continue
             shapes[f'{level}:{tile_type}']=export_node(node,args.rotation_step)
-    result={"units":{"edge":1,"diagonal":"sqrt(3)/2"},"center":"bbox midpoint translated to (0,0)",
-            "slot0":"child nearest average leaf-Hat center; distance ties use descending constructor index",
+    result={"validationStatus":"EXPERIMENTAL_UNVERIFIED: some composite child unions fail geometric checks",
+            "units":{"edge":1,"diagonal":"sqrt(3)/2"},"center":"recursive slot-0 child anchor translated to (0,0)",
+            "slot0":"child nearest mean of immediate recursive child anchors; ties use descending constructor index; follow slot 0 to central Kite",
             "maxHierarchyLevel":args.max_level,"selectedHierarchyLevel":first_level if first_level==last_level else None,
             "shapes":shapes}
     args.out.write_text(json.dumps(result,indent=2),encoding='utf-8')

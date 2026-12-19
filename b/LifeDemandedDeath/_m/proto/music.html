@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LDD Radio — Wasm as the album art / visualiser</title>
+<!-- music.html — "Wasm as a music player" case.
+     The square album-art area is a transparent iframe running the stage in ?mode=viz.
+     HTML cover art + track text are layered UNDER/OVER the canvas, so the stage partly shows the HTML
+     through it (demo stage: alpha 0.55; real UE: opaque -> the toggle just shows the difference).
+     The parent owns the clock and sends {music:{playing,pos,dur,track}}; the frame answers with {beat}
+     and {ended} (click the art = play/pause in demo). No audio element here: in the real page the
+     sound is spotify-music.js's Spotify embed (or any <audio>), this stage only visualises it. -->
+<style>
+:root{--bg:#080b10;--panel:#121821;--panel2:#1a222e;--bd:#2a3542;--tx:#e6edf3;--mu:#93a1b0;--ac:#ff9f43}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%}
+body{background:radial-gradient(1000px 600px at 20% 0%,#1a2230,#07090d 70%);color:var(--tx);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;padding:26px 16px 80px;display:flex;flex-direction:column;align-items:center}
+h1{font-size:17px;margin:0 0 4px}
+h1 small{color:var(--mu);font-weight:400;margin-left:8px}
+.hint{color:var(--mu);font-size:12.5px;max-width:760px;text-align:center;margin:0 0 18px}
+#player{width:min(1000px,96vw);display:grid;grid-template-columns:minmax(240px,380px) 1fr;gap:22px;align-items:start}
+@media (max-width:760px){#player{grid-template-columns:1fr}}
+.art{position:relative;aspect-ratio:1/1;border-radius:18px;overflow:hidden;background:#10151d;box-shadow:0 24px 70px rgba(0,0,0,.6),0 0 0 1px var(--bd);isolation:isolate}
+.art iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;background:transparent;z-index:2}
+.art .cover{position:absolute;inset:0;z-index:1;background:radial-gradient(120% 90% at 20% 10%,hsl(var(--hue,22) 70% 32%),#0b0f16 70%);transition:background .8s}
+.art .cover::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.05) 0 2px,transparent 2px 9px);mix-blend-mode:overlay}
+.art .cover b{position:absolute;left:22px;top:18px;font:800 clamp(28px,6vw,54px)/.92 system-ui,sans-serif;letter-spacing:-.02em;color:rgba(255,255,255,.16);text-transform:uppercase;white-space:pre-line}
+.art .overlay{position:absolute;left:0;right:0;bottom:0;z-index:3;padding:26px 20px 16px;background:linear-gradient(transparent,rgba(4,6,10,.78));pointer-events:none}
+.art .overlay .t{font-size:21px;font-weight:750;line-height:1.15;text-shadow:0 2px 12px rgba(0,0,0,.7)}
+.art .overlay .a{font-size:12.5px;color:#cfd9e4;margin-top:2px}
+.art .live{position:absolute;right:12px;top:12px;z-index:4;display:flex;align-items:center;gap:6px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#ffd8a8;background:rgba(8,10,14,.6);border:1px solid rgba(255,159,67,.4);border-radius:999px;padding:3px 9px}
+.art .live i{width:7px;height:7px;border-radius:50%;background:var(--ac);box-shadow:0 0 10px var(--ac);animation:blink 1.2s infinite}
+.art.paused .live i{animation:none;opacity:.3}.art .live i.beat{transform:scale(1.9)}
+@keyframes blink{50%{opacity:.35}}
+.side{background:var(--panel);border:1px solid var(--bd);border-radius:16px;padding:16px 18px}
+.side h2{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--mu);margin:0 0 8px}
+#tracks{list-style:none;margin:0 0 14px;padding:0}
+#tracks li{display:flex;gap:10px;align-items:center;padding:7px 8px;border-radius:8px;cursor:pointer;font-size:14px}
+#tracks li:hover{background:var(--panel2)}
+#tracks li.cur{background:#231b10;color:#ffd8a8}
+#tracks li .n{color:var(--mu);width:22px;font:12px ui-monospace,Consolas,monospace}
+#tracks li .d{margin-left:auto;color:var(--mu);font:12px ui-monospace,Consolas,monospace}
+.transport{display:flex;align-items:center;gap:10px;margin:4px 0 8px}
+.transport button{background:var(--panel2);color:var(--tx);border:1px solid var(--bd);border-radius:50%;width:40px;height:40px;font-size:16px;cursor:pointer}
+.transport button:hover{border-color:var(--ac)}.transport button#play{background:var(--ac);color:#1a1206;border:0;width:48px;height:48px;font-size:19px}
+input[type=range]{width:100%;accent-color:var(--ac)}
+.row{display:flex;align-items:center;gap:10px;font:12px ui-monospace,Consolas,monospace;color:var(--mu)}
+.row span:first-child{width:38px;text-align:right}.row span:last-child{width:38px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px;padding-top:12px;border-top:1px solid var(--bd);font-size:12.5px}
+.tools button,.tools select{background:var(--panel2);color:var(--tx);border:1px solid var(--bd);border-radius:7px;padding:5px 9px;font:inherit;cursor:pointer}
+.tools button.on{border-color:var(--ac);color:#ffd8a8}
+#log{width:min(1000px,96vw);margin-top:14px;color:var(--mu);font:11.5px/1.5 ui-monospace,Consolas,monospace;display:flex;flex-wrap:wrap;gap:6px 16px}
+#log b{color:#cfe3ff;font-weight:500}
+</style>
+</head>
+<body>
+<h1>LDD Radio <small>the Wasm stage as album art + visualiser, book songs as the playlist</small></h1>
+<p class="hint">Parent owns the player clock and posts <code>music {playing,pos,dur,track}</code> to the frame; the frame answers with <code>beat</code> pulses (the dot) and <code>ended</code> when you click the art. “Partly transparent” lets the CSS cover art and track title sit under/over the canvas.</p>
+
+<div id="player">
+  <div class="art" id="art" style="--hue:22">
+    <div class="cover"><b>Life
+Demanded
+Death</b></div>
+    <iframe id="frame" title="LDD visualiser stage" allow="autoplay; fullscreen; cross-origin-isolated"></iframe>
+    <div class="overlay"><div class="t" id="tTitle">—</div><div class="a" id="tArtist">—</div></div>
+    <div class="live"><i id="dot"></i><span id="liveTxt">stopped</span></div>
+  </div>
+
+  <div class="side">
+    <h2>Songs in the book</h2>
+    <ol id="tracks"></ol>
+    <div class="transport">
+      <button id="prev" title="Previous track">⏮</button>
+      <button id="play" title="Play / pause (space)">▶</button>
+      <button id="next" title="Next track">⏭</button>
+      <div style="flex:1">
+        <input id="seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+        <div class="row"><span id="tPos">0:00</span><div style="flex:1"></div><span id="tDur">0:00</span></div>
+      </div>
+    </div>
+    <div class="row"><span>vol</span><input id="vol" type="range" min="0" max="100" value="80" aria-label="Volume"><span id="vTxt">80%</span></div>
+    <div class="tools">
+      <button id="alpha" class="on" title="Let the HTML cover show through the canvas (demo stage)">partly transparent</button>
+      <button id="mute">mute frame</button>
+      <button id="ping">ping</button>
+      <label>engine <select id="engine"><option value="">auto</option><option value="ue">ue (../Wasm)</option><option value="demo">demo</option></select></label>
+    </div>
+  </div>
+</div>
+<div id="log"><span>bridge: <b id="lState">…</b></span><span>last: <b id="lLast">—</b></span><span>beats: <b id="lBeats">0</b></span><span>rtt: <b id="lRtt">—</b></span></div>
+
+<script src="ldd-bridge.js"></script>
+<script>
+(function () {
+  'use strict';
+  var B = window.LddBridge, $ = function (id) { return document.getElementById(id); };
+  var TRACKS = [
+    { id: 'pulse', title: 'Pulse', artist: 'Life Demanded Death Radio', dur: 214, bpm: 84, hue: 22 },
+    { id: 'second-chair', title: 'A Second Chair', artist: 'Life Demanded Death Radio', dur: 187, bpm: 72, hue: 330 },
+    { id: 'in-the-margin', title: 'In the Margin', artist: 'Life Demanded Death Radio', dur: 241, bpm: 96, hue: 200 },
+    { id: 'shape-for-it', title: 'A Shape for It', artist: 'Life Demanded Death Radio', dur: 198, bpm: 64, hue: 265 },
+    { id: 'only-ink', title: 'Only Ink', artist: 'Life Demanded Death Radio', dur: 176, bpm: 110, hue: 150 }
+  ];
+  var st = { i: 0, playing: false, pos: 0, vol: 0.8, muted: false, alpha: 0.55, bridge: null, ready: false, kind: 'demo', lastTick: 0, beats: 0 };
+  var frame = $('frame'), art = $('art');
+
+  function fmt(s) { s = Math.max(0, Math.round(s)); return Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2); }
+  function track() { return TRACKS[st.i]; }
+  function drawTracks() {
+    var ol = $('tracks'); ol.textContent = '';
+    TRACKS.forEach(function (t, i) {
+      var li = document.createElement('li'); if (i === st.i) li.className = 'cur';
+      li.innerHTML = '<span class="n">' + ('0' + (i + 1)).slice(-2) + '</span><span>' + t.title + '</span><span class="d">' + fmt(t.dur) + '</span>';
+      li.onclick = function () { select(i); play(); };
+      ol.appendChild(li);
+    });
+  }
+  function paint() {
+    var t = track();
+    $('tTitle').textContent = t.title; $('tArtist').textContent = t.artist;
+    art.style.setProperty('--hue', t.hue);
+    $('play').textContent = st.playing ? '⏸' : '▶';
+    $('liveTxt').textContent = st.playing ? 'live' : 'stopped';
+    art.classList.toggle('paused', !st.playing);
+    $('tPos').textContent = fmt(st.pos); $('tDur').textContent = fmt(t.dur);
+    $('vTxt').textContent = Math.round(st.vol * 100) + '%';
+    if (document.activeElement !== $('seek')) $('seek').value = Math.round(st.pos / t.dur * 1000);
+  }
+  function pushMusic(extra) {
+    if (!st.bridge) return;
+    var t = track(), m = { playing: st.playing, pos: st.pos, dur: t.dur, track: { id: t.id, title: t.title, artist: t.artist, bpm: t.bpm, hue: t.hue, vol: st.muted ? 0 : st.vol } };
+    if (extra) for (var k in extra) m[k] = extra[k];
+    st.bridge.send('music', m);
+  }
+  function select(i) { st.i = (i + TRACKS.length) % TRACKS.length; st.pos = 0; drawTracks(); paint(); pushMusic(); }
+  function play() { st.playing = true; st.lastTick = performance.now(); paint(); pushMusic(); }
+  function pause() { st.playing = false; paint(); pushMusic(); }
+  function toggle() { if (st.playing) pause(); else play(); }
+  function next() { select(st.i + 1); }
+  function prev() { select(st.i - 1); }
+
+  function tick(ts) {
+    var dt = st.lastTick ? (ts - st.lastTick) / 1000 : 0; st.lastTick = ts;
+    if (st.playing) {
+      st.pos += Math.min(dt, 0.25);
+      if (st.pos >= track().dur) { select(st.i + 1); if (st.playing) st.pos = 0; }
+      if (Math.floor(ts / 250) !== Math.floor((ts - dt * 1000) / 250)) pushMusic();
+      paint();
+    }
+    requestAnimationFrame(tick);
+  }
+
+  function logSet(id, v) { $(id).textContent = v; }
+  function wire(b) {
+    b.on('ready', function (d) { st.ready = true; logSet('lState', 'ready · ' + d.engine); if (d.engine === 'demo') b.send('theme', { alpha: st.alpha }); pushMusic(); });
+    b.on('beat', function () { st.beats++; logSet('lBeats', st.beats); var dot = $('dot'); dot.classList.add('beat'); setTimeout(function () { dot.classList.remove('beat'); }, 90); });
+    b.on('ended', function () { logSet('lLast', 'ended (click in frame) → toggle'); toggle(); });
+    b.on('state', function () { });
+    b.on('pong', function () { });
+    b.on('*', function (d) { if (d.type !== 'pong') logSet('lLast', d.type); });
+  }
+  function load() {
+    if (st.bridge) { st.bridge.destroy(); st.bridge = null; }
+    st.ready = false; st.beats = 0; logSet('lBeats', 0); logSet('lState', 'loading…'); logSet('lLast', '—');
+    B.engine({ force: $('engine').value, mode: 'viz' }).then(function (r) {
+      st.kind = r.kind; st.bridge = B.parent({ frame: frame, onLog: function (dir, m) { if (dir === 'p2f' && m.type !== 'ping') logSet('lLast', '→ ' + m.type); } });
+      wire(st.bridge);
+      frame.src = r.url; logSet('lState', r.kind + ' · connecting');
+      setTimeout(function () {
+        if (!st.ready) { st.bridge.send('hello', {}); }
+        if (!st.ready && st.kind === 'ue') logSet('lState', 'ue · no bridge (opaque)');
+      }, 900);
+    });
+  }
+
+  $('play').onclick = toggle; $('next').onclick = next; $('prev').onclick = prev;
+  $('seek').oninput = function () { st.pos = this.value / 1000 * track().dur; paint(); pushMusic(); };
+  $('vol').oninput = function () { st.vol = this.value / 100; st.muted = false; paint(); if (st.bridge) st.bridge.send('volume', { v: st.vol }); pushMusic(); };
+  $('mute').onclick = function () { st.muted = !st.muted; if (st.bridge) st.bridge.send('mute', { on: st.muted }); pushMusic(); this.textContent = st.muted ? 'unmute frame' : 'mute frame'; };
+  $('alpha').onclick = function () {
+    this.classList.toggle('on'); st.alpha = this.classList.contains('on') ? 0.55 : 1;
+    if (st.bridge) st.bridge.send('theme', { alpha: st.alpha });
+  };
+  $('ping').onclick = function () { if (st.bridge) st.bridge.ping(900).then(function (r) { logSet('lRtt', r == null ? 'no pong' : r + ' ms'); }); };
+  $('engine').onchange = load;
+  window.addEventListener('keydown', function (e) { if (e.code === 'Space' && !/INPUT|SELECT|BUTTON/.test(e.target.tagName)) { e.preventDefault(); toggle(); } });
+
+  drawTracks(); paint(); load(); requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>

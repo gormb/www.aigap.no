@@ -6,7 +6,7 @@ Two build files (keep it that way):
 - **Build:** `Build_LifeDemandDeath.cmd` (currently `-skipbuild -installed`, archives `Wasm_ASTC` to `_m`, copies `Build_Overwrite\*.js|html`).
 - **Clean:** `Build_LifeDemandDeath_Clean.cmd` (`rd /s /q Wasm_ASTC` + `Wasm_ASTC-Debug`; add `rd /s /q Wasm` when the publish folder exists).
 - **Play:** `Play_LifeDemandDeath.bat` serves `_m\Wasm\` and opens `index.html?ue-session=1`.
-- **Reference:** `b\Ue\` (LddMin) — `LddMin.cmd`, `publish_wasm.ps1`, `LddMin_Pack\Wasm2\index.html`, `wasm-*.js`, `wasm-gzshim.js`.
+- **Reference:** `b\Ue\` (LddMin) — `LddMin.cmd`, `LddMin_Pack\Wasm2\index.html`, `wasm-*.js`; `.br` files are served locally by `serve.py` (`Content-Encoding: br`) and decoded on GitHub Pages by `wasm-br-worker.js` / a `br` shim.
 - **Publish:** manual check-in to GitHub Pages via GitHub Desktop/web (for now).
 
 **Old iPhones:** UE 5.9's Wasm renderer is WebGPU → iOS 26+. iOS ≤ 18 gets a clear "needs iOS 26" message.
@@ -26,7 +26,7 @@ Using the MCP toolsets (list/describe the available tools first and use those, n
 3. **Configure Wasm platform settings via MCP** (Project Settings → Platforms → Wasm, persisted to `Platforms\Wasm\Config\WasmEngine.ini`):
    - `PageTitle=LDD`, `AppShortName=LDD`, `MobileDevices=Allow`, `bInjectIsolationHeaders=True`.
    - Single-threaded for first deploy: `DesktopThreadingMode=SingleThreaded`, `AndroidThreadingMode=SingleThreaded`, `IOSThreadingMode=SingleThreaded` (plain iframes + GitHub Pages without custom headers).
-   - Clear `RequiredTextureFeatures`, sensible `MinLogicalCpus`/`MinDeviceMemoryGB` (0 = don't block devices), `BrotliQualityRelease=0/5` as desired.
+   - Clear `RequiredTextureFeatures`, sensible `MinLogicalCpus`/`MinDeviceMemoryGB` (0 = don't block devices), `BrotliQualityRelease=11` (final Brotli quality; keep `BrotliQualityDevelopment=0`).
    - Remove the stray `qwe` before `[/Script/Engine.RendererSettings]` in `Config\Wasm\WasmEngine.ini` (or make the MCP write fix it) so only the correct Wasm config applies.
 4. **Compile and run inside UE:**
    - Build `LifeDemandDeathEditor Win64 Development` and the game target `LifeDemandDeath Wasm Shipping` (MCP build/compile tool or `Build.bat`), fix compile errors.
@@ -45,38 +45,76 @@ Using the MCP toolsets (list/describe the available tools first and use those, n
 3. Check `_m\_archive\Wasm\` has `index.html`, `wasm-*.js`, `sw.js`, `LifeDemandDeath\Binaries\Wasm\*.js|.wasm`, `LifeDemandDeath\Content\Paks\*.ucas|.utoc|.pak`, `wasm-manifest.json`, `wasm-cache.json`.
 4. Put it in `_m\Wasm\`, run `Play_LifeDemandDeath.bat`, confirm it starts in desktop Chrome.
 
-## Step 3 — `publish_wasm.ps1` (compress + stage `_m\Wasm`)
-- Mirror `_m\_archive\Wasm` → `_m\Wasm` (`robocopy /MIR`); delete `Wasm-Debug`, `*.symbols`, `*.psym`, `*.lock`, `*.tmp`, `*.br`.
-- Gzip the `.wasm` to single-member `.wasm.gz`, then **delete the raw `.wasm`** (GitHub limit 100 MB/file; LddMin gz ≈ 26 MB vs 140 MB raw).
-- Copy `index.html` + all `wasm-*.js` (with `wasm-gzshim.js` **before** `wasm-loader.js`) + `sw.js` + manifest/icons.
-- Print size report; fail if any file ≥ 100 MB.
+## Step 3 — `publish_wasm.ps1` (publish site folder)
+- Mirrors `_m\_archive\Wasm_ASTC` → `_m\Wasm` (full local stage for `Play_LifeDemandDeath.bat` / `serve.py`, raw `.wasm` kept) and → `..\Wasm` (GitHub Pages folder).
+- GitHub Pages cannot send `Content-Encoding: br`, and browser `DecompressionStream` supports **gzip, not brotli** (tested: `DecompressionStream('br')` throws in Chrome). So the site copy gzips `LifeDemandDeath-Wasm-Shipping.wasm` to a single-member `.wasm.gz` (129.8 MB → 36.3 MB), removes raw `.wasm` and `.wasm.br`, copies `Build_Overwrite\wasm-gzshim.js`, and patches `index.html` to load the shim before `wasm-loader.js`.
+- Local `serve.py` serves raw `.wasm` (with `Content-Encoding: br`) so `Play_LifeDemandDeath.bat` uses `_m\Wasm`; the site folder `b\LifeDemandedDeath\Wasm` is what to check in (no raw >100 MB `.wasm`).
+- `release_check.py` validates the site folder: every file <100 MB, no raw `.wasm`/debug/symbols, required files, gzshim before loader, `.wasm.gz` decompresses to `\0asm` and matches manifest size/sha1.
+- Verified: site served with a plain static server (raw `.wasm` 404, no COOP/COEP headers) booted in Chromium 150 with WebGPU; UAT `sw.js` isolated the page; game rendered. Site: 99 files, 97.9 MiB, largest 36.3 MiB.
 
-## Step 4 — `release_check.py` (before every check-in)
-Fails if:
-- any file in `_m\Wasm` ≥ 100 MB (warn ≥ 50 MB);
-- raw `*.wasm`, `*.br`, `*.symbols`, `*.psym`, `Wasm-Debug`, logs or `C:\` paths present;
-- required files/manifest entries missing or sha1/size mismatch;
-- `.gz` not a single valid gzip member, or `.wasm.gz` not starting with `\0asm`;
-- `index.html` references missing files, gzshim after loader, or not Shipping.
+## Step 4 — `release_check.py` (before check-in)
+Run `py -3 _m\release_check.py` (default site `..\Wasm`). Current result: PASS (warning: `UECommandLine.txt` is public: `-project="../../../LifeDemandDeath/LifeDemandDeath.uproject"`).
 
-## Step 5 — Test locally, then check in to GitHub Pages manually
-- Local: `Play_LifeDemandDeath.bat`; Chrome `?sw=0` and normal; no console errors; reaches ready state; canvas not black; phone sizes 852×393, 393×852, iPad 1024×768.
-- Copy `_m\Wasm` into the repo; verify no file > 100 MB; commit/push via GitHub Desktop/web.
-- Live `https://aigap.no/b/LifeDemandedDeath/Wasm/`: 200 for every file, correct MIME, `.nojekyll` works, range on containers 206, boots in Chrome.
-- Real devices: iPhone iOS 26+ Safari (landscape, Shipping), iPad, Android Chrome 121+, Mac, Windows. Older iPhone shows the "needs iOS 26" message.
+## Step 5 — View the Wasm and test inside GitHub Pages
+**Local ways:**
+- UE Editor PIE / Standalone — content check only (Step 0), not Wasm.
+- UE **Platforms > Wasm > Local Browser** / UAT `-run` — staged Wasm opened with isolation headers (desktop check).
+- `Play_LifeDemandDeath.bat` / `play-lifedemanddeath.sh` — runs `serve.py --root Wasm --port 8980 --open "index.html?ue-session=1"` → opens `http://127.0.0.1:8980/index.html?ue-session=1`; `serve.py` serves `.br` with `Content-Encoding: br` and byte ranges. Best local check with `.br` siblings present.
+- Manual/LAN: `python serve.py --root Wasm --port 8980 --open index.html`; for a phone add `--bind 0.0.0.0 --tls-cert <cert.pem> --tls-key <key.pem>` (HTTPS secure context required) and optionally `--net 50mbit --log-json <file>`.
+- Direct `file://` does not work (no headers/secure context).
 
-## Step 6 — iframe prototype
-- Static `_m\proto\index.html` (+css/js) published at `.../proto/` with `proto/Wasm/`.
-- Buttons: **iPhone** 852×393 / 393×852, **iPad** 1024×768, **VR-set** 1280×720 (sizing simulation only; no WebXR), **Mac** 1440×900, **PC** 1920×1080.
-- Button sets iframe size, shows `W×H CSS px, DPR, aspect`; scale-to-fit via CSS `transform`, rotate, reload, background picker (solid/dark/checker/image/HTML behind).
-- One live iframe at a time (load on click); pass `?tier=forward`, `?debug=1`, `?sw=0` through.
-- Single-threaded = plain iframe. Test transparency over HTML; expect UE WebGPU canvas opaque → default rounded opaque frame over HTML and mark GO/NO-GO after testing.
+**GitHub Pages test list** (after manual check-in; base `https://aigap.no/b/LifeDemandedDeath/Wasm/`):
+- `…/` or `/index.html` — normal public page; cover → game.
+- `?sw=0` — bypass service-worker/data cache (diagnose stale deploys).
+- `?debug=1` — debug overlay (`wasm-debug.js`).
+- `?compat=1` — compatibility card/diagnostics; check older iPhone gets the "needs iOS 26" message.
+- `?gpucheck=1` — GPU adapter probe (desktop diagnostic).
+- `?tier=forward` / `?tier=deferred` — force renderer tier (deferred only if both tiers cooked).
+- `?threads=0` / `?threads=1` — force single/threaded; with `SingleThreaded` config use 0; threaded needs isolated parent/page.
+- `?startgate=off|auto|tap|focus` — start-gate control.
+- `?harness=1` — no cover/no hint harness page (automated smoke; when LddMin template is carried over).
+- `index_notest.html` — start-up list hidden + compat gate neutralized; **test only**, don't make it the public entry page.
+- `proto/index.html` — device-frame hub with iPhone/iPad/VR-set/Mac/PC buttons, transparent-over-HTML toggle, query-switch pass-through and a postMessage **bridge console** (Step 6).
+- `proto/qr.html` — **tap-the-QR portal**: the frame lives exactly where the QR is printed on a book page; no load until tapped, transparent over the paper, then the QR dissolves into a world and the frame grows out of the slot.
+- `proto/music.html` — **Wasm as music player / visualiser**: the stage is the album art under CSS cover typography + track title; parent owns the clock and posts `music`, the frame answers `beat`/`ended`.
+- `proto/reader.html?page=2` — **book + music + Wasm together**: flipping pages posts `page`+`theme` and starts the song printed on that page; clicking the stage hotspot posts `goto` and turns the book; “Wasm behind the text” overlays the transparent stage under the page text.
+- `proto/demo-frame.html`, `proto/ldd-bridge.js` — shared transparent demo stage and bridge used by all `proto/` pages until `proto/Wasm/index.html` is published (auto-detected per request; force with `?engine=demo|ue`). The demo stage implements the protocol; the real UE page has no bridge yet, so `proto/` also offers a same-origin DOM `poke` fallback for an opaque frame.
+- Direct payload/manifests: `…/LifeDemandDeath/Binaries/Wasm/LifeDemandDeath-Wasm-Shipping.wasm.gz`, `wasm-manifest.json`, `wasm-cache.json`, `sw.js`; containers under `…/LifeDemandDeath/Content/Paks/` (Range test 206).
+- Query switches come from the LddMin `wasm-*.js` template that must be brought over with `index.html`; if not copied they are ignored.
+
+**Real devices:** iPhone iOS 26+ Safari (landscape, Shipping), iPad, Android Chrome 121+, Mac, Windows. Older iPhone shows the "needs iOS 26" message, not a black screen.
+## Step 6 — iframe prototype (device frame + creative embedding cases)
+Publish `_m\proto\` → `.../proto/` and the Wasm stage → `.../proto/Wasm/` (same-origin; a `proto/Wasm/index.html` relative to the prototype folder). The prototypes are static HTML/JS, open them locally with any static server (`python -m http.server --directory _m` → `http://127.0.0.1:8000/proto/`), no build step.
+
+**Files**
+- `proto/index.html` — device-frame hub. Buttons: **iPhone** 393×852 / 852×393, **iPad** 1024×768, **VR-set** 1280×720 (sizing only; no WebXR), **Mac** 1440×900, **PC** 1920×1080, **Fit window**. Shows `W×H CSS px, DPR, aspect × scale`, rotate, reload, background picker (dark/checker/paper/none), **Transparent over HTML** (rounded clear frame over an HTML page behind), query pass-through (`tier=forward`, `debug=1`, `sw=0`, `compat=1`) and a **bridge console**: send `hello/activate/pause/resume/mute/volume/music/page/theme/ping`, see every `p2f`/`f2i` message and the ping RTT; `poke click` / `poke Esc` synthesize DOM events into a same-origin opaque UE frame.
+- `proto/qr.html` — QR portal (see below).
+- `proto/music.html` — music player / visualiser (see below).
+- `proto/reader.html?page=2` — reader + music + Wasm (see below).
+- `proto/demo-frame.html` — transparent canvas **demo stage** implementing the child side of the bridge in three modes: `qr` (pseudo-QR tile that dissolves into a starfield + heartbeat), `viz` (radial spectrum from `music` messages, posts `beat`), `page` (mood-tinted embers + heartbeat; click posts `goto`), `idle` (ambient heartbeat).
+- `proto/ldd-bridge.js` — the shared bridge (`LddBridge.parent(frame)` / `LddBridge.child()` / `LddBridge.engine({mode})`), deterministic pseudo-QR tile drawing, and `passKeys`.
+- `proto/Wasm/` — the real UE stage copied from `_m\Wasm\` when it exists. **Engine auto-detect:** each page does a `HEAD` on `../Wasm/index.html`; if it is published the page loads the real stage (passing `tier/debug/sw/compat/...` through), otherwise it loads `demo-frame.html`. Force with `?engine=ue|demo` or the engine dropdown.
+
+**Bridge protocol** (flat objects, `{ldd:1, type, ...}`; everything is `postMessage(…,'*')` so it works cross-origin on Pages):
+- parent → frame: `hello`, `activate{x,y}`, `pause`, `resume`, `mute{on}`, `volume{v}`, `music{playing,pos,dur,track{id,title,artist,bpm,hue,vol}}`, `page{book,page,total,mood,accent,hot,line,song}`, `theme{alpha,accent,seed}`, `command`, `ping{id,t}`.
+- frame → parent: `ready{engine,caps}`, `progress{p,label}`, `started`, `state{…}`, `beat{pos}`, `ended{manual}`, `goto{page,song}`, `log`, `pong{re,t}`.
+- **UE integration still to add (not built):** the stock UE page has no bridge. Until a tiny `wasm-ldd-bridge.js` (≈30 lines: `window.addEventListener('message', …)` mapping to the game's start/look/audio hooks and `parent.postMessage({ldd:1,type:'ready',…})`) is appended to the stage `index.html`, the real stage only works in the hub via `poke` (same-origin DOM events) or as a plain embedded frame. The prototype pages already speak the protocol, so the real stage becomes interactive as soon as that shim exists.
+
+**Creative cases the prototypes implement**
+1. **QR opens a door (`qr.html`).** The iframe sits exactly over the QR printed in the book page (slot rect), transparent, loaded only when tapped (no autoplay, no 40 MB download before the reader asks). Tap → frame fades in over the printed code → `activate` → the QR dissolves into particles and a world (demo) → `started` → the frame grows out of the QR slot into a centered stage while the rest of the page dims. `goto` from the frame turns the page; page turns send `page` + `theme{accent,mood}` back. Reset returns to the printed poster and destroys the iframe. This is the book-integrated version of the QR codes the real reader (`b/_r`) already shows in its Share panel.
+2. **Wasm as a music player (`music.html`).** Square art area = transparent iframe (`mode=viz`). The parent owns the player clock and posts `music` four times a second; the frame posts `beat` (dot pulse) and `ended` when the art is clicked (→ play/pause). CSS cover art with big “Life Demanded Death” typography sits **under** the canvas and the track title **over** it; with **partly transparent** the visualizer glows over the HTML cover — the same layering the real build gets if alpha propagation works (see gap #7). Real audio source = `spotify-music.js` Spotify embed (or an `<audio>` track) added to the bar by the same code.
+3. **Book + music + Wasm (`reader.html`).** A page flip posts `page{book,page,mood,accent,hot,line,song}` + `theme{accent}` and starts the song printed on that page (♪ line title is clickable); the stage posts `goto{page}` from its pulsing hotspot and the book turns to that page and starts its song. **“Wasm behind the text”** moves the transparent stage under the page text so the heartbeat/embers glow through as living ink (demo only; the opaque UE canvas is the GO/NO-GO test). Keyboard ◀ ▶ / Space.
+
+**GO/NO-GO checks (real stage, once `_m\Wasm` is published)**
+- Opaque UE canvas: overlaid text is hidden → keep the side-panel layouts (music/reader) and the QR portal's “grow out of the slot” end state; mark transparency NO-GO until #7 (`PropagateAlpha`) is tested.
+- Real UE build is linked with `-pthread`/shared memory even when runtime threading is `single` (`wasm-compat.js` checks shared memory; `bInjectIsolationHeaders=True` + `sw.js` provide COOP/COEP on Pages). A plain iframe works only if the parent page is also cross-origin isolated (or the reader provides `allow="cross-origin-isolated"` and is isolated itself). The demo engine needs no isolation.
+- Real stage in `proto/`: set engine `ue` (or publish `proto/Wasm/`); expect `ue · no bridge yet` in the console until `wasm-ldd-bridge.js` exists; `poke click` should trigger the UE “Tap to start” gate because the frame is same-origin.
 
 ## Next actions
 1. **Step 0:** start UE + MCP, configure project via MCP, compile, run in UE.
 2. Step 1 + Step 2: fix cmd lines, Clean → Build → inspect `_m\_archive\Wasm`.
-3. Step 3 + Step 4: `publish_wasm.ps1` + `release_check.py` → `_m\Wasm` → run locally.
-4. Manual GitHub check-in → live URL + iPhone test.
+3. Step 3 + Step 4: `publish_wasm.ps1` (local `_m\Wasm` + site `b\LifeDemandedDeath\Wasm` with `.wasm.gz` + `wasm-gzshim.js`) + `release_check.py` → PASS (99 files, 97.9 MiB).
+4. Manual GitHub check-in of `b\LifeDemandedDeath\Wasm` (no raw `.wasm`) → GitHub Pages test list + iPhone test.
 5. Step 6 prototype.
 
 ## Only decision needed now

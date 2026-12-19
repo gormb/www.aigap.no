@@ -508,7 +508,7 @@ Jeg ga deg kjærlighet for så å ta den bort flere ganger. Det gjorde deg trygg
 Takk.
 Da du var 14 år valgte du en egen vei i livet, drevet av nysgjerrighet på bekostning av menneskelige relasjoner.
 #### p. 76
-Av og til møter jeg folk som sier du tenker for mye. Håper det er greit for dem at du tar det som et kompliment, tanker er liv, og du lever er godt og vakkert.
+Av og til møter jeg folk som sier du tenker for mye. Håper det er greit for dem at du tar det som et kompliment, tanker er liv, og du lever, Det er vakkert.
 For mange er verden et skummelt uforståelig sted, derfor blir relasjoner stedfortreder for vurderinger. Vi legger tilliten i andre folks meninger uten å tenke selv. Slik sikrer vi også relasjoner med dem, vi nærer deres selvtillit og egenverd.
 Du valgte en annen vei, stilte spørsmål ved alt samtidig som du hørte på de andre. Ikke alle tilgir slikt.
 En karakter i Douglas Adams bøker kalte hjemmet sitt: “The Outside of the Asylum”, for verden der ute hadde blitt sprø.
