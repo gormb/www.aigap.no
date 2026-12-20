@@ -1075,14 +1075,14 @@ Gjemmer seg ikke. Ti år yoga endelig instruktør. Instruerer ham i ny strekkeø
 Just like heaven, The Cure
 trener klokken 10 for å holde seg i form før alderdommen.
 Hun er fysioterapeut, han håndterapeut. Strikker og kroppsvekt er vekter nok, som eksperter på treningsteknikk får de fullstendig gjennomgang av alle muskelgrupper med 25 minutters trening i uken, dusj og skifting tar fem minutter.
-Just like heaven, The Cure
+Gale og Gurli - «In the Waiting Line» – Zero 7
 trener klokken 11 for å finne tid sammen. Far og datter bruker lunsjen to dager i uka på elitistisk treningssenter. Senteret uten navn har basseng, boblebad, og finsk sauna. De fleste bruker personlig trener, men ikke far og datter, de har sitt eget opplegg. Hun får pappa 100%, og han får være den faren han ikke tok seg tid til å være da hun vokste opp. Det står “1-1 bærekraft” i begges kalenderoppføring.
 #### p. 215
-Hikaru og Hayden - «Harder, Better, Faster, Stronger» – Daft Punk Just like heaven, The Cure
+Hikaru og Hayden - «Harder, Better, Faster, Stronger» – Daft Punk
 trener klokken 12 for å strekke ut med yoga. Hun trener thai boxing på Frontline, han BJJ. Fordi Joe Rogan har sagt Yoga er bra gjør de det. De drikker også vitaminvannet han reklamerer på og drømmer om stamcellebehandling i fremtiden.
-Ingrid og Inès - Business Time» – Flight of the Conchords Just like heaven, The Cure
+Just like heaven, The Cure
 trener klokken 13 for å utnytte at de kan føre to timers trening som arbeidstid hver uke. “Kan ikke skrive med kvinnes stemme, men forsøkte en vinkling da dama på pilates var borte hos meg hele tida, selv om jeg var lengst mulig unna henne og bare ville strekke meg i fred”, skrev han i ukebrevet på jobben. “Klar for Holmenkollstafetten, har fått med tre reserve fra helsestudio i dag” skrev hun.
-Jamie og Jude «Stayin' Alive» – Bee Gees Just like heaven, The Cure
+Jamie og Jude Stayin' Alive» – Bee Gees Stayin' Alive, Bee Gees
 trener klokken 14 for å komme seg etter julebord. En meter fra hverandre i gruppetiden “Core strength” fylt til randen av 53 vanetrenere. Pliktløpet er bra for helsen. Hans gode helse er bra for hennes. Selvmedlidenhet og hypokonderi blir mindre utrert. Kanskje skal han dø tiligere av sykdom hypokonderi ville avslørt, men de lever bedre frem til det. Er
 #### p. 216
 ikke lenger av kjærlighet hun gjør det. Mange år siden.
