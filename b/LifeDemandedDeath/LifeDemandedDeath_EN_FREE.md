@@ -513,7 +513,7 @@ My grandfather would have said that improvement is your responsibility regardles
 For example, the Amish people have something called Rumspringa, where youth, as 16-year-olds, are thrown into the darkest corners of the world and exposed to moral free fall through drugs and prostitution. The young adults who return do so with a hardened faith in the people's ideals and traditions. Resilience can arise in the gap between the safe and the destructive.
 #### p. 112
 ### When you open your eyes, you're back
-🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
+🎵 [Good Thing; Fine Young Cannibals](https://aigap.no/mgt)
 about "the problem of evil"; how evil can exist in an existence where God is good. I don't remember how I got onto it, but I said, "I have myself been psychotic, fell into delirium after operations four years ago." "That's not psychosis," said the experienced spiritual counselor.
 She was there; I denied madness, chose life.
 #### p. 113
@@ -1101,9 +1101,18 @@ train at 22 o'clock for …
 Shannon and Sydney Just like heaven, The Cure
 train at 23 o'clock for …
 #### p. 218
+Paris and Peri Just like heaven, The Cure
+train at 20 o'clock to meet the right one. Both have stood in the crowded elevator. Three floors down from the street, two floors up from the parking garage at SATS Colosseum. Both in the top ten percent most attractive on Tinder; neither in the top seven percent. Father let him become a man when he grew to 160 cm. Father said he could go to the gym and become Alpha like him. Father is 164 cm in his socks but always has inserts in his shoes. The son does high-intensity training and has done so for five years. The Oslo Marathon and Birken become a piece of cake when working life comes. Makes out with her on the basketball court. She who does boxing and yoga and has had a steady partner with someone else for four years. She will advance to him when everything is in order. When he is an economist like his father, they will have a house, a cabin, a car, and a boat, three children, and a poodle.
+Quan and Quincy Just like heaven, The Cure
+train at 21 o'clock for …
+Robin and Rei Just like heaven, The Cure
+train at 22 o'clock for …
+Shannon and Sydney Just like heaven, The Cure
+train at 23 o'clock for …
+#### p. 219
 Rebirth without death losing identity without losing self find new life not pretend old never existed
 Discover one can live on as another Not about coming back to life one had
-#### p. 219
+#### p. 220
 Thank you Jorunn Greiff Solli and Gro Dahle for Thank you Harald Ellefsen necessary   writing course. for clothes that gave comfort, and SPECTRAVIDEO 328 which gave career
 Thanks to she who was there when I began to live.
 Anew.
