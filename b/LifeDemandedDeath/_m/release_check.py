@@ -19,7 +19,7 @@ MAX_BYTES = 100_000_000
 WARN_BYTES = 50_000_000
 REQUIRED = [
     "index.html", "wasm-loader.js", "wasm-compat.js", "wasm-play.js", "wasm-gzshim.js",
-    "sw.js", "wasm-cache.json", "wasm-manifest.json", "wasm-tiers.json",
+    "sw.js", "wasm-cache.json", "wasm-manifest.json", "wasm-tiers.json", "wasm-texture-sets.json",
 ]
 FORBIDDEN_EXT = {".symbols", ".psym", ".lock", ".tmp"}
 FORBIDDEN_DIRS = {"Wasm-Debug", "Wasm_ASTC-Debug"}
@@ -169,6 +169,28 @@ def main() -> int:
                 fails.append(f"{wasm_gz.name} does not decompress to a WebAssembly module")
         except Exception as e:
             fails.append(f"{wasm_gz.name} is not valid gzip: {e}")
+
+    # 5b. Dual texture-set stage: BC for desktop, ASTC for phones/Apple GPUs.
+    try:
+        ts = json.loads(rels["wasm-texture-sets.json"].read_text(encoding="utf-8"))
+        sets = {s.get("name"): s for s in ts.get("sets", []) if isinstance(s, dict)}
+        if "bc" not in sets or "astc" not in sets:
+            fails.append(f"dual texture sets incomplete: found {sorted(sets)} (need bc and astc)")
+        else:
+            if "texture-compression-bc" not in sets["bc"].get("features", []):
+                fails.append("bc texture set missing texture-compression-bc feature")
+            if "texture-compression-astc" not in sets["astc"].get("features", []):
+                fails.append("astc texture set missing texture-compression-astc feature")
+            for name, s in sets.items():
+                for rel in s.get("only", []) + s.get("files", []):
+                    if rel not in rels:
+                        fails.append(f"texture set {name} file missing from site: {rel}")
+        if idx:
+            page = idx.read_text(encoding="utf-8", errors="replace")
+            if 'name="ue-texture-sets"' not in page or "texture-compression-astc" not in page:
+                fails.append("index.html lacks the dual ue-texture-sets meta (bc + astc)")
+    except Exception as e:
+        fails.append(f"wasm-texture-sets.json unreadable: {e}")
 
     # 6. Report.
     top = sorted(files, key=lambda p: p.stat().st_size, reverse=True)[:8]

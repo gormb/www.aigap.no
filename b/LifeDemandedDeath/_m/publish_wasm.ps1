@@ -1,13 +1,15 @@
 # Post-build publish for LifeDemandDeath Wasm.
 # Run after Build_LifeDemandDeath.cmd. Idempotent: safe to run again.
 #
-# Produces two folders from _m\_archive\Wasm_ASTC:
+# Produces two folders from the dual texture-set stage _m\_dual\Bc\Wasm (BC + ASTC merged):
 #   _m\Wasm                   full local stage (raw .wasm + .br siblings) for Play_LifeDemandDeath.bat / serve.py
 #   ..\Wasm                   GitHub Pages publish folder: no raw >100 MB .wasm, contains .wasm.gz + page gzip shim
+# The dual stage has BC containers (desktop) plus ASTC containers under Content/Paks/ASTC (phones/Apple GPUs);
+# UAT writes <meta name="ue-texture-sets" content="bc=texture-compression-bc;astc=texture-compression-astc">.
 # Browser DecompressionStream supports gzip, not brotli ('br'); UAT's .br siblings cannot be
 # decoded in the page, so the publish copy uses a single-member .wasm.gz like the LddMin pack.
 param(
-    [string]$Archive = (Join-Path $PSScriptRoot '_archive\Wasm_ASTC'),
+    [string]$Archive = (Join-Path $PSScriptRoot '_dual\Bc\Wasm'),
     [string]$Local   = (Join-Path $PSScriptRoot 'Wasm'),
     [string]$Site    = (Join-Path $PSScriptRoot '..\Wasm')
 )
