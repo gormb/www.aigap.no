@@ -1061,7 +1061,8 @@ Gale og Gurli trener klokken 11 for å finne tid sammen. Far og datter bruker lu
 Hikaru og Hayden trener klokken 12 for å strekke ut med yoga. Hun trener thai boxing på Frontline, han BJJ. Fordi Joe Rogan har sagt Yoga er bra gjør de det. De drikker også vitaminvannet han reklamerer på og drømmer om stamcellebehandling i fremtiden.
 #### p. 214
 Ingrid og Inès trener klokken 13 for å utnytte at de kan føre to timers trening som arbeidstid hver uke. “Kan ikke skrive med kvinnes stemme, men forsøkte en vinkling da dama på pilates var borte hos meg hele tida, selv om jeg var lengst mulig unna henne og bare ville strekke meg i fred”, skrev han i ukebrevet på jobben. “Klar for Holmenkollstafetten, har fått med tre reserve fra helsestudio i dag” skrev hun.
-Jamie og Jude trener klokken 14 for …det
+Jamie og Jude trener klokken 14 for å komme seg etter julebord. En meter fra hverandre i gruppetiden “Core strength” fylt til randen av 53 vanetrenere. Pliktløpet er bra for helsen. Hans gode helse er bra for hennes. Selvmedlidenhet og hypokonderi blir mindre utrert. Kanskje skal han dø tiligere av sykdom hypokonderi ville avslørt, men de lever bedre frem til det. Er ikke lenger av kjærlighet hun gjør det. Mange år siden.
+Arbeidsbesparende. Sammen i plankestilling hver søndag.
 Kerry og Kim trener klokken 15 for …
 Logan og Lumi trener klokken 16 for …
 #### p. 215
@@ -1074,9 +1075,20 @@ Quan og Quincy trener klokken 21 for …
 Robin og Rei trener klokken 22 for …
 Shannon og Sydney trener klokken 23 for …
 #### p. 217
+### Ikke, forvirret
+🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
+🎵 [Spotify Playlist](https://aigap.no/mlist)
+Underbevisstheten forstår ikke ikke. Ikke alene fordi den ikke forstår doble negative, derimot fordi ordene setter avtrykk i bevisstheten, under bevisstheten sier hun “ikke!”.
+Ikke kom hit.
+Ikke ris meg.
+Jeg vil ikke ha deg her, ikke ta meg.
+Ikke. Ikke si at hun sier det ikke er komplisert. Hun trenger trygghet, men kjeder seg. Ikke bare fordi hun ikke gjør ting hun ikke vil angre på i morgen. Følser hun ikke skal ha fordi det får henne til å føle seg mer levende etter at folk har sluttet å snu seg etter henne.
+Hun vil ikke, ikke ligge med meg. Men trenger trygghet. Ville ikke sagt at jeg ikke vil.
+#### p. 218
+#### p. 219
 Gjenfødelse uten død miste identitet uten å miste meg selv finne nytt liv ikke late som gamle aldri eksisterte
 Oppdage man kan leve videre som annen Ikke om å komme tilbake til liv man hadde
-#### p. 218
+#### p. 220
 Takk til Harald Ellefsen
 nødvendig   skrivekurs for bekledning som gav varme, samt SPECTRAVIDEO 328 som gav arbeidsliv
 var der da jeg begynte å leve.
