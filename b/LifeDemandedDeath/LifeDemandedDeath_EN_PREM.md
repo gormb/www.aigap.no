@@ -697,7 +697,7 @@ My father is a professor at the university, and it may be that I would have had 
 That focus changes reality through observation ﬁnds parallels in modern physics. With the current model for the smallest elements we know, quantum physics, the state of mass is undetermined until observed; before observation, nothing is ﬁxed, truth is only theoretical. In the same way, you don't know if it's a crisis until you have stood in it. Mythology has realities that are true without being factually real. The darkness we embrace when systems break down, where we go from being passive pieces to becoming conscious observers of our own lives, is treated in this book. A journey not reserved for youth; it can be taken at any age.
 #### p. 112
 ### When you open your eyes, you're back
-🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
+🎵 [Good Thing; Fine Young Cannibals](https://aigap.no/mgt)
 The friendly hospital priest came to the local watering hole; we talked about "the problem of evil"; how evil can exist in an existence where God is good. I don't remember how I got onto it, but I said, "I have myself been psychotic, fell into delirium after operations four years ago." "That's not psychosis," said the experienced spiritual counselor.
 "You get medication and get better, but at most ten days." I nodded in conﬁrmation. "Two days for me." Four days of conversation, two days of medication with what I can only guess is a leading doctor in her ﬁeld.
 "What did he look like?" I know many people at Rikshospitalet.
@@ -1402,9 +1402,18 @@ train at 22 o'clock for …
 Shannon and Sydney Just like heaven, The Cure
 train at 23 o'clock for …
 #### p. 218
+Paris and Peri Just like heaven, The Cure
+train at 20 o'clock to meet the right one. Both have stood in the crowded elevator. Three floors down from the street, two floors up from the parking garage at SATS Colosseum. Both in the top ten percent most attractive on Tinder; neither in the top seven percent. Father let him become a man when he grew to 160 cm. Father said he could go to the gym and become Alpha like him. Father is 164 cm in his socks but always has inserts in his shoes. The son does high-intensity training and has done so for five years. The Oslo Marathon and Birken become a piece of cake when working life comes. Makes out with her on the basketball court. She who does boxing and yoga and has had a steady partner with someone else for four years. She will advance to him when everything is in order. When he is an economist like his father, they will have a house, a cabin, a car, and a boat, three children, and a poodle.
+Quan and Quincy Just like heaven, The Cure
+train at 21 o'clock for …
+Robin and Rei Just like heaven, The Cure
+train at 22 o'clock for …
+Shannon and Sydney Just like heaven, The Cure
+train at 23 o'clock for …
+#### p. 219
 Rebirth without death losing identity without losing self find new life not pretend old never existed
 Discover one can live on as another Not about coming back to life one had
-#### p. 219
+#### p. 220
 Thank you Jorunn Greiff Solli and Gro Dahle for Thank you Harald Ellefsen necessary   writing course. for clothes that gave comfort, and SPECTRAVIDEO 328 which gave career
 Thanks to she who was there when I began to live.
 Anew.
