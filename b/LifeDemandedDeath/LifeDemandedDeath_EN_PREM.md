@@ -1349,8 +1349,12 @@ He remembers the "Gold Digging Mission" at Ullevål hospital. Where he systemati
 #### p. 212
 ### Training
 🎵 [Call on Me; Eric Prydz](https://aigap.no/mcom)
-Aya and Andrea train at 5 o'clock to look good. He applies makeup subtly. Is to look good during training, and after sweating. Training and sex: he looks best afterwards. She looks best before. Surgically enhanced J.Lo butt from her 18th birthday maintained as a 40-year-old. J-Lo slimmed away hers.
-Bo and Basma train at 6 o'clock because that is the recipe for living properly conformist.
+🎵 [The Model; Kraftwerk](https://aigap.no/mtm)
+🎵 [Suburbia; Pet Shop Boys](https://aigap.no/ms)
+Aya and Andrea -
+train at 5 o'clock to look good. He applies makeup subtly. Is to look good during training, and after sweating. Training and sex: he looks best afterwards. She looks best before. Surgically enhanced J.Lo butt from her 18th birthday maintained as a 40-year-old. J-Lo slimmed away hers.
+Bo and Basma -
+train at 6 o'clock because that is the recipe for living properly conformist.
 He mostly stands between the machines and talks with a colleague from a "Big four" consulting firm, the four glorifying temp agencies that extend the public sector with flexible labor. Three per thousand of the employees get rich; the rest gain entry into middle management at the clients. You don't want to know what they're talking about; it's important and exciting for exactly them, not others. IT. Finance.
 #### p. 213
 She is tall and uses the ski machine to prepare for the winter trips with mom and dad. Feels clumsy on other machines; the ski machine works.
