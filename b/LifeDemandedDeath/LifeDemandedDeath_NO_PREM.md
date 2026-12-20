@@ -1415,7 +1415,7 @@ trener klokken 07 for å fortsette livet sammen. Hun sitter i sal 2 på Majorstu
 Dakota og Dominique Just like heaven, The Cure
 trener klokken 08 for å utnytte søndagen maksimalt. Han yoga som eneste mann, hun styrkeløft som eneste kvinne. Den kvinnelige yogainstruktøren retter på ham fem ganger, "womansplaner", hvordan han skal gjøre Yin. “Bare fem?”, skal styrkeløfteren kommentere når han senere forteller henne det. Han visste ikke at "mansplaning" er like vanlig som “womansplaning” er sjelden.
 #### p. 214
-Eden og Eli - ≈ Just like heaven, The Cure
+Just like heaven, The Cure
 trener klokken 09 for å ha noe å gjøre lørdag morgen. Han har store overarmer trent hele voksne liv. Bryter tilværelse fra ensomhet. 22 kvadratmeters hjem på Furuholmen. Aker Brygge Yoga og henne. Hun fra hjem med tildekking av hår.
 Gjemmer seg ikke. Ti år yoga endelig instruktør. Instruerer ham i ny strekkeøvelse. Perfekt. Om en uke ses de igjen.
 Just like heaven, The Cure
