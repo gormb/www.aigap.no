@@ -1423,22 +1423,16 @@ Shannon og Sydney trener klokken 23 for …
 #### p. 217
 ### Ikke, forvirret
 🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
-🎵 [Spotify Playlist](https://aigap.no/mlist)
-Underbevisstheten forstår ikke ikke. Ikke alene fordi den ikke forstår doble negative, derimot fordi ordene setter avtrykk i bevisstheten, under bevisstheten sier hun “ikke!”.
+Underbevisstheten forstår ikke ikke. Ikke alene fordi den ikke forstår doble negative, derimot fordi ordene setter avtrykk i bevisstheten, under bevissthet sier hun “ikke!”. Ikke.
 Ikke kom hit.
 Ikke ris meg.
 Jeg vil ikke ha deg her, ikke ta meg.
 Ikke. Ikke si at hun sier det ikke er komplisert. Hun trenger trygghet, men kjeder seg. Ikke bare fordi hun ikke gjør ting hun ikke vil angre på i morgen. Følser hun ikke skal ha fordi det får henne til å føle seg mer levende etter at folk har sluttet å snu seg etter henne.
 Hun vil ikke, ikke ligge med meg. Men trenger trygghet. Ville ikke sagt at jeg ikke vil.
 #### p. 218
-“Garamond” Etter boken husker du fortsatt følelsen den gav deg, ikke hva den handlet om. Skrevet i fonten “Garamond”.
-Dette er den vanlige skrifttypen som benyttes for gratisteksten.
-Den representerer det åpne og tilgjengelige innholdet i boken, og kjennetegnes av et rent, moderne og standardisert uttrykk med god lesbarhet. Freemium “Calibri” (Kjøp hele teksten i meny)
-Premium “EB Garamond” Etter boken husker du fortsatt følelsen den gav deg, ikke hva den handlet om.. Dette er betalt tekst, den er i “EB Garamond”. Dette er den spesifikke skrifttypen som benyttes for den betalte teksten. Den er basert på et klassisk, historisk trykk fra 1592, noe som gir teksten et litt mørkere, mykere og mer tradisjonelt boktrykkerpreg. For systemet fungerer den som en helt egen font-ID som gjør at visningsprogrammet ditt kan låse opp eller skjule teksten automatisk basert på betalingsstatus.
-#### p. 219
 Gjenfødelse uten død miste identitet uten å miste meg selv finne nytt liv ikke late som gamle aldri eksisterte
 Oppdage man kan leve videre som annen Ikke om å komme tilbake til liv man hadde
-#### p. 220
+#### p. 219
 Takk til Harald Ellefsen
 nødvendig   skrivekurs for bekledning som gav varme, samt SPECTRAVIDEO 328 som gav arbeidsliv
 var der da jeg begynte å leve.
