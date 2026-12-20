@@ -1064,9 +1064,9 @@ trener klokken 06 fordi det er oppskriften på å leve riktig konformt. Han stå
 #### p. 213
 vite hva de snakker om, det er viktig og spennende for akkurat dem, ikke andre. IT. Finans.
 Hun er høy og bruker skimaskinen for å forberede seg til vinterturene med mor og far. Føler seg keitete på andre maskiner, skimaskinen virker. Snart kommer endelig vinteren.
-Cory og Chris - Suburbia, Pet Shop Boys
+Cory og Chris - Everyday People; Sly & the Family Stone
 trener klokken 07 for å fortsette livet sammen. Hun sitter i sal 2 på Majorstua Yoga fra halv syv og får sine daglige ensomme minutter. Barna kjøres i barnehagen av ham, som kommer inn ett minutt på.  De har trent i tolv år og møtte hverandre ved push-up stangen for ni år siden.
-Dakota og Dominique - Suburbia, Pet Shop Bo
+Dakota og Dominique - Just like , Pet Shop Bo
 trener klokken 08 for å utnytte søndagen maksimalt. Han yoga som eneste mann, hun styrkeløft som eneste kvinne. Den kvinnelige yogainstruktøren retter på ham fem ganger, "womansplaner", hvordan han skal gjøre Yin. “Bare fem?”, skal styrkeløfteren kommentere når han senere forteller henne det. Han visste ikke at "mansplaning" er like vanlig som “womansplaning” er sjelden.
 Eden og Eli trener klokken 09 for å ha noe å gjøre lørdag morgen. Han har store overarmer trent hele voksne liv. Bryter tilværelse fra h 22 k d hj å F h l Ak
 #### p. 214

@@ -1054,15 +1054,16 @@ Aya and Andrea -
 train at 5 o'clock to look good. He applies makeup subtly. Is to look good during training, and after sweating. Training and sex: he looks best afterwards. She looks best before. Surgically enhanced J.Lo butt from her 18th birthday maintained as a 40-year-old. J-Lo slimmed away hers.
 Bo and Basma -
 train at 6 o'clock because that is the recipe for living properly conformist.
-He mostly stands between the machines and talks with a colleague from a "Big four" consulting firm, the four glorifying temp agencies that extend the public sector with flexible labor. Three per thousand of the employees get rich; the rest gain entry into middle management at the clients. You don't want to know what they're talking about; it's important and exciting for exactly them, not others. IT. Finance.
+He mostly stands between the machines and talks with a colleague from a "Big four" consulting firm, the four glorifying temp agencies that extend the public sector with flexible labor. Three per thousand of the employees get rich; the rest gain entry into middle management at the clients. You
 #### p. 213
+don't want to know what they're talking about; it's important and exciting for exactly them, not others. IT. Finance.
 She is tall and uses the ski machine to prepare for the winter trips with mom and dad. Feels clumsy on other machines; the ski machine works.
 Soon winter will finally come.
-Cory and Chris train at 07 o'clock to continue life together. She sits in studio 2 at Majorstua Yoga from half past six and gets her daily lonely minutes.
+Cory and Chris - Everyday People; Sly & the Family Stone
+train at 07 o'clock to continue life together. She sits in studio 2 at Majorstua Yoga from half past six and gets her daily lonely minutes.
 The children are driven to kindergarten by him, who arrives one minute late. They have trained for twelve years and met each other at the push-up bar nine years ago.
 Dakota and Dominique train at 8 o'clock to make the most of Sunday. He does yoga as the only man; she does powerlifting as the only woman. The female yoga instructor corrects him five times, "womansplains," how he should do Yin. "Only five?" the powerlifter is to comment when he later tells her about it. He didn't know that "mansplaining" is as common as "womansplaining" is rare.
-Eden and Eli train at 09 o'clock to have something to do on Saturday morning. He has large upper arms trained his entire adult life. Breaks existence from loneliness. A 22-square-meter home on Furuholmen. Aker Brygge Yoga and her. She from a home with covering of hair. Doesn't hide. Ten years of yoga, finally an instructor. Instructs him in a new stretching exercise.
-Perfect. In a week they'll see each other again.
+Eden and Eli train at 09 o'clock to have something to do on Saturday morning. He has large upper arms trained his entire adult life. Breaks existence from loneliness. A 22-square-meter home on Furuholmen. Aker Brygge Yoga and her. She from a home with covering of hair. Doesn't hide. Ten years f fi ll i t t I t t hi i t t hi i
 #### p. 214
 Frida and Finley train at 10 o'clock to stay in shape before old age. She is a physiotherapist; he is a hand therapist. Knitting and bodyweight are weights enough; as experts in exercise technique, they get a complete walkthrough of all muscle groups with 25 minutes of training per week; showering and changing take five minutes.
 Gale and Gurli train at 11 o'clock to find time together. Father and daughter spend lunch two days a week at an elitist gym. The unnamed center has a pool, hot tub, and Finnish sauna. Most use a personal trainer, but not father and daughter; they have their own program. She gets Dad 100%, and he gets to be the father he didn't take the time to be when she was growing up. It says "1-1 sustainability" in both of their calendar entries.
