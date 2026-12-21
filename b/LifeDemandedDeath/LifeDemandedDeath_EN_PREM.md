@@ -319,10 +319,8 @@ Suddenly we talked about motorcycles; I couldn't help myself and mentioned my ne
 🎵 [Born to Run; Bruce Springsteen](https://aigap.no/mbtr)
 I kept the after-party going until 05:30 in the morning, with two friends and a woman of many talents. We had been at a karaoke night with a private room; she loves Bruce Springsteen and many other artists I grew up with. I was loud and rude.
 "Hey, shall we get married?" I had opened the evening by saying.
-Jokingly. It had an increasing eﬀect as the evening wore on. I didn't want to.
-Bad dancing at the after-party with a former champion in ballroom dancing. Embarrassing aﬀair. When I suggested she should lead, she jovially hit me in the chest right on two newly broken ribs… "Yep, there's the fracture," I said. She sat back invitingly in the chair next to me and received little attention.
-Was I completely without passion or desire for naked physical closeness?
-Yes.
+Jokingly. It had an increasing effect as the evening wore on. I didn't want to.
+Bad dancing at the after-party with a former champion in ballroom dancing. Embarrassing affair. When I suggested she should lead, she jovially hit me in the chest right on two newly broken ribs… "Yep, there's the fracture," I said. She sat back invitingly in the chair next to me and received little attention. Was I completely without passion or desire for naked physical closeness? Yes.
 #### p. 52
 ### 200 km/h, and beyond
 🎵 [Battle Without Honor or Humanity; HOTEI](https://aigap.no/mbwhoh)
