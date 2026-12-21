@@ -73,6 +73,22 @@ def place_h_hat(point, placement):
     return (c*x-s*y+tx,s*x+c*y+ty)
 
 
+def align_h_pose(point, placement, frame_placement, source_anchor, target_anchor):
+    """Apply one shared rigid frame transform derived from the selected Hat."""
+    source_origin = place_h_hat((0.0,0.0), frame_placement)
+    source_x = place_h_hat((1.0,0.0), frame_placement)
+    source_y = place_h_hat((0.0,1.0), frame_placement)
+    anchor = place_h_hat(source_anchor, frame_placement)
+    ex = (source_x[0]-source_origin[0], source_x[1]-source_origin[1])
+    ey = (source_y[0]-source_origin[0], source_y[1]-source_origin[1])
+    p = place_h_hat(point, placement)
+    dx,dy=p[0]-anchor[0],p[1]-anchor[1]
+    # The linear part is orthogonal (rotation/reflection), so its inverse is
+    # its transpose. This removes only the selected Hat's pose, not a meta center.
+    return (target_anchor[0]+ex[0]*dx+ex[1]*dy,
+            target_anchor[1]+ey[0]*dx+ey[1]*dy)
+
+
 def coll(name, parent):
     c = bpy.data.collections.new(name)
     parent.children.link(c)
@@ -194,6 +210,22 @@ def validate_union(outline, polygons):
             if any(point_location(p, b) > 0 for p in a) or any(point_location(p, a) > 0 for p in b):
                 return False, "child interiors overlap"
     return True, "area/containment/intersection checks pass"
+
+
+def point_segment_distance(point, a, b):
+    dx,dy=b[0]-a[0],b[1]-a[1]
+    length2=dx*dx+dy*dy
+    if length2 <= 1e-24: return math.hypot(point[0]-a[0],point[1]-a[1])
+    t=max(0.0,min(1.0,((point[0]-a[0])*dx+(point[1]-a[1])*dy)/length2))
+    return math.hypot(point[0]-(a[0]+t*dx),point[1]-(a[1]+t*dy))
+
+
+def boundary_distance(a, b):
+    """Bidirectional vertex-to-segment distance between two polygon loops."""
+    def directed(vertices, loop):
+        return max(min(point_segment_distance(p,loop[i],loop[(i+1)%len(loop)])
+                       for i in range(len(loop))) for p in vertices)
+    return max(directed(a,b),directed(b,a))
 
 
 def build(args):
@@ -675,18 +707,26 @@ def build_hat_variants(args):
         border.parent = pivot
         border.matrix_parent_inverse = Matrix.Identity(4)
         border.location = (0,0,0)
-    # Figure 4.1's rigid Hat placements, reordered to the requested IDs:
-    # H4->H0, H3->H1, H2->H2, H1->H3. H1 is the reflected Hat.
-    h_placements=[(4,False,(2,2)),(0,False,(6,0)),(0,False,(0,6)),(4,True,(4,4))]
-    center_path=[0]
+    # Figure 4.1 source order H1,H2,H3,H4. Preserve the explicit plan mapping
+    # H4->slot 0, H3->1, H2->2, H1->3; do not recenter the cluster by its bbox.
+    h_source_placements=[(4,True,(4,4)),(0,False,(0,6)),(0,False,(6,0)),(4,False,(2,2))]
+    h_source_labels=["H1","H2","H3","H4"]
     central_local_anchor=(cx,cy)
-    central_source_anchor=place_h_hat(central_local_anchor,h_placements[0])
+    h_source_centers=[place_h_hat(central_local_anchor,p) for p in h_source_placements]
+    h_center_mean=(sum(p[0] for p in h_source_centers)/len(h_source_centers),
+                   sum(p[1] for p in h_source_centers)/len(h_source_centers))
+    h_center_distances=[(p[0]-h_center_mean[0])**2+(p[1]-h_center_mean[1])**2
+                        for p in h_source_centers]
+    h_mean_nearest_source_index=min(range(len(h_source_placements)),key=lambda i:h_center_distances[i])
+    # The design document's explicit H4->H0 mapping takes precedence for the
+    # displayed IDs. Keep the mean-distance result in metadata for audit because
+    # it currently disagrees with that explicit mapping.
+    h_slot_order=[3,2,1,0]
+    h_placements=[h_source_placements[i] for i in h_slot_order]
+    h_slot_labels=[h_source_labels[i] for i in h_slot_order]
     desired_anchor=(-0.5,0.0)
-    h_translation=(central_source_anchor[0]-desired_anchor[0],central_source_anchor[1]-desired_anchor[1])
-    # H4's source pose is rotated 240 degrees. Rotate the entire cluster by
-    # +120 degrees about its recursive center so H_meta_Hat_00 has exactly the
-    # standalone Hat's orientation as well as its XY anchor.
-    cluster_alignment_turn = 2.0*math.pi/3.0
+    selected_source_index=h_slot_order[0]
+    selected_frame_placement=h_placements[0]
     meta = coll("L1_H_METATILE_AT_Z_MINUS_1", root)
     meta_anchor = bpy.data.objects.new("H_metatile_anchor_0_0_minus_1", None)
     meta.objects.link(meta_anchor)
@@ -698,14 +738,12 @@ def build_hat_variants(args):
     meta_anchor["recursive_center_id"] = "0"
     meta_anchor["anchor_xyz"] = "(0,0,-1)"
     meta_anchor["child_hat_scale"] = 1.0
-    meta_anchor["note"] = "H children use the rigid Figure 4.1 H1-H4 placements; no Hat is resized."
+    meta_anchor["note"] = "H children use rigid Figure 4.1 poses and the explicit plan ID order H4->0, H3->1, H2->2, H1->3. No Hat is resized."
     h_polygons = []
     for i, placement in enumerate(h_placements):
         pts2=[]
         for x,y in gen.HAT:
-            q=place_h_hat((x,y),placement)
-            q=(q[0]-h_translation[0],q[1]-h_translation[1])
-            q=gen.rotate_about(desired_anchor,cluster_alignment_turn,q)
+            q=align_h_pose((x,y),placement,selected_frame_placement,central_local_anchor,desired_anchor)
             pts2.append(gen.rotate_point(q,selected_step))
         h_polygons.append(pts2)
         # Metatile children are whole Hat outlines. The Kite decomposition is
@@ -722,9 +760,10 @@ def build_hat_variants(args):
         hat_obj=bpy.data.objects.new("H_meta_Hat_%02d"%i,hat_curve)
         meta.objects.link(hat_obj)
         hat_obj.location=(0,0,-1)
-        hat_curve.materials.append(palette[i%len(palette)])
+        # Keep color associated with the paper's source child label, not its slot.
+        hat_curve.materials.append(palette[int(h_slot_labels[i][1:])-1])
         hat_obj["child_id"]=str(i)
-        hat_obj["source_figure_label"]="H%d"%(4-i)
+        hat_obj["source_figure_label"]=h_slot_labels[i]
         hat_obj["is_recursive_center_hat"]=i==0
         hat_obj["hierarchy_level"]=1
     anchor_obj=bpy.data.objects.new("H0_and_single_Hat_shared_recursive_anchor",None)
@@ -767,6 +806,10 @@ def build_hat_variants(args):
                          for i in range(len(expected_h0)))
     if h0_outline_error > 1e-7:
         raise RuntimeError("H_meta_Hat_00 outline does not align with standalone Hat (max vertex error %.9g)" % h0_outline_error)
+    standalone_kite_union=[gen.rotate_point((x-cx-0.5,y-cy),selected_step) for x,y in hat_boundary]
+    h0_kite_union_error=boundary_distance(h_polygons[0],standalone_kite_union)
+    if h0_kite_union_error > 1e-7:
+        raise RuntimeError("H_meta_Hat_00 does not cover the standalone Kite-union boundary (distance %.9g)" % h0_kite_union_error)
     h_overlap_checks=[]
     for ai,a in enumerate(h_polygons):
         for bi,b in enumerate(h_polygons[ai+1:],start=ai+1):
@@ -798,10 +841,15 @@ def build_hat_variants(args):
     meta_anchor["central_child_xy_matches_standalone"] = True
     meta_anchor["central_child_outline_matches_standalone"] = True
     scene["H_meta_H0_outline_max_vertex_error"] = h0_outline_error
-    print("H metatile validation: 4 exact rigid child poses; unit scale; H0 outline aligned with standalone Hat (max vertex error %.3g); pairwise=%s; union=%s (%s)" % (h0_outline_error,h_overlap_checks,h_union_ok,h_union_note))
+    meta_anchor["source_child_slot_order"] = h_slot_labels
+    meta_anchor["recursive_child_center_mean_xy"] = h_center_mean
+    meta_anchor["recursive_child_center_distances_squared"] = h_center_distances
+    meta_anchor["mean_rule_nearest_source_label"] = h_source_labels[h_mean_nearest_source_index]
+    scene["H_meta_H0_vs_kite_union_boundary_error"] = h0_kite_union_error
+    print("H metatile validation: explicit slot order=%s; source centers=%s; mean=%s; d2=%s; mean-rule nearest=%s; 4 unit-scale poses; canonical vertex error=%.3g; Kite-union boundary error=%.3g; pairwise=%s; union=%s (%s)" % (h_slot_labels,h_source_centers,h_center_mean,h_center_distances,h_source_labels[h_mean_nearest_source_index],h0_outline_error,h0_kite_union_error,h_overlap_checks,h_union_ok,h_union_note))
     label = "H METATILE · boundary FAIL" if not h_union_ok else "H METATILE · center (0,0,-1)"
     add_text("H_meta_label", label, (-4,-5,-0.8), 0.34, meta, line_mat)
-    scene["center_rule"] = "The standalone Hat and H_meta_Hat_00 have identical XY outlines; H_meta_Hat_00 is at Z=-1. The remaining three unit-scale Hat children use the same rigidly aligned H-cluster placements."
+    scene["center_rule"] = "The explicit H source mapping selects H4 as slot 0. The standalone Hat outline is aligned to H_meta_Hat_00 at Z=-1; cluster origin is not a bbox or polygon center. The immediate-center mean calculation is stored for audit."
     scene["active_rotation_step_30deg"] = selected_step
     scene["all_rotation_alternatives_share_origin"] = True
     cam_data = bpy.data.cameras.new("Hat_origin_camera")
@@ -852,14 +900,29 @@ def build_hat_variants(args):
     if args.alignment_render:
         args.alignment_render.parent.mkdir(parents=True, exist_ok=True)
         old_meta_visibility = meta.hide_render
+        meta_object_states = [(obj,obj.hide_render) for obj in meta.objects]
+        standalone_kites = [obj for obj in bpy.data.objects
+                            if obj.name.startswith("Hat_%02d_Kite_" % selected_step)]
+        kite_states = [(obj,obj.hide_render) for obj in standalone_kites]
+        old_alignment_state = alignment_obj.hide_render
         try:
-            # Isolate the base Hat's Kite detail plus H0's projected outline;
-            # the other three children have their own uncluttered meta preview.
-            meta.hide_render = True
+            # Match the user's inspection: one Hat outline over the selected
+            # center-child fill, with Kite meshes and other meta children hidden.
+            meta.hide_render = False
+            for obj in meta.objects:
+                obj.hide_render = obj.name != "H_meta_Hat_00"
+            for obj in standalone_kites:
+                obj.hide_render = True
+            alignment_obj.hide_render = False
             scene.render.filepath = str(args.alignment_render.resolve())
             bpy.ops.render.render(write_still=True)
         finally:
             meta.hide_render = old_meta_visibility
+            for obj,state in meta_object_states:
+                obj.hide_render=state
+            for obj,state in kite_states:
+                obj.hide_render=state
+            alignment_obj.hide_render=old_alignment_state
     print("Saved origin-centered variants; all 12 pivots are at world (0,0,0).")
 
 

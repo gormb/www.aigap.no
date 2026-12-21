@@ -1,75 +1,80 @@
 # H metatile alignment math
 
-## Coordinate conventions
+## Coordinate frame and requested child IDs
 
-Hat vertices use the canonical lattice embedding
+Hat vertices use the triangular-lattice embedding
 
 \[
-  (q,r) \mapsto (x,y) = (q+r/2,\;r\sqrt3/2).
+  (q,r)\mapsto(x,y)=(q+r/2,\;r\sqrt3/2).
 \]
 
-The Hat's recursively selected Kite center in this coordinate frame is
-\(c=(1,0)\). A lattice translation \((a,b)\) therefore becomes the Cartesian
-translation \((a+b/2,\;b\sqrt3/2)\). All transforms below are rigid; reflection
-is allowed, scaling is not.
+The recursive center of the standalone Hat is the selected Kite center
+\(c=(1,0)\). Figure 4.1's H placements, listed in source-label order, are:
 
-## Four source Hat poses
+| Source Hat | Rigid pose |
+| --- | --- |
+| H1 | \(P_1(p)=R_{240^\circ}M_xp+(6,2\sqrt3)\) |
+| H2 | \(P_2(p)=p+(3,3\sqrt3)\) |
+| H3 | \(P_3(p)=p+(6,0)\) |
+| H4 | \(P_4(p)=R_{240^\circ}p+(3,\sqrt3)\) |
 
-Before recentering the H cluster, its four source Hat poses, in the requested
-ID order, are:
+Here \(R\) is counter-clockwise rotation and \(M_x(x,y)=(x,-y)\). The explicit
+ID mapping in the design is H4→H0, H3→H1, H2→H2, H1→H3. The Blender scene
+preserves this order: **H4, H3, H2, H1**. No child is scaled.
 
-| Child ID | Source Hat | Pose |
-| --- | --- | --- |
-| `H_meta_Hat_00` | H4 | \(P_4(p)=R_{240^\circ}p+(3,\sqrt3)\) |
-| `H_meta_Hat_01` | H3 | \(P_3(p)=p+(6,0)\) |
-| `H_meta_Hat_02` | H2 | \(P_2(p)=p+(3,3\sqrt3)\) |
-| `H_meta_Hat_03` | H1 | \(P_1(p)=R_{240^\circ}M_xp+(6,2\sqrt3)\) |
+## Align H4's complete outline
 
-Here \(R_\theta\) is the usual counter-clockwise rotation and
-\(M_x(x,y)=(x,-y)\). The determinant of each linear part is \(+1,+1,+1,-1\),
-respectively, so every child preserves unit scale (H1 is reflected).
-
-## Align H0's *whole outline*, not just its anchor
-
-For the H4 pose,
+For H4,
 
 \[
   P_4(c)=R_{240^\circ}(1,0)+(3,\sqrt3)
          =(5/2,\sqrt3/2)=c_4.
 \]
 
-The standalone Blender Hat's requested XY anchor is \(a=(-1/2,0)\), due to the
-manually verified shared local X offset. First translate the cluster so
-\(P_4(c)\) lands at \(a\), then rotate the *entire* cluster by +120 degrees
-about \(a\):
+The standalone Hat uses the verified local offset \(a=(-1/2,0)\). Apply one
+rigid transform to the whole cluster:
 
 \[
-  T(p)=P_4(p)-c_4+a=R_{240^\circ}(p-c)+a,
-\]
-\[
-  G(T(p))=a+R_{120^\circ}(T(p)-a)
-         =a+R_{360^\circ}(p-c)
-         =p-c+a.
+  G(q)=a+R_{120^\circ}(q-c_4).
 \]
 
-Thus H0's transformed vertices are exactly the standalone Hat's vertices,
-which use \(p-c+a=p-(3/2,0)\). The same rigid transform \(G\) is applied to
-H1, H2, and H3, preserving their relative tiling. Their scene Z is -1; the
-standalone Kite detail remains at Z=0.
+Then for every Hat vertex \(p\),
+
+\[
+  G(P_4(p))
+    =a+R_{120^\circ}(R_{240^\circ}(p-c))
+    =a+p-c
+    =p-(3/2,0).
+\]
+
+That is the standalone Hat outline's coordinate transform. The same \(G\) is
+applied to H1, H2, and H3; it is **not** applied independently to each child.
+H4 stays at Z=-1, while the standalone Hat and its Kite detail stay at Z=0.
+No bounding-box or parent-polygon center is used.
+
+## Important rule conflict in the design text
+
+The same `.md` also says to select the child nearest the arithmetic mean of
+immediate recursive child centers. Applying that calculation to the Figure 4.1
+poses above gives centers H1 `(5.5, 2.598076)`, H2 `(4, 5.196152)`, H3 `(7, 0)`,
+H4 `(2.5, 0.866025)`, mean `(4.75, 2.165064)`, and squared distances
+H1 `0.75`, H2 `9.75`, H3 `9.75`, H4 `6.75`. That calculation selects H1, not
+the explicit H4→H0 mapping. Since your latest direction and the explicit ID
+mapping identify the blue H4 child as the one the outline must cover, this
+scene follows H4→H0 and records the center-mean discrepancy rather than
+silently moving H0 to a different child.
 
 ## Observed checks
 
-- Four Hat children; scales are all 1. H1's reflection is the only negative determinant.
-- H0 maximum corresponding-vertex error: `2.26e-15` in Blender and
-  `2.55e-15` in the browser geometry data (floating-point roundoff).
-- Four-child area sum: `55.42562584220408`; recovered union area:
-  `55.42562584220407`; difference: `7.11e-15`.
-- The screenshot supplied with the report is an oblique view. A Z separation
-  projects to a screen-space offset in an oblique view even when XY is identical.
-  [`hat_alignment_topdown.png`](./hat_alignment_topdown.png) isolates the Kite
-  detail and the projected H0 outline to make the XY comparison directly visible.
-  [`hat_metatile_clear.png`](./hat_metatile_clear.png) shows the four whole-Hat
-  children without the standalone Hat being projected on top as an extra child.
+- Four children, each unit scale; H1 is the only reflected source Hat.
+- H0 versus standalone Hat outline in XY: maximum boundary error is at
+  floating-point roundoff (about `2e-15` in the saved scene).
+- No child-interior overlaps; recovered union area equals the sum of Hat areas
+  within floating-point tolerance.
+- [`hat_outline_over_H0.png`](./hat_outline_over_H0.png) hides the Kite meshes
+  and other children to show the standalone outline over the blue H0 fill.
+  [`hat_metatile_clear.png`](./hat_metatile_clear.png) shows all four whole Hats.
 
-These are explicit transform and polygon-union checks, not a formal exact
-arithmetic proof of the entire recursive substitution system.
+The supplied oblique viewport image cannot show XY coincidence directly: the
+Z=0 and Z=-1 objects project to different screen positions from a non-top-down
+view. The top-down comparison removes that projection effect.
