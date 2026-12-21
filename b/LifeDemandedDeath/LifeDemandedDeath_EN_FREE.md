@@ -1065,28 +1065,29 @@ The children are driven to kindergarten by him, who arrives one minute late. The
 Dakota and Dominique Just like heaven, The Cure
 train at 8 o'clock to make the most of Sunday. He does yoga as the only man; she does powerlifting as the only woman. The female yoga instructor corrects him five times, "womansplains," how he should do Yin. "Only five?" the powerlifter is to comment when he later tells her about it. He didn't know that "mansplaining" is as common as "womansplaining" is rare.
 #### p. 214
-Eden and Eli Just like heaven, The Cure
+Eden and Eli Bizarre Love Triangle, New Order
 train at 09 o'clock to have something to do on Saturday morning. He has large upper arms trained his entire adult life. Breaks existence from loneliness. A 22-square-meter home on Furuholmen. Aker Brygge Yoga and her. She from a home with covering of hair. Doesn't hide. Ten years of yoga, finally an instructor. Instructs him in a new stretching exercise.
 Perfect. In a week they'll see each other again.
-Frida and Finley Just like heaven, The Cure
+Frida and Finley Physical, Olivia Newton-Joh
 train at 10 o'clock to stay in shape before old age. She is a physiotherapist; he is a hand therapist. Knitting and bodyweight are weights enough; as experts in exercise technique, they get a complete walkthrough of all muscle groups with 25 minutes of training per week; showering and changing take five minutes.
-Gale and Gurli Just like heaven, The Cure
+Gale and Gurli In the Waiting Linem Zero 7
 train at 11 o'clock to find time together. Father and daughter spend lunch two days a week at an elitist gym. The unnamed center has a pool, hot tub, and Finnish sauna. Most use a personal trainer, but not father and daughter; they have their own program. She gets Dad 100%, and he gets to be the father he didn't take the time to be when she was growing up. It says "1-1 sustainability" in both of their calendar entries.
 #### p. 215
-Hikaru and Hayden Just like heaven, The Cure
+Hikaru and Hayden Harder, Better, Faster, Stronger, Daft Punk
 train at 12 o'clock to stretch out with yoga. She trains Thai boxing at Frontline; he does BJJ. Because Joe Rogan has said yoga is good, they do it. They also drink the vitamin water he advertises and dream of stem cell treatment in the future.
-Ingrid and Inès Just like heaven, The Cure
+Ingrid and Inès Business Time; Flight of the Conchords
 train at 13 o'clock to take advantage of being able to log two hours of training as working time each week. "Can't write in a woman's voice, but attempted an angle when the woman at pilates was over at my spot the whole time, even though I was as far away from her as possible and just wanted to stretch in peace," he wrote in the weekly newsletter at work. "Ready for the Holmenkoll relay; have brought three reserves from the health studio today," she wrote.
 Jamie and Jude Just like heaven, The Cure
-train at 14 o'clock for … it
+train at 14 o'clock to recover from the Christmas party. One meter apart in the group session "Core strength," filled to the brim with 53 habitual exercisers. The duty grind is good for the health. His good health is good for hers. Self-pity and hypochondria become less provoked. Maybe he will die earlier from the illness hypochondria would have revealed, but they live
+#### p. 216
+better until then. It is no longer out of love she does it. Many years ago.
+Labor-saving. Together in plank position every Sunday.
 Kerry and Kim Just like heaven, The Cure
 train at 15 o'clock for …
 Logan and Lumi Just like heaven, The Cure
 train at 16 o'clock for …
-#### p. 216
 Milan and Marley Just like heaven, The Cure
 train at 17 o'clock to show that they are successful. He does spinning all year to be good at Birken, uses the ski machine all year for the same reason. She has the best "Personal Trainer" because she can, and ensures that the after-sex makeup looks good after sweating. Selfie on social media is more important than training. Everyone who matters presses "like" on the picture after training. They are success!
-…
 Nour and Nicky Just like heaven, The Cure
 train at 18 o'clock for …
 Oakley og Ori Just like heaven, The Cure
