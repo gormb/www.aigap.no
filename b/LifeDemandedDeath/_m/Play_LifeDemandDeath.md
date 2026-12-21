@@ -146,11 +146,228 @@ Publish `_m\proto\` → `.../proto/` and the Wasm stage → `.../proto/Wasm/` (s
 - Real UE build is linked with `-pthread`/shared memory even when runtime threading is `single` (`wasm-compat.js` checks shared memory; `bInjectIsolationHeaders=True` + `sw.js` provide COOP/COEP on Pages). A plain iframe works only if the parent page is also cross-origin isolated (or the reader provides `allow="cross-origin-isolated"` and is isolated itself). The demo engine needs no isolation.
 - Real stage in `proto/`: set engine `ue` (or publish `proto/Wasm/`); expect `ue · no bridge yet` in the console until `wasm-ldd-bridge.js` exists; `poke click` should trigger the UE “Tap to start” gate because the frame is same-origin.
 
+## Spatial foundations — Geometry, Topology, Hierarchy, Operations
+
+The Einstein Hat environment is not simply a two-dimensional tiling rendered inside a three-dimensional game engine. It is a spatial system in which geometry, topology, hierarchy and operations jointly define the structure and behaviour of a virtual world.
+
+These four foundations describe different aspects of the same environment:
+
+- **Geometry:** Where things are.
+- **Topology:** How things relate.
+- **Hierarchy:** How things are ordered and organized.
+- **Operations:** What can be done within the world.
+
+They must be understood separately, but implemented as cooperating systems.
+
+The distinction is fundamental. Two objects can occupy different geometric positions while sharing the same topological relationship. A hierarchy can organize millions of geometric objects without storing their individual world positions. An operation can be valid at one hierarchical level but unavailable or meaningless at another.
+
+The result is a world whose spatial organization is not dependent on a conventional regular grid.
+
+### 1. Geometry — Where something is
+
+Geometry describes the actual spatial existence of objects. It answers questions such as:
+
+- Where is a Hat?
+- What is its shape?
+- Where are its vertices and edges?
+- What is its orientation?
+- How far apart are two objects?
+- Where does one region end and another begin?
+
+In EinsteinHatTiler, the fundamental geometric representation is the two-dimensional XY plane.
+
+The Hat is a 13-sided polygon. Its underlying kite decomposition provides a finer geometric structure. Hats combine into metatiles (H, T, P and F), which in turn combine recursively into supertiles.
+
+Each level has its own geometry, but all levels ultimately refer to the same underlying spatial system.
+
+The geometry must preserve actual coordinates and transformations. It cannot assume that every higher-level structure is a uniformly scaled version of the lower level.
+
+**Geometric properties.** The geometric system is responsible for exact coordinates, polygon boundaries, vertices and edges, distances and displacement vectors, rotations and reflections, relative positioning, point containment, and geometric intersections.
+
+The implementation uses exact integer lattice representations internally, with floating-point conversion reserved for the Unreal Engine presentation boundary.
+
+**Geometric transformation.** The geometry can change its presentation without changing the underlying identity of the spatial structure: rotate a Hat, reflect a Hat, combine several Hats into a metatile, combine metatiles into a supertile, introduce elevation, bend or extrude a region into three dimensions. These transformations must preserve the applicable geometric constraints.
+
+**Geometry establishes the spatial ground truth.**
+
+### 2. Topology — How things relate
+
+Topology describes relationships between objects independently of their precise geometric measurements. It answers different questions:
+
+- Which Hats are neighbours?
+- Which regions share a boundary?
+- Which objects are connected?
+- Can one region be reached from another?
+- What happens when a boundary is crossed?
+- Does a connection remain valid after a geometric transformation?
+
+Two regions can have very different shapes and still have the same relevant topological relationship. For example, two neighbouring Hats remain neighbours whether their shared boundary is viewed at one scale or as part of a much larger supertile.
+
+This distinction is especially important in an aperiodic tiling. A conventional rectangular grid provides predictable neighbours and regular directions. The Einstein Hat tiling does not provide that same regularity. Neighbour relationships must be derived from actual shared boundaries and validated geometric transformations.
+
+**Topological properties.** The topological system is responsible for adjacency, connectivity, boundary relationships, neighbour identification, region containment relationships, connected paths, boundary crossing, and preservation of relationships through valid transformations.
+
+Topology allows the navigation system to understand the structure of the world without repeatedly calculating everything from raw polygon coordinates.
+
+**Geometry versus topology.** Consider two Hats sharing an edge. Geometry tells us where the Hats are, where their shared edge is, and what its length and orientation are. Topology tells us that the Hats are neighbours, that crossing the shared edge changes the current region, and which region is reached by crossing it. The distinction allows the world to change geometrically without necessarily changing its connectivity.
+
+**Topology establishes the relational ground truth.**
+
+### 3. Hierarchy — How things are ordered and organized
+
+Hierarchy introduces a recursive organization of spatial structures. Instead of treating every Hat as an independent object, EinsteinHatTiler organizes the world into increasingly larger structures:
+
+| Level | Structure |
+|---|---|
+| -1 | Kite |
+| 0 | Hat |
+| 1 | Metatile (H, T, P or F) |
+| 2 | 1-supertile |
+| 3 | 2-supertile |
+| 4 | 3-supertile |
+| 5 | 4-supertile |
+| 6 | 5-supertile |
+
+Each higher level contains lower-level structures. This is not simply a visual grouping mechanism or a conventional level-of-detail system. It is an actual structural organization of the tiling.
+
+A supertile has its own identity, geometry, orientation, children and neighbours. Its children retain their own identities and relationships.
+
+**Hierarchical dimensional collapse.** In a conventional two-dimensional coordinate system, a position is expressed using two coordinates: `P=(x,y)`. In the hierarchical representation, a location can instead be identified by its path through the hierarchy: `H=(s_0,s_1,s_2,…,s_n)`, where each `s_i` identifies a child within its parent structure. This path can be encoded as a single mixed-radix integer, as implemented by `HatHierarchyId`.
+
+The important conceptual change is that the system no longer needs to use an independent pair of coordinates as the primary identity of every spatial object. Instead, identity can be established through hierarchical membership.
+
+This is a form of **dimensional collapse in spatial representation**: two-dimensional spatial organization is accessed through a single hierarchical address. It does not eliminate the underlying XY geometry; it changes the representation through which the world is addressed, navigated and manipulated.
+
+The hierarchy and geometry therefore coexist:
+
+- The hierarchy identifies an object.
+- The geometry establishes its actual spatial position.
+- The transformation system establishes its orientation and relative placement.
+- The topology establishes its relationships with neighbouring objects.
+
+**Hierarchical properties.** The hierarchical system is responsible for parent-child relationships, recursive grouping, hierarchical identity, child selection, parent lookup, hierarchical addressing, level-dependent operations, and coarse-to-fine spatial resolution.
+
+**Hierarchy is not just scale.** A higher-level object is not necessarily a simple enlargement of a lower-level object. Different metatile and supertile types have different child counts, shapes and substitution rules. Consequently, the hierarchy must preserve the actual structure rather than assume a constant scale factor.
+
+**Hierarchy establishes the organizational ground truth.**
+
+### 4. Operations — What can be done within the world
+
+Operations define the actions that are meaningful and permitted within the virtual world. This is where the previous three foundations become an operational environment. An operation can depend on geometry, topology, hierarchy, or a combination of all three.
+
+For example, moving between two neighbouring Hats requires:
+
+1. Geometry to determine the current position and movement.
+2. Topology to identify the shared boundary and neighbouring Hat.
+3. Hierarchy to update the object's spatial identity.
+4. An operation to execute the transition.
+
+**Operations are representation-dependent.** Not every operation available in a conventional XY coordinate system must remain available in the hierarchical representation. Likewise, the hierarchy makes operations possible that would otherwise require substantial spatial searching:
+
+| Operation | Geometric requirement | Topological requirement | Hierarchical requirement |
+|---|---|---|---|
+| Rotate | Position and orientation | None necessarily | Update transform |
+| Find neighbour | Shared boundary geometry | Adjacency | Identify neighbouring node |
+| Move across boundary | Continuous position | Boundary crossing | Update hierarchy address |
+| Find parent | None necessarily | Containment relationship | Parent lookup |
+| Find child | Geometric region | Containment | Child lookup |
+| Navigate long distances | Displacement | Connectivity | High-level route |
+| Refine a route | Local geometry | Local adjacency | Descend hierarchy |
+| Change elevation | XY position | Seam continuity where required | Select applicable level |
+
+Some operations are only meaningful at particular levels. For example, a kite-level operation may be unnecessarily expensive or meaningless when the system is operating on a large supertile. Conversely, a high-level operation cannot necessarily resolve the exact position of a character's foot on an individual Hat. The system should therefore support operations at multiple hierarchical levels.
+
+**Operational constraints.** Operations must respect the structure of the world:
+
+- A boundary crossing must lead to an actual neighbouring region.
+- A rotation must preserve the relevant geometric relationships.
+- A parent-child transition must respect the substitution structure.
+- A route must follow valid connections.
+- A high-level movement must be refinable into valid lower-level movements.
+- Elevation and bending must not invalidate planar tiling relationships.
+
+These restrictions are not merely implementation limitations. They are part of the rules defining the virtual world.
+
+**New operations through hierarchy.** The hierarchy also creates opportunities for operations that are difficult to implement efficiently using conventional spatial representations:
+
+- Navigating between large regions without expanding every individual Hat.
+- Identifying entire regions through compact hierarchical addresses.
+- Performing operations on a complete supertile.
+- Changing the representation level without changing the underlying spatial identity.
+- Refining a high-level operation into increasingly precise local operations.
+- Applying procedural properties to entire hierarchical regions.
+
+**Operations establish the behavioural ground truth.**
+
+### 5. How the four foundations work together
+
+The four foundations should not be implemented as competing representations of the world. They are complementary descriptions of the same underlying environment.
+
+Consider a character moving through the Einstein Hat world:
+
+1. **Geometry** determines the character's actual position and the boundaries of the current Hat.
+2. **Topology** identifies the neighbouring Hat when the character crosses a boundary.
+3. **Hierarchy** updates the character's hierarchical address and identifies the containing metatile and supertile.
+4. **Operations** determine how the movement is executed, how the next region is selected and when higher or lower levels are used.
+
+The same logic applies to much larger operations. A character can navigate between distant supertiles without expanding every intervening Hat. As the destination approaches, the navigation system can progressively refine the route.
+
+The hierarchy provides scale; topology provides connectivity; geometry provides precision; operations provide behaviour.
+
+**How the four foundations cooperate.** A character moves through the world:
+
+- **Geometry** supplies the continuous position and the exact polygon of the current leaf.
+- **Topology** identifies the neighbouring leaf when a boundary is crossed.
+- **Hierarchy** updates the single hierarchical address that now represents the new location.
+- **Operations** decide whether the movement stays at the current level or jumps to a coarser or finer level.
+
+The same pattern scales. A long-distance journey is planned at high hierarchical levels using topological neighbour vectors. As the destination approaches, geometry and topology at lower levels refine the route.
+
+Geometry gives precision. Topology gives connectivity. Hierarchy gives identity and scale. Operations give behaviour. No foundation is allowed to invent information that belongs to another.
+
+When they remain distinct and consistent, the continuous plane can be addressed by a single integer while remaining geometrically exact and topologically coherent at every scale.
+
+**Separation of responsibilities:**
+
+| Foundation | Primary question | Authoritative information |
+|---|---|---|
+| Geometry | Where is it? | Exact coordinates and shapes |
+| Topology | How is it connected? | Adjacency and boundaries |
+| Hierarchy | Where does it belong? | Recursive identity and structure |
+| Operations | What can happen? | Rules, constraints and transformations |
+
+Each foundation must have a clear responsibility. No subsystem should silently substitute its own approximation for information owned by another.
+
+### 6. The resulting world model
+
+The combination of these four foundations establishes a virtual world that is not dependent on a conventional grid. It has:
+
+- A geometrically exact underlying spatial structure.
+- A relational structure derived from actual connectivity.
+- A recursive hierarchy that can extend to arbitrary conceptual depth.
+- An operational model that supports actions at different levels of abstraction.
+
+The distinction between spatial position and spatial identity is particularly important. A conventional world often treats coordinates as the primary means of identifying objects. EinsteinHatTiler can instead use hierarchical identity as the primary means of addressing spatial objects, while retaining exact geometry for positioning and interaction.
+
+This makes it possible to represent and navigate a very large world without requiring every object to exist as an independently stored world-space position.
+
+**The fundamental design principle is that geometry, topology, hierarchy and operations must remain distinct, but must always agree.**
+
+### 7. Mapping to this plan
+
+- This world model is the design foundation for the Einstein Hat content/terrain/placements referenced in [`plan.md`](plan.md) (`PTheOldIsNoMore`) and detailed in [`plan_arEinsteinHats.md`](plan_arEinsteinHats.md); the existing `_m\_plan` prototype (`index.html`, `js\hierarchy.js`, `hat-outline.svg`) is the first running expression of it.
+- **Geometry** maps to the exact integer/half-step lattice and `ExactToWorldFTransform` / `WorldToExactLattice` boundaries in `plan_arEinsteinHats.md` (float only at the Unreal presentation boundary).
+- **Topology** maps to edge-based adjacency and neighbour tables; adjacency comes from shared boundaries, not grid directions.
+- **Hierarchy** maps to the mixed-radix 64-bit `HatHierarchyId` and `EvaluateHierarchyToExact` top-down evaluation; `HatHierarchyId` is the primary spatial address, with geometry kept for exact position and interaction.
+- **Operations** maps to the MVP operations (forward evaluation, find neighbours, move across boundary, world XY → hierarchy ID, destination descent) and to coarse-to-fine routing at multiple levels.
+- Keep this work separate from the WASM build/tier pipeline above: spatial foundations proceed on the UE/WASM target once the existing package boots, and must not impose extra cost on PREMIUM/MID/MINIMUM runtime tiers or the BC/ASTC texture pipeline.
+
 ## Next actions
 1. Run `Build_LifeDemandDeath_Clean.cmd` → `Build_LifeDemandDeath.cmd`; both exit 0; release check PASS (150 files, 146.3 MiB, dual BC+ASTC).
 2. Check in the updated `b\LifeDemandedDeath\Wasm` (no raw `.wasm`) via GitHub Desktop/web; confirm Pages URL loads.
 3. Real-device check: iPhone iOS 26+ Safari (ASTC set), iPad, Android Chrome 121+, Windows/desktop GPU, Mac with WebGPU-capable GPU. A Mac reporting `nvidia kepler / WEBGPU ERROR device lost (4): Device creation failed` has no usable WebGPU device — not a site config issue.
-4. Step 6 prototype, then ongoing iterations.
+4. Implement the spatial foundations above for the Einstein Hat world (geometry + topology + hierarchy + operations), starting from the `plan_arEinsteinHats.md` MVP milestones and the existing `_m\_plan` prototype; validate exact coordinates, adjacency and hierarchical addressing before GPU/material/terrain work.
+5. Step 6 prototype, then ongoing iterations.
 
 ## Only decision needed now
 - Forward-only cook (smaller, phone-first) or both forward+deferred tiers? Default: both until size/perf shows otherwise.
