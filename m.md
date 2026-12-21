@@ -214,12 +214,12 @@ Tove sa noe jeg ikke fikk med meg, stemmen var melodiøs, og kombinert med det v
 “Du kan teksten på alle sangene du har hørt, jeg kan ikke teksten på yndlingsmusikken min en gang” fortsatte jeg. “Er det fordi de små detaljene er så spennende for meg, mens du har fotografisk minne”. Tove ble litt rødere i pannen, minner om krangelen i går.
 Jeg ble gladere og gladere, satte pris på de små særhetene Tove har når hun krangler; pannen hennes ble rødere og rødere og det var en lei rykning ved øyet hennes hun hadde snakket om, men jeg først nå fikk se.
 “Jeg er gift” sa hun. Trodde hun var min. Samma det. Døra smalt igjen, hun var borte. Det tok to minutter før jeg løp ut i gangen og så etter henne.
-Komme seg på veien igjen. Brønnøysund i overmorgen, kan like godt dra nå. Oppvasken var der da jeg kom tilbake til Oslo.
+Komme seg på veien igjen. Brønnøysund i overmorgen, like godt å dra nå. Oppvasken var der da jeg kom tilbake til Oslo.
 #### p. 46
 ### Motstrømregning
 🎵 [Would I lie To You; Duophonic](https://aigap.no/mwilty)
-Min frihet. “V”. Steintøff i sin egne store livsendring. Jeg ville ikke fråtse i sannheten med ting fra mitt liv som ikke kom til å påvirke henne direkte. Ikke fråtse i sannheten. Valget påvirket henne direkte.
-Om man unnlater å fortelle sannheten: Er det det samme som løgn? Jeg synes ikke det, det kommer an på intensjonen. Min intensjon var å ikke bekymre dama jeg datet, eller var det kanskje skam?
+Min frihet. “V”. Steintøff i sin store livsendring. Jeg ville ikke fråtse i sannheten med ting fra mitt liv som ikke kom til å påvirke henne direkte. Ikke fråtse i sannheten. Valget påvirket henne direkte.
+Om man unnlater å fortelle sannheten: Er det det samme som løgn? Jeg syntes ikke det, det kommer an på intensjonen. Min intensjon var å ikke bekymre dama jeg datet, eller var det kanskje skam?
 Vi satt på Lorry’s i Bogstadveien. Hun hadde hatt en dårlig kveld og var småfull. Hadde møtt eksen på utested, en ikke bra mann. Hadde bevisst beveget seg til min del av byen i håp om å sove trygt hos meg.
 #### p. 47
 “Kan jeg sove hos …” samme spørsmål tredje gang denne uka. “Nei, det går ikke”, avbrøt jeg. “Du liker ikke hvordan jeg har det”, det var midlertidig. Jeg bygget ny plattform fra grunnen, det tok lengre tid enn planlagt. Livet skjedde. V trodde det var fordi jeg hadde det rotete hjemme. Jeg hadde tidligere delt at jeg kan rydde om det står om livet.
@@ -238,10 +238,10 @@ Jeg ble sint og sa: “På vegne av oss eldre enn pyramidene, slik vil vi ikke h
 #### p. 51
 ### Vil ikke
 🎵 [Born to Run; Bruce Springsteen](https://aigap.no/mbtr)
-Jeg holdt på nachspiel fram til klokken 0530 om morgenen, med to venner og en kvinne av mange talenter.
+Jeg holdt på nachspiel fram til klokken 0530 om morgenen, med to venner og en kvinne av mange talenter. Vi hadde vært på karaokenatt med privatrom, hun elsker Bruce Springsteen og mange andre artister jeg har vokst opp med. Jeg var høylytt og uhøflig.
 “Hei skal vi gifte oss?” hadde jeg åpnet kvelden med å si.
-Spøkende. Jeg ville ikke.
-Var jeg helt uten lidenskap eller ønske om naken fysisk nærhet? ja.
+Spøkende. Det gav økende effekt utover kvelden.  Jeg ville ikke.
+Dårlig dans på nachspiel med en tidligere mester i selskapsdans. Pinlig affære. Da jeg  foreslo at hun skulle føre slo hun meg jovialt i brystkassen rett på to nybrukkne ribbein… “Jepp, der er bruddet”, sa jeg. Hun satte seg bakoverlent innbydende i stolen ved siden meg og fikk lite oppmerksomhet. Var jeg helt uten lidenskap eller ønske om naken fysisk nærhet? ja.
 #### p. 52
 ### 200 km/t og oppover
 🎵 [Battle Without Honor or Humanity; HOTEI](https://aigap.no/mbwhoh)
