@@ -1428,7 +1428,7 @@ Hikaru og Hayden - «Harder, Better, Faster, Stronger» – Daft Punk
 trener klokken 12 for å strekke ut med yoga. Hun trener thai boxing på Frontline, han BJJ. Fordi Joe Rogan har sagt Yoga er bra gjør de det. De drikker også vitaminvannet han reklamerer på og drømmer om stamcellebehandling i fremtiden.
 Just like heaven, The Cure
 trener klokken 13 for å utnytte at de kan føre to timers trening som arbeidstid hver uke. “Kan ikke skrive med kvinnes stemme, men forsøkte en vinkling da dama på pilates var borte hos meg hele tida, selv om jeg var lengst mulig unna henne og bare ville strekke meg i fred”, skrev han i ukebrevet på jobben. “Klar for Holmenkollstafetten, har fått med tre reserve fra helsestudio i dag” skrev hun.
-Jamie og Jude Stayin' Alive» – Bee Gees Stayin' Alive, Bee Gees
+Jamie og Jude Stayin' Alive, Bee Gees
 trener klokken 14 for å komme seg etter julebord. En meter fra hverandre i gruppetiden “Core strength” fylt til randen av 53 vanetrenere. Pliktløpet er bra for helsen. Hans gode helse er bra for hennes. Selvmedlidenhet og hypokonderi blir mindre utrert. Kanskje skal han dø tiligere av sykdom hypokonderi ville avslørt, men de lever bedre frem til det. Er
 #### p. 216
 ikke lenger av kjærlighet hun gjør det. Mange år siden.
@@ -1436,7 +1436,7 @@ Arbeidsbesparende. Sammen i plankestilling hver søndag.
 Kerry og Kim trener klokken 15 for …
 Logan og Lumi Just like heaven, The Cure
 trener klokken 16 for …
-Milan og Marley - Glamorous» – Fergie Just like heaven, The Cure
+Milan og Marley Glamorous, Fergie
 trener klokken 17 for å vise at de er fremgangsrike. Han går på spinning hele året for å være god på Birken, bruker skimaskinen hele året av samme grunn. Hun har beste “Personal Trainer” fordi hun kan, og sikrer at etter-sex sminken ser bra ut etter svetting. Selfie på SoMe er viktigere enn trening. Alle som betyr noe trykker “like” på bildet etter trening. De er suksess!
 Nour og Nicky Just like heaven, The Cure
 trener klokken 18 for …
