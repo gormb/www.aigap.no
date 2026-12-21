@@ -50,18 +50,17 @@
     const vertices=new Set([...outgoing.keys(),...incoming.keys()]);if(!edges.length||[...vertices].some(v=>outgoing.get(v)?.length!==1||incoming.get(v)?.length!==1))return null;
     const start=edges[0][0],loop=[start];let here=start;for(let i=0;i<edges.length;i++){here=outgoing.get(here)[0];if(here===start)break;loop.push(here);}if(here!==start||loop.length!==edges.length)return null;return loop.map(k=>coords.get(k));
   }
-  // Exact rigid H-cluster poses, ordered by the requested child IDs H4→0,
-  // H3→1, H2→2, H1→3. Rotate/translate the whole cluster so child 0's complete
-  // outline (not merely its anchor) coincides with the standalone Hat.
+  // Figure 4.1 source order is H1,H2,H3,H4. Preserve the explicit design IDs
+  // H4->slot 0, H3->1, H2->2, H1->3; the node origin is not a meta centroid.
   const sourceHPoses=[
-    rigidHat(4,false,[2,2]),rigidHat(0,false,[6,0]),
-    rigidHat(0,false,[0,6]),rigidHat(4,true,[4,4])
+    rigidHat(4,true,[4,4]),rigidHat(0,false,[0,6]),
+    rigidHat(0,false,[6,0]),rigidHat(4,false,[2,2])
   ];
-  const h0SourceCenter=apply(sourceHPoses[0],hatCenter),clusterAlign=multiply(translate(hatCenter.x,hatCenter.y),multiply([Math.cos(2*Math.PI/3),-Math.sin(2*Math.PI/3),0,Math.sin(2*Math.PI/3),Math.cos(2*Math.PI/3),0],translate(-h0SourceCenter.x,-h0SourceCenter.y)));
-  const hChildren=sourceHPoses.map((matrix,i)=>({type:'Hat',matrix:multiply(clusterAlign,matrix),sourceIndex:i,sourceLabel:`H${4-i}`}));
+  const hSourceCenters=sourceHPoses.map(matrix=>apply(matrix,hatCenter)),hCenterMean=hSourceCenters.reduce((a,p)=>({x:a.x+p.x/4,y:a.y+p.y/4}),{x:0,y:0}),hCenterD2=hSourceCenters.map(p=>(p.x-hCenterMean.x)**2+(p.y-hCenterMean.y)**2),hSlotOrder=[3,2,1,0],hMainSourceIndex=3,clusterAlign=inverse(sourceHPoses[hMainSourceIndex]);
+  const hChildren=hSlotOrder.map(i=>({type:'Hat',matrix:multiply(clusterAlign,sourceHPoses[i]),sourceIndex:i,sourceLabel:`H${i+1}`,slot:hSlotOrder.indexOf(i)}));
   const hPolygons=hChildren.map(child=>points.map(p=>apply(child.matrix,p))),hOutline=deriveUnionBoundary(hPolygons);
   if(!hOutline)throw new Error('H child Hat polygons do not form one simple non-overlapping boundary loop');
-  const h0Error=Math.max(...points.map((p,i)=>{const actual=apply(hChildren[0].matrix,p),expected=p;return Math.hypot(actual.x-expected.x,actual.y-expected.y);}));
+  const h0Error=Math.max(...points.map(p=>{const actual=apply(hChildren[0].matrix,p);return Math.hypot(actual.x-p.x,actual.y-p.y);}));
   if(h0Error>1e-7)throw new Error(`H slot 0 does not align to the standalone Hat outline (max vertex error ${h0Error})`);
   const hDeterminants=hChildren.map(c=>c.matrix[0]*c.matrix[4]-c.matrix[1]*c.matrix[3]);
   if(hDeterminants.some(d=>Math.abs(Math.abs(d)-1)>1e-7))throw new Error('H child transform changes Hat scale');
@@ -69,7 +68,7 @@
   const fA=[.5,0,1.5,0,.5,h],fB=multiply(translate(0,2*h),multiply([.5,h,0,-h,.5,0],scale(.5,.5)));
   const base={
     H:{type:'H',level:0,outline:hOutline,children:hChildren,lockChildOrder:true,
-      explicitMainHat:{path:[0],center:hatCenter,meanCenter:hatCenter,distance:0}},
+      explicitMainHat:{path:[0],center:hatCenter,meanCenter:hCenterMean,distance:hCenterD2[hMainSourceIndex]},centerSelectionAudit:{sourceCenters:hSourceCenters,mean:hCenterMean,distanceSquared:hCenterD2}},
     T:{type:'T',level:0,outline:T,children:[{type:'Hat',matrix:[.5,0,.5,0,.5,h]}]},
     P:{type:'P',level:0,outline:P,children:[{type:'Hat',matrix:pA},{type:'Hat',matrix:pB}]},
     F:{type:'F',level:0,outline:F,children:[{type:'Hat',matrix:fA},{type:'Hat',matrix:fB}]}
@@ -112,11 +111,12 @@
   }
   function centerChildren(meta){
     if(meta.lockChildOrder){meta.children=meta.children.map((child,slot)=>({...child,slot}));return;}
-    const hats=leafHats(meta),centers=hats.map(hat=>{const poly=points.map(p=>apply(hat.matrix,p));return poly.reduce((a,p)=>({x:a.x+p.x/poly.length,y:a.y+p.y/poly.length}),{x:0,y:0});}),mean=centers.reduce((a,p)=>({x:a.x+p.x/centers.length,y:a.y+p.y/centers.length}),{x:0,y:0});
-    const records=meta.children.map((child,index)=>{const sourceIndex=child.sourceIndex??index,childHats=child.definition?leafHats(child.definition,child.matrix):[{matrix:child.matrix}],childCenters=childHats.map(hat=>{const poly=points.map(p=>apply(hat.matrix,p));return poly.reduce((a,p)=>({x:a.x+p.x/poly.length,y:a.y+p.y/poly.length}),{x:0,y:0});}),center=childCenters.reduce((a,p)=>({x:a.x+p.x/childCenters.length,y:a.y+p.y/childCenters.length}),{x:0,y:0});return{child:{...child,sourceIndex},distance:(center.x-mean.x)**2+(center.y-mean.y)**2,sourceIndex};});
-    records.sort((a,b)=>a.distance-b.distance||b.sourceIndex-a.sourceIndex);meta.children=records.map((r,slot)=>({...r.child,slot}));
+    const centers=meta.children.map(child=>child.definition?apply(child.matrix,recursiveCenter(child.definition)):apply(child.matrix,hatCenter)),mean=centers.reduce((a,p)=>({x:a.x+p.x/centers.length,y:a.y+p.y/centers.length}),{x:0,y:0});
+    const records=meta.children.map((child,index)=>{const sourceIndex=child.sourceIndex??index,center=centers[index];return{child:{...child,sourceIndex},distance:(center.x-mean.x)**2+(center.y-mean.y)**2,sourceIndex};});
+    records.sort((a,b)=>Math.abs(a.distance-b.distance)<1e-9?b.sourceIndex-a.sourceIndex:a.distance-b.distance);meta.children=records.map((r,slot)=>({...r.child,slot}));
   }
-  function mainHatFor(meta){const hats=leafHats(meta).map(hat=>{const polygon=points.map(p=>apply(hat.matrix,p)),center=polygon.reduce((s,p)=>({x:s.x+p.x/polygon.length,y:s.y+p.y/polygon.length}),{x:0,y:0});return{...hat,center};});const mean=hats.reduce((s,x)=>({x:s.x+x.center.x/hats.length,y:s.y+x.center.y/hats.length}),{x:0,y:0});let best;for(const hat of hats){const distance=(hat.center.x-mean.x)**2+(hat.center.y-mean.y)**2;if(!best||distance<best.distance)best={path:hat.path,center:hat.center,distance};}return{...best,meanCenter:mean};}
+  function recursiveCenter(meta){const child=meta.children[0];return child.definition?apply(child.matrix,recursiveCenter(child.definition)):apply(child.matrix,hatCenter);}
+  function mainHatFor(meta){const path=[];let current=meta,matrix=[1,0,0,0,1,0];while(current.children.length){const child=current.children[0];path.push(child.slot??0);matrix=multiply(matrix,child.matrix);if(!child.definition)break;current=child.definition;}return{path,center:recursiveCenter(meta),meanCenter:null,distance:0};}
   const levels=[base];
   for(const level of levels)for(const meta of Object.values(level)){centerChildren(meta);meta.mainHat=meta.explicitMainHat||mainHatFor(meta);}
   for(let n=1;n<=3;n++){const level=nextSuperSet(levels[n-1],n);for(const meta of Object.values(level)){centerChildren(meta);meta.mainHat=meta.explicitMainHat||mainHatFor(meta);}levels.push(level);}

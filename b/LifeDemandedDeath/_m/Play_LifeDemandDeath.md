@@ -12,6 +12,44 @@ Two build files (keep it that way):
 
 ---
 
+## Hardware / performance tiers
+
+Three tiers are planned. The site auto-selects one and exposes a query-string override.
+
+### 1. PREMIUM — Desktop / high-performance devices
+- Maximize UE 5.9 WASM capabilities.
+- Use the best available renderer and graphics features supported by the device.
+- Target desktop GPUs with working WebGPU support.
+- Allow higher-quality textures, resolution, effects and rendering settings.
+- Retain the existing BC texture pipeline.
+- Do not impose mobile-oriented quality restrictions on this tier.
+
+### 2. MID — Mobile / modern phones
+- Adapt the existing UE 5.9 WASM implementation to the actual target phone identified in the project discussions.
+- Preserve the existing BC + ASTC texture-set strategy.
+- Optimize GPU load, memory consumption, texture resolution, download size, startup time and sustained performance.
+- Use mobile-appropriate renderer settings.
+- Do not assume that WebGPU availability means adequate GPU performance.
+- Retain the existing iOS 26+ compatibility requirement where applicable.
+- Identify the actual target phone and its GPU before prescribing specific limits. The iPhone that passed the iOS 26+ boot test is the current reference; record its exact model and GPU (for example A17 Pro / iPhone 15 Pro or newer) before setting numeric limits.
+
+### 3. MINIMUM — Legacy hardware
+- Support devices that cannot create a usable WebGPU device.
+- Concrete test case: **NVIDIA GeForce GTX 760M, 2 GB VRAM, Kepler architecture, running Chromium** (and the old Mac reporting `nvidia kepler / WEBGPU ERROR device lost (4): Device creation failed`).
+- Do not assume UE 5.9 WASM can run on this hardware.
+- Investigate a separate WebGL 2 implementation or another technically viable fallback.
+- Keep this tier lightweight and functional rather than attempting to reproduce premium graphics.
+- Provide a clear capability check and graceful fallback.
+
+### Architecture and build implications
+1. **Shared build vs separate runtime:** PREMIUM and MID can share the existing UE 5.9 WASM build — the dual BC+ASTC stage already has mobile forward/deferred tiers and the page's tier pick (`?tier=forward|deferred`). MINIMUM cannot use the UE 5.9 WASM runtime on GTX 760M/Kepler; it requires a separate lightweight WebGL 2 implementation or another viable fallback runtime. Keep the existing UE build as the UE tier for PREMIUM/MID; do not attempt to force UE WebGPU on MINIMUM.
+2. **Texture pipeline:** keep the existing BC/ASTC dual-texture pipeline; do not change it without a demonstrable reason.
+3. **Automatic selection + override:** the page performs the existing capability checks, then selects the hardware tier; extend the existing query-string switches with `?perf=premium|mid|minimum` (keep `?tier=forward|deferred` for renderer tier and `?textures=bc|astc` for texture set). The override must work from the existing query-string mechanism, including via the prototype's pass-through.
+4. **Unsupported devices:** preflight WebGPU device creation before downloading the game; if `navigator.gpu` exists but `requestDevice()` fails (Kepler/GTX 760M case), route to MINIMUM or show a clear explanation/fallback link — never an unexplained GPU crash or black screen. Current page already shows the engine's device-lost card; make the capability check catch this earlier.
+5. **Graphics vs capability:** distinguish hardware capability tier (what can run) from user-selectable graphics quality preset (how good it looks). Do not impose mobile-oriented restrictions on PREMIUM; do not treat WebGPU availability as adequate GPU performance on MID; MINIMUM targets lightweight/functional, not premium graphics.
+
+---
+
 ## Step 0 — Configure and verify the project inside UE 5.9 (via Unreal Engine MCP)
 
 Do this **first**, using the Unreal Engine MCP server (`http://localhost:8000/mcp`). Start the UE editor with the project and make sure the MCP server is up; if the tools cannot connect, nothing else here can be automated. *(At the time this step was added, the MCP endpoint refused connection — start it before running Step 0.)*
