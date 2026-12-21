@@ -1053,11 +1053,18 @@ Han tenkte på “Gullgravingsoppdraget” på Ullevål sykehus.
 2006 var et vakkert år med aggressiv leting etter ting som kunne tolkes dyrere. Hellig kamp for sykehusinntektene.
 “Du står i veien, kanskje du vil blokkere døra” sa han.. “Ingen må gå omvei jeg hemmer og forhindrerer ingen”. “Det er bare fordi stilaset står her” sa økonomen triumferende. “Stilaset står der. Takk for praten, jeg er ferdig med å prate med deg”.
 #### p. 212
-### Priviligert
+### Toxic Masculinity?
 🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
 🎵 [Spotify Playlist](https://aigap.no/mlist)
-“Garamond” Etter boken husker du fortsatt følelsen den gav deg, ikke hva den handlet om. Skrevet i fonten “Garamond”.
-Dette er den vanlige skrifttypen som benyttes for gratisteksten. Den representerer det åpne og tilgjengelige innholdet i boken, og kjennetegnes av et rent, moderne og standardisert uttrykk med god lesbarhet. “Calibri” (Kjøp hele teksten her) premium “EB Garamond” Etter boken husker du fortsatt følelsen den gav deg, ikke hva den handlet om.. Dette er betalt tekst, den er i “EB Garamond”. Dette er den spesifikke skrifttypen som benyttes for den betalte teksten. Den er basert på et klassisk, historisk trykk fra 1592, noe som gir teksten et litt mørkere, mykere og mer tradisjonelt boktrykkerpreg. For systemet fungerer den som en helt egen font-ID som gjør at visningsprogrammet ditt kan låse opp eller skjule teksten automatisk basert på betalingsstatus.
+Miljøforkjemperen som er for Tesla-biler tar fly til syden fire ganger i året. “Toxic Masculinity” er personen ekspert på.
+“Gjentatt grenseoverskridende manipulasjon eller nedvurdering av andre for å oppnå fordeler?”, spør jeg.
+“Hvis menn gjør det”, sier hen.
+“Er ikke det kjønnsdiskriminerende?".
+“Menn har undertrykket kvinner i alle tider, det er på tide med balanse”.
+“Kjenner du selv noen som har blitt undertrykt?”
+“Det har ikke noe å si”. Sier han. Han undertrykker originalt.
+“Vikarierende motiv & hersketeknikker” tenker jeg. Sier adjø.
+“Gruppefavorisering. Kognitiv dissonans. Ærlig person?”
 #### p. 213
 #### p. 214
 ### Trening
