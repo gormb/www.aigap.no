@@ -1,2 +1,0 @@
-# No Git LFS here: GitHub Pages serves LFS pointers verbatim, so a playable
-# Wasm build must be committed as plain files (compressed, well under 100 MB).
