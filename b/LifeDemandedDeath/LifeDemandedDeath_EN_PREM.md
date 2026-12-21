@@ -1346,10 +1346,16 @@ He remembers the "Gold Digging Mission" at Ullevål hospital. Where he systemati
 "The scaffolding is standing there. Thanks for talk; I'm done with you".
 #### p. 212
 ### Toxic Masculinity?
-🎵 [freemium](https://aigap.no/mtt)
-"Garamond" After the book, you remember the feeling it gave you, not what it was about. Written in the font "Garamond". This is the standard typeface used for the free text. It represents the open and accessible content of the book, and is characterized by a clean, modern, and standardized expression with good readability.
-premium "EB Garamond" After the book, you remember the feeling it gave you, not what it was about. This is paid text, in "EB Garamond".
-This is the specific typeface used for the paid text. It is based on a classic, historical print from 1592, which gives the text a slightly darker, softer, and more traditional book-printing character. For the system, it functions as a completely separate font ID that allows your viewing program to automatically unlock or hide the text based on payment status.
+🎵 [Two Tribes; Frankie Goes to Hollywood](https://aigap.no/mtt)
+The environmental activist who is in favor of Tesla cars takes flights to the south four times a year. "Toxic Masculinity" is what the person is an expert on.
+"Repeated boundary-crossing manipulation or belittling of others to gain advantages?" I ask.
+"If men do it," says they.
+"Isn't that gender discrimination?"
+"Men have oppressed women in all times; it's time for balance."
+"Do you yourself know anyone who has been oppressed?"
+"It doesn't matter." says he. He suppresses originally.
+"Vicarious motives & suppression techniques", I think. Say goodbye.
+Group favoritism. Cognitive dissonance. Honest person?
 #### p. 213
 ### Training
 🎵 [Call on Me; Eric Prydz](https://aigap.no/mcom)

@@ -1058,12 +1058,12 @@ Han tenkte på “Gullgravingsoppdraget” på Ullevål sykehus.
 “Du står i veien, kanskje du vil blokkere døra” sa han.. “Ingen må gå omvei jeg hemmer og forhindrerer ingen”. “Det er bare fordi stilaset står her” sa økonomen triumferende. “Stilaset står der. Takk for praten, jeg er ferdig med å prate med deg”.
 #### p. 212
 ### Giftig maskulinitet?
-🎵 [https://aigap.no/mtt](https://aigap.no/mtt)
+🎵 [Two Tribes; Frankie Goes to Hollywood](https://aigap.no/mtt)
 Miljøforkjemperen som er for Tesla-biler tar fly til syden fire ganger i året. “Toxic Masculinity” er personen ekspert på.
 “Gjentatt grenseoverskridende manipulasjon eller nedvurdering av andre for å oppnå fordeler?”, spør jeg.
 “Hvis menn gjør det”, sier hen.
 “Er ikke det kjønnsdiskriminerende?".
-“Menn har undertrykket kvinner i alle tider, det er på tide med balanse”.
+“Menn har undertrykket kvinner til alle tider, det er på tide med balanse”.
 “Kjenner du selv noen som har blitt undertrykt?”
 “Det har ikke noe å si”. Sier han. Han undertrykker originalt.
 “Vikarierende motiv & hersketeknikker” tenker jeg. Sier adjø.
