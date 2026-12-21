@@ -1078,15 +1078,16 @@ train at 12 o'clock to stretch out with yoga. She trains Thai boxing at Frontlin
 Ingrid and Inès Business Time; Flight of the Conchords
 train at 13 o'clock to take advantage of being able to log two hours of training as working time each week. "Can't write in a woman's voice, but attempted an angle when the woman at pilates was over at my spot the whole time, even though I was as far away from her as possible and just wanted to stretch in peace," he wrote in the weekly newsletter at work. "Ready for the Holmenkoll relay; have brought three reserves from the health studio today," she wrote.
 Jamie and Jude Just like heaven, The Cure
-train at 14 o'clock for … it
+train at 14 o'clock to recover from the Christmas party. One meter apart in the group session "Core strength," filled to the brim with 53 habitual exercisers. The duty grind is good for the health. His good health is good for hers. Self-pity and hypochondria become less provoked. Maybe he will die earlier from the illness hypochondria would have revealed, but they live
 #### p. 216
+better until then. It is no longer out of love she does it. Many years ago.
+Labor-saving. Together in plank position every Sunday.
 Kerry and Kim Just like heaven, The Cure
 train at 15 o'clock for …
 Logan and Lumi Just like heaven, The Cure
 train at 16 o'clock for …
 Milan and Marley Just like heaven, The Cure
 train at 17 o'clock to show that they are successful. He does spinning all year to be good at Birken, uses the ski machine all year for the same reason. She has the best "Personal Trainer" because she can, and ensures that the after-sex makeup looks good after sweating. Selfie on social media is more important than training. Everyone who matters presses "like" on the picture after training. They are success!
-…
 Nour and Nicky Just like heaven, The Cure
 train at 18 o'clock for …
 Oakley og Ori Just like heaven, The Cure

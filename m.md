@@ -1063,8 +1063,8 @@ Bo og Basma Suburbia, Pet Shop Boys
 trener klokken 06 fordi det er oppskriften på å leve riktig konformt. Han står for det meste mellom apparatene og snakker med kollega fra et “Big four” konsulentselskap, de fire forherligende vikarbyråene som forlenger det offentlige med fleksibel arbeidskraft. Tre promille av de ansatte blir rike, resten får innpass i mellomledelse hos kundene. Du vil ikke
 #### p. 213
 vite hva de snakker om, det er viktig og spennende for akkurat dem, ikke andre. IT. Finans.
-Hun er høy og bruker skimaskinen for å forberede seg til vinterturene med mor og far. Føler seg keitete på andre maskiner, skimaskinen virker. Snart kommer vinteren.
-Cory og Chris Everyday People,Sly&the Family Stone
+Hun er høy og bruker skimaskinen for å forberede seg til vinterturene med mor og far. Føler seg keitete på andre apparater, skimaskin virker. Snart kommer vinteren.
+Cory og Chris Everyday People, Sly & the Family Stone
 trener klokken 07 for å fortsette livet sammen. Hun sitter i sal 2 på Majorstua Yoga fra halv syv og får sine daglige ensomme minutter. Barna kjøres i barnehagen av ham, som kommer inn ett minutt på.  De har trent i tolv år og møtte hverandre ved push-up stangen for ni år siden.
 Dakota og Dominique Just like heaven, The Cure
 trener klokken 08 for å utnytte søndagen maksimalt. Han yoga som eneste mann, hun styrkeløft som eneste kvinne. Den kvinnelige yogainstruktøren retter på ham fem ganger, "womansplaner", hvordan han skal gjøre Yin. “Bare fem?”, skal styrkeløfteren kommentere når han senere forteller henne det. Han visste ikke at "mansplaning" er like vanlig som “womansplaning” er sjelden.
@@ -1087,7 +1087,8 @@ trener klokken 14 for å komme seg etter julebord. En meter fra hverandre i grup
 #### p. 216
 ikke lenger av kjærlighet hun gjør det. Mange år siden.
 Arbeidsbesparende. Sammen i plankestilling hver søndag.
-Kerry og Kim trener klokken 15 for …
+Kerry og Kim Just like heaven, The Cure
+trener klokken 15 for …
 Logan og Lumi Just like heaven, The Cure
 trener klokken 16 for …
 Milan og Marley Glamorous, Fergie
