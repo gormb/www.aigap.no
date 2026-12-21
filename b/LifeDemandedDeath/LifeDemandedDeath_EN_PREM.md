@@ -1345,14 +1345,12 @@ He remembers the "Gold Digging Mission" at Ullevål hospital. Where he systemati
 "You're in the way. Maybe you'd like to stand in front of the door", he said. "No one has to take a detour; I hinder and prevent no one". "It's because the scaffolding is standing here," said the economist triumphantly.
 "The scaffolding is standing there. Thanks for talk; I'm done with you".
 #### p. 212
-### Subchapter Title
-🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
+### Toxic Masculinity?
+🎵 [freemium](https://aigap.no/mtt)
 "Garamond" After the book, you remember the feeling it gave you, not what it was about. Written in the font "Garamond". This is the standard typeface used for the free text. It represents the open and accessible content of the book, and is characterized by a clean, modern, and standardized expression with good readability.
-premium "EB Garamond" After the book, you remember the feeling it gave you, not what it was about. This is paid text, in "EB Garamond". This is the speciﬁc typeface used for the paid text. It is based on a classic, historical print from 1592, which gives the text a slightly darker, softer, and more traditional book-printing character. For the system, it functions as a completely separate font ID that allows your viewing program to automatically unlock or hide the text based on payment status.
+premium "EB Garamond" After the book, you remember the feeling it gave you, not what it was about. This is paid text, in "EB Garamond".
+This is the specific typeface used for the paid text. It is based on a classic, historical print from 1592, which gives the text a slightly darker, softer, and more traditional book-printing character. For the system, it functions as a completely separate font ID that allows your viewing program to automatically unlock or hide the text based on payment status.
 #### p. 213
-"Garamond" After the book, you remember the feeling it gave you, not what it was about. Written in the font "Garamond". This is the standard typeface used for the free text. It represents the open and accessible content of the book, and is characterized by a clean, modern, and standardized expression with good readability. Freemium
-premium "EB Garamond" After the book, you remember the feeling it gave you, not what it was about. This is paid text, in "EB Garamond". This is the speciﬁc typeface used for the paid text. It is based on a classic, historical print from 1592, which gives the text a slightly darker, softer, and more traditional book-printing character. For the system, it functions as a completely separate font ID that allows your viewing program to automatically unlock or hide the text based on payment status.
-#### p. 214
 ### Training
 🎵 [Call on Me; Eric Prydz](https://aigap.no/mcom)
 🎵 [The Model; Kraftwerk](https://aigap.no/mtm)
@@ -1362,7 +1360,7 @@ train at 5 o'clock to look good. He applies makeup subtly. Is to look good durin
 Bo and Basma
 train at 6 o'clock because that is the recipe for living properly conformist.
 He mostly stands between the machines and talks with a colleague from a "Big four" consulting firm, the four glorifying temp agencies that extend the public sector with flexible labor. Three per thousand of the employees get rich; the rest gain entry into middle management at the clients. You
-#### p. 215
+#### p. 214
 don't want to know what they're talking about; it's important and exciting for exactly them, not others. IT. Finance.
 She is tall and uses the ski machine to prepare for the winter trips with mom and dad. Feels clumsy on other machines; the ski machine works.
 Soon winter will finally come.
@@ -1371,7 +1369,7 @@ train at 07 o'clock to continue life together. She sits in studio 2 at Majorstua
 The children are driven to kindergarten by him, who arrives one minute late. They have trained for twelve years and met each other at the push-up bar nine years ago.
 Dakota and Dominique Just like heaven, The Cure
 train at 8 o'clock to make the most of Sunday. He does yoga as the only man; she does powerlifting as the only woman. The female yoga instructor corrects him five times, "womansplains," how he should do Yin. "Only five?" the powerlifter is to comment when he later tells her about it. He didn't know that "mansplaining" is as common as "womansplaining" is rare.
-#### p. 216
+#### p. 215
 Eden and Eli Bizarre Love Triangle, New Order
 train at 09 o'clock to have something to do on Saturday morning. He has large upper arms trained his entire adult life. Breaks existence from loneliness. A 22-square-meter home on Furuholmen. Aker Brygge Yoga and her. She from a home with covering of hair. Doesn't hide. Ten years of yoga, finally an instructor. Instructs him in a new stretching exercise.
 Perfect. In a week they'll see each other again.
@@ -1379,14 +1377,14 @@ Frida and Finley Physical, Olivia Newton-Joh
 train at 10 o'clock to stay in shape before old age. She is a physiotherapist; he is a hand therapist. Knitting and bodyweight are weights enough; as experts in exercise technique, they get a complete walkthrough of all muscle groups with 25 minutes of training per week; showering and changing take five minutes.
 Gale and Gurli In the Waiting Linem Zero 7
 train at 11 o'clock to find time together. Father and daughter spend lunch two days a week at an elitist gym. The unnamed center has a pool, hot tub, and Finnish sauna. Most use a personal trainer, but not father and daughter; they have their own program. She gets Dad 100%, and he gets to be the father he didn't take the time to be when she was growing up. It says "1-1 sustainability" in both of their calendar entries.
-#### p. 217
+#### p. 216
 Hikaru and Hayden Harder, Better, Faster, Stronger, Daft Punk
 train at 12 o'clock to stretch out with yoga. She trains Thai boxing at Frontline; he does BJJ. Because Joe Rogan has said yoga is good, they do it. They also drink the vitamin water he advertises and dream of stem cell treatment in the future.
 Ingrid and Inès Business Time; Flight of the Conchords
 train at 13 o'clock to take advantage of being able to log two hours of training as working time each week. "Can't write in a woman's voice, but attempted an angle when the woman at pilates was over at my spot the whole time, even though I was as far away from her as possible and just wanted to stretch in peace," he wrote in the weekly newsletter at work. "Ready for the Holmenkoll relay; have brought three reserves from the health studio today," she wrote.
 Jamie and Jude Just like heaven, The Cure
 train at 14 o'clock to recover from the Christmas party. One meter apart in the group session "Core strength," filled to the brim with 53 habitual exercisers. The duty grind is good for the health. His good health is good for hers. Self-pity and hypochondria become less provoked. Maybe he will die earlier from the illness hypochondria would have revealed, but they live
-#### p. 218
+#### p. 217
 better until then. It is no longer out of love she does it. Many years ago.
 Labor-saving. Together in plank position every Sunday.
 Kerry and Kim Just like heaven, The Cure
@@ -1399,6 +1397,15 @@ Nour and Nicky Just like heaven, The Cure
 train at 18 o'clock for …
 Oakley og Ori Just like heaven, The Cure
 train at 19 o'clock for …
+#### p. 218
+Paris and Peri Just like heaven, The Cure
+train at 20 o'clock to meet the right one. Both have stood in the crowded elevator. Three floors down from the street, two floors up from the parking garage at SATS Colosseum. Both in the top ten percent most attractive on Tinder; neither in the top seven percent. Father let him become a man when he grew to 160 cm. Father said he could go to the gym and become Alpha like him. Father is 164 cm in his socks but always has inserts in his shoes. The son does high-intensity training and has done so for five years. The Oslo Marathon and Birken become a piece of cake when working life comes. Makes out with her on the basketball court. She who does boxing and yoga and has had a steady partner with someone else for four years. She will advance to him when everything is in order. When he is an economist like his father, they will have a house, a cabin, a car, and a boat, three children, and a poodle.
+Quan and Quincy Just like heaven, The Cure
+train at 21 o'clock for …
+Robin and Rei Just like heaven, The Cure
+train at 22 o'clock for …
+Shannon and Sydney Just like heaven, The Cure
+train at 23 o'clock for …
 #### p. 219
 Paris and Peri Just like heaven, The Cure
 train at 20 o'clock to meet the right one. Both have stood in the crowded elevator. Three floors down from the street, two floors up from the parking garage at SATS Colosseum. Both in the top ten percent most attractive on Tinder; neither in the top seven percent. Father let him become a man when he grew to 160 cm. Father said he could go to the gym and become Alpha like him. Father is 164 cm in his socks but always has inserts in his shoes. The son does high-intensity training and has done so for five years. The Oslo Marathon and Birken become a piece of cake when working life comes. Makes out with her on the basketball court. She who does boxing and yoga and has had a steady partner with someone else for four years. She will advance to him when everything is in order. When he is an economist like his father, they will have a house, a cabin, a car, and a boat, three children, and a poodle.
@@ -1409,18 +1416,9 @@ train at 22 o'clock for …
 Shannon and Sydney Just like heaven, The Cure
 train at 23 o'clock for …
 #### p. 220
-Paris and Peri Just like heaven, The Cure
-train at 20 o'clock to meet the right one. Both have stood in the crowded elevator. Three floors down from the street, two floors up from the parking garage at SATS Colosseum. Both in the top ten percent most attractive on Tinder; neither in the top seven percent. Father let him become a man when he grew to 160 cm. Father said he could go to the gym and become Alpha like him. Father is 164 cm in his socks but always has inserts in his shoes. The son does high-intensity training and has done so for five years. The Oslo Marathon and Birken become a piece of cake when working life comes. Makes out with her on the basketball court. She who does boxing and yoga and has had a steady partner with someone else for four years. She will advance to him when everything is in order. When he is an economist like his father, they will have a house, a cabin, a car, and a boat, three children, and a poodle.
-Quan and Quincy Just like heaven, The Cure
-train at 21 o'clock for …
-Robin and Rei Just like heaven, The Cure
-train at 22 o'clock for …
-Shannon and Sydney Just like heaven, The Cure
-train at 23 o'clock for …
-#### p. 221
 Rebirth without death losing identity without losing self find new life not pretend old never existed
 Discover one can live on as another Not about coming back to life one had
-#### p. 222
+#### p. 221
 Thank you Jorunn Greiff Solli and Gro Dahle for Thank you Harald Ellefsen necessary   writing course. for clothes that gave comfort, and SPECTRAVIDEO 328 which gave career
 Thanks to she who was there when I began to live.
 Anew.
