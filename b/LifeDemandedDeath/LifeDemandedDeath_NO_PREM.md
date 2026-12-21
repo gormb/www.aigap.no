@@ -124,7 +124,7 @@ godt ha vært gift livet ut. Noen samhold er bygget på løgn eller urealistiske
 "I'd drive all night just to get back home". Jeg fornektet hjemmet mitt, mitt nye hjem var på reisefot. Først symbolisert av Middelhavet med Alicante med besøk hos varme C, deretter videre. Søvn og sikkerhet var ikke del av mitt nye hjem, de var illusjoner.Vant til å kjøre hele natten var veien mitt nye hjem.
 Så skulle det praktiske løses, snøen gjorde transport gjennom vinter-Europa på MC er enten komplisert eller dyrt. Jeg bestemte meg for å ta Kiel-fergen så fort som mulig og kjøre gjennom kontinentet mens det var en lomme av plussgrader.
 Grunnet COVID var alle i direktoratet jeg fikk lønn fra påbudt hjemmekontor, og jeg så ikke noe behov for å fråtse i sannheten.
-Den sannheten at mitt hyttekontor kom til å bli “langs middelhavet” en periode. Det var ingen andres sak. Arbeid med nasjonale utredninger hadde innsyn og arkivplikt og ingen sskjemingsbehoc som tilsa at jeg burde oppholde meg i Norge.
+Den sannheten at mitt hyttekontor kom til å bli “langs middelhavet” en periode. Det var ingen andres sak. Arbeid med nasjonale utredninger hadde innsyn og arkivplikt og ingen skjermingsbehov som tilsa at jeg burde oppholde meg i Norge.
 Utarbeiding av fremtidens fellesløsninger for innbyggeres beste hadde ingen reell nytte av at jeg satt på norsk jord.
 Her trosset jeg byråkrati og fagforeningers klamme hender, det skulle vise seg å ikke lønne seg, men det er en annen sak.
 #### p. 19
@@ -144,7 +144,7 @@ Jeg betalte, festet bagen over setet og fortsatte med nytt mot sørover i toppfa
 "I play for keeps 'cause I might not make it back". Min selvdestruktive vurdering av risiko ble bekreftet av farten og det som skulle komme. Hver kilometer var en erkjennelse av at jeg kanskje ikke kom tilbake i live, et dødelig spill for å døyve smerten inne i meg gikk på høyt volum. Det var ikke første gang jeg kjørte hardere enn hjernen egentlig var i stand til, det kan gjøres med enhver kombinasjon av lite søvn, mørkekjøring, alkohol eller for høy fart. Også denne gang var søvn ikke for velvære, glede eller luksus, kun et middel for å varme opp en skjelvende kropp som ikke klarte å takle mer adrenalin blandet med kulde; sjelen ville fortsette, drevet av rå vilje og en mental
 #### p. 22
 unntakstilstand på jakt etter livsfare. Jeg spilte for alvor, fordi jeg kanskje ikke kom tilbake.
-Noen ganger sover jeg, noen ganger er det ikke på flere dager. På tidligere turer sov jeg mye mindre, når jeg ble tilstrekkelig kald var det bare noen timer søvn som var i stand til å gjøre at jeg kunne fortsette uten at skjelvinger, synsforstyrrelser og andre psykologiske tegn på utmattelse. Det gjorde det tidsbesparende å ta sovepause. Denne turen var jeg begrenset av kuldegrader, og tok igjen med å gi konstant full gass.
+Noen ganger sover jeg, noen ganger er det ikke på flere dager. På tidligere turer sov jeg mye mindre, når jeg ble tilstrekkelig kald var det bare noen timer søvn som var i stand til å gjøre at jeg kunne fortsette uten at skjelvinger, synsforstyrrelser eller andre resultater av utmattelse tok over. Det gjorde det tidsbesparende å ta sovepause. Denne turen var jeg begrenset av kuldegrader, og tok igjen med å gi konstant full gass.
 Neste bemerkelsesverdige opplevelse var bare to-tre timer unna, veien Afsluitdijk ligger midt ute i havet uten land i sikte på noen sider. Jeg tenkte på hvor fin tur dette kunne vært hvis jeg kjørte en Cruiser-MC man ser på film eller i TV-serier, en “snekke”
 som jeg kalte det, som langsomt tøffet av gårde mens jeg nøt å kjøre midt på havet på vei mot ørkenen der Westernfilmene spilles inn i Spania. Etter å ha unnet meg en langsom halvtime verdig en mann på femti, fant jeg tilbake til toppfart og adrenalin i en verden av vindstøy og livsfare i fremmede land.
 Litt over 900 km lenger sørover fant jeg Boulogne-sur-Mer i Frankrike. Fordi det begynte å bli fare for kuldegrader, og var omtrent 2000 km igjen å kjøre, passet det å finne et sted for å nyte rødvin langs kysten til Frankrike.
@@ -155,19 +155,19 @@ Perioden huskes som omtåket av adrenalin som herjet kroppen.
 På grensen til hva kroppen og hjernen kunne takle. Livet var vakkert, kaldt og farlig. En naturlig rus av euforisk glede av stadig å overleve livsfare i en kropp presset til sitt ytterste av kulde, vindstøy og stress.
 Luksusen med å lege den ekstreme utmattelsen for kroppen og nervesystemet kom først senere, på en strand ved Middelhavet.
 "The people I meet always go their separate ways".
-Motorsykkelen sikret mikrorelasjoner, midlertidige; jeg var forpliktet til veien, faren og farten. Opplevelsen av Frankrike ble dårligere og dårligere jo nærmere jeg kom Spania, noe som gav voldsom kontrast til ferieparadiset San Sebastian, en oase rett innenfor grensen til Spania. Jeg hadde passert J, min ukrainske kjærlighetsinteresse i Sør-Frankrike uten å rikke på gassen, adrenalinet var altoppslukende og jeg var på vei til C. Hadde jeg visst at jeg bare var noen timers villmannskjøring unna Alicante hadde jeg fortsatt, men fordi jeg antok at veiene var like farlig i Spania som i Norge stoppet jeg og nøt paradiset noen timer. I det fasjonable strøket rundt stranden i San Sebastian fikk jeg
+Motorsykkelen sikret mikrorelasjoner, midlertidige; jeg var forpliktet til veien, faren og farten. Opplevelsen av Frankrike ble dårligere og dårligere jo nærmere jeg kom Spania, noe som gav voldsom kontrast til ferieparadiset San Sebastian, en oase rett innenfor grensen til Spania. Jeg hadde passert Anna, min ukrainske kjærlighetsinteresse i Sør-Frankrike uten å rikke på gassen, adrenalinet var altoppslukende og jeg var på vei til C.
+Hadde jeg visst at jeg bare var noen timers villmannskjøring unna Alicante hadde jeg fortsatt, men fordi jeg antok at veiene var like farlig i Spania som i Norge stoppet jeg og nøt paradiset noen timer. I det fasjonable strøket rundt stranden i San
 #### p. 24
-oppleve et måltid sammen med to fargede overklassedamer jeg møtte i køen. Maten var preget av ekstraordinære råvarer, men samtalen bare om shopping og klær. Jeg gledet meg allerede til landeveien og dro til hotellet for å snakke med Anna. Folkene jeg møter går alltid hver til sitt.
+Sebastian fikk jeg oppleve et måltid sammen med to fargede overklassedamer jeg møtte i køen. Maten var preget av ekstraordinære råvarer, men samtalen bare om shopping og klær. Jeg gledet meg allerede til landeveien og dro til hotellet for å snakke med Anna. Folkene jeg møter går alltid hver til sitt.
 "I still drive, dead or alive". På veiene i Tyskland, Frankrike og Spania kunne man for det meste ligge på toppfart med motorsykkelen. Nedstenging grunnet COVID, lite trafikk og lite synlig politi, la rammer for kjøring som ellers hadde blitt stoppet. Gjennom andre land gikk det litt langsommere, så det ble ikke toppfart hele veien. Gjennomsnittshastigheten ble derfor, ifølge kartapplikasjonen, 170 km/t for hele strekningen fra Kiel til Alicante. Inkludert omveier 3400 km gjennomført med 20 timer aktiv kjøring og 15-20 stopp for å fylle bensin.
 Den forholdsvis høye hastigheten får meg fortsatt noen ganger til å gråte av skam, da jeg har barn som fortjener at jeg i det minste holder meg i live. Før erkjennelsen av faren, og lenge før skammen, fortsatte jeg. Den eneste sannheten var bevegelsen.
 Uansett utfall, overlevelse eller død, var jeg drevet til å fortsette ferden. Jeg kjører fortsatt, men endelig mer levende enn død.
 "Oh, and I ride". Neste morgen etter frokost skar sykkelen gjennom fjellkjeden Pyreneene. Opplevelsen var bedre enn jeg kunne forestilt meg, det beste av Spania, Frankrike og Norge samlet i en integrert opplevelse. Spanjolenes tilrettelegging for
 #### p. 25
-høy fart, Frankrikes stil og et naturlandskap nær det jeg var vant til fra Norges fantastiske fjorder. Veiene var dosert på en måte som gav selvtillit til at det var trygt å holde full gass i svingene.
-Et stjålet øyeblikk gikk tankene mot konsekvensen av å dø. En feil i en sving eller litt oljesøl var mer enn tilstrekkelig til en ulykke i 200 km/t og resultatet er at fører og kjøretøy blir en integrert del av terrenget. Den slags ulykker over 100 km/t er dødsulykker, og dobbel hastighet har fire ganger kraft, så døden er mer eller mindre garantert hvis man feiler.
+høy fart, Frankrikes stil og et naturlandskap nær det jeg var vant til fra Norges fantastiske fjorder. Veiene dosert på en måte som gav selvtillit til at det var trygt å holde full gass i svingene. Et stjålet øyeblikk gikk tanken mot konsekvensen av å dø. En feil i en sving eller litt oljesøl var mer enn tilstrekkelig til en ulykke i 200 km/t og resultatet av det er at fører og kjøretøy blir en integrert del av terrenget. Den slags ulykker over 100 km/t er dødsulykker, og dobbel hastighet har fire ganger kraft, så døden er mer eller mindre garantert hvis man feiler.
 Tanken på risiko slapp fort taket, jeg var nummen og distrahert.
-Nervesystemet, nedhamret av endorfiner og adrenalin, var bare i stand til å oppleve tilstanden som ligger mellom liv og død. Det kan hende også at den avhengighetsskapende farten hadde satt seg i kroppen. Motorsykkelen var et effektivt virkemiddel for fartsrus. Jeg var drevet av en kraft uten navn, en ubevisst motor som holdt meg i bevegelse sørover. Jeg kjørte ikke for å tenke, men for å føle, jeg kunne kjenne at jeg levde, uten at tankene fikk slippe til. Åh, og jeg kjører.
-"I got the night on my side". Den numne gleden over å overleve, og instinktet som ignorerte fare, hadde tatt dypere tak i meg enn på andre reiser, denne gangen ikke om natten, men i tidsvinduer uten frost. Jeg har natten på min side. Jeg gav etter for mine mørke krefter som på et senere tidspunkt skulle utrydde meg.
+Nervesystemet, nedhamret av endorfiner og adrenalin, var bare i stand til å oppleve tilstanden mellom liv og død. Det kan hende også at den avhengighetsskapende farten hadde satt seg i kroppen. Motorsykkelen var et effektivt virkemiddel for fartsrus. Jeg var drevet av en kraft uten navn, en ubevisst motor som holdt meg i bevegelse sørover. Jeg kjørte ikke for å tenke, men for å føle, jeg kunne kjenne at jeg levde, uten at tankene fikk slippe til. Åh, og jeg kjører.
+"I got the night on my side". Den numne gleden over å overleve, og instinktet som ignorerte fare, hadde tatt dypere tak i meg enn på andre reiser, denne gangen ikke om natten, men i tidsvindu uten frost. Jeg har natten på min side. Jeg gav etter for mine mørke krefter som på et senere tidspunkt skulle utrydde meg.
 #### p. 26
 Spania viste seg å ha de beste og mest morsomme veiene jeg fikk nyte. De er bygget for konstant toppfart, varmen av Middelhavet traff meg før jeg egentlig var ferdig med å nyte veiene. Men på 1000 moh forsto jeg Middelhavets verdi, varmen og fuktigheten fortalte meg at jeg var nærmere menneskehetens vugge. Endelig i ferd med å komme hjem for å dø, selv om skjebnen gjorde at jeg dro tilbake til Oslo før jeg kunne kjøre meg ihjel langs Middelhavet.
 Plutselig var jeg fremme hos C, det skulle bli et nytt kapittel for henne og en note i margen for meg, alle rundt meg hadde blitt tilskuere til mitt dødsrituale på veien, tiden uten toppfart ble kortere for hver dag. Jeg var i live, og skulle være lykkelig ved Middelhavet i ukevis.
@@ -194,49 +194,53 @@ Tolkning er leserens privilegium, for hva jeg vet kan du foretrekke den siste.
 Ungen gråter. Far kjefter. Mor liker den maskuline stemmen til far når han kjefter. Hun savner sin pappas kjeft.
 “Anja! ikke gå bort dit. Aaaanjaaa! vær forsiktig, du vet at stikkontakter er farlig. Anja, skal du ha mat? Anja, hvis du ikke tar på votter fryser du på hendene, husker du at du har fryst på hendene før?”. Usammenhengende dyp farsstemme.
 Ungen på tre småsipper som om hun har fått for lite mat eller søvn. “Vil ikke, gråter hun”, det er stemning som gjør vondt.
-Ikke sult eller frost. Mor føler seg trygg. Fars strenge stemme, og denne nervøse stemningen minner om barndom og pappaen hun savner bunnløst. Pappa ble igjen i Brasil, vil ikke til Majorstua. Norske far til hennes barn minner om hennes søramerikansk. Nervøs angstbiter. Verden er ikke et trygt sted.
+Ikke sult eller frost. Mor føler seg trygg. Fars strenge stemme, og denne nervøse stemningen minner om barndom og pappaen hun savner bunnløst. Pappa ble igjen i Brasil, vil ikke til Majorstua. Norske far til hennes barn minner om hennes søramerikanske. Nervøs angstbiter. Verden er ikke trygt sted.
 #### p. 30
 Saksbehandleren er deprimert. IT sikkerhet kjefter. Sjefen liker den maskuline stemmen til IT når han kjefter. Hun savner kjeften fra militæret.
 “Anja! lengre passord. Aaaanjaaa! ikke skriv ned passordet, du vet at adgangskortet kan. misbrukes. Anja, skal du ha egen portalside? Anja, hvis du ikke låser skjermen kommer jeg og latterliggjør deg, husker du at du har blitt mobbet før?”.
 Usammenhengende bølle.
-Saksbehandleren er delvis sykemeldt. Som om jobben er for vanskelig eller arbeidsmengden for stor. “Vil ikke, gråter hun”, det stemning som gjør vondt. Ikke vanskelighetsgrad. Ikke for mye jobb. Lederen føler seg trygg. IT-sikkerhets strenge stemme og denne nervøse stemningen. Minner om befalsskolen som lederen savner bunnløst. Militærkarrieren var ikke forenlig med familie, vil ikke til Majorstua.
+Saksbehandleren er delvis sykemeldt. Som om jobben er for vanskelig eller arbeidsmengden for stor. “Vil ikke, gråter hun”, det er stemningen som gjør vondt. Ikke vanskelighetsgraden.
+Ikke for mye jobb. Lederen føler seg trygg. IT-sikkerhets strenge stemme og den nervøse stemningen. Minner om befalsskolen som lederen savner bunnløst. Militærkarrieren var ikke forenlig med familie, vil ikke til Majorstua.
 IT-kulturen minner om kommandanten. Nervøs angstbiter.
-Verden er ikke et trygt sted.
+Verden er ikke trygt sted.
 #### p. 31
 ### Den tidlige flammen
 🎵 [State of Emergency; Cactus World News](https://aigap.no/msoe)
-Jeg hadde nådd frem til kvinnen jeg burde ha giftet meg med 25 år tidligere. Nå bodde hun midt i det vakre fjellandskapet innenfor Alicante i Sør-Spania. Hadde jeg bare ikke vært selvdestruktiv, hadde vi vært gift og lykkelig. C hadde ikke visst at jeg elsket henne, fordi jeg en gang for 30 år siden på en måte slik at hun skulle høre det, sa at jeg bare hadde elsket tre kvinner hele livet og hun var ikke på listen. Listen besto av Ina, Panela og Karoline. Det var nok fordi hun ikke lå på listen over kvinner jeg hadde elsket, hun innimellom, gjennom årenes løp, ubevisst forsøkt å komme på listen og aldri gav meg opp. Kvinner liker utfordringer, jeg var den som glapp unna.
-Løgnen den gang var like nyttig nå som en generasjon senere, for å sikre at jeg fortsatt ikke skulle ende opp lykkelig med C,
+Jeg hadde nådd frem til kvinnen jeg burde giftet meg med 25 år tidligere. Nå bodde hun midt i det vakre fjellandskapet innenfor Alicante i Sør-Spania. Hadde jeg ikke vært selvdestruktiv, hadde vi vært gift og lykkelig. C hadde ikke visst at jeg elsket henne, fordi jeg en gang for 30 år siden på en måte slik at hun skulle høre det, sa at jeg bare hadde elsket tre kvinner hele livet og hun var ikke på listen. Listen besto av Ina, Panela og Karoline. Det var nok fordi hun ikke lå på listen over kvinner jeg hadde elsket, hun innimellom, gjennom årenes løp, ubevisst forsøkt å komme på listen og aldri gav meg opp. Kvinner liker utfordringer, jeg var den som glapp unna.
+Løgnen den gang var like nyttig nå som en generasjon senere, for å sikre at jeg fortsatt ikke skulle ende opp lykkelig, justerte
 #### p. 32
-justerte jeg ingenting. Besøk i vakre områder rundt Alicante og turer med hunden hennes ble av og til avbrutt av arbeid med nasjonale strategier for et direktorat, kanskje skulle jeg roe meg ned og overleve allikevel, kanskje kunne sjelen min leges nok til at frykt og fornuft sikret min overlevelse med et gradvis forbedret liv helt frem til pensjonsalder.
-Dilemmaet som ligger i at man ikke vil seg selv godt og så ender med å skade andre for å skade seg selv, var aldri tydeligere enn med C. Når man ender med å være avhengig av hverandre for lykke, kan det gå begge veier.
-Hun trengte føle seg ønsket. Fikk alt det andre, men ikke det.
+jeg ingenting. Besøk i vakre områder rundt Alicante og turer med hunden ble av og til avbrutt av arbeid med nasjonale strategier for et direktorat, kanskje skulle jeg roe meg ned og overleve allikevel, kanskje kunne sjelen leges nok til at frykt og fornuft sikret overlevelse med gradvis forbedret liv helt frem til pensjonsalder.
+Dilemmaet i å ikke ville seg selv godt; og skade andre for å skade seg selv, var aldri tydeligere enn med C. Når man ender med å være avhengig av hverandre for lykke, kan det gå begge veier.
+Hun trengte føle seg ønsket. Fikk alt det andre, ikke det.
 Umulig for de som aldri har opplevd begge sider; arr fra barndommen. Har du aldri følt deg elsket kan du ikke få andre til å ha det godt.
-I livet som var, henger personen jeg var igjen. Jeg kan aldri.
+I livet som var, henger personen igjen.
+Jeg skal aldri.
 #### p. 33
 ### Samboere i 20-årene
 🎵 [Zombi; The Cranberries](https://aigap.no/mz)
-Hun var 22 år, jeg 24, vi hadde sovet i samme seng noen måneder. Dama vekket meg voldsomt. “Du snakket om Ina i søvne!", sa hun.  Slitsomt.
+Hun var 22 år, jeg 24, vi hadde sovet i samme seng noen måneder. Dama vekket meg voldsomt. “Du snakket om Ina i søvne!", sa hun. Slitsomt.
 Omtåket forsøkte jeg forstå, gav opp og falt tilbake i søvn.
-Neste natt sa jeg mer... "Ina! Gå bort! Kjæresten, hvor er Kjæresten?" Løgnen virket. Vi tok helgetur i Paris, hun skrev dikt på hotellrommet.Fordi jeg gjorde en innsats, eller fordi hun trodde jeg faktisk snakket i søvne denne gangen også.
+Neste natt sa jeg mer... "Ina! Gå bort! Kjæresten, hvor er Kjæresten?" Løgnen virket. Vi tok helgetur i Paris, hun skrev dikt på hotellrommet. Fordi jeg gjorde en innsats, eller fordi hun trodde jeg faktisk snakket i søvne denne gangen også.
 To uker etter var det slutt. Jeg kunne ikke leve med den jeg var i ferd med å bli, hverken drømmende eller våken!
 Forelska i en annen. Ikke voksen enda.
 #### p. 34
 ### Tidligere sommerfester
 🎵 [Memories; David Guetta](https://aigap.no/mmem)
-En sommerfest var over, jeg møtte enda en perfekt dame. Hun hadde sagt opp en stilling i ledelsen i et stort selskap fordi hun ikke kunne nå toppen. Klaget over at det var fordi hun var kvinne, jeg er ikke sikker. Tidligere journalist, deretter kommunikasjonssjef og nå leder av noen samarbeid rundt noe ideelt vi måler med bærekraftsmålene våre. Vi satt seks timer og snakket på et hipt Grünerløkkasted og klarte ikke å drikke opp en flaske champagne, vi hadde alt for mye å snakke om. Men det ble med den kvelden, vi møttes aldri igjen. Det var midnatt og jeg pekte nesen mot en fest som hadde pågått en stund.
-En tidligere kollega var i en vennegjeng på ti-femten damer og nesten like mange menn. I dag skulle alle feste sammen.
-Damene hadde vorspiel for seg på en hyggelig kafe og gutta delte jakthistorier over en øl. På vei mot min date hadde jeg
+En sommerfest var over, jeg møtte enda en perfekt dame. Hun hadde sagt opp en stilling i ledelsen i et stort selskap fordi hun ikke kunne nå toppen. Klaget over at det var fordi hun var kvinne, jeg er ikke sikker. Tidligere journalist, deretter kommunikasjonssjef og nå leder av noen samarbeid rundt noe ideelt vi måler med bærekraftsmålene våre. Vi satt seks timer og snakket på hipt Grünerløkkasted og klarte ikke å drikke opp en flaske champagne. Hadde alt for mye å snakke om. Men det ble med den kvelden, vi møttes aldri igjen. Det var midnatt og jeg pekte nesen mot en fest som hadde pågått en stund.
+En tidligere kollega var i vennegjeng på ti-femten damer og nesten like mange menn. I dag skulle alle feste sammen.
+Damene hadde vorspiel for seg på hyggelig kafe, mens gutta delte jakthistorier over en øl. På vei mot min date hadde jeg
 #### p. 35
 stoppet innom damenes vorspiel og delt ut en rose til hver av dem for så å gå uten et ord. Da jeg kom fra daten min, hadde de snakket om meg i timevis.
-Storesøster og lillesøster, jeg var forelsket i den eldste, men så ikke alltid forskjell på dem. Den yngste sto utenfor festen, jeg trodde det var den eldste og sa “hvorfor har vi aldri kysset” for så å kysse henne på munnen. Så gikk vi sammen inn til de andre og jeg oppdaget min feil, der møtte jeg øynene til storesøsteren jeg var forelsket i, og lillesøsteren smilte avslørende.
-Natten var enda ung og ting eskalerte, en god venn av meg endte i seng med storesøster og jeg med lillesøster. Disse idrettsdamene fra landet har en energi som gjør at de kan feste og elske mye lengre enn oss late byfolk, jeg var utslitt og fornøyd, selv om jeg unngikk å ha sex med den yngste hadde jeg ødelagt to av mulighetene mine til å bli lykkelig på en kveld, men et liv i hastighet er også bra, det valget skulle jeg virkelig overdrive senere.
+Storesøster og lillesøster. Jeg var forelsket i den eldste, men så ikke alltid forskjell på dem. Den yngste sto utenfor festen, jeg trodde det var den eldste og sa “hvorfor har vi aldri kysset” for så å kysse henne på munnen. Så gikk vi sammen inn til de andre og jeg oppdaget min feil, der møtte jeg øynene til storesøsteren jeg var forelsket i. Lillesøsteren smilte avslørende.
+Natten var enda ung og ting eskalerte, en god venn av meg endte i seng med storesøster og jeg med lillesøster. Disse idrettsdamene fra landet har energi som gjør at de kan feste og elske mer enn oss late byfolk, jeg var utslitt og fornøyd, selv om jeg unngikk å ha sex med den yngste hadde jeg ødelagt to av mulighetene mine til å bli lykkelig på en kveld.
+Men et liv i hastighet er også bra, det valget skulle jeg virkelig overdrive senere.
 #### p. 36
 ### Barnemisbruk og sår
 🎵 [Hurt; Johnny Cash](https://aigap.no/mhjc)
 Det er ingen konsekvens av å lene seg for langt ut av vinduet.
 Før man faller. Da er man ikke forberedt.
-De heldige lever hånd i hånd med skjebnen der tid og frykt er irrelevant. Hjernen er bedre rustet til nytenking, hver gang man kommer ut i andre enden, men den er mer nummen for fare.
+De heldige lever hånd i hånd med skjebnen der tid og frykt er irrelevant. Hver gang man kommer levende ut i andre enden, er hjernen bedre rustet til nytenking. Men man blir nummen.
+Tillvendt fare.
 Jeg skulle falle. Hadde lent meg ut av vinduet lenge, nå var det ikke spørsmål om dårlig handling, bare tilfeldigheter over tid.
 “Tilbake fra Alicante, ja” sa M, jeg kjente på at jeg hadde overlevd bare fysisk, nummen og likeglad. “Fornuften forlatt deg enda?” sa hun, “ja i den grad at livet er noe annet” tenkte jeg, et gjenopplevd traume skulle være det siste lille dyttet.
 #### p. 37
@@ -251,7 +255,8 @@ mistanke om at forbudt MC-klubb er engasjert for å gi dem fysisk tilbakemelding
 Hvis systemet ikke fungerer.
 Pedofili- og voldtekstdømte blir banket opp i fengsel, både her til lands og, som jeg lærte som meddommer, i den tredje verden.
 Mange i fengsel kommer fra elendighet, mye elendighet er skapt av barnemisbruk. Enkel logikk. Ingen liker barne- og kvinnemisbrukere, ikke en gang hjelpeapparatet kan like dem, ikke en gang de selv. De vet de fortjener bank.
-Den tiltalte ble frikjent. M hadde aldri innrømmet at drap hadde vært bedre, hun jobbet med lov og rett og var uforandret i ansiktet. Vi dro på stedet med plastpalmer. M, dama hennes og jeg. Jeg drakk whisky, kjørte som en tulling og våknet på akutten etter å fløyet over sykkelen. Nedtellingen var endelig ferdig. Selvutslettelsen var ikke uønsket, men ikke uvelkommen
+Den tiltalte ble frikjent. M hadde aldri innrømmet at drap hadde vært bedre, hun jobbet med lov og rett og var uforandret i ansiktet. Vi dro på stedet med plastpalmer. M, dama hennes og jeg. Jeg drakk whisky, kjørte som en tulling og våknet på akutten etter å fløyet over sykkelen.
+Nedtellingen var endelig ferdig. Selvutslettelsen var ikke uønsket, men ikke uvelkommen
 #### p. 39
 ### Misbruk og sår (Alternativ)
 🎵 [Knockin' on Heaven's Door; Bob Dylan](https://aigap.no/mkohd)
@@ -292,7 +297,9 @@ Fritt fall, men jeg reiste meg.
 #### p. 43
 ### Kvinner og døden
 🎵 [O Mio Babbino Caro; Maria Callas](https://aigap.no/mombc)
-Denne boken er om kvinner og døden. Hva har kvinner med døden å gjøre? Begge deler har med livet å gjøre. På et gitt tidspunkt er en kvinne det viktigste i livet til en mann og liv kan ikke finnes uten død. Selv om kvinnen kan representere det motsatte av død, gir begge mening eller plass til liv.
+Boken er om kvinner og døden. Hva har kvinner med døden å gjøre? Begge har med livet å gjøre.
+På et gitt tidspunkt er en kvinne det viktigste i livet til en mann og liv kan ikke finnes uten død.
+Kvinnen representerer det motsatte av død. Begge gir mening og plass til liv.
 #### p. 44
 ### Oppvask
 🎵 [Road to Nowhere; Talking Heads](https://aigap.no/mrtn)

@@ -138,37 +138,39 @@ Tolkning er leserens privilegium, for hva jeg vet kan du foretrekke den siste.
 Ungen gråter. Far kjefter. Mor liker den maskuline stemmen til far når han kjefter. Hun savner sin pappas kjeft.
 “Anja! ikke gå bort dit. Aaaanjaaa! vær forsiktig, du vet at stikkontakter er farlig. Anja, skal du ha mat? Anja, hvis du ikke tar på votter fryser du på hendene, husker du at du har fryst på hendene før?”. Usammenhengende dyp farsstemme.
 Ungen på tre småsipper som om hun har fått for lite mat eller søvn. “Vil ikke, gråter hun”, det er stemning som gjør vondt.
-Ikke sult eller frost. Mor føler seg trygg. Fars strenge stemme, og denne nervøse stemningen minner om barndom og pappaen hun savner bunnløst. Pappa ble igjen i Brasil, vil ikke til Majorstua. Norske far til hennes barn minner om hennes søramerikansk. Nervøs angstbiter. Verden er ikke et trygt sted.
+Ikke sult eller frost. Mor føler seg trygg. Fars strenge stemme, og denne nervøse stemningen minner om barndom og pappaen hun savner bunnløst. Pappa ble igjen i Brasil, vil ikke til Majorstua. Norske far til hennes barn minner om hennes søramerikanske. Nervøs angstbiter. Verden er ikke trygt sted.
 #### p. 30
 Saksbehandleren er deprimert. IT sikkerhet kjefter. Sjefen liker den maskuline stemmen til IT når han kjefter. Hun savner kjeften fra militæret.
 “Anja! lengre passord. Aaaanjaaa! ikke skriv ned passordet, du vet at adgangskortet kan. misbrukes. Anja, skal du ha egen portalside? Anja, hvis du ikke låser skjermen kommer jeg og latterliggjør deg, husker du at du har blitt mobbet før?”.
 Usammenhengende bølle.
-Saksbehandleren er delvis sykemeldt. Som om jobben er for vanskelig eller arbeidsmengden for stor. “Vil ikke, gråter hun”, det stemning som gjør vondt. Ikke vanskelighetsgrad. Ikke for mye jobb. Lederen føler seg trygg. IT-sikkerhets strenge stemme og denne nervøse stemningen. Minner om befalsskolen som lederen savner bunnløst. Militærkarrieren var ikke forenlig med familie, vil ikke til Majorstua.
+Saksbehandleren er delvis sykemeldt. Som om jobben er for vanskelig eller arbeidsmengden for stor. “Vil ikke, gråter hun”, det er stemningen som gjør vondt. Ikke vanskelighetsgraden.
+Ikke for mye jobb. Lederen føler seg trygg. IT-sikkerhets strenge stemme og den nervøse stemningen. Minner om befalsskolen som lederen savner bunnløst. Militærkarrieren var ikke forenlig med familie, vil ikke til Majorstua.
 IT-kulturen minner om kommandanten. Nervøs angstbiter.
-Verden er ikke et trygt sted.
+Verden er ikke trygt sted.
 #### p. 31
 ### Den tidlige flammen
 🎵 [State of Emergency; Cactus World News](https://aigap.no/msoe)
-Jeg hadde nådd frem til kvinnen jeg burde ha giftet meg med 25 år tidligere. Nå bodde hun midt i det vakre fjellandskapet innenfor Alicante i Sør-Spania. Hadde jeg bare ikke vært selvdestruktiv, hadde vi vært gift og lykkelig. C hadde ikke visst at jeg elsket henne, fordi jeg en gang for 30 år siden på en måte slik at hun skulle høre det, sa at jeg bare hadde elsket tre kvinner hele livet og hun var ikke på listen. Listen besto av Ina, Panela og Karoline. Det var nok fordi hun ikke lå på listen over kvinner jeg hadde elsket, hun innimellom, gjennom årenes løp, ubevisst forsøkt å komme på listen og aldri gav meg opp. Kvinner liker utfordringer, jeg var den som glapp unna.
-Løgnen den gang var like nyttig nå som en generasjon senere, for å sikre at jeg fortsatt ikke skulle ende opp lykkelig med C,
+Jeg hadde nådd frem til kvinnen jeg burde giftet meg med 25 år tidligere. Nå bodde hun midt i det vakre fjellandskapet innenfor Alicante i Sør-Spania. Hadde jeg ikke vært selvdestruktiv, hadde vi vært gift og lykkelig. C hadde ikke visst at jeg elsket henne, fordi jeg en gang for 30 år siden på en måte slik at hun skulle høre det, sa at jeg bare hadde elsket tre kvinner hele livet og hun var ikke på listen. Listen besto av Ina, Panela og Karoline. Det var nok fordi hun ikke lå på listen over kvinner jeg hadde elsket, hun innimellom, gjennom årenes løp, ubevisst forsøkt å komme på listen og aldri gav meg opp. Kvinner liker utfordringer, jeg var den som glapp unna.
+Løgnen den gang var like nyttig nå som en generasjon senere, for å sikre at jeg fortsatt ikke skulle ende opp lykkelig, justerte
 #### p. 32
-justerte jeg ingenting. Besøk i vakre områder rundt Alicante og turer med hunden hennes ble av og til avbrutt av arbeid med nasjonale strategier for et direktorat, kanskje skulle jeg roe meg ned og overleve allikevel, kanskje kunne sjelen min leges nok til at frykt og fornuft sikret min overlevelse med et gradvis forbedret liv helt frem til pensjonsalder.
-Dilemmaet som ligger i at man ikke vil seg selv godt og så ender med å skade andre for å skade seg selv, var aldri tydeligere enn med C. Når man ender med å være avhengig av hverandre for lykke, kan det gå begge veier.
-Hun trengte føle seg ønsket. Fikk alt det andre, men ikke det.
+jeg ingenting. Besøk i vakre områder rundt Alicante og turer med hunden ble av og til avbrutt av arbeid med nasjonale strategier for et direktorat, kanskje skulle jeg roe meg ned og overleve allikevel, kanskje kunne sjelen leges nok til at frykt og fornuft sikret overlevelse med gradvis forbedret liv helt frem til pensjonsalder.
+Dilemmaet i å ikke ville seg selv godt; og skade andre for å skade seg selv, var aldri tydeligere enn med C. Når man ender med å være avhengig av hverandre for lykke, kan det gå begge veier.
+Hun trengte føle seg ønsket. Fikk alt det andre, ikke det.
 Umulig for de som aldri har opplevd begge sider; arr fra barndommen. Har du aldri følt deg elsket kan du ikke få andre til å ha det godt.
-I livet som var, henger personen jeg var igjen. Jeg kan aldri.
+I livet som var, henger personen igjen.
+Jeg skal aldri.
 #### p. 33
 ### Samboere i 20-årene
 🎵 [Zombi; The Cranberries](https://aigap.no/mz)
-Hun var 22 år, jeg 24, vi hadde sovet i samme seng noen måneder. Dama vekket meg voldsomt. “Du snakket om Ina i søvne!", sa hun.  Slitsomt.
+Hun var 22 år, jeg 24, vi hadde sovet i samme seng noen måneder. Dama vekket meg voldsomt. “Du snakket om Ina i søvne!", sa hun. Slitsomt.
 Omtåket forsøkte jeg forstå, gav opp og falt tilbake i søvn.
-Neste natt sa jeg mer... "Ina! Gå bort! Kjæresten, hvor er Kjæresten?" Løgnen virket. Vi tok helgetur i Paris, hun skrev dikt på hotellrommet.Fordi jeg gjorde en innsats, eller fordi hun trodde jeg faktisk snakket i søvne denne gangen også.
+Neste natt sa jeg mer... "Ina! Gå bort! Kjæresten, hvor er Kjæresten?" Løgnen virket. Vi tok helgetur i Paris, hun skrev dikt på hotellrommet. Fordi jeg gjorde en innsats, eller fordi hun trodde jeg faktisk snakket i søvne denne gangen også.
 To uker etter var det slutt. Jeg kunne ikke leve med den jeg var i ferd med å bli, hverken drømmende eller våken!
 Forelska i en annen. Ikke voksen enda.
 #### p. 34
 ### Tidligere sommerfester
 🎵 [Memories; David Guetta](https://aigap.no/mmem)
-Vi satt seks timer og snakket på et hipt Grünerløkkasted og klarte ikke å drikke opp en flaske champagne, vi hadde alt for mye å snakke om. Men det ble med den kvelden, vi møttes aldri igjen.
+Vi satt seks timer og snakket på hipt Grünerløkkasted og klarte ikke å drikke opp en flaske champagne. Hadde alt for mye å snakke om. Men det ble med den kvelden, vi møttes aldri igjen.
 #### p. 35
 Natten var enda ung og ting eskalerte,
 det valget skulle jeg virkelig overdrive senere.
@@ -194,7 +196,9 @@ Først senere skjønner jeg hva hun mener. Fallet var begynnelsen. Ikke slutten.
 #### p. 43
 ### Kvinner og døden
 🎵 [O Mio Babbino Caro; Maria Callas](https://aigap.no/mombc)
-Denne boken er om kvinner og døden. Hva har kvinner med døden å gjøre? Begge deler har med livet å gjøre. På et gitt tidspunkt er en kvinne det viktigste i livet til en mann og liv kan ikke finnes uten død. Selv om kvinnen kan representere det motsatte av død, gir begge mening eller plass til liv.
+Boken er om kvinner og døden. Hva har kvinner med døden å gjøre? Begge har med livet å gjøre.
+På et gitt tidspunkt er en kvinne det viktigste i livet til en mann og liv kan ikke finnes uten død.
+Kvinnen representerer det motsatte av død. Begge gir mening og plass til liv.
 #### p. 44
 ### Oppvask
 🎵 [Road to Nowhere; Talking Heads](https://aigap.no/mrtn)
