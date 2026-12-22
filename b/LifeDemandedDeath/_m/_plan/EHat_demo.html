@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LOD Concentric Zoom (Z-3..Z19)</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      height: 100%;
+      background: #0d0f13;
+      color: #e6e9ef;
+      font-family: system-ui, -apple-system, sans-serif;
+      overflow: hidden;
+    }
+    .app {
+      display: grid;
+      grid-template-rows: auto 1fr;
+      height: 100%;
+    }
+    .bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      padding: 8px 10px;
+      background: #151922;
+      border-bottom: 1px solid #262c3a;
+    }
+    button {
+      padding: 4px 7px;
+      background: #1e2430;
+      color: #e6e9ef;
+      border: 1px solid #343d52;
+      border-radius: 4px;
+      font-size: 11px;
+      cursor: pointer;
+    }
+    button.active {
+      background: #e6e9ef;
+      color: #0d0f13;
+      border-color: #e6e9ef;
+      font-weight: 600;
+    }
+    .zoom-ctrl {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-left: 6px;
+      font-size: 12px;
+      color: #b4bdce;
+    }
+    .stage {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #090b0e;
+    }
+    .layer {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+      user-select: none;
+      max-width: none;
+      max-height: none;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .layer.current {
+      border-color: rgba(120, 180, 255, 0.9);
+      box-shadow: 0 0 0 1px rgba(120, 180, 255, 0.4);
+    }
+    .hud {
+      position: fixed;
+      left: 12px;
+      bottom: 12px;
+      padding: 7px 11px;
+      background: rgba(15, 19, 28, 0.9);
+      border: 1px solid #2b3344;
+      border-radius: 4px;
+      font-size: 12px;
+      color: #cfd6e4;
+      pointer-events: none;
+      line-height: 1.4;
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <div class="bar" id="bar">
+      <label class="zoom-ctrl">
+        Zoom
+        <input id="zoomSlider" type="range" min="0.25" max="16" step="0.05" value="1" />
+        <span id="zoomReadout">1.00x</span>
+      </label>
+      <label class="zoom-ctrl">
+        Mode
+        <select id="modeSelect">
+          <option value="sqrt" selected>√Area (table-scaled)</option>
+          <option value="step">Nested step (debug index)</option>
+        </select>
+      </label>
+      <label class="zoom-ctrl">
+        <input id="showParents" type="checkbox" />
+        Show parents
+      </label>
+      <button id="resetBtn" type="button">Reset</button>
+    </div>
+    <div class="stage" id="stage"></div>
+  </div>
+  <div class="hud" id="hud"></div>
+
+  <script>
+    const LEVELS = [
+      { z: -3, id: "Z-3", file: "000pea.png", areaCm2: 1 },
+      { z: -2, id: "Z-2", file: "001coin.png", areaCm2: 16 },
+      { z: -1, id: "Z-1", file: "002Hand.png", areaCm2: 260 },
+      { z: 0,  id: "Z0",  file: "003screen.png", areaCm2: 2000 },
+      { z: 1,  id: "Z1",  file: "004guitar.png", areaCm2: 1e4 },
+      { z: 2,  id: "Z2",  file: "005minimorris.png", areaCm2: 9e4 },
+      { z: 3,  id: "Z3",  file: "006parkingarea.png", areaCm2: 6.4e5 },
+      { z: 4,  id: "Z4",  file: "007parkinghouseroof.png", areaCm2: 4e6 },
+      { z: 5,  id: "Z5",  file: "008apartmentblock.png", areaCm2: 2.5e7 },
+      { z: 6,  id: "Z6",  file: "009cityblock.png", areaCm2: 2e8 },
+      { z: 7,  id: "Z7",  file: "010cityblock.png", areaCm2: 1.6e9 },
+      { z: 8,  id: "Z8",  file: "011towncentre.png", areaCm2: 1e10 },
+      { z: 9,  id: "Z9",  file: "012town.png", areaCm2: 6.25e10 },
+      { z: 10, id: "Z10", file: "013smallisland.png", areaCm2: 4.4e11 },
+      { z: 11, id: "Z11", file: "014coastline.png", areaCm2: 3.24e12 },
+      { z: 12, id: "Z12", file: "015county.png", areaCm2: 2.2e13 },
+      { z: 13, id: "Z13", file: "016province.png", areaCm2: 1.44e14 },
+      { z: 14, id: "Z14", file: "017region.png", areaCm2: 1.02e15 },
+      { z: 15, id: "Z15", file: "018subcontinent.png", areaCm2: 7.2e15 },
+      { z: 16, id: "Z16", file: "019continent.png", areaCm2: 4.9e16 },
+      { z: 17, id: "Z17", file: "020hemisphere.png", areaCm2: 3.6e17 },
+      { z: 18, id: "Z18", file: "021globe.png", areaCm2: 2.25e18 },
+      { z: 19, id: "Z19", file: "022stretched.png", areaCm2: 1.6e19 }
+    ];
+
+    const byZ = new Map(LEVELS.map(l => [l.z, l]));
+    const params = new URLSearchParams(location.search);
+
+    const bar = document.getElementById("bar");
+    const stage = document.getElementById("stage");
+    const zoomSlider = document.getElementById("zoomSlider");
+    const zoomReadout = document.getElementById("zoomReadout");
+    const modeSelect = document.getElementById("modeSelect");
+    const showParents = document.getElementById("showParents");
+    const resetBtn = document.getElementById("resetBtn");
+    const hud = document.getElementById("hud");
+
+    const initialZ = Number(params.get("z"));
+    let activeZ = byZ.has(initialZ) ? initialZ : 13;
+    let zoom = 1;
+
+    if (params.get("mode") === "step" || params.get("mode") === "sqrt") {
+      modeSelect.value = params.get("mode");
+    }
+
+    const btnMap = new Map();
+    const imgMap = new Map();
+
+    for (const lvl of LEVELS) {
+      const img = document.createElement("img");
+      img.className = "layer";
+      img.src = "/i/"+lvl.file;
+      img.alt = lvl.id;
+      img.loading = "eager";
+      stage.appendChild(img);
+      imgMap.set(lvl.z, img);
+
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.textContent = lvl.id;
+      btn.onclick = () => {
+        activeZ = lvl.z;
+        render();
+      };
+      bar.insertBefore(btn, zoomSlider.parentElement);
+      btnMap.set(lvl.z, btn);
+    }
+
+    function formatArea(areaCm2) {
+      if (areaCm2 < 1e4) return `${areaCm2.toLocaleString()} cm²`;
+      const m2 = areaCm2 / 1e4;
+      if (m2 < 1e6) return `${m2.toLocaleString(undefined, { maximumFractionDigits: 2 })} m²`;
+      const km2 = m2 / 1e6;
+      return `${km2.toLocaleString(undefined, { maximumFractionDigits: 2 })} km²`;
+    }
+
+    function superTag(z) {
+      if (z < 6) return "sub-super";
+      const s = z - 1;
+      return `s${s} (div/mod 6: ${Math.floor(s / 6)}/${s % 6})`;
+    }
+
+    function layerSizePx(lvl, basePx) {
+      const current = byZ.get(activeZ);
+      if (modeSelect.value === "step") {
+        const delta = lvl.z - activeZ;
+        return basePx * Math.pow(0.58, -delta) * zoom;
+      }
+      const linearRatio = Math.sqrt(lvl.areaCm2 / current.areaCm2);
+      return basePx * linearRatio * zoom;
+    }
+
+    function render() {
+      btnMap.forEach((btn, z) => btn.classList.toggle("active", z === activeZ));
+      zoomReadout.textContent = zoom.toFixed(2) + "x";
+
+      const current = byZ.get(activeZ);
+      const basePx = Math.min(stage.clientWidth, stage.clientHeight) * 0.72;
+      const minVisiblePx = 24;
+      const maxVisiblePx = Math.max(stage.clientWidth, stage.clientHeight) * 4;
+      let shown = 0;
+
+      for (const lvl of LEVELS) {
+        const img = imgMap.get(lvl.z);
+        if (!showParents.checked && lvl.z > activeZ) {
+          img.style.display = "none";
+          continue;
+        }
+        const size = layerSizePx(lvl, basePx);
+        if (size < minVisiblePx || size > maxVisiblePx) {
+          img.style.display = "none";
+          continue;
+        }
+        shown++;
+        img.style.display = "block";
+        img.style.width = size + "px";
+        img.style.height = size + "px";
+        img.style.objectFit = "contain";
+        img.style.opacity = lvl.z > activeZ ? "0.28" : "1";
+        img.style.zIndex = String(200 - lvl.z);
+        img.classList.toggle("current", lvl.z === activeZ);
+      }
+
+      const next = byZ.get(activeZ + 1);
+      const stepFactor = next ? Math.sqrt(next.areaCm2 / current.areaCm2).toFixed(2) + "x linear" : "top";
+
+      hud.innerHTML =
+        `<strong>${current.id}</strong> (${current.file}) · est. ${formatArea(current.areaCm2)} · ` +
+        `mode: <strong>${modeSelect.value}</strong> · ${superTag(current.z)} · next: ${stepFactor} · ${shown} layers`;
+    }
+
+    stage.addEventListener("wheel", (e) => {
+      e.preventDefault();
+      const factor = e.deltaY < 0 ? 1.15 : 1 / 1.15;
+      zoom = Math.min(16, Math.max(0.25, zoom * factor));
+      zoomSlider.value = String(zoom);
+      render();
+    }, { passive: false });
+
+    zoomSlider.addEventListener("input", () => {
+      zoom = parseFloat(zoomSlider.value);
+      render();
+    });
+
+    modeSelect.addEventListener("change", render);
+    showParents.addEventListener("change", render);
+    resetBtn.addEventListener("click", () => {
+      zoom = 1;
+      zoomSlider.value = "1";
+      render();
+    });
+    window.addEventListener("resize", render);
+
+    render();
+  </script>
+</body>
+</html>
