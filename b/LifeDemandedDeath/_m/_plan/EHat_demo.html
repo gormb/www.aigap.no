@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>LOD Concentric Zoom (Z-3..Z19)</title>
   <style>
-    html, body { margin: 0; height: 100%; overflow: hidden; }
+    html, body { margin: 0; height: 100%; overflow: hidden; touch-action: none; overscroll-behavior: none; }
     .app { display: grid; grid-template-rows: auto 1fr; height: 100%; }
     .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; padding: 8px 10px; }
     .stage { position: relative; width: 100%; height: 100%; overflow: hidden; touch-action: none; }
@@ -277,12 +277,20 @@
 
     stage.addEventListener("wheel", (e) => {
       e.preventDefault();
-      const factor = e.deltaY < 0 ? 1.15 : 1 / 1.15;
-      zoom = Math.min(MAX_ZOOM, Math.max(0.25, zoom * factor));
-      render();
+      // Wheel is a zoom gesture too: drive the Actual zoom (fraction) slider; zoomSlider only follows indirectly.
+      const deltaLog = e.deltaY * Math.log10(1.0015); // ~16% per mouse notch, smooth for trackpads
+      setActualLog(parseFloat(fractionSlider.value) + deltaLog);
     }, { passive: false });
 
-    // Touch pinch zoom (iPhone / iPad): continuous scaling relative to the active LOD, like the wheel.
+    // Touch pinch zoom (iPhone / iPad): literally drives the fraction zoomer (Actual zoom slider)
+    // by setting its value and firing the same input event as dragging it.
+    function setActualLog(logCm) {
+      const min = parseFloat(fractionSlider.min), max = parseFloat(fractionSlider.max);
+      fractionSlider.value = String(Math.min(max, Math.max(min, logCm)));
+      fractionSlider.dispatchEvent(new Event("input", { bubbles: true }));
+    }
+
+    // Pointer Events path (modern iOS Safari / Android Chrome)
     const touchPointers = new Map();
     let pinch = null;
 
@@ -298,32 +306,72 @@
       touchPointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
       try { stage.setPointerCapture(e.pointerId); } catch (_) {}
       if (touchPointers.size === 2) {
-        pinch = { dist: pinchDistance(), zoom };
+        pinch = { dist: pinchDistance(), log: parseFloat(fractionSlider.value) };
       }
     });
     stage.addEventListener("pointermove", (e) => {
       if (!touchPointers.has(e.pointerId)) return;
       touchPointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
       if (!pinch || touchPointers.size < 2 || pinch.dist <= 0) return;
-      const dist = pinchDistance();
-      zoom = Math.min(MAX_ZOOM, Math.max(0.25, pinch.zoom * (dist / pinch.dist)));
-      render();
+      const ratio = pinchDistance() / pinch.dist; // fingers apart = zoom in = smaller real-world extent
+      if (ratio > 0) setActualLog(pinch.log - Math.log10(ratio));
     });
     function endTouch(e) {
       if (!touchPointers.has(e.pointerId)) return;
       touchPointers.delete(e.pointerId);
       try { stage.releasePointerCapture(e.pointerId); } catch (_) {}
       if (touchPointers.size === 2) {
-        pinch = { dist: pinchDistance(), zoom };
+        pinch = { dist: pinchDistance(), log: parseFloat(fractionSlider.value) };
       } else if (touchPointers.size < 2) {
         pinch = null;
       }
     }
     stage.addEventListener("pointerup", endTouch);
     stage.addEventListener("pointercancel", endTouch);
-    // iOS Safari page pinch
-    stage.addEventListener("gesturestart", (e) => e.preventDefault());
-    stage.addEventListener("gesturechange", (e) => e.preventDefault());
+
+    // Touch Events + Safari Gesture Events path (older iOS Safari fires these instead of pointer moves)
+    function touchDistance(touches) {
+      return Math.hypot(touches[0].clientX - touches[1].clientX, touches[0].clientY - touches[1].clientY);
+    }
+    let touchPinch = null;
+    stage.addEventListener("touchstart", (e) => {
+      if (e.touches.length === 2) {
+        touchPinch = { dist: touchDistance(e.touches), log: parseFloat(fractionSlider.value) };
+      } else if (e.touches.length !== 2) {
+        touchPinch = null;
+      }
+    }, { passive: true });
+    stage.addEventListener("touchmove", (e) => {
+      if (e.touches.length < 2 || !touchPinch || touchPinch.dist <= 0) return;
+      e.preventDefault();
+      const ratio = touchDistance(e.touches) / touchPinch.dist;
+      if (ratio > 0) setActualLog(touchPinch.log - Math.log10(ratio));
+    }, { passive: false });
+    function endTouchPinch(e) {
+      if (e.touches.length === 2) {
+        touchPinch = { dist: touchDistance(e.touches), log: parseFloat(fractionSlider.value) };
+      } else {
+        touchPinch = null;
+      }
+    }
+    stage.addEventListener("touchend", endTouchPinch);
+    stage.addEventListener("touchcancel", endTouchPinch);
+
+    let gestureLog = null;
+    stage.addEventListener("gesturestart", (e) => {
+      e.preventDefault();
+      gestureLog = parseFloat(fractionSlider.value);
+    });
+    stage.addEventListener("gesturechange", (e) => {
+      e.preventDefault();
+      if (gestureLog === null) return;
+      const scale = e.scale > 0 ? e.scale : 1;
+      setActualLog(gestureLog - Math.log10(scale));
+    });
+    stage.addEventListener("gestureend", (e) => {
+      e.preventDefault();
+      gestureLog = null;
+    });
 
     zoomSlider.addEventListener("input", () => {
       zoom = parseFloat(zoomSlider.value);
@@ -358,7 +406,7 @@
       const min = parseFloat(fractionSlider.min), max = parseFloat(fractionSlider.max);
       const v = Math.min(max, Math.max(min, actualDrag.value + (e.clientX - actualDrag.x) * perPx));
       fractionSlider.value = String(v);
-      applyActual(v);
+      fractionSlider.dispatchEvent(new Event("input", { bubbles: true }));
     });
     function endActualDrag(e) {
       if (!actualDrag || e.pointerId !== actualDrag.id) return;
