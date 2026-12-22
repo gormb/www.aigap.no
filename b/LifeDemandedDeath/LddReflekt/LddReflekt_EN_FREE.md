@@ -189,11 +189,10 @@ Not the end.
 #### p. 43
 ### Don't Want To
 🎵 [Born to Run; Bruce Springsteen](https://aigap.no/mbtr)
-I kept the after-party going until 05:30 in the morning, with two friends and a woman of many talents.
+I kept the after-party going until 05:30 in the morning, with two friends and a woman of many talents. We had been at a karaoke night with a private room; she loves Bruce Springsteen and many other artists I grew up with. I was loud and rude.
 "Hey, shall we get married?" I had opened the evening by saying.
-Jokingly. I didn't want to.
-Was I completely without passion or desire for naked physical closeness?
-Yes.
+Jokingly. It had an increasing effect as the evening wore on. I didn't want to.
+Bad dancing at the after-party with a former champion in ballroom dancing. Embarrassing affair. When I suggested she should lead, she jovially hit me in the chest right on two newly broken ribs… "Yep, there's the fracture," I said. She sat back invitingly in the chair next to me and received little attention. Was I completely without passion or desire for naked physical closeness? Yes.
 #### p. 44
 ### Prison with open door
 🎵 [Crockets Theme; Jan Hammer](https://aigap.no/mct)
@@ -312,26 +311,18 @@ G manages a nursery in her father's friend's nursery chain. Her assistant solves
 G has had many suitors, but loves her best friend and will never part from him.
 #### p. 69
 ### Ordinary Nervous
-🎵 [Dirty Laundry; Don Henley](https://aigap.no/mdl)
+🎵 [Fanfare for the common man; Emerson Lake and Palmer](https://aigap.no/mffcm)
 "Fanfare for the Common Man" plays at the local bar.
 "Can you watch my bag and jacket? Don't think anyone will take them, but I want someone to keep an eye on them," he says, a nice guy without any visible need to mark himself. He has sat down on the chair where there is least chance of being in anyone's way. "I've lived in Grünerløkka for nine years, before that in Bærum," he says.
 When he was thirteen, a classmate got to go to Oslo alone; thankfully mom sent a report of concern to the municipality, unfortunately without result. He himself had traveled alone out of the local area, in his car, when he was 22. Two years before dad bought his apartment.
 "Have to run." He puts on his clothes. "Going to work tomorrow.
 Work with IT shell and quantum security for an insurance company."
 #### p. 70
-Rebirth without death losing identity without losing self find new life not pretend old never existed
-Discover one can live on as another Not about coming back to life one had
-#### p. 71
-Thank you Jorunn Greiff Solli and Gro Dahle for Thank you Harald Ellefsen necessary   writing course. for clothes that gave comfort, and SPECTRAVIDEO 328 which gave career
-Thanks to she who was there when I began to live.
-Anew.
-Thanks to grandparents for love I gave the next generation
-#### p. 72
 ### Helping others
 🎵 [Man in the Mirror; Michael Jackson](https://aigap.no/mmitm)
 "Why do you see the speck that is in your brother's eye, but do not notice the log that is in your own eye?" (Luke 6:41) I thought this was the entire expression. We remember the problems and not the solutions that follow? I have gone through the Children's Bible in Norwegian and the King James version in English audiobook. I don't remember everything; maybe I only remember fragments to take out of context. Even though the whole context is there.
 The verse goes: "Why do you see the speck that is in your brother's eye, but do not notice the log that is in your own eye? How can you say to your brother, 'Brother, let me take the speck out of your eye,' when you yourself do not see the log that is in your own eye? You hypocrite! First take the log out of your own eye, and then you will see clearly to take the speck out of your brother's eye." (Luke 6:41-42) The verse is obviously meant to help, not to judge. "Put on your own oxygen mask first, then help the person next to you."
-#### p. 73
+#### p. 71
 ### Change
 🎵 [Alpha Beta Gaga; Air](https://aigap.no/mabg)
 Will, ability, and security. What is enough? Habits trump will.
@@ -340,7 +331,7 @@ Both become happy by doing each other good, but do we want to be happy? "Don't l
 "Why don't you yell at me?" she said disappointed the day after. "If you don't stand up for yourself, you will never be able to stand up for me."
 "Don't take my side." I couldn't be bothered and went home.
 I walked in the forest wondering if people have similar or different emotions. "We create as many problems as we have strength to handle."
-#### p. 74
+#### p. 72
 I said it to an owner of a consulting firm. "We create as many problems as we have strength to handle," he replied, "Yes, you maybe." Whether it was reflective or an attack, I don't know; the leader was competition-oriented and reflective, but rarely at the same time.
 The woman said, "Don't love me!" and prejudiced as I was in believing that what we didn't get as children makes it so much more painful to receive as adults, I took it seriously.
 The contrast in my goodness and love is an indirect attack on those who brought her into the world. An attack on those she, in the life we have, has loved the highest. "Don't look at me! Why don't you yell at me?"
@@ -348,22 +339,22 @@ Attention and forgiveness became attacks on father and mother. She had forgiven 
 Sometimes it's okay to focus on what you can control; the IT manager said he had bad experience with too-smart IT people, unless they made themselves stupid and acted before they thought.
 Time to tidy up. Fifteen minutes every day between the shower and the front door.
 Go!
-#### p. 75
+#### p. 73
 ### Aftermath
 🎵 [Life is People; Bill Fay](https://aigap.no/mlip)
 I don't catch everything that happens around me. Thankfully. Before I began writing, I thought I caught more than others. Now I suspect I register less. The calm in letting go of control. That is my meditation, better than meditation.
 I see people meet, function, and not. There is just as much to register about me as about them. My behavior shows just as much life as others'!
 Music makes the world hang together for a moment. Then the connection lets go. The unpredictable finds its way back. Chaos stimulates my thoughts to renew. Everything continues, with or without me.
 But now I am part of it more than one who observes. Thank you,-
-#### p. 76
+#### p. 74
 ## The Book's Method
 Music, meta and ending
-#### p. 77
+#### p. 75
 ### Meta for book, music, and more
 🎵 [Bitter Sweet Symphony; The Verve](https://aigap.no/mbss)
 🎵 [Spotify Playlist](https://aigap.no/mlist)
 Background music can give atmosphere to the text; associated music can give depth and new content. An example from film and TV series is the show Miami Vice. Jan Hammer, responsible for the music, saw the music as the third lead actor in addition to Ricardo and Tubbs. Filmmakers both before and after have had the same attitude. In this book, the music of each chapter is an expression of feelings when the chapter was written.
-#### p. 78
+#### p. 76
 ### Music as emotional carrier
 🎵 [Revolutionary Etude; Chopin](https://aigap.no/mre)
 Words for emotions are difficult; we think largely through language.
