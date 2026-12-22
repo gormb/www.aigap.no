@@ -25,14 +25,15 @@ Tolkning er leserens privilegium, for hva jeg vet kan du foretrekke den siste.
 Ungen gråter. Far kjefter. Mor liker den maskuline stemmen til far når han kjefter. Hun savner sin pappas kjeft.
 “Anja! ikke gå bort dit. Aaaanjaaa! vær forsiktig, du vet at stikkontakter er farlig. Anja, skal du ha mat? Anja, hvis du ikke tar på votter fryser du på hendene, husker du at du har fryst på hendene før?”. Usammenhengende dyp farsstemme.
 Ungen på tre småsipper som om hun har fått for lite mat eller søvn. “Vil ikke, gråter hun”, det er stemning som gjør vondt.
-Ikke sult eller frost. Mor føler seg trygg. Fars strenge stemme, og denne nervøse stemningen minner om barndom og pappaen hun savner bunnløst. Pappa ble igjen i Brasil, vil ikke til Majorstua. Norske far til hennes barn minner om hennes søramerikansk. Nervøs angstbiter. Verden er ikke et trygt sted.
+Ikke sult eller frost. Mor føler seg trygg. Fars strenge stemme, og denne nervøse stemningen minner om barndom og pappaen hun savner bunnløst. Pappa ble igjen i Brasil, vil ikke til Majorstua. Norske far til hennes barn minner om hennes søramerikanske. Nervøs angstbiter. Verden er ikke trygt sted.
 #### p. 6
 Saksbehandleren er deprimert. IT sikkerhet kjefter. Sjefen liker den maskuline stemmen til IT når han kjefter. Hun savner kjeften fra militæret.
 “Anja! lengre passord. Aaaanjaaa! ikke skriv ned passordet, du vet at adgangskortet kan. misbrukes. Anja, skal du ha egen portalside? Anja, hvis du ikke låser skjermen kommer jeg og latterliggjør deg, husker du at du har blitt mobbet før?”.
 Usammenhengende bølle.
-Saksbehandleren er delvis sykemeldt. Som om jobben er for vanskelig eller arbeidsmengden for stor. “Vil ikke, gråter hun”, det stemning som gjør vondt. Ikke vanskelighetsgrad. Ikke for mye jobb. Lederen føler seg trygg. IT-sikkerhets strenge stemme og denne nervøse stemningen. Minner om befalsskolen som lederen savner bunnløst. Militærkarrieren var ikke forenlig med familie, vil ikke til Majorstua.
+Saksbehandleren er delvis sykemeldt. Som om jobben er for vanskelig eller arbeidsmengden for stor. “Vil ikke, gråter hun”, det er stemningen som gjør vondt. Ikke vanskelighetsgraden.
+Ikke for mye jobb. Lederen føler seg trygg. IT-sikkerhets strenge stemme og den nervøse stemningen. Minner om befalsskolen som lederen savner bunnløst. Militærkarrieren var ikke forenlig med familie, vil ikke til Majorstua.
 IT-kulturen minner om kommandanten. Nervøs angstbiter.
-Verden er ikke et trygt sted.
+Verden er ikke trygt sted.
 #### p. 7
 ### Personlig, menneske, sann & virkelig
 🎵 [Who Are You; The Who](https://aigap.no/mway)
@@ -49,7 +50,7 @@ Jeg ga deg kjærlighet for så å ta den bort flere ganger. Det gjorde deg trygg
 Takk.
 Da du var 14 år valgte du en egen vei i livet, drevet av nysgjerrighet på bekostning av menneskelige relasjoner.
 #### p. 9
-Av og til møter jeg folk som sier du tenker for mye. Håper det er greit for dem at du tar det som et kompliment, tanker er liv, og du lever er godt og vakkert.
+Av og til møter jeg folk som sier du tenker for mye. Håper det er greit for dem at du tar det som et kompliment, tanker er liv, og du lever, Det er vakkert.
 For mange er verden et skummelt uforståelig sted, derfor blir relasjoner stedfortreder for vurderinger. Vi legger tilliten i andre folks meninger uten å tenke selv. Slik sikrer vi også relasjoner med dem, vi nærer deres selvtillit og egenverd.
 Du valgte en annen vei, stilte spørsmål ved alt samtidig som du hørte på de andre. Ikke alle tilgir slikt.
 En karakter i Douglas Adams bøker kalte hjemmet sitt: “The Outside of the Asylum”, for verden der ute hadde blitt sprø.
@@ -223,7 +224,8 @@ Skyld, rett og sår
 🎵 [Hurt; Johnny Cash](https://aigap.no/mhjc)
 Det er ingen konsekvens av å lene seg for langt ut av vinduet.
 Før man faller. Da er man ikke forberedt.
-De heldige lever hånd i hånd med skjebnen der tid og frykt er irrelevant. Hjernen er bedre rustet til nytenking, hver gang man kommer ut i andre enden, men den er mer nummen for fare.
+De heldige lever hånd i hånd med skjebnen der tid og frykt er irrelevant. Hver gang man kommer levende ut i andre enden, er hjernen bedre rustet til nytenking. Men man blir nummen.
+Tillvendt fare.
 Jeg skulle falle. Hadde lent meg ut av vinduet lenge, nå var det ikke spørsmål om dårlig handling, bare tilfeldigheter over tid.
 “Tilbake fra Alicante, ja” sa M, jeg kjente på at jeg hadde overlevd bare fysisk, nummen og likeglad. “Fornuften forlatt deg enda?” sa hun, “ja i den grad at livet er noe annet” tenkte jeg, et gjenopplevd traume skulle være det siste lille dyttet.
 #### p. 37
@@ -238,7 +240,8 @@ mistanke om at forbudt MC-klubb er engasjert for å gi dem fysisk tilbakemelding
 Hvis systemet ikke fungerer.
 Pedofili- og voldtekstdømte blir banket opp i fengsel, både her til lands og, som jeg lærte som meddommer, i den tredje verden.
 Mange i fengsel kommer fra elendighet, mye elendighet er skapt av barnemisbruk. Enkel logikk. Ingen liker barne- og kvinnemisbrukere, ikke en gang hjelpeapparatet kan like dem, ikke en gang de selv. De vet de fortjener bank.
-Den tiltalte ble frikjent. M hadde aldri innrømmet at drap hadde vært bedre, hun jobbet med lov og rett og var uforandret i ansiktet. Vi dro på stedet med plastpalmer. M, dama hennes og jeg. Jeg drakk whisky, kjørte som en tulling og våknet på akutten etter å fløyet over sykkelen. Nedtellingen var endelig ferdig. Selvutslettelsen var ikke uønsket, men ikke uvelkommen
+Den tiltalte ble frikjent. M hadde aldri innrømmet at drap hadde vært bedre, hun jobbet med lov og rett og var uforandret i ansiktet. Vi dro på stedet med plastpalmer. M, dama hennes og jeg. Jeg drakk whisky, kjørte som en tulling og våknet på akutten etter å fløyet over sykkelen.
+Nedtellingen var endelig ferdig. Selvutslettelsen var ikke uønsket, men ikke uvelkommen
 #### p. 39
 ### Misbruk og sår (Alternativ)
 🎵 [Knockin' on Heaven's Door; Bob Dylan](https://aigap.no/mkohd)
@@ -281,9 +284,8 @@ Fritt fall, men jeg reiste meg.
 🎵 [Born to Run; Bruce Springsteen](https://aigap.no/mbtr)
 Jeg holdt på nachspiel fram til klokken 0530 om morgenen, med to venner og en kvinne av mange talenter. Vi hadde vært på karaokenatt med privatrom, hun elsker Bruce Springsteen og mange andre artister jeg har vokst opp med. Jeg var høylytt og uhøflig.
 “Hei skal vi gifte oss?” hadde jeg åpnet kvelden med å si.
-Spøkende. Det gav økende effekt utover kvelden. Jeg ville ikke.
-Dårlig dans på nachspiel med en tidligere mester i selskapsdans.
-Pinlig affære. Da jeg  foreslo at hun skulle føre slo hun meg jovialt i brystkassen rett på to nybrukkne ribbein… “Jepp, der er bruddet”, sa jeg. Hun satte seg bakoverlent innbydende i stolen ved siden meg og fikk lite oppmerksomhet. Var jeg helt uten lidenskap eller ønske om naken fysisk nærhet? ja.
+Spøkende. Det gav økende effekt utover kvelden.  Jeg ville ikke.
+Dårlig dans på nachspiel med en tidligere mester i selskapsdans. Pinlig affære. Da jeg  foreslo at hun skulle føre slo hun meg jovialt i brystkassen rett på to nybrukkne ribbein… “Jepp, der er bruddet”, sa jeg. Hun satte seg bakoverlent innbydende i stolen ved siden meg og fikk lite oppmerksomhet. Var jeg helt uten lidenskap eller ønske om naken fysisk nærhet? ja.
 #### p. 44
 ### Fengsel med åpen dør
 🎵 [Crockets Theme; Jan Hammer](https://aigap.no/mct)
@@ -372,16 +374,16 @@ Ringer jeg om to timer, er hun død? Nei håp også om høsten.
 #### p. 57
 ### Takk for to normale år
 🎵 [Praise You; Fatboy Slim](https://aigap.no/mpy)
-Jeg var trygg hos henne, mens kropp og sjel leget seg, men plutselig var det over. Hva som gjorde at det slutt vet jeg like lite om som hvordan forholdet begynte, men jeg trenger ikke vite noe av det. Hun er et av mine topp tre forhold gjennom livet, og skal huskes slik. Vi fikk ikke barn, men en liten hund jeg savner bunnløst.
-Selv om jeg ikke savner kvinnen like mye som hunden var kvinnen hele verden for meg frem til hun en dag ikke ville være det lengre. Jeg lærte at jeg fortsatt er i stand til å elske på den tradisjonelle måten jeg idealiserer. Tårene jeg feller er av takknemlighet.
-Jeg var trygg. Kropp og sjel leget seg, deretter var det slutt.
-Hva som gjorde det slutt vet jeg ikke, takk for tiden vi fikk.
+Jeg var trygg hos henne mens kropp og sjel leget seg- Plutselig var det over.
+Hva som gjorde det slutt vet jeg like lite som hvordan vi begynte. Jeg trenger ikke vite noe av det. Ett av mine topp tre forhold så langt i livet skal huskes slik. Vi fikk ikke barn, men en liten hund jeg savner bunnløst.
+Selv om jeg ikke savner kvinnen like mye som hunden var kvinnen hele verden for meg frem til hun en dag ikke ville være det. Jeg lærte at jeg fortsatt er i stand til å elske på den tradisjonelle måten jeg idealiserer. Tårene jeg feller er av takknemlighet.
+Trygg base. Kropp og sjel leget seg, plutselig var det slutt.
 #### p. 58
-Det vi hadde mellom oss hadde virket for meg, og ikke henne.
-Mine fødselsdager ble plutselig feiret og ikke ignorert, det motsatte skjedde gradvis med henne, forholdet som for meg var perfekt champagneglass som knuste, var for henne et fengsel hun fant veien ut av.
-Personligheten som lå mellom oss to tok jeg med meg, og håper det for henne var en utvikling hun kunne ta med seg, og at hun finner noe av det hun er ute etter.
-Et knust champageglass kan settes sammen igjen, men knuste glass kan aldri bli hva de var.
-Takk, jeg vil deg godt.
+Det vi hadde mellom oss virket for meg. Ikke henne. Mine fødselsdager likte jeg plutselig å feire, det motsatte skjedde henne.
+Forholdet for meg perfekt champagneglass som knuste, var for henne et fengsel hun fant veien ut av.
+Hun ble mindre, jeg større,
+Personligheten mellom oss tok jeg med meg, håper hun finner det hun selv trenger. Knust champageglass kan settes sammen igjen, men knuste glass blir aldri hva de var. Jeg nyter det gode minnet, det er nok.
+Takk for tiden vi fikk.
 #### p. 59
 ### Normal vinter
 🎵 [All Around Me; Luna Orbit](https://aigap.no/maam)
@@ -444,28 +446,19 @@ G leder gartneri i fars venns gartnerkjede. Hennes assistent løser alt unntatt 
 G har hatt mange beilere, men elsker sin bestevenn og vil aldri skilles fra ham.
 #### p. 69
 ### Vanlig nervøs
-🎵 [Dirty Laundry; Don Henley](https://aigap.no/mdl)
+🎵 [Fanfare for the common man; Emerson Lake and Palmer](https://aigap.no/mffcm)
 “Fanfare for the common man” spiller på den lokale baren.
 “Kan di passe vesken og jakken min? tror ikke noen tar den, men vil noen skal passe på”, sier han, hyggelig fyr uten synlig markeringsbehov. Han har satt seg på stolen der det er minst sjanse for å være i veien for noen. “Jeg har bodd på løkka ni år, før det i Bærum” sier han.
-Da han var tretten fikk en i klassen dra til Oslo alene, heldigvis sendte mamma bekymringsmelding til kommunen, desverre uten resultat. Selv hadde han reiste alene ut av nærmiljøet, i bilen sin , da han var 22 år. To år før far kjøpte leiligheten hans.
+Da han var tretten fikk en i klassen dra til Oslo alene, heldigvis sendte mamma bekymringsmelding til kommunen, dessverre uten resultat. Selv hadde han reist alene ut av nærmiljøet, i bilen sin , da han var 22 år. To år før far kjøpte leiligheten hans.
 “Må stikke”. Han kler på seg. “Skal på jobben i morgen.
 Jobber med IT skall- og kvantesikring for forsikringsselskap”.
 #### p. 70
-Gjenfødelse uten død miste identitet uten å miste meg selv finne nytt liv ikke late som gamle aldri eksisterte
-Oppdage man kan leve videre som annen Ikke om å komme tilbake til liv man hadde
-#### p. 71
-Takk til Harald Ellefsen
-nødvendig   skrivekurs for bekledning som gav varme, samt SPECTRAVIDEO 328 som gav arbeidsliv
-var der da jeg begynte å leve.
-På nytt.
-kjærlighet jeg gav videre til neste generasjon
-#### p. 72
 ### Hjelpe andre
 🎵 [Man in the Mirror; Michael Jackson](https://aigap.no/mmitm)
 "Hvorfor ser du flisen i din brors øye, men bjelken i ditt eget øye legger du ikke merke til?" (Lukas 6:41) Jeg trodde det var hele uttrykket. Vi husker problemene og ikke løsningene som følger med? Barnas bibel på norsk og King James versjon på engelsk lydbok har jeg gått gjennom.
 Husker ikke alt, kanskje bare huskes bruddstykker til å ta ut av sammenheng. Selv om hele sammenhengen står der.
 Verset går: "Hvorfor ser du flisen i din brors øye, men bjelken i ditt eget øye legger du ikke merke til? Hvordan kan du si til din bror: ‘Bror, la meg ta flisen ut av øyet ditt!’ når du ikke ser bjelken i ditt eget øye? Din hykler! Ta først bjelken ut av ditt eget øye! Da vil du se klart nok til å ta flisen ut av øyet til din bror". (Lukas 6:41-42) Verset er ment å kunne hjelpe, ikke dømme. "Ta på oksygenmasken din først, deretter hjelp sidemannen"
-#### p. 73
+#### p. 71
 ### Endring
 🎵 [Alpha Beta Gaga; Air](https://aigap.no/mabg)
 Vilje, evne og trygghet. Hva er nok? Vaner trumfer vilje.
@@ -475,14 +468,14 @@ Begge blir lykkelig av å gjøre hverandre godt, men ønsker vi lykke? “Ikke s
 “Hvorfor kjefter du ikke på meg?” sa hun skuffet dagen etter.
 “Står du ikke opp for deg selv vil du aldri kunne stå opp for meg”. “Ikke ta mitt parti”, dette gadd jeg ikke, og gikk hjem.
 Jeg gikk i skogen, undret på folks like og forskjellige følelsesliv.
-#### p. 74
+#### p. 72
 “Vi lager så mange problemer vi har styrke til å takle.”. Jeg sa det til en eier av et konsulentfirma. “Vi lager så mange problemer vi har styrke til å takle”, han svarte: “Ja du kanskje”. Om det var reflektert eller et angrep vet jeg ikke, lederen var konkurranseorientert og reflektert, men sjelden samtidig.
 Kvinnen sa “Ikke elsk meg!” og forutinntatt som jeg var i at det vi ikke fikk som barn gjør så ekstra vondt å få som voksen tok jeg det alvorlig. Kontrasten i min godhet og kjærlighet er indirekte angrep på de som satte henne til verden. Et angrep på de hun i livet har elsket høyest. “Ikke se meg! Hvorfor kjefter du ikke på meg?”
 Oppmerksomhet og tilgivelse ble angrep på far og mor. Hun hadde tilgitt dem, men vanene hang igjen. Plutselig bestemte jeg meg for å fokusere på meg selv, ikke all innsikt er viktig. Ta meg sammen.
 Av og til er det greit å fokusere på det man kan kontrollere, En IT-sjef hos en kunde sa han hadde dårlig erfaring med for smarte informatikere, med mindre de gjorde seg dumme og handlet før de tenkte.
 På tide å rydde. Femten minutter hver dag mellom dusjen og utgangsdøra.
 Go!
-#### p. 75
+#### p. 73
 ### Etterklang
 🎵 [Life is People; Bill Fay](https://aigap.no/mlip)
 Jeg får ikke med meg alt som skjer rundtomkring.. Heldigvis.
@@ -490,10 +483,10 @@ Før jeg begynte å skrive trodde jeg at jeg fikk med meg mer enn andre. Nå mis
 Jeg ser folk møtes, fungerer, og ikke. Det er like mye å registrere med meg som dem. Min oppførsel viser like mye liv som andres!
 Musikk får verden til å henge sammen et øyeblikk. Så slipper sammenhengen taket. Det uforutsigbare finner tilbake. Kaos stimulerer til at tankene fornyes. Alt fortsetter, med uten meg.
 Men nå er jeg del av det mer enn en som betrakter. Takk,-
-#### p. 76
+#### p. 74
 ## Bokens metode
 Musikk, meta og avslutning
-#### p. 77
+#### p. 75
 ### Meta for bok, musikk og akser
 🎵 [Bitter Sweet Symphony; The Verve](https://aigap.no/mbss)
 🎵 [Spotify Playlist](https://aigap.no/mlist)
@@ -502,7 +495,7 @@ For en variasjon! Hjernen ble overstimulert av inntrykkene!
 To ytterpunkter for musikkens rolle i historiefortelling er bakgrunnsmusikk og assosiert musikk. Bakgrunnsmusikk kan gi stemning til tekst, assosiert musikk dybde og nytt innhold.
 Et eksempel fra film og serier og TV er serien Miami Vice. Jan Hammer, ansvarlig for musikken, så musikken som den tredje hovedrolleinnehaveren i tillegg til Ricardo og Tubbs.
 Filmskapere har både før og etter hatt samme innstilling. I denne boka er musikken til det enkelte kapittel uttrykk for følelser da kapittelet ble skrevet.
-#### p. 78
+#### p. 76
 ### Musikk som følelsesbærer
 🎵 [Revolutionary Etude; Chopin](https://aigap.no/mre)
 Ord på følelser er vanskelig; Vi tenker i stor grad gjennom språket. Konsepter jeg ikke har ord for er vanskelig å fatte for min analytiske hjerne. Følelser er vanskelig å sette ord på og kommunisere til andre. Musikk er en bærer av følelse mellom folk uten ord, man kan dele en følelse gjennom assosiasjoner til musikk. Det blir det ikke presis kommunikasjon, men presisjon er overvurdert. Derfor oppgir jeg musikk som bærer av følelsen i mange underkapitler og kobler historien mot musikken for å kommunisere følelsestilknytningen på nye måter. “Revolutionsetuden, Chopin” ble laget etter en mislykket revolusjon, ironien er ikke tapt for meg.
