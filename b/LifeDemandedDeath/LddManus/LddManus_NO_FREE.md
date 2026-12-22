@@ -34,7 +34,7 @@ Tove sa noe jeg ikke fikk med meg, stemmen var melodiøs, og kombinert med det v
 “Du kan teksten på alle sangene du har hørt, jeg kan ikke teksten på yndlingsmusikken min en gang” fortsatte jeg. “Er det fordi de små detaljene er så spennende for meg, mens du har fotografisk minne”. Tove ble litt rødere i pannen, minner om krangelen i går.
 Jeg ble gladere og gladere, satte pris på de små særhetene Tove har når hun krangler; pannen hennes ble rødere og rødere og det var en lei rykning ved øyet hennes hun hadde snakket om, men jeg først nå fikk se.
 “Jeg er gift” sa hun. Trodde hun var min. Samma det. Døra smalt igjen, hun var borte. Det tok to minutter før jeg løp ut i gangen og så etter henne.
-Komme seg på veien igjen. Brønnøysund i overmorgen, kan like godt dra nå. Oppvasken var der da jeg kom tilbake til Oslo.
+Komme seg på veien igjen. Brønnøysund i overmorgen, like godt å dra nå. Oppvasken var der da jeg kom tilbake til Oslo.
 #### p. 7
 ## Sommer 26, kurs
 Gro Dahle
