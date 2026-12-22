@@ -8,7 +8,7 @@
     html, body { margin: 0; height: 100%; overflow: hidden; }
     .app { display: grid; grid-template-rows: auto 1fr; height: 100%; }
     .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; padding: 8px 10px; }
-    .stage { position: relative; width: 100%; height: 100%; overflow: hidden; }
+    .stage { position: relative; width: 100%; height: 100%; overflow: hidden; touch-action: none; }
     .layer {
       position: absolute;
       left: 50%;
@@ -16,16 +16,19 @@
       transform: translate(-50%, -50%);
       pointer-events: none;
       user-select: none;
+      transition: opacity 0.18s ease;
     }
+    #fractionSlider { touch-action: none; cursor: ew-resize; }
     .hud { position: fixed; left: 12px; bottom: 12px; pointer-events: none; }
+    .bar button.active, #lod5Btn[aria-pressed="true"] { background: #1f6feb; border-color: #1f6feb; color: #fff; }
   </style>
 </head>
 <body>
   <div class="app">
     <div class="bar" id="bar">
-      <label class="zoom-ctrl">
-        Zoom
-        <input id="zoomSlider" type="range" min="0.25" max="16" step="0.05" value="1" />
+      <label class="zoom-ctrl" title="Relative zoom inside the active LOD">
+        LOD zoom
+        <input id="zoomSlider" type="range" min="0.25" max="16" step="0.01" value="1" />
         <span id="zoomReadout">1.00x</span>
       </label>
       <label class="zoom-ctrl">
@@ -35,10 +38,16 @@
           <option value="step">Nested step (debug index)</option>
         </select>
       </label>
+      <label class="zoom-ctrl" title="Smooth real-world zoom (drag horizontally; hold Shift for faster). Automatically selects and marks the best LOD for the visible extent.">
+        Actual zoom
+        <input id="fractionSlider" type="range" min="-2" max="10" step="0.0001" value="7.079" />
+        <span id="fractionReadout"></span>
+      </label>
       <label class="zoom-ctrl">
         <input id="showParents" type="checkbox" />
         Show parents
       </label>
+      <button id="lod5Btn" type="button" aria-pressed="true" title="Show one level up, current and three down (5 LOD)">5 LOD</button>
       <button id="resetBtn" type="button">Reset</button>
     </div>
     <div class="stage" id="stage"></div>
@@ -82,7 +91,21 @@
     const modeSelect = document.getElementById("modeSelect");
     const showParents = document.getElementById("showParents");
     const resetBtn = document.getElementById("resetBtn");
+    const lod5Btn = document.getElementById("lod5Btn");
+    const fractionSlider = document.getElementById("fractionSlider");
+    const fractionReadout = document.getElementById("fractionReadout");
     const hud = document.getElementById("hud");
+    const LOD_UP = 1;
+    const LOD_DOWN = 3;
+    let lod5 = true;
+
+    const FIT_FRACTION = 1; // current layer exactly fills the smaller stage side at zoom 1
+    const MAX_ZOOM = 1500;
+    // Actual zoom slider works in log10(cm) of the real-world extent across the viewport.
+    const ACTUAL_MIN_CM = 0.01; // 0.1 mm
+    const ACTUAL_MAX_CM = Math.sqrt(LEVELS[LEVELS.length - 1].areaCm2);
+    fractionSlider.min = String(Math.log10(ACTUAL_MIN_CM));
+    fractionSlider.max = String(Math.log10(ACTUAL_MAX_CM));
 
     const initialZ = Number(params.get("z"));
     let activeZ = byZ.has(initialZ) ? initialZ : 13;
@@ -154,6 +177,33 @@
       return `${km2.toLocaleString(undefined, { maximumFractionDigits: 2 })} km²`;
     }
 
+    function formatLength(cm) {
+      const opt = { maximumSignificantDigits: 4 };
+      const mm = cm * 10;
+      if (mm < 1000) return `${mm.toLocaleString(undefined, opt)} mm`;
+      const m = cm / 100;
+      if (m < 1000) return `${m.toLocaleString(undefined, opt)} m`;
+      const km = m / 1000;
+      return `${km.toLocaleString(undefined, opt)} km`;
+    }
+
+    function fractionLabel(f) {
+      if (f >= 0.999) return "full";
+      for (let d = 2; d <= 20; d++) {
+        const n = Math.round(f * d);
+        if (n >= 1 && Math.abs(n / d - f) < 0.005) return `${n}/${d}`;
+      }
+      return `${(f * 100).toFixed(1)}%`;
+    }
+
+    // Finest level whose image still covers the given real-world linear extent.
+    function bestLevelForCm(targetCm) {
+      for (const lvl of LEVELS) {
+        if (Math.sqrt(lvl.areaCm2) >= targetCm * (1 - 1e-9)) return lvl;
+      }
+      return LEVELS[LEVELS.length - 1];
+    }
+
     function superTag(z) {
       if (z < 6) return "sub-super";
       const s = z - 1;
@@ -172,10 +222,19 @@
 
     function render() {
       btnMap.forEach((btn, z) => btn.classList.toggle("active", z === activeZ));
-      zoomReadout.textContent = zoom.toFixed(2) + "x";
 
       const current = byZ.get(activeZ);
-      const basePx = Math.min(stage.clientWidth, stage.clientHeight) * 0.72;
+      const basePx = Math.min(stage.clientWidth, stage.clientHeight) * FIT_FRACTION;
+      const shownFraction = Math.min(1, 1 / (FIT_FRACTION * zoom));
+      const shownCm = Math.sqrt(current.areaCm2) * shownFraction;
+
+      const actualMin = parseFloat(fractionSlider.min), actualMax = parseFloat(fractionSlider.max);
+      fractionSlider.value = String(Math.min(actualMax, Math.max(actualMin, Math.log10(shownCm))));
+      fractionReadout.textContent = `${formatLength(shownCm)} · ${fractionLabel(shownFraction)} of ${current.id}`;
+
+      zoomSlider.max = String(Math.max(16, Math.ceil(zoom)));
+      zoomSlider.value = String(zoom);
+      zoomReadout.textContent = `${zoom.toFixed(2)}x of ${current.id}`;
       const minVisiblePx = 24;
       const maxVisiblePx = Math.max(stage.clientWidth, stage.clientHeight) * 4;
       const levelsDown = 5;
@@ -183,13 +242,17 @@
 
       for (const lvl of LEVELS) {
         const img = imgMap.get(lvl.z);
-        if (!showParents.checked && lvl.z > activeZ) {
+        if (lod5 && (lvl.z > activeZ + LOD_UP || lvl.z < activeZ - LOD_DOWN)) {
+          img.style.display = "none";
+          continue;
+        }
+        if (!lod5 && !showParents.checked && lvl.z > activeZ) {
           img.style.display = "none";
           continue;
         }
         const size = layerSizePx(lvl, basePx);
         const belowDetailLimit = lvl.z < activeZ - levelsDown;
-        if ((belowDetailLimit && size < minVisiblePx) || size > maxVisiblePx) {
+        if (!lod5 && ((belowDetailLimit && size < minVisiblePx) || size > maxVisiblePx)) {
           img.style.display = "none";
           continue;
         }
@@ -207,27 +270,114 @@
 
       hud.innerHTML =
         `<strong>${current.id}</strong> (${current.file}) · est. ${formatArea(current.areaCm2)} · ` +
-        `mode: <strong>${modeSelect.value}</strong> · ${superTag(current.z)} · next: ${stepFactor} · ${shown} layers`;
+        `mode: <strong>${modeSelect.value}</strong> · ${superTag(current.z)} · next: ${stepFactor} · ` +
+        `${lod5 ? "5 LOD: Z" + Math.max(LEVELS[0].z, activeZ - LOD_DOWN) + "–Z" + Math.min(LEVELS[LEVELS.length - 1].z, activeZ + LOD_UP) : "full"} · ${shown} layers · ` +
+        `visible: ${formatLength(shownCm)} · LOD zoom: ${zoom.toFixed(2)}x`;
     }
 
     stage.addEventListener("wheel", (e) => {
       e.preventDefault();
       const factor = e.deltaY < 0 ? 1.15 : 1 / 1.15;
-      zoom = Math.min(16, Math.max(0.25, zoom * factor));
-      zoomSlider.value = String(zoom);
+      zoom = Math.min(MAX_ZOOM, Math.max(0.25, zoom * factor));
       render();
     }, { passive: false });
+
+    // Touch pinch zoom (iPhone / iPad): continuous scaling relative to the active LOD, like the wheel.
+    const touchPointers = new Map();
+    let pinch = null;
+
+    function pinchDistance() {
+      const pts = [...touchPointers.values()];
+      if (pts.length < 2) return 0;
+      return Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+    }
+
+    stage.addEventListener("pointerdown", (e) => {
+      if (e.pointerType !== "touch") return;
+      e.preventDefault();
+      touchPointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      try { stage.setPointerCapture(e.pointerId); } catch (_) {}
+      if (touchPointers.size === 2) {
+        pinch = { dist: pinchDistance(), zoom };
+      }
+    });
+    stage.addEventListener("pointermove", (e) => {
+      if (!touchPointers.has(e.pointerId)) return;
+      touchPointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (!pinch || touchPointers.size < 2 || pinch.dist <= 0) return;
+      const dist = pinchDistance();
+      zoom = Math.min(MAX_ZOOM, Math.max(0.25, pinch.zoom * (dist / pinch.dist)));
+      render();
+    });
+    function endTouch(e) {
+      if (!touchPointers.has(e.pointerId)) return;
+      touchPointers.delete(e.pointerId);
+      try { stage.releasePointerCapture(e.pointerId); } catch (_) {}
+      if (touchPointers.size === 2) {
+        pinch = { dist: pinchDistance(), zoom };
+      } else if (touchPointers.size < 2) {
+        pinch = null;
+      }
+    }
+    stage.addEventListener("pointerup", endTouch);
+    stage.addEventListener("pointercancel", endTouch);
+    // iOS Safari page pinch
+    stage.addEventListener("gesturestart", (e) => e.preventDefault());
+    stage.addEventListener("gesturechange", (e) => e.preventDefault());
 
     zoomSlider.addEventListener("input", () => {
       zoom = parseFloat(zoomSlider.value);
       render();
     });
 
+    function applyActual(logCm) {
+      const actualCm = Math.pow(10, logCm);
+      const best = bestLevelForCm(actualCm);
+      activeZ = best.z;
+      zoom = Math.min(MAX_ZOOM, Math.max(0.25, Math.sqrt(best.areaCm2) / (FIT_FRACTION * actualCm)));
+      render();
+    }
+
+    fractionSlider.addEventListener("input", () => {
+      applyActual(parseFloat(fractionSlider.value));
+    });
+
+    // Native range thumbs move in whole pixels, which would step a ~12-decade log scale
+    // by ~20% per pixel. Drag with sub-pixel X deltas instead.
+    let actualDrag = null;
+    fractionSlider.addEventListener("pointerdown", (e) => {
+      if (e.pointerType === "mouse" && e.button !== 0) return;
+      e.preventDefault();
+      fractionSlider.focus();
+      fractionSlider.setPointerCapture(e.pointerId);
+      actualDrag = { id: e.pointerId, x: e.clientX, value: parseFloat(fractionSlider.value) };
+    });
+    fractionSlider.addEventListener("pointermove", (e) => {
+      if (!actualDrag || e.pointerId !== actualDrag.id) return;
+      const perPx = e.shiftKey ? 0.03 : 0.006; // log10(cm) per pixel: ~1.4% zoom per pixel
+      const min = parseFloat(fractionSlider.min), max = parseFloat(fractionSlider.max);
+      const v = Math.min(max, Math.max(min, actualDrag.value + (e.clientX - actualDrag.x) * perPx));
+      fractionSlider.value = String(v);
+      applyActual(v);
+    });
+    function endActualDrag(e) {
+      if (!actualDrag || e.pointerId !== actualDrag.id) return;
+      actualDrag = null;
+      try { fractionSlider.releasePointerCapture(e.pointerId); } catch (_) {}
+    }
+    fractionSlider.addEventListener("pointerup", endActualDrag);
+    fractionSlider.addEventListener("pointercancel", endActualDrag);
+    fractionSlider.addEventListener("dragstart", (e) => e.preventDefault());
+
     modeSelect.addEventListener("change", render);
     showParents.addEventListener("change", render);
+    lod5Btn.addEventListener("click", () => {
+      lod5 = !lod5;
+      lod5Btn.setAttribute("aria-pressed", String(lod5));
+      render();
+    });
     resetBtn.addEventListener("click", () => {
       zoom = 1;
-      zoomSlider.value = "1";
       render();
     });
     window.addEventListener("resize", render);
