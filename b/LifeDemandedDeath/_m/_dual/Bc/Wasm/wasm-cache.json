@@ -1,8 +1,8 @@
 [
   {"url": "Engine/Config/StagedBuild_LifeDemandDeath.ini", "size": 3, "sha1": "57218c316b6921e2cd61027a2387edc31a2d9471", "br": 0},
   {"url": "Engine/Content/Renderer/TessellationTable.bin", "size": 259568, "sha1": "3a3402ca2d3531ab8352c818ea1181288bd78c72", "br": 100032},
-  {"url": "LifeDemandDeath/Binaries/Wasm/LifeDemandDeath-Wasm-Shipping.js", "size": 278096, "sha1": "7682ef1c87b815948dfa081c4933684e3e0bd93a", "br": 55387},
-  {"url": "LifeDemandDeath/Binaries/Wasm/LifeDemandDeath-Wasm-Shipping.wasm", "size": 136107275, "sha1": "76fdd212af8f46e32169f2e3a5a59be47caffc6b", "br": 25055062, "code": "1d3c74f485c7e3e588bd5e1568aac3a9ac8b8f59"},
+  {"url": "LifeDemandDeath/Binaries/Wasm/LifeDemandDeath-Wasm-Shipping.js", "size": 278096, "sha1": "3e8facb0b6dcf1a3cde316dac557a0c3be165a23", "br": 55305},
+  {"url": "LifeDemandDeath/Binaries/Wasm/LifeDemandDeath-Wasm-Shipping.wasm", "size": 136110376, "sha1": "bd46460c963fb885502a9337af6011ad44a34884", "br": 25039269, "code": "794adc454eda605169b52955c1aa01e9b9ce84d0"},
   {"url": "LifeDemandDeath/Content/Paks/ASTC/pakchunk0-Wasm_ASTC.pak", "size": 4603327, "sha1": "7bf094ff7c554c03a724d5f1181b6603f8ab6b40", "br": 0, "set": "astc"},
   {"url": "LifeDemandDeath/Content/Paks/ASTC/pakchunk0-Wasm_ASTC.ucas", "size": 727728, "sha1": "13682f745b3d6f8237e19d43c2868e7bf8fadb3d", "br": 0, "set": "astc"},
   {"url": "LifeDemandDeath/Content/Paks/ASTC/pakchunk0-Wasm_ASTC.utoc", "size": 9303, "sha1": "c674334f4649d420c1e6a8acd1d5d22d2d0b7a85", "br": 4816, "set": "astc"},

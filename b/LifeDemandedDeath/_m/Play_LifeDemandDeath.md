@@ -75,6 +75,12 @@ Using the MCP toolsets (list/describe the available tools first and use those, n
 - `Build_LifeDemandDeath_Clean.cmd` deletes only generated outputs; `_dual` is recreated by the build script before cooking so reruns never reuse old stages.
 - Prereqs already checked: `C:\emsdk` is 6.0.10, `EMSDK`/`WASM_EMSDK_ROOT` set, `C:\UE_5.9\Engine\Build\BatchFiles\RunUAT.bat` exists.
 
+## Touch navigation (always visible)
+- `Source/LifeDemandDeath/LddTouchControls.*` (`ULddTouchControlsSubsystem`, a `UWorldSubsystem`) adds the shipped touch UI `/Game/Input/Touch/UI_TouchSimple` to the viewport in every game world (PIE, Standalone, WASM/iPhone). The template's `BP_FirstPersonPlayerController` only creates it when `GetPlatformName()` is `IOS`/`Android`, and a Wasm build reports `Wasm`, so phones in the browser got no joysticks.
+- Left thumbstick moves, right thumbstick looks, jump button jumps; the widget talks to `BP_FirstPersonCharacter` through `BPI_TouchInterface` as the template intended. If the template's own path already created the widget, the subsystem leaves it alone (no duplicate).
+- Wasm touch arrives as touch events (`WasmApplication.cpp` `OnTouch` → `OnTouchStarted/Moved/Ended`), so only the Wasm binary + cook/publish need rebuilding; no page change.
+- Rebuild: `Build.bat LifeDemandDeath Wasm Shipping`, then `BuildCookRun ... -skipbuild -cook ...` for BC and ASTC, patch, merge and `publish_wasm.ps1`. `-skipbuild` is needed when the Editor target cannot be built because Live Coding is active in an open editor.
+
 ## Step 2 — Build once and run locally
 1. Run `Build_LifeDemandDeath_Clean.cmd`.
 2. Run `Build_LifeDemandDeath.cmd` (full clean build; BC cook ~10 min, ASTC cook ~8 min, merge ~8 min).
