@@ -1472,9 +1472,15 @@ trener klokken 22 for …
 Shannon og Sydney Just like heaven, The Cure
 trener klokken 23 for …
 #### p. 220
+### Intellektu astrolog
+🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
+🎵 [Spotify Playlist](https://aigap.no/mlist)
+“Barnets magiske tankegang har overlevet i henne” sa hun.
+Noen hadde diskutert tankemodeller bygget på stjernetegn og egne erfaringer med fortreffeligheten til folk født i skorpionens tegn og dere nyskapende aura.
+#### p. 221
 Gjenfødelse uten død miste identitet uten å miste meg selv finne nytt liv ikke late som gamle aldri eksisterte
 Oppdage man kan leve videre som annen Ikke om å komme tilbake til liv man hadde
-#### p. 221
+#### p. 222
 Takk til Harald Ellefsen
 nødvendig   skrivekurs for bekledning som gav varme, samt SPECTRAVIDEO 328 som gav arbeidsliv
 var der da jeg begynte å leve.
