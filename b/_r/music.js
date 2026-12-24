@@ -86,7 +86,7 @@ const music={
         if(!u)return u;
         const map=await music.Load(),k=music.Key(u);
         if(!k)return u;
-        const r=map[k]||u;
+        const r=map[k]||music.Redir?.[k.toLowerCase()]||u;
         console.log('[music] resolve',{key:k,resolved:r,found:r!==u});
         return r;
     }
@@ -146,17 +146,16 @@ const music={
         if(!toc){ // page note: the same on-page frame as "other media"; click again to close
             if(f.dataset.where==='page'&&f.style.display!=='none'&&f.dataset.kind==='music'&&f.dataset.mk===key){music.Stop();return;}
             music.Stop();
-            const url=await music.Url(u),embed=sp.Embed(url),ok=embed.includes('open.spotify.com/embed/');
-            const g=music.Show(e,'music',key,ok?embed:'about:blank',url);
-            if(!ok){g.style.border='0.2vw solid #c00';g.title='Music unavailable';}
+            const url=await music.Url(u),spotify=/^https:\/\/open\.spotify\.com\//i.test(url),src=spotify?sp.Embed(url):url;
+            music.Show(e,'music',key,src,url);
             music.Btn();return;
         }
         music.Stop();
-        const url=await music.Url(u),embed=sp.Embed(url);
+        const url=await music.Url(u),spotify=/^https:\/\/open\.spotify\.com\//i.test(url);
         f.className='spotify-inline';f.dataset.u=url;f.dataset.kind='music';f.dataset.mk=key;f.dataset.where='toc';
         e.style.setProperty('visibility','hidden','important');e.setAttribute('data-mplay','');
-        f.src=embed.includes('open.spotify.com/embed/')?embed:'about:blank';
-        if(f.src==='about:blank'){f.style.border='0.2vw solid #c00';f.title='Music unavailable';}else{f.style.border='0';f.title='';}
+        f.src=spotify?sp.Embed(url):url;
+        f.style.border='0';f.title='';
         f.style.display='block';document.getElementById('_spCollapse').style.display='block';
         music.Anchor();music.Btn();
     }
@@ -297,6 +296,12 @@ const music={
         });
     }
 };
+
+// Unreal Wasm bridge (?music=/i/mod.m4a): the game calls window.uePlay(url,vol)/window.ueStop() through LddMusicBridge.cpp
+const ueAudio=new Audio;let ueOn=0;const ueTry=()=>ueAudio.play().catch(()=>{});
+window.uePlay=(u,vol=1)=>{ueOn=1;ueAudio.src=u;ueAudio.volume=vol;ueTry();};
+window.ueStop=()=>{ueOn=0;ueAudio.pause();ueAudio.currentTime=0;};
+for(const t of ['pointerdown','keydown','touchend'])addEventListener(t,()=>ueOn&&ueAudio.paused&&ueTry(),true);
 
 window.music=music;
 export {music,sp,jz,fma};

@@ -30,6 +30,14 @@ if (-not (Test-Path -LiteralPath (Join-Path $Archive 'wasm-manifest.json'))) { t
 
 # 1. Local runnable stage: Play_LifeDemandDeath.bat serves this folder on localhost:8980.
 Mirror $Archive $Local
+# The page's template loads ../../_r/music.js (window.uePlay/ueStop): at the site that is b/_r/music.js, at the local root /_r/music.js.
+$musicjs = Join-Path $PSScriptRoot '..\_r\music.js'
+if (Test-Path -LiteralPath $musicjs) {
+    $ldd = Join-Path $Local '_r'
+    New-Item -ItemType Directory -Force -Path $ldd | Out-Null
+    Copy-Item -LiteralPath $musicjs -Destination (Join-Path $ldd 'music.js') -Force
+    Say "local stage: _r/music.js"
+}
 
 # 2. GitHub Pages stage: same files, without the raw >100 MB wasm modules.
 Mirror $Archive $Site
