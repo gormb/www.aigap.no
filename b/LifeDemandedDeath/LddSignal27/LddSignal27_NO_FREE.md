@@ -19,35 +19,13 @@ Hvis jeg for eksempel sier “MC-hjelmen sprakk, ikke som i film, men i et sanse
 Følelsen min er uansett sann og hverken underrapportert eller dramatisert. Om folk har trodd de bevitnet en dødsulykke, eller en bagatell er deres historie. For meg kan det bli utelatt eller oppblåst. Blir leseren provosert gir det plass til tolkning.
 Første kapitler er lest høyt mange ganger, neste delt med andre, etterhvert er teksten ren selvsnakk ufiltrert refleksjon.
 #### p. 5
-### MC til Middelhavet og en flamme
-🎵 [Wanted Dead or Alive; Bon Jovi](https://aigap.no/mwdoa)
-Tung MC. Det er desember 2022 og sesongen er slutt. Om det var trygt å kjøre eller ikke, vurderte jeg basert på om værmeldingen hadde vist kuldegrader i løpet av natten, nå var det ikke trygt lenger. Kjører man på is med tung mc glipper forhjulet og man deiser umiddelbart rett i bakken uten muligheter for å påvirke. Det var slik jeg hadde ødelagt min første Ducati og knust min første hjelm.
-Jeg fant fram et europakart og så etter hvor jeg kunne oppleve varmegrader fra desember til mars. Italia sto høyt på listen.
-"It's all the same, only the names will change". Jeg så på kartet; Middelhavet så bra ut, Italia, Spania, kanskje Marokko eller Tyrkia. Landet var uviktig, det som var viktig var flukten
-#### p. 6
-fra et Norge med isolasjon, kuldegrader og stillstand.
-Drivkraften var urokkelig. Alt er det samme, byer, mennesker og verdisyn. Det finnes mange forskjellige navn på friheten jeg søkte.
-#### p. 7
-#### p. 8
-"I'm wanted dead or alive". Med gjennomsnittshastigheten på 170 km/t levde jeg i et konstant grenseland mellom fengsel,
-#### p. 9
-galskap eller min egen dødsulykke. Jeg skammer meg fortsatt over det på grunn av barna mine, men adrenalin og endorfiner kokte: Villig til å betale den høyeste prisen for min nye frihet, jeg hadde rømt fra en langsom stille, gråaktig død i et byråkrati overfylt av saksbehandlere på strategisk nivå. Det var som jeg lærte i militærets oppklaringstjeneste, min plikt som fange var å rømme. Jeg følte meg ettersøkt, død eller levende.
-#### p. 10
-#### p. 11
-#### p. 12
-#### p. 13
-#### p. 14
-#### p. 15
-for henne og en note i margen for meg, alle rundt meg hadde blitt tilskuere til mitt dødsrituale på veien, tiden uten toppfart ble kortere for hver dag. Jeg var i live, og skulle være lykkelig ved Middelhavet i ukevis.
-Men vettet hadde sluppet taket.
-#### p. 16
 ### Det gamle finnes ikke mer
 🎵 [Ohne Dich; Rammstein](https://aigap.no/mod)
 Lyden av glassplate som knuses. Pulveriseres. Det er lyden av mc-hjelm som ødelegges mot bakken. Hvis du har hjelmen på hodet når den går i stykker. Hjelmer som har gått i bakken må kastes, men folk kan gå videre.
 Verden jeg kjente hadde gått til helvete. Jeg husker øyeblikket jeg forsto det, rett før jeg gikk i koma. Verden gikk ikke til helvete på et øyeblikk, men erkjennelsen kom som et smell som å ødelegge motorsykkelhjelm med hodet først i asfalten.
 Tre av de fire gangene jeg har ødelagt hjelmer husker jeg godt, og alle gangene har satt varige spor. Men erkjennelsen av at verden ikke var den samme smalt hardere enn noen ulykke.
 “Ohne Dich”. En time inne i en samtale med Anna, en altfor ung, og for sin egen lykke for genial, ukrainsk romantisk
-#### p. 17
+#### p. 6
 interesse, delte vi musikkfavoritter. Min utvalgte låt, en sang av Rammstein, handler om tapet av en mor. For meg handler sangen ikke bare om tapet av min egen mor, men er også et følelsesmessig anker for mange ting som for alltid er tapt.
 Uten deg kan jeg ikke eksistere på samme måte.
 Den unge kvinnen jeg daglig snakket med bodde i lånt feriehus i Bordeaux, der hun også tok vare på sin mor.
@@ -55,25 +33,47 @@ Leilighetene familien eide i Kiev hadde ikke lenger noen hele vinduer, de var al
 "Und die Vögel singen nicht mehr". Da jeg møtte henne første gang fant jeg ut at hun var smartere enn meg. En bunnløs kvinne som la merke til at jeg registrerte at hun var et multidimensjonalt vesen. Ikke overfølsom som skandinaviske overbegavede damer, selv om de også er dømt til et liv med mer evner enn lykke.
 Denne kvinnen fra krigsherjede Ukraina var også dømt til liv med råskap døpt av ondskap og smerte. Den underliggende nerdete sårbarheten er den samme hos alle de kvinnene som fikk bok i belønning da de var flinke piker, men de begavede fra krig og elendighet mister livets illusjoner gjennom smerte.
 Fuglen synger ikke mer.
-#### p. 18
+#### p. 7
 "Mit dir bin ich auch allein". Ingenting jeg kunne si endret det faktum at grunnen var borte under hennes føtter. Hjemmet hennes, hennes mors og søsters hjem, og restene av en begavet familie som kom fra Tsjornobyl var rasert. Jeg har ikke gravet i alle de gjemte historiene som må ligge der, de kan sikkert fylle en hyllemeter med bøker.
 Jeg holdt det hemmelig for Anna at jeg drevet av sinne var innstilt på å reise og ta opp våpen i Ukraina. Selv som 20 år for gammel oppklaringsmann så jeg russerne som angripere av hele Europa på det tidspunktet. Men tilfeldighetene gjorde at det var noe annet som nesten tok livet av meg. Anna og jeg nøt hverandres oppmerksomhet, men var allerede alene i delte øyeblikk.
 "Mit dir stehen die Sekunden". Etter å ha invitert Anna til å sitte på motorsykkelen min da hun på jobbreise kom innom Oslo, fant jeg ut jeg kunne bedre. Etter intuitivt å ha merket frykten hun forsøkte å skjule, gav jeg henne heller en annen pause fra livet. Oppmerksomhet og en samtale med en mann som nøt hennes selskap med bobler og blåskjell til sjøbris under solen. Sekundviseren stoppet med henne.
 Etterpå dro vi til stedet for bobler, oppmerksomhet og mer pause fra det harde livet. Da hun strakk på kroppen og tiden egentlig var inne for å kysse henne, lo jeg på en måte som bare
-#### p. 19
+#### p. 8
 kunne forstås som krenkende. Selvødeleggelsen tok over for lidenskapen og bare en time senere kysset jeg henne adjø på pannen som et søsken. Eventyret var slutt og natten på mørke veier ventet. Kveldens klede over verden var kastet.
 Jeg tok telefonen. Anna nøt morgenkaffe på en barnehuske i Bordeaux klokken seks om morgenen en vinterdag i 2022.
 Sør-Frankrike luktet av vin, ost og flukt. Hun satt i morgentåken og passet sin mor, det hadde hun gjort hele livet. Hun vekket meg selskapssyk og ville ha nærhet.
 To uker senere passerte jeg området hun befant seg i 200 km/t. Mot Sydspania. I en normal verden hadde jeg vel giftet meg med en slik kvinne, men verden var allerede i brann.
 "Ohne dich zähl ich die Stunden". Jeg gav opp verden. Det var COVID-epidemi da jeg begynte regelmessig livstruende mørkekjøring med tung motorsykkel. Stort sett med alkohol i blodet. Etter at jeg var meddommer i pedofilisak, ble smerten inne i meg så kraftig at normal frykt og smertegrenser ble ignorert.
 Nattens vakkerhet, overlevelse av livsfare, råskapen og møtet med nattens ville dyr overdøvet den fornuftige redselen. På ingen måte ønsket jeg å utrydde meg selv, derimot satte jeg
-#### p. 20
+#### p. 9
 mer pris på livet for hver overraskende overlevelse. Husnøklene var mistet på en strand på Sørlandet, jeg ville ikke hjem, jeg visste ikke at nedtellingen i timer hadde begynt.
 "Mit dir stehen die Sekunden". I øyeblikk av livsfare, når sekundene står stille, kan man være alene, men ikke ensom.
 Fjerde gang jeg knuste en hjelm mot asfalten kjente jeg hverken smerte eller støy. Først var jeg hyperfokusert på hvordan jeg skulle stoppe, fordi jeg skled i tilstrekkelig høy hastighet med hodet først i veibanen. Deretter, etter å ha stoppet, ringte jeg døtre og deres mor for å fortelle at jeg hadde veltet sykkelen. Til slutt tok jeg meg en hvil mens en veterinær reddet livet mitt.
 Hun brukte blusen til å bremse blødningen nok til at ambulansen fikk kjørt meg til akuttmottaket i tide. Jeg vet det fordi hun fikk igjen penger for blusen sin på forsikringen min.
 Bevisstheten forsvant; med deg står sekundene stille.
 Men jeg har hoppet over noen historier.
+#### p. 10
+### MC til Middelhavet og en flamme
+🎵 [Wanted Dead or Alive; Bon Jovi](https://aigap.no/mwdoa)
+Tung MC. Det er desember 2022 og sesongen er slutt. Om det var trygt å kjøre eller ikke, vurderte jeg basert på om værmeldingen hadde vist kuldegrader i løpet av natten, nå var det ikke trygt lenger. Kjører man på is med tung mc glipper forhjulet og man deiser umiddelbart rett i bakken uten muligheter for å påvirke. Det var slik jeg hadde ødelagt min første Ducati og knust min første hjelm.
+Jeg fant fram et europakart og så etter hvor jeg kunne oppleve varmegrader fra desember til mars. Italia sto høyt på listen.
+"It's all the same, only the names will change". Jeg så på kartet; Middelhavet så bra ut, Italia, Spania, kanskje Marokko eller Tyrkia. Landet var uviktig, det som var viktig var flukten
+#### p. 11
+fra et Norge med isolasjon, kuldegrader og stillstand.
+Drivkraften var urokkelig. Alt er det samme, byer, mennesker og verdisyn. Det finnes mange forskjellige navn på friheten jeg søkte.
+#### p. 12
+#### p. 13
+"I'm wanted dead or alive". Med gjennomsnittshastigheten på 170 km/t levde jeg i et konstant grenseland mellom fengsel,
+#### p. 14
+galskap eller min egen dødsulykke. Jeg skammer meg fortsatt over det på grunn av barna mine, men adrenalin og endorfiner kokte: Villig til å betale den høyeste prisen for min nye frihet, jeg hadde rømt fra en langsom stille, gråaktig død i et byråkrati overfylt av saksbehandlere på strategisk nivå. Det var som jeg lærte i militærets oppklaringstjeneste, min plikt som fange var å rømme. Jeg følte meg ettersøkt, død eller levende.
+#### p. 15
+#### p. 16
+#### p. 17
+#### p. 18
+#### p. 19
+#### p. 20
+for henne og en note i margen for meg, alle rundt meg hadde blitt tilskuere til mitt dødsrituale på veien, tiden uten toppfart ble kortere for hver dag. Jeg var i live, og skulle være lykkelig ved Middelhavet i ukevis.
+Men vettet hadde sluppet taket.
 #### p. 21
 ### 200 km/t og oppover
 🎵 [Battle Without Honor or Humanity; HOTEI](https://aigap.no/mbwhoh)
