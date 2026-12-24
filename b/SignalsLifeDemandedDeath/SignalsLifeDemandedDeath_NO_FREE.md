@@ -159,7 +159,7 @@ Først senere skjønner jeg hva hun mener. Fallet var begynnelsen. Ikke slutten.
 Fritt fall, men jeg reiste meg.
 #### p. 26
 ### 200 km/t og oppover
-🎵 [Battle Without Honor or Humanity; HOTEI](https://aigap.no/mbwhoh)
+🎵 [Battle Without Honor or Humanity; Tomoyasu Hotei](https://aigap.no/mbwhoh)
 På motorsykkel i natten i maksimal hastighet er man synlig og kan høres. Det er en hemmelighet at det er full frigjørende stillhet for den som kjører.
 Kroppen hyperfokuseres, redd utslettelse. Sansene svekkes og inntrykk er borte etter minutters galskap.
 Øredøvende monoton vindstøy som treffer hjelmen er det første som blir borte, etterpå forsvinner refleksjon over bevegelser, svinger, natur, dyr, trafikk og lys. Alt blir rutinebevegelser og handlinger, mønstre og vibrasjoner, detaljene borte for alle sanser.

@@ -323,7 +323,7 @@ Jokingly. It had an increasing effect as the evening wore on. I didn't want to.
 Bad dancing at the after-party with a former champion in ballroom dancing. Embarrassing affair. When I suggested she should lead, she jovially hit me in the chest right on two newly broken ribs… "Yep, there's the fracture," I said. She sat back invitingly in the chair next to me and received little attention. Was I completely without passion or desire for naked physical closeness? Yes.
 #### p. 52
 ### 200 km/h, and beyond
-🎵 [Battle Without Honor or Humanity; HOTEI](https://aigap.no/mbwhoh)
+🎵 [Battle Without Honor or Humanity; Tomoyasu Hotei](https://aigap.no/mbwhoh)
 When riding motorcycle at top speed through night, you are visible and audible. It is a secret that the rider has a state of absolute, liberating silence.
 Your body enters a state of hyperfocus driven by fear of annihilation. Senses dull, impressions leave after minutes of madness.
 Deafening, monotonous roar of wind against your helmet fades first. Next, any conscious reflection on movements, curves, scenery, wildlife, traffic, and lights disappears. Your existence dissolves into routine motions and actions, patterns and vibrations. Details slip away from every sense.

@@ -144,7 +144,7 @@ Not the end.
 Free fall, but I got back up.
 #### p. 26
 ### 200 km/h, and beyond
-🎵 [Battle Without Honor or Humanity; HOTEI](https://aigap.no/mbwhoh)
+🎵 [Battle Without Honor or Humanity; Tomoyasu Hotei](https://aigap.no/mbwhoh)
 When riding motorcycle at top speed through night, you are visible and audible. It is a secret that the rider has a state of absolute, liberating silence.
 Your body enters a state of hyperfocus driven by fear of annihilation. Senses dull, impressions leave after minutes of madness.
 Deafening, monotonous roar of wind against your helmet fades first. Next, any conscious reflection on movements, curves, scenery, wildlife, traffic, and lights disappears. Your existence dissolves into routine motions and actions, patterns and vibrations. Details slip away from every sense.

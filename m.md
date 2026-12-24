@@ -244,7 +244,7 @@ Spøkende. Det gav økende effekt utover kvelden.  Jeg ville ikke.
 Dårlig dans på nachspiel med en tidligere mester i selskapsdans. Pinlig affære. Da jeg  foreslo at hun skulle føre slo hun meg jovialt i brystkassen rett på to nybrukkne ribbein… “Jepp, der er bruddet”, sa jeg. Hun satte seg bakoverlent innbydende i stolen ved siden meg og fikk lite oppmerksomhet. Var jeg helt uten lidenskap eller ønske om naken fysisk nærhet? ja.
 #### p. 52
 ### 200 km/t og oppover
-🎵 [Battle Without Honor or Humanity; HOTEI](https://aigap.no/mbwhoh)
+🎵 [Battle Without Honor or Humanity; Tomoyasu Hotei](https://aigap.no/mbwhoh)
 På motorsykkel i natten i maksimal hastighet er man synlig og kan høres. Det er en hemmelighet at det er full frigjørende stillhet for den som kjører.
 Kroppen hyperfokuseres, redd utslettelse. Sansene svekkes og inntrykk er borte etter minutters galskap.
 Øredøvende monoton vindstøy som treffer hjelmen er det første som blir borte, etterpå forsvinner refleksjon over bevegelser, svinger, natur, dyr, trafikk og lys. Alt blir rutinebevegelser og handlinger, mønstre og vibrasjoner, detaljene borte for alle sanser.
