@@ -2,9 +2,10 @@
 # Signals of Life demand Death
 #### p. 2
 ## Zero Sum
-"Riding my motorcycle from Kiel to Alicante averaging 170 km/h, I could have been arrested all over Europe", I said. The lawyer I had just met over a Whisky chuckled. "No, you should be dead"
+"Riding my motorcycle from Kiel to Alicante averaging 170 km/h, I could have been arrested all over Europe", I said.
+The lawyer I had just met over a Whisky chuckled. "No, you should be dead"
 Maybe so, but I feel nothing anyway, except shame towards my loved ones. Perhaps through Music, I can experience the loss of sanity as sound, time standing still, breakdown and realization.
-Death makes room
+Playlist: https://aigap.no/cdsl Death makes room
 #### p. 3
 ### Zero-Summary
 🎵 [Nothing Compares 2 U; Sinéad O'Connor](https://aigap.no/mncty)
@@ -70,7 +71,7 @@ for her and a note in the margin for myself; everyone around me had become spect
 But my sanity had let go.
 #### p. 21
 ### 200 km/h, and beyond
-🎵 [Battle Without Honor or Humanity; HOTEI](https://aigap.no/mbwhoh)
+🎵 [Battle Without Honor or Humanity; Tomoyasu Hotei](https://aigap.no/mbwhoh)
 When riding motorcycle at top speed through night, you are visible and audible. It is a secret that the rider has a state of absolute, liberating silence.
 Your body enters a state of hyperfocus driven by fear of annihilation. Senses dull, impressions leave after minutes of madness.
 Deafening, monotonous roar of wind against your helmet fades first. Next, any conscious reflection on movements, curves, scenery, wildlife, traffic, and lights disappears. Your existence dissolves into routine motions and actions, patterns and vibrations. Details slip away from every sense.
