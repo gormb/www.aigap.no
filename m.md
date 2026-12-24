@@ -1124,7 +1124,7 @@ trener klokken 22 for …
 Shannon og Sydney Just like heaven, The Cure
 trener klokken 23 for …
 #### p. 220
-### Intellektu astrolog
+### Intellektuell astrolog
 🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
 🎵 [Spotify Playlist](https://aigap.no/mlist)
 #### p. 221
