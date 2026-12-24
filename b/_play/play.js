@@ -733,7 +733,7 @@ const books={
             books.play.render.el.page.addEventListener('input',ev=>{if(ev.target.closest&&ev.target.closest('#page .se')){books.play.seSet(books.play.seRead(),false);}});
             books.play.render.el.page.addEventListener('change',ev=>{if(ev.target.closest&&ev.target.closest('#page .se')){books.play.seSet(books.play.seRead(),true);}});
             books.play.cfg(); // db.js (SUPABASE config + window.db) – one load, shared by probe() and the PIN
-            const musicjs=document.createElement('script');musicjs.type='module';musicjs.src=books.play.root+'_r/music.js?v=11';musicjs.onerror=()=>console.warn('[music.js] could not load in the background');document.head.appendChild(musicjs);
+            const musicjs=document.createElement('script');musicjs.type='module';musicjs.src=books.play.root+'_r/music.js?v=12';musicjs.onerror=()=>console.warn('[music.js] could not load in the background');document.head.appendChild(musicjs);
             setTimeout(()=>books.play.render.blink(document.getElementById('hiId'),3),400);
         }
     }
