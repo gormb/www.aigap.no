@@ -10,7 +10,7 @@ const loadScript=src=>_scripts[src]||(_scripts[src]=new Promise((ok,fail)=>{
     document.head.appendChild(s);
 }));
 
-let cBook={ctx:null,pdf:null,page:null,pn:0,viewport:null,scale:null,view:null,pdfPromise:null,renderTask:null
+let cBook={ctx:null,pdf:null,page:null,pn:0,viewport:null,scale:null,view:null,pdfPromise:null,renderTask:null,_qrUrls:{}
     ,Source:async function(src,render,pageno=cBook.pn) {
         cBook.ctx = cBook.ctx || _cBook.getContext("2d");
         try {
@@ -133,7 +133,8 @@ let cBook={ctx:null,pdf:null,page:null,pn:0,viewport:null,scale:null,view:null,p
     }
     ,QrUrlScrollY:0
     ,QrUrl:async function(deep=false,ht=35,img="../LifeDemandedDeath/LifeDemandedDeathqrmid.png",opt={}) {
-        if (cBook._qrUrl) URL.revokeObjectURL(cBook._qrUrl);
+        const key=deep?'deep':'book';
+        if (cBook._qrUrls[key]) URL.revokeObjectURL(cBook._qrUrls[key]);
         const u = new URL("https://aigap.no/b/_r"); // the reader is at /b/_r (default document) – book= is page-relative (../<mappe>/<mappe>.pdf)
         const qs=k=>u.search=u.search?(u.search+'&'+k):('?'+k);
         if (opt.book!==false) qs('book=' + encodeURIComponent(books.book.src));
@@ -148,10 +149,7 @@ let cBook={ctx:null,pdf:null,page:null,pn:0,viewport:null,scale:null,view:null,p
         const sz = Math.round(ht/100*innerHeight);
         await loadScript('https://unpkg.com/qr-code-styling@1.5.0/lib/qr-code-styling.js');
         const qrcs = new window.QRCodeStyling({width:sz, height:sz, data:u.href, image:img, imageOptions:{margin:8}});
-        if (deep)
-            qrd.src = cBook._qrUrl = URL.createObjectURL(await qrcs.getRawData('png'));
-        else
-            qr.src = cBook._qrUrl = URL.createObjectURL(await qrcs.getRawData('png'));
+        (deep?qrd:qr).src = cBook._qrUrls[key] = URL.createObjectURL(await qrcs.getRawData('png'));
         return u.href;
     }
     ,Export: async function(start, end, lang) {                       // the text lives in the .md sidecar – no page is read from the pdf
