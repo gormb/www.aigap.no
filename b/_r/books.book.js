@@ -95,11 +95,13 @@ const book=window.books.book={
                 ,hAlign:{
                     _:true
                     ,L:l=>{
+                        const changed=book.hAlign._!==l;
                         book.hAlign._=l;
                         nav.memSet('lang', l);
                         nLg.innerText=l?'🇳🇴':'🇬🇧';
                         book.hAlign.Scroll();
                         _dTocList.innerHTML=''; // invalidate TOC cache (rebuilt with new language on open)
+                        if(changed&&_dBook.style.display!=='none')window.music?.Play?.().catch(e=>console.error('[music] Play',e));
                     }
                     ,Load:async()=>{
                         let v=(await nav.memGet('lang', new String(book.hAlign._))=="true") ;

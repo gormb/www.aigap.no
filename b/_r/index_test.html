@@ -202,6 +202,22 @@ const TESTS=[
       return {ok:rows>0, detail:rows+' chapter row(s)'};
     } finally { h.close(); await sleep(120); }
   }
+},
+{
+  id:'toc-random-media-layout',
+  name:'random TOC navigation lays out media while the book is visible',
+  async run(){
+    const h=await openBook({book:BOOK}), heights=[], oldRandom=h.win.Math.random, play=h.win.music.Play;
+    try{
+      await h.win.nav.ShowToc(true);
+      h.win.music.Play=function(){heights.push(h.doc.getElementById('_dPlay').clientHeight);return play.apply(this,arguments);};
+      h.win.Math.random=()=>0;
+      const start=h.win.books.book.pn();
+      await h.win.nav.RandSub();
+      const page=h.win.books.book.pn();
+      return {ok:page!==start&&heights.length>0&&heights.every(x=>x>0),detail:`page ${start} → ${page} · overlay heights ${heights.join(', ')}`};
+    } finally { h.win.Math.random=oldRandom; h.close(); await sleep(120); }
+  }
 }
 ];
 

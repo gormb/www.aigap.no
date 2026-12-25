@@ -10,11 +10,11 @@
         <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
         <meta name="apple-n-web-app-title" content="Liv Krevde Død">
         <meta name="theme-color" content="#000000">
-        <script type="module" src="index.js?v=86"></script>
+        <script type="module" src="index.js?v=87"></script>
         <link rel="stylesheet" href="index.css?v=43">
         <link rel="stylesheet" href="books.map.css?v=9">
         <script src="books.map.js?v=88"></script>
-        <script src="books.book.js?v=9"></script>
+        <script src="books.book.js?v=10"></script>
         <script>
             window.SUPABASE = window.SUPABASE || (typeof SUPABASE !== 'undefined' ? SUPABASE : undefined);
             const uisz=()=>books.book.sz(window.innerWidth,window.innerHeight);
@@ -336,8 +336,8 @@
                     window.music?.Btn?.(); // nMu → most relevant music action
                 }
                 ,TocPage:async n=>{
-                    nav.ShowToc();
-                    nav.Page(n, 0);
+                    await nav.ShowToc(false);
+                    await nav.Page(n, 0);
                 }
                 ,RandSub:async()=>{ // 🎲 → a random sub chapter of the current book (not this page if there is another)
                     const P=books.map.book.model(), cp=books.book.pn();
@@ -347,8 +347,7 @@
                     const other=all.filter(s=>s!==cur), away=other.filter(s=>s.page!==cp);
                     const s=pick(away.length?away:other.length?other:all);
                     if(!s)return;
-                    await nav.Page(s.page, 0);
-                    nav.ShowToc(false);
+                    await nav.TocPage(s.page);
                 }
                 ,Toc:async ()=>{ // the chapter list, read from the .md sidecar that says what is where in the .pdf – never from the pdf's own text
                     await books.map.book.load(books.map.book.file());
@@ -356,7 +355,7 @@
                     _dTocTitle.textContent=P.t||'"Liv Krevde Død"'; nav._tocTitle=_dTocTitle.textContent; // cache title (book picker restores it)
                     await window.music.Load();
                     const resolveSpot=url=>window.music.Now(url);
-                    const row=(n,t,u,isCur,k)=>`<a class="toc-nav${isCur?' cur':''}" href="javascript:nav.Page(${n},0);nav.ShowToc()"><span>${t}</span><i></i></a>`+(u?`<a class="toc-play" id="${k}_${want==='no'?'l':'r'}" data-u="${u}" onclick="window.music.Tgl(this);return false;" href="#">\u266B</a>`:'')+`<a class="toc-num" href="javascript:nav.Page(${n},0);nav.ShowToc()">${n}</a>`;
+                    const row=(n,t,u,isCur,k)=>`<a class="toc-nav${isCur?' cur':''}" href="javascript:nav.TocPage(${n})"><span>${t}</span><i></i></a>`+(u?`<a class="toc-play" id="${k}_${want==='no'?'l':'r'}" data-u="${u}" onclick="window.music.Tgl(this);return false;" href="#">\u266B</a>`:'')+`<a class="toc-num" href="javascript:nav.TocPage(${n})">${n}</a>`;
                     const html='<ul>'+P.chapters.map(c=>{
                         const subs=(c.subs||[]).filter(s=>!(s.t===c.t&&s.page===c.page)); // the heading's own stand-in is not a sub chapter
                         return `<li class="chap" data-p="${c.page}">${row(c.page,c.t,resolveSpot(c.mus),c.page===cur.page,window.music.Key(c.mus))}</li>`+(subs.length?'<ul>'+subs.map(s=>`<li data-p="${s.page}">${row(s.page,s.t,resolveSpot(s.mus),s.page===cur.page,window.music.Key(s.mus))}</li>`).join('')+'</ul>':'');
