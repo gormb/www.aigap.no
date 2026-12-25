@@ -127,15 +127,18 @@ const music={
         f.classList.remove('onpage');
         const b=[...document.querySelectorAll('#_dTocList a.toc-play')].find(a=>a.dataset.u===f.dataset.u);
         if(b)b.closest('li').insertAdjacentElement('afterend',f);
-        f.style.cssText='display:block;width:min(60vw,70vh);height:min(16vw,18.6vh);margin:.4em 0 .5em 1.5em;border:0;border-radius:1vw;';
+        const size=/^https:\/\/open\.spotify\.com\//i.test(f.dataset.u)
+            ?'width:calc(24mm*(100vw/105mm));height:calc(10.4mm*(100vw/105mm));'
+            :'width:calc(35mm*(100vw/105mm));height:calc(10mm*(100vw/105mm));';
+        f.style.cssText='display:block;'+size+'margin:.4em 0 .5em 1.5em;border:0;border-radius:1vw;';
     }
-    ,Pos:(f,el)=>{ // on-page frame follows the button: left/top as CSS % of the page box; size lives in index.css (vw-based)
+    ,Pos:(f,el)=>{ // on-page frame follows the button: left/top as CSS % of the page box; size lives in index.css (page-width virtual units)
         f.style.setProperty('--fx',(Math.min(.5,Math.max(0,parseFloat(el.dataset.x)||.095))*100)+'%');
         f.style.setProperty('--fy',(parseFloat(el.dataset.top)||0)+'%');
     }
-    ,Show:(el,kind,key,src,u)=>{ // shared on-page iframe for music and other media
+    ,Show:(el,kind,key,src,u,compact=false)=>{ // shared on-page iframe for music and other media
         const f=music.Frame(),box=document.getElementById('_dPlay');
-        box.appendChild(f);f.removeAttribute('style');f.className='spotify-inline onpage';
+        box.appendChild(f);f.removeAttribute('style');f.className='spotify-inline onpage'+(kind==='video'?' video-file':compact?' audio-file':'');
         f.dataset.kind=kind;f.dataset.mk=key||'';f.dataset.u=u||'';f.dataset.where='page';
         f.src=src;f.title='';music.Pos(f,el);
         return f;
@@ -147,7 +150,7 @@ const music={
             if(f.dataset.where==='page'&&f.style.display!=='none'&&f.dataset.kind==='music'&&f.dataset.mk===key){music.Stop();return;}
             music.Stop();
             const url=await music.Url(u),spotify=/^https:\/\/open\.spotify\.com\//i.test(url),src=spotify?sp.Embed(url):url;
-            music.Show(e,'music',key,src,url);
+            music.Show(e,'music',key,src,url,!spotify);
             music.Btn();return;
         }
         music.Stop();
@@ -200,9 +203,10 @@ const music={
     ,_spots:null
     ,Play:async function(){
         const b=window.cBook,box=document.getElementById('_dPlay');
+        const clearNotes=()=>box.querySelectorAll('a.play,a.vplay,a.mlink').forEach(a=>a.remove());
         const tok=music._playTok=(music._playTok||0)+1; // only the newest Play may draw
         if(b.view){box.style.width=(window._cBookWrap?_cBookWrap.offsetWidth:b.view.width)+'px'; box.style.left=(window._cBookWrap?_cBookWrap.offsetLeft:0)+'px';}
-        if(!b.page||!b.view||_cBook.style.display=='none'){box.innerHTML='';return;}
+        if(!b.page||!b.view||_cBook.style.display=='none'){clearNotes();return;}
         if(!music._spots||music._spots.pn!==b.pn||music._spots.lg!==books.book.hAlign._){
             const md=await b.data.mdRaw(),list=[];                // the 🎵 lines come from the .md sidecar – never from the pdf
             if(tok!==music._playTok)return;
@@ -247,7 +251,7 @@ const music={
             music._spots={pn:b.pn,lg:books.book.hAlign._,list};
         }
         if(tok!==music._playTok)return;
-        box.innerHTML='';
+        clearNotes();
         if(!music._spots.list.length)return;
         const right=!books.book.hAlign._; // the English copy is the right half
         const top0=_cBook.offsetTop,h=box.clientHeight||1; // % of the overlay – the same relative measure the reader uses elsewhere
