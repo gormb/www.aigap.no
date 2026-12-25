@@ -103,6 +103,12 @@ const music={
         if(c)c.style.display='none';
         music.Btn();
     }
+    ,Park:()=>{
+        const f=document.getElementById('_spPlayer');
+        if(!f||f.dataset.where!=='page')return false;
+        f.dataset.where='parked';f.classList.add('parked');
+        music.Btn();return true;
+    }
     ,Frame:()=>{
         let f=document.getElementById('_spPlayer');
         if(!f){
@@ -132,6 +138,12 @@ const music={
             :'width:calc(35mm*(100vw/105mm));height:calc(10mm*(100vw/105mm));';
         f.style.cssText='display:block;'+size+'margin:.4em 0 .5em 1.5em;border:0;border-radius:1vw;';
     }
+    ,Attach:(el,f)=>{
+        const type=f.dataset.kind==='video'?'video-file':/^https:\/\/open\.spotify\.com\//i.test(f.dataset.u)?'':'audio-file';
+        f.className='spotify-inline onpage'+(type?' '+type:'');
+        f.dataset.where='page';f.dataset.pn=String(books.book.pn());
+        music.Pos(f,el);
+    }
     ,Pos:(f,el)=>{ // on-page frame follows the button: left/top as CSS % of the page box; size lives in index.css (page-width virtual units)
         f.style.setProperty('--fx',(Math.min(.5,Math.max(0,parseFloat(el.dataset.x)||.095))*100)+'%');
         f.style.setProperty('--fy',(parseFloat(el.dataset.top)||0)+'%');
@@ -139,13 +151,16 @@ const music={
     ,Show:(el,kind,key,src,u,compact=false)=>{ // shared on-page iframe for music and other media
         const f=music.Frame(),box=document.getElementById('_dPlay');
         box.appendChild(f);f.removeAttribute('style');f.className='spotify-inline onpage'+(kind==='video'?' video-file':compact?' audio-file':'');
-        f.dataset.kind=kind;f.dataset.mk=key||'';f.dataset.u=u||'';f.dataset.where='page';
+        f.dataset.kind=kind;f.dataset.mk=key||'';f.dataset.u=u||'';f.dataset.where='page';f.dataset.pn=String(books.book.pn());
         f.src=src;f.title='';music.Pos(f,el);
         return f;
     }
     ,Tgl:async e=>{
         const u=e.dataset?.u||e.href||'',toc=!!e.closest('.toc-play'),f=music.Frame();
         const key=e.dataset?.mk||music.Key(u)||'';
+        if(!toc&&f.dataset.where==='parked'&&f.dataset.kind==='music'&&f.dataset.mk===key){
+            music.Attach(e,f);music.Btn();return;
+        }
         if(!toc){ // page note: the same on-page frame as "other media"; click again to close
             if(f.dataset.where==='page'&&f.style.display!=='none'&&f.dataset.kind==='music'&&f.dataset.mk===key){music.Stop();return;}
             music.Stop();
@@ -165,6 +180,9 @@ const music={
     ,Media:el=>{ // "other media": toggles the same on-page frame as the music note
         const v=el&&el.dataset&&el.dataset.v;if(!v)return;
         const f=music.Frame();
+        if(f.dataset.where==='parked'&&f.dataset.kind==='video'&&f.dataset.mk===el.dataset.mk){
+            music.Attach(el,f);music.Btn();return;
+        }
         if(f.dataset.where==='page'&&f.style.display!=='none'&&f.dataset.kind==='video'&&f.dataset.mk===el.dataset.mk){music.Stop();return;}
         music.Stop();music.Show(el,'video',el.dataset.mk||'',music.EmbedVideo(v),'');
     }
@@ -184,7 +202,7 @@ const music={
         }
         if(page&&books.book.pn()!==page)await nav.Page(page,0);
     }
-    ,Playing:()=>{const c=document.getElementById('_spCollapse');return !!(c&&c.style.display!='none');}
+    ,Playing:()=>{const f=document.getElementById('_spPlayer');return !!(f&&f.dataset.where&&f.style.display!='none');}
     ,Link:()=>[...document.querySelectorAll('a.play[id^="m"], a.toc-play[id^="m"]')].find(a=>a.offsetParent!==null&&a.style.visibility!='hidden')||null
     ,Btn:()=>{
         const b=document.getElementById('nMu');if(!b)return false;
@@ -205,6 +223,8 @@ const music={
         const b=window.cBook,box=document.getElementById('_dPlay');
         const clearNotes=()=>box.querySelectorAll('a.play,a.vplay,a.mlink').forEach(a=>a.remove());
         const tok=music._playTok=(music._playTok||0)+1; // only the newest Play may draw
+        const f=document.getElementById('_spPlayer');
+        if(f&&f.dataset.where==='page'&&Number(f.dataset.pn)!==Number(b.pn))music.Park();
         if(b.view){box.style.width=(window._cBookWrap?_cBookWrap.offsetWidth:b.view.width)+'px'; box.style.left=(window._cBookWrap?_cBookWrap.offsetLeft:0)+'px';}
         if(!b.page||!b.view||_cBook.style.display=='none'){clearNotes();return;}
         if(!music._spots||music._spots.pn!==b.pn||music._spots.lg!==books.book.hAlign._){

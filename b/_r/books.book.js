@@ -2,7 +2,7 @@
 window.books=window.books||{};
 const book=window.books.book={
                 s:async(pdf,src,pno=1)=>{
-                    window.music?.Stop();
+                    window.music?.Park();
                     nav.DisButtons();
                     book.pdf=pdf;
                     book.src=src;
