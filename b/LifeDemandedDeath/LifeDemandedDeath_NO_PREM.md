@@ -65,27 +65,28 @@ interesse, delte vi musikkfavoritter. Min utvalgte låt, en sang av Rammstein, h
 Uten deg kan jeg ikke eksistere på samme måte.
 Den unge kvinnen jeg daglig snakket med bodde i lånt feriehus i Bordeaux, der hun også tok vare på sin mor.
 Leilighetene familien eide i Kiev hadde ikke lenger noen hele vinduer, de var alle knust som et resultat av at byen ble bombet. Den flinke piken trengte hele vinduer rundt seg i sin internasjonale mellomlederjobb.
-"Und die Vögel singen nicht mehr". Da jeg møtte henne første gang fant jeg ut at hun var smartere enn meg. En bunnløs kvinne som la merke til at jeg registrerte at hun var et multidimensjonalt vesen. Ikke overfølsom som skandinaviske overbegavede damer, selv om de også er dømt til et liv med mer evner enn lykke.
+Denne fuglen hadde sluttet å synge. Da jeg møtte henne første gang fant jeg ut at hun var smartere enn meg. En bunnløs kvinne som la merke til at jeg registrerte at hun var et multidimensjonalt vesen. Ikke overfølsom som skandinaviske overbegavede damer, selv om de også er dømt til et liv med mer evner enn lykke.
 Denne kvinnen fra krigsherjede Ukraina var også dømt til liv med råskap døpt av ondskap og smerte. Den underliggende nerdete sårbarheten er den samme hos alle de kvinnene som fikk bok i belønning da de var flinke piker, men de begavede fra krig og elendighet mister livets illusjoner gjennom smerte.
 Fuglen synger ikke mer.
 #### p. 11
-"Mit dir bin ich auch allein". Ingenting jeg kunne si endret det faktum at grunnen var borte under hennes føtter. Hjemmet hennes, hennes mors og søsters hjem, og restene av en begavet familie som kom fra Tsjornobyl var rasert. Jeg har ikke gravet i alle de gjemte historiene som må ligge der, de kan sikkert fylle en hyllemeter med bøker.
+Vi var ensomme, særlig mens vi var sammen. Ingenting jeg kunne si endret det faktum at grunnen var borte under hennes føtter. Hjemmet hennes, hennes mors og søsters hjem, og restene av en begavet familie som kom fra Tsjornobyl var rasert. Jeg har ikke gravet i alle de gjemte historiene som må ligge der, de kan sikkert fylle en hyllemeter med bøker.
 Jeg holdt det hemmelig for Anna at jeg drevet av sinne var innstilt på å reise og ta opp våpen i Ukraina. Selv som 20 år for gammel oppklaringsmann så jeg russerne som angripere av hele Europa på det tidspunktet. Men tilfeldighetene gjorde at det var noe annet som nesten tok livet av meg. Anna og jeg nøt hverandres oppmerksomhet, men var allerede alene i delte øyeblikk.
-"Mit dir stehen die Sekunden". Etter å ha invitert Anna til å sitte på motorsykkelen min da hun på jobbreise kom innom Oslo, fant jeg ut jeg kunne bedre. Etter intuitivt å ha merket frykten hun forsøkte å skjule, gav jeg henne heller en annen pause fra livet. Oppmerksomhet og en samtale med en mann som nøt hennes selskap med bobler og blåskjell til sjøbris under solen. Sekundviseren stoppet med henne.
+Du fikk tiden til å stoppe. Etter å ha invitert Anna til å sitte på motorsykkelen min da hun på jobbreise kom innom Oslo, fant jeg ut jeg kunne bedre. Etter intuitivt å ha merket frykten hun forsøkte å skjule, gav jeg henne heller en annen pause fra livet.
+Oppmerksomhet og en samtale med en mann som nøt hennes selskap med bobler og blåskjell til sjøbris under solen.
+Sekundviseren stoppet med henne.
 Etterpå dro vi til stedet for bobler, oppmerksomhet og mer pause fra det harde livet. Da hun strakk på kroppen og tiden egentlig var inne for å kysse henne, lo jeg på en måte som bare
 #### p. 12
 kunne forstås som krenkende. Selvødeleggelsen tok over for lidenskapen og bare en time senere kysset jeg henne adjø på pannen som et søsken. Eventyret var slutt og natten på mørke veier ventet. Kveldens klede over verden var kastet.
 Jeg tok telefonen. Anna nøt morgenkaffe på en barnehuske i Bordeaux klokken seks om morgenen en vinterdag i 2022.
 Sør-Frankrike luktet av vin, ost og flukt. Hun satt i morgentåken og passet sin mor, det hadde hun gjort hele livet. Hun vekket meg selskapssyk og ville ha nærhet.
 To uker senere passerte jeg området hun befant seg i 200 km/t. Mot Sydspania. I en normal verden hadde jeg vel giftet meg med en slik kvinne, men verden var allerede i brann.
-"Ohne dich zähl ich die Stunden". Jeg gav opp verden. Det var COVID-epidemi da jeg begynte regelmessig livstruende mørkekjøring med tung motorsykkel. Stort sett med alkohol i blodet. Etter at jeg var meddommer i pedofilisak, ble smerten inne i meg så kraftig at normal frykt og smertegrenser ble ignorert.
+En nedtellingen var i gang. Jeg gav opp verden. OVID- epidemien hadde lammet samfunnet da jeg begynte regelmessig livstruende mørkekjøring med tung motorsykkel.
+Stort sett med alkohol i blodet. Etter at jeg var meddommer i pedofilisak, ble smerten inne i meg så kraftig at normal frykt og smertegrenser ble ignorert.
 Nattens vakkerhet, overlevelse av livsfare, råskapen og møtet med nattens ville dyr overdøvet den fornuftige redselen. På ingen måte ønsket jeg å utrydde meg selv, derimot satte jeg
 #### p. 13
 mer pris på livet for hver overraskende overlevelse. Husnøklene var mistet på en strand på Sørlandet, jeg ville ikke hjem, jeg visste ikke at nedtellingen i timer hadde begynt.
-"Mit dir stehen die Sekunden". I øyeblikk av livsfare, når sekundene står stille, kan man være alene, men ikke ensom.
-Fjerde gang jeg knuste en hjelm mot asfalten kjente jeg hverken smerte eller støy. Først var jeg hyperfokusert på hvordan jeg skulle stoppe, fordi jeg skled i tilstrekkelig høy hastighet med hodet først i veibanen. Deretter, etter å ha stoppet, ringte jeg døtre og deres mor for å fortelle at jeg hadde veltet sykkelen. Til slutt tok jeg meg en hvil mens en veterinær reddet livet mitt.
-Hun brukte blusen til å bremse blødningen nok til at ambulansen fikk kjørt meg til akuttmottaket i tide. Jeg vet det fordi hun fikk igjen penger for blusen sin på forsikringen min.
-Bevisstheten forsvant; med deg står sekundene stille.
+Jeg setter pris på øyeblikkene med deg.
+. I øyeblikk av livsfare, når sekundene står stille, kan man være alene, men ikke ensom. Fjerde gang jeg knuste en hjelm mot asfalten kjente jeg hverken smerte eller støy. Først var jeg hyperfokusert på hvordan jeg skulle stoppe, fordi jeg skled i tilstrekkelig høy hastighet med hodet først i veibanen. Deretter, etter å ha stoppet, ringte jeg døtre og deres mor for å fortelle at jeg hadde veltet sykkelen. Til slutt tok jeg meg en hvil mens en veterinær reddet livet mitt. Hun brukte blusen til å bremse blødningen nok til at ambulansen fikk kjørt meg til akuttmottaket i tide. Jeg vet det fordi hun fikk igjen penger for blusen sin på forsikringen min. Bevisstheten forsvant; med deg står sekundene stille.
 Men jeg har hoppet over noen historier.
 #### p. 14
 ### Vittig på bensinstasjonen
@@ -906,10 +907,10 @@ Men trenger Lotta meg?
 🎵 [Nights in White Satin; The Moody Blues](https://aigap.no/mniws)
 “Takk for at du ser at jeg viser meg fram”, tenkte jeg. Hun misforstår når jeg er sarkastisk, hvis ingen hadde misforstått, hadde sarkasmen bare vært krenking. Hun legitimerer min sarkasme. “Takk for at du ser jeg pynter meg” sa hun.
 Jeg sa det til en kvinne som kanskje var perfekt for meg, men overså og glemte henne, ble minnet på det av en venn.
-Vi var på fest hos en felles venninne. Y spurte hvordan det gikk med kvinnen jeg møtte. Y har fotografisk hukommelse, Jeg: “Kvinnen?”
-Y: “Ja hun som fikk lurt ut telefonnummeret av deg, og som vel egentlig bare ville være med deg hjem”
-Jeg: “Ja hun har jeg glemt, kanskje jeg burde ringe henne”
-Y: “Ja kanskje det”
+Vi var på fest hos felles venninne. Min venn spurte hvordan det gikk med kvinnen jeg møtte. Han har fotografisk hukommelse, Jeg undret: “Kvinnen?”
+“Ja hun som fikk lurt ut telefonnummeret av deg, og som vel egentlig bare ville være med deg hjem”
+“Ja hun har jeg glemt, kanskje jeg burde ringe henne”
+“Ja kanskje det”
 #### p. 137
 ### Veteranen
 🎵 [The Boxer; Simon & Garfunkel](https://aigap.no/mtbsg)
