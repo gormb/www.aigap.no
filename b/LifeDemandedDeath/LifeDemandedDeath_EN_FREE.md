@@ -343,7 +343,7 @@ If I retire, I retire her.
 Then she retired me.
 #### p. 75
 ### Don’t, confused
-🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
+🎵 [Criminal;  Fiona Apple](https://aigap.no/mc)
 The subconscious doesn't understand "not." Not only because it doesn't understand double negatives, but because the words leave imprints in the consciousness; beneath consciousness she says "not!" Not.
 Don't come here.
 Don't touch me.

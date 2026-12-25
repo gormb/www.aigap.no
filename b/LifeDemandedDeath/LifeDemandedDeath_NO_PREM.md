@@ -505,7 +505,7 @@ Pensjonerte meg, slik pensjonerte jeg henne.
 Så pensjonerte hun meg.
 #### p. 75
 ### Ikke, forvirret
-🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
+🎵 [Criminal;  Fiona Apple](https://aigap.no/mc)
 Underbevisstheten forstår ikke ikke. Ikke alene fordi den ikke forstår doble negative, derimot fordi ordene setter avtrykk i bevisstheten, under bevissthet sier hun “ikke!”. Ikke.
 Ikke kom hit.
 Ikke ris meg.
