@@ -914,7 +914,7 @@ they build distance through envy and lack of self-confidence with high self-este
 "The monkey that shouts loudest reproduces"
 She has hers, he has his; it's a fair game; they are people. Neither of them has ever had the surplus for altruism.
 #### p. 189
-### Moose heart; E
+### Moose heart
 🎵 [Hungry Like the Wolf; Duran Duran](https://aigap.no/mhltw)
 The one who kills the moose has the right to eat the heart. My friend kills more than 20 moose every year; he is an expert at hitting animals that others have wounded, "the expert marksman". His problem is that he gets too much moose heart. A moose heart weighs one to two kilos, so with 40 kg of moose heart meat, it becomes more than half of his meals throughout the year. One has too much moose heart, which is why I ate a lot of his moose heart on my trips through Norway.
 #### p. 190
