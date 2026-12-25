@@ -4,7 +4,9 @@
 ## Nullsum
 “Med MC fra Kiel til Alicante og snitt på 170 km/t kunne jeg vært arrestert i hele Europa”, sa jeg.
 Advokaten jeg nettopp hadde møtt over whisky smålo.
-“Nei, du skulle vært død”Kanskje det, men jeg føler ingenting likevel, unntatt skam overfor mine nærmeste. Kanskje gjennom musikk, kan jeg oppleve tapet av forstanden som lyd, tiden som stanser; sammenbrudd og erkjennelse.Død gir plass.
+“Nei, du skulle vært død”
+Kanskje det, men jeg føler ingenting likevel, unntatt skam overfor mine nærmeste. Kanskje gjennom musikk, kan jeg oppleve tapet av forstanden som lyd, tiden som stanser; sammenbrudd og erkjennelse.
+Spilleliste: https://aigap.no/cdsl Død gir plass.
 #### p. 3
 ### Nulloppsummering
 🎵 [Nothing Compares 2 U; Sinéad O'Connor](https://aigap.no/mncty)
@@ -76,7 +78,7 @@ for henne og en note i margen for meg, alle rundt meg hadde blitt tilskuere til 
 Men vettet hadde sluppet taket.
 #### p. 21
 ### 200 km/t og oppover
-🎵 [Battle Without Honor or Humanity; HOTEI](https://aigap.no/mbwhoh)
+🎵 [Battle Without Honor or Humanity; Tomoyasu Hotei](https://aigap.no/mbwhoh)
 På motorsykkel i natten i maksimal hastighet er man synlig og kan høres. Det er en hemmelighet at det er full frigjørende stillhet for den som kjører.
 Kroppen hyperfokuseres, redd utslettelse. Sansene svekkes og inntrykk er borte etter minutters galskap.
 Øredøvende monoton vindstøy som treffer hjelmen er det første som blir borte, etterpå forsvinner refleksjon over bevegelser, svinger, natur, dyr, trafikk og lys. Alt blir rutinebevegelser og handlinger, mønstre og vibrasjoner, detaljene borte for alle sanser.
