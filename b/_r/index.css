@@ -41,7 +41,7 @@ button { font-size:var(--fsMenu); padding:var(--padMenu);}
     a.mlink:hover{background:rgba(0,0,0,.06)}}
 #_spPlayer.onpage{position:absolute;left:var(--fx,9.5%);top:calc(var(--fy,0%) + var(--fsMenu)*.8 + 1vw);width:calc(24mm*(100vw/105mm));height:calc(10.4mm*(100vw/105mm));z-index:4;border:0;border-radius:1vw;background:transparent;display:block;pointer-events:auto}
 #_spPlayer.onpage.audio-file{width:calc(35mm*(100vw/105mm));height:calc(10mm*(100vw/105mm));background:transparent}
-#_spPlayer.onpage.video-file{width:calc(7.59375mm*(100vw/105mm));height:calc(13.5mm*(100vw/105mm))}
+#_spPlayer.onpage.video-file{width:calc(15.1875mm*(100vw/105mm));height:calc(27mm*(100vw/105mm))}
 #_spPlayer.parked{position:fixed;left:-200vw;top:0;pointer-events:none}
 #_spCollapse { position:fixed; left:0; top:60%; transform:translateY(-50%) scale(.7); filter:grayscale(1); z-index:100;
     background:transparent; border:0; box-shadow:none; padding:0; }
