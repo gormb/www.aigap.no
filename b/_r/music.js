@@ -84,11 +84,14 @@ const music={
     }
     ,Url:async function(u){
         if(!u)return u;
-        const map=await music.Load(),k=music.Key(u);
-        if(!k)return u;
-        const r=map[k]||music.Redir?.[k.toLowerCase()]||u;
+        await music.Load();
+        const k=music.Key(u),r=music.Now(u);
         console.log('[music] resolve',{key:k,resolved:r,found:r!==u});
         return r;
+    }
+    ,Now:u=>{
+        const k=music.Key(u);
+        return k?(music.Map?.[k]||music.Redir?.[k.toLowerCase()]||u):u;
     }
     ,VideoKey:k=>/^m/i.test(k||'')?'v'+String(k).slice(1):'' // same short url with the initial m changed to v
     ,EmbedVideo:u=>{
@@ -99,7 +102,7 @@ const music={
     ,Stop:()=>{
         document.querySelectorAll('[data-mplay]').forEach(b=>{b.style.visibility='';b.removeAttribute('data-mplay');});
         const f=document.getElementById('_spPlayer'),c=document.getElementById('_spCollapse');
-        if(f){f.src='about:blank';f.style.display='none';f.title='';f.dataset.kind=f.dataset.mk=f.dataset.where='';}
+        if(f){if(f.tagName==='AUDIO'){f.pause();f.removeAttribute('src');f.load();}else f.src='about:blank';f.style.display='none';f.title='';f.dataset.kind=f.dataset.mk=f.dataset.where='';}
         if(c)c.style.display='none';
         music.Btn();
     }
@@ -109,20 +112,21 @@ const music={
         f.dataset.where='parked';f.classList.add('parked');
         music.Btn();return true;
     }
-    ,Frame:()=>{
+    ,Frame:audio=>{
         let f=document.getElementById('_spPlayer');
+        if(f&&audio!==undefined&&f.tagName!==(audio?'AUDIO':'IFRAME')){f.remove();f=null;}
         if(!f){
-            f=document.createElement('iframe');
+            f=document.createElement(audio?'audio':'iframe');
             f.id='_spPlayer';f.className='spotify-inline';
-            f.allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';
-            f.allowFullscreen=true;
+            if(audio){f.controls=true;f.preload='auto';}
+            else{f.allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';f.allowFullscreen=true;}
             document.body.appendChild(f);
         }
         let c=document.getElementById('_spCollapse');
         if(!c){
             c=document.createElement('button');
             c.id='_spCollapse';c.textContent='🎶';c.title='Stop music';
-            c.style.display='none';c.onmousedown=music.Stop;
+            c.style.display='none';c.onclick=music.Stop;
             document.body.appendChild(c);
         }
         return f;
@@ -148,34 +152,41 @@ const music={
         f.style.setProperty('--fx',(Math.min(.5,Math.max(0,parseFloat(el.dataset.x)||.095))*100)+'%');
         f.style.setProperty('--fy',(parseFloat(el.dataset.top)||0)+'%');
     }
-    ,Show:(el,kind,key,src,u,compact=false)=>{ // shared on-page iframe for music and other media
-        const f=music.Frame(),box=document.getElementById('_dPlay');
-        box.appendChild(f);f.removeAttribute('style');f.className='spotify-inline onpage'+(kind==='video'?' video-file':compact?' audio-file':'');
-        f.dataset.kind=kind;f.dataset.mk=key||'';f.dataset.u=u||'';f.dataset.where='page';f.dataset.pn=String(books.book.pn());
-        f.src=src;f.title='';music.Pos(f,el);
+    ,Show:(el,kind,key,src,u,compact=false,audio=false,toc=false)=>{
+        const f=music.Frame(audio),box=document.getElementById('_dPlay');
+        if(toc)f.className='spotify-inline';
+        else{box.appendChild(f);f.className='spotify-inline onpage'+(kind==='video'?' video-file':compact?' audio-file':'');}
+        f.removeAttribute('style');
+        if(audio)f.controls=true;
+        f.dataset.kind=kind;f.dataset.mk=key||'';f.dataset.u=u||'';f.dataset.where=toc?'toc':'page';f.dataset.pn=String(books.book.pn());
+        f.src=src;f.title='';
+        if(toc){el.style.setProperty('visibility','hidden','important');el.setAttribute('data-mplay','');f.style.display='block';document.getElementById('_spCollapse').style.display='block';music.Anchor(f);}
+        else music.Pos(f,el);
+        if(audio){const p=f.play();if(p?.catch)p.catch(e=>console.warn('[music] play',e));}
         return f;
     }
     ,Tgl:async e=>{
-        const u=e.dataset?.u||e.href||'',toc=!!e.closest('.toc-play'),f=music.Frame();
-        const key=e.dataset?.mk||music.Key(u)||'';
-        if(!toc&&f.dataset.where==='parked'&&f.dataset.kind==='music'&&f.dataset.mk===key){
-            music.Attach(e,f);music.Btn();return;
-        }
-        if(!toc){ // page note: the same on-page frame as "other media"; click again to close
-            if(f.dataset.where==='page'&&f.style.display!=='none'&&f.dataset.kind==='music'&&f.dataset.mk===key){music.Stop();return;}
+        const u=e.dataset?.u||e.href||'',toc=!!e.closest('.toc-play'),f=document.getElementById('_spPlayer'),key=e.dataset?.mk||music.Key(u)||'';
+        if(!toc&&f?.dataset.where==='parked'&&f.dataset.kind==='music'&&f.dataset.mk===key){music.Attach(e,f);music.Btn();return;}
+        if(f&&f.dataset.kind==='music'&&f.dataset.mk===key&&((!toc&&f.dataset.where==='page')||(toc&&f.dataset.where==='toc'))){music.Stop();return;}
+        const fast=music.Now(u),spotify=/^https:\/\/open\.spotify\.com\//i.test(fast);
+        if(!spotify){
             music.Stop();
-            const url=await music.Url(u),spotify=/^https:\/\/open\.spotify\.com\//i.test(url),src=spotify?sp.Embed(url):url;
-            music.Show(e,'music',key,src,url,!spotify);
-            music.Btn();return;
+            const a=music.Show(e,'music',key,fast,fast,true,true,toc);
+            music.Btn();
+            if(fast===u&&music.Key(u))music.Url(u).then(url=>{
+                if(url===fast||document.getElementById('_spPlayer')!==a||a.dataset.where!==(toc?'toc':'page'))return;
+                if(/^https:\/\/open\.spotify\.com\//i.test(url)){
+                    music.Stop();music.Show(e,'music',key,sp.Embed(url),url,false,false,toc);
+                }else{a.dataset.u=url;a.src=url;const p=a.play();if(p?.catch)p.catch(e=>console.warn('[music] play',e));}
+                music.Btn();
+            });
+            return;
         }
         music.Stop();
-        const url=await music.Url(u),spotify=/^https:\/\/open\.spotify\.com\//i.test(url);
-        f.className='spotify-inline';f.dataset.u=url;f.dataset.kind='music';f.dataset.mk=key;f.dataset.where='toc';
-        e.style.setProperty('visibility','hidden','important');e.setAttribute('data-mplay','');
-        f.src=spotify?sp.Embed(url):url;
-        f.style.border='0';f.title='';
-        f.style.display='block';document.getElementById('_spCollapse').style.display='block';
-        music.Anchor();music.Btn();
+        const url=await music.Url(u),useSpotify=/^https:\/\/open\.spotify\.com\//i.test(url);
+        music.Show(e,'music',key,useSpotify?sp.Embed(url):url,url,!useSpotify,!useSpotify,toc);
+        music.Btn();
     }
     ,Media:el=>{ // "other media": toggles the same on-page frame as the music note
         const v=el&&el.dataset&&el.dataset.v;if(!v)return;
@@ -227,6 +238,7 @@ const music={
         if(f&&f.dataset.where==='page'&&Number(f.dataset.pn)!==Number(b.pn))music.Park();
         if(b.view){box.style.width=(window._cBookWrap?_cBookWrap.offsetWidth:b.view.width)+'px'; box.style.left=(window._cBookWrap?_cBookWrap.offsetLeft:0)+'px';}
         if(!b.page||!b.view||_cBook.style.display=='none'){clearNotes();return;}
+        const mapPromise=music.Load();
         if(!music._spots||music._spots.pn!==b.pn||music._spots.lg!==books.book.hAlign._){
             const md=await b.data.mdRaw(),list=[];                // the 🎵 lines come from the .md sidecar – never from the pdf
             if(tok!==music._playTok)return;
@@ -273,6 +285,9 @@ const music={
         if(tok!==music._playTok)return;
         clearNotes();
         if(!music._spots.list.length)return;
+        await mapPromise;
+        if(tok!==music._playTok)return;
+        music._spots.list.forEach(s=>s.url=music.Now(s.url));
         const right=!books.book.hAlign._; // the English copy is the right half
         const top0=_cBook.offsetTop,h=box.clientHeight||1; // % of the overlay – the same relative measure the reader uses elsewhere
         for(const s of music._spots.list){
@@ -282,15 +297,13 @@ const music={
             const vx=s.link?s.xl+s.link.w:(s.xl??.095)+.36;
             a.dataset.vx=(Math.min(.94,Math.max(0,vx))*100)+'%';
             a.href='#';a.textContent='\u266A';
-            a.addEventListener('mousedown',ev=>{ev.preventDefault();ev.stopPropagation();music.Tgl(a);});
-            a.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();});
+            a.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();music.Tgl(a);});
             if(s.link){ // pressing the printed URL does the same as pressing the note
                 const l=document.createElement('a');
                 l.className='mlink';l.href='#';l.dataset.u=s.url;l.dataset.mk=s.key;l.dataset.x=a.dataset.x;l.dataset.top=a.dataset.top;
                 l.style.setProperty('--lx',(s.xl*100)+'%');l.style.setProperty('--ly',(((top0+s.link.y0)/h)*100)+'%');
                 l.style.setProperty('--lw',(s.link.w*100)+'%');l.style.setProperty('--lh',((s.link.h/h)*100)+'%');
-                l.addEventListener('mousedown',ev=>{ev.preventDefault();ev.stopPropagation();music.Tgl(l);});
-                l.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();});
+                l.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();music.Tgl(l);});
                 box.appendChild(l);
             }
             box.appendChild(a);
@@ -298,7 +311,7 @@ const music={
         music.Load().then(map=>{
             if(tok!==music._playTok)return;
             const notes=[...box.querySelectorAll('a.play')];
-            notes.forEach(a=>{const k=music.Key(a.dataset.u||a.href);if(map[k])a.dataset.u=map[k];});
+            notes.forEach(a=>{a.dataset.u=music.Now(a.dataset.u||a.href);});
             for(const a of notes){ // other media: same key with initial m→v, only if that id is in the redir table
                 const mk=a.dataset.mk||'',vk=music.VideoKey(mk),vu=vk&&music.Redir&&music.Redir[vk.toLowerCase()];
                 if(!vu)continue;
@@ -308,8 +321,7 @@ const music={
                 v.style.setProperty('--top',a.dataset.top+'%');
                 v.style.setProperty('--vx',a.dataset.vx||'45%'); // right of the printed URL
                 v.title='Other media';v.setAttribute('aria-label','Other media');v.textContent='\u221E';
-                v.addEventListener('mousedown',ev=>{ev.preventDefault();ev.stopPropagation();music.Media(v);});
-                v.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();});
+                v.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();music.Media(v);});
                 box.appendChild(v);
             }
             const f=document.getElementById('_spPlayer'); // an open frame follows the re-laid-out buttons on resize/zoom
