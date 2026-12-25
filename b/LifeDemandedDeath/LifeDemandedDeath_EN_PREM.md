@@ -1196,7 +1196,7 @@ When the West End ﬂock comes to their summer cottage in the south, they see th
 He howls and shouts, but with real joy. She has had a tequila and looks admiringly at him. "The monkey that shouts loudest reproduces" , I think; he is obnoxious, but the moment he sees her, he becomes nice and pleasant. Actually a nice guy, but adaptable enough to see that he has to be the loudest to reproduce. Not the tallest, not the richest, not the prettiest, not the smartest, not any of those. But the loudest, and the right women love that. Maybe that's who it will be; he is nice and jovial, and maybe a wife-beater. I don't know. She has hers, he has his; it's a fair game; they are people. Neither of them has ever had the surplus for altruism.
 They don't have the surplus for "what is experienced as empathy", "cultivation", or any of those; they just do as best they can. He cheers for the team that wins in football; he has watched football all his life but ﬁnds the nuances of the game inaccessible. Rules and tactics are subordinate. We cheer! Raw!
 #### p. 189
-### Moose heart; E
+### Moose heart
 🎵 [Hungry Like the Wolf; Duran Duran](https://aigap.no/mhltw)
 The one who kills the moose has the right to eat the heart. My friend kills more than 20 moose every year; he is an expert at hitting animals that others have wounded, "the expert marksman". His problem is that he gets too much moose heart. A moose heart weighs one to two kilos, so with 40 kg of moose heart meat, it becomes more than half of his meals throughout the year. One has too much moose heart, which is why I ate a lot of his moose heart on my trips through Norway.
 #### p. 190
