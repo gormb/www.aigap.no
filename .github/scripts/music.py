@@ -68,21 +68,26 @@ def parse_md(path):
     return title, songs
 
 def id_map(redir_rows):
-    """URL-nøkkel/alias → redir-id (samme aliaser som music.js: r.id, r.id uten m, m+r.id, qr-strip)."""
+    """URL-nøkkel/alias → redir-id (samme aliaser som music.js: r.id, r.id uten m, m+r.id, qr-strip).
+    _SONG_RE har allerede spist ledende «m» i /m<id>: for en m-id er nøkkelen id-en uten m
+    (URL /mg → «g» → mg, URL /mmg → «mg» → mmg), og den må vinne over en annen rads rå id."""
     out = {}
+    for r in redir_rows:
+        i = (r.get('id') or '').strip()
+        if i[:1].lower() == 'm':
+            out[i[1:]] = i
     for r in redir_rows:
         i = (r.get('id') or '').strip()
         if not i:
             continue
         keys = {i, 'm' + i}
-        if i[:1].lower() == 'm':
-            keys.add(i[1:])
         if i.endswith('qr'):
             keys.add(i[:-2])
         if i.endswith('qra'):
             keys.add(i[:-3])
         for k in keys:
-            out.setdefault(k, i)
+            if k:
+                out.setdefault(k, i)
     return out
 
 def main(argv=None):

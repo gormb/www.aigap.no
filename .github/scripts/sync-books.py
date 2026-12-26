@@ -235,10 +235,15 @@ def _redir_name(text, url):
     return text
 
 def load_redir(url, headers):
-    for r in json.loads(get(f'{url}/rest/v1/redir?select=id,desc', headers)):
+    rows = json.loads(get(f'{url}/rest/v1/redir?select=id,desc', headers))
+    for r in rows:  # eksakte id-er først – en kort-id skal ikke overskrives av en annen rads m-alias (mg vs mmg)
         i, d = (r.get('id') or '').strip(), (r.get('desc') or '').strip()
         if i and d:
-            for k in (i, i[1:] if i.startswith('m') else 'm' + i, i[:-2] if i.endswith('qr') else ''):
+            REDIR[i] = d
+    for r in rows:
+        i, d = (r.get('id') or '').strip(), (r.get('desc') or '').strip()
+        if i and d:
+            for k in (i[1:] if i.startswith('m') else 'm' + i, i[:-2] if i.endswith('qr') else ''):
                 if k:
                     REDIR.setdefault(k, d)
 
@@ -296,6 +301,7 @@ def _md_lines(data, lang, keep, title):
     for (p, _), s in songs.items():
         by_page.setdefault(p, []).append(s)
     lang_pages = {b['page'] for b in data if b.get('lang') == lang}
+    heading_pages = {b['page'] for b in data if b.get('lang') == lang and b.get('type') in ('chapter', 'sub')}
     for b in data:
         if b.get('type') == 'page':
             if b['page'] in lang_pages:
@@ -312,6 +318,9 @@ def _md_lines(data, lang, keep, title):
             lines.extend(f"🎵 [{s['text']}]({s['url']})" for s in by_page.get(b['page'], []))
         elif t == 'p':
             lines.extend(_para_lines(b['spans'], keep))
+        elif t == 'link' and b.get('spotify') and b['page'] not in heading_pages:  # fortsettelsesside under et kapittel/underkapittel: sanglenken hører hjemme der den står, ikke på overskriftssiden
+            u = re.sub(r'[@\s]+$', '', b['url'])
+            lines.append(f"🎵 [{_redir_name(b['text'], b['url'])}]({u})")
     return lines
 
 def _md_files(base, doc, style, data, book):

@@ -476,10 +476,16 @@ for (const level of ['log', 'warn', 'error']) {
 </script>
 <script>
 (() => {
-  // index2 test page: the book reader's id (?id=od) is kept for the chapter music/video time mapping later
-  const id = query.get('id');
-  window.ueId = id;
-  console.log('PAGE ID ' + id);
+  // index2: the book reader passes ?id=od (the id in a subchapter's https://aigap.no/m<id> link) -> level LVL_ride and PlayerStart PS_od
+  // (explicit ?level=LVL_other or /Game/... path, ?ps=PS_other override). UE takes the map from the engine arguments; "?Portal=PS_od"
+  // is UE's own map-URL option: AGameModeBase::Login(.., Portal) -> FindPlayerStart(Player, Portal) picks the APlayerStart tagged PS_od.
+  const id = query.get('id') || '';
+  const level = query.get('level') || 'LVL_ride';
+  const ps = query.get('ps') || (id ? 'PS_' + id : '');
+  const map = (level[0] === '/' ? level : '/Game/_LifeDemandsDeath/Maps/' + level) + (ps ? '?Portal=' + encodeURIComponent(ps) : '');
+  window.ueId = id; window.ueLevel = level; window.uePlayerStart = ps;
+  window.ueExtraArgs = [map]; // wasm-loader.js puts window.ueExtraArgs in the engine command line; this map token is the level it loads
+  console.log('PAGE ID ' + id + ' LEVEL ' + level + ' PS ' + ps + ' ARG ' + map);
   // drawing buffer until the engine takes over: the canvas's CSS box (16:9, 61.8% wide) at the page's pixel density, height rounded from width to stay 16:9
   const cv = $('canvas');
   const meta = (n) => { const m = document.querySelector('meta[name="' + n + '"]'); return m ? m.content : ''; };

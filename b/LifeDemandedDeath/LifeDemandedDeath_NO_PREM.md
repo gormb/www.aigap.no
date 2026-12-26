@@ -468,7 +468,7 @@ Noen formerer seg ikke planlagt, som mine foreldre, men det har sikkert med tide
 Sykkelen er ødelagt, forsøkt stjålet. Jeg kan like godt rydde opp.
 #### p. 70
 ### Fysisk hierarki
-🎵 [Magic Arrow; Timber Timbre](https://aigap.no/ma)
+🎵 [Angel; Gothminister](https://aigap.no/ma)
 På julebord. Hjemmefest etter at jeg begynte å trene for et halvt år siden. Jeg er høyere enn de andre, 185 cm nå sterk, ikke bare høyest. Plutselig vil en ledes av meg. “Jeg fulgte deg hit” sier noen. “Jeg gjør som du sier”, han logrer med halen.
 Veien hjem i natten med hannbikkjer og aggresjon jeg ikke ser, men han gjør det. Han er redd.
 “Hvorfor henger de etter deg for trygghet?” spurte jeg for to måneder siden min venn på 199 cm. Han ristet på hodet.
@@ -1430,47 +1430,64 @@ trener klokken 06 fordi det er oppskriften på å leve riktig konformt. Han stå
 vite hva de snakker om, det er viktig og spennende for akkurat dem, ikke andre. IT. Finans.
 Hun er høy og bruker skimaskinen for å forberede seg til vinterturene med mor og far. Føler seg keitete på andre apparater, skimaskin virker. Snart kommer vinteren.
 Cory og Chris Everyday People, Sly & the Family Stone
+🎵 [Everyday People; Sly & the Family Stone](https://aigap.no/mep)
 trener klokken 07 for å fortsette livet sammen. Hun sitter i sal 2 på Majorstua Yoga fra halv syv og får sine daglige ensomme minutter. Barna kjøres i barnehagen av ham, som kommer inn ett minutt på.  De har trent i tolv år og møtte hverandre ved push-up stangen for ni år siden.
 Dakota og Dominique Just like heaven, The Cure
+🎵 [Just Like Heaven; The Cure](https://aigap.no/mjlh)
 trener klokken 08 for å utnytte søndagen maksimalt. Han yoga som eneste mann, hun styrkeløft som eneste kvinne. Den kvinnelige yogainstruktøren retter på ham fem ganger, "womansplaner", hvordan han skal gjøre Yin. “Bare fem?”, skal styrkeløfteren kommentere når han senere forteller henne det. Han visste ikke at "mansplaning" er like vanlig som “womansplaning” er sjelden.
 #### p. 215
 Eden og Eli Bizarre Love Triangle, New Order
+🎵 [Bizarre Love Triangle; New Order](https://aigap.no/mblt)
 trener klokken 09 for å ha noe å gjøre lørdag morgen. Han har store overarmer trent hele voksne liv. Bryter tilværelse fra ensomhet. 22 kvadratmeters hjem på Furuholmen. Aker Brygge Yoga og henne. Hun fra hjem med tildekking av hår.
 Gjemmer seg ikke. Ti år yoga endelig instruktør. Instruerer ham i ny strekkeøvelse. Om en uke ses de igjen.
 Frida og Finley Physical, Olivia Newton-Joh
+🎵 [Physical; Olivia Newton-John](https://aigap.no/mp)
 trener klokken 10 for å holde seg i form før alderdommen.
 Hun er fysioterapeut, han håndterapeut. Strikker og kroppsvekt er vekter nok, som eksperter på treningsteknikk med fullstendig gjennomgang alle muskelgrupper med 25 minutters trening i uken..
 Gale og Gurli In the Waiting Linem Zero 7
+🎵 [In the Waiting Line; Zero 7](https://aigap.no/mitwl)
 trener klokken 11 for å finne tid sammen. Far og datter bruker lunsjen to dager i uka på elitistisk treningssenter. Senteret uten navn har basseng, boblebad, og finsk sauna. De fleste bruker personlig trener, men ikke far og datter, de har sitt eget opplegg. Hun får pappa 100%, og han får være den faren han ikke tok seg tid til å være da hun vokste opp. Det står “1-1 bærekraft” i begges kalenderoppføring.
 #### p. 216
 Hikaru og Hayden Harder, Better, Faster, Stronger, Daft Punk
+🎵 [Harder, Better, Faster, Stronger; Daft Punk](https://aigap.no/mhbfs)
 trener klokken 12 for å strekke ut med yoga. Hun trener thai boxing på Frontline, han BJJ. Fordi Joe Rogan har sagt Yoga er bra gjør de det. De drikker også vitaminvannet han reklamerer på og drømmer om stamcellebehandling i fremtiden.
 Ingrid og Inès Business Time; Flight of the Conchords
+🎵 [Business Time; Flight of the Conchords](https://aigap.no/mbt)
 trener klokken 13 for å utnytte at de kan føre to timers trening som arbeidstid hver uke. “Kan ikke skrive med kvinnes stemme, men forsøkte en vinkling da dama på pilates var borte hos meg hele tida, selv om jeg var lengst mulig unna henne og bare ville strekke meg i fred”, skrev han i ukebrevet på jobben. “Klar for Holmenkollstafetten, har fått med tre reserve fra helsestudio i dag” skrev hun.
 Jamie og Jude Stayin' Alive, Bee Gees
+🎵 [Stayin' Alive; Bee Gees](https://aigap.no/msa)
 trener klokken 14 for å komme seg etter julebord. En meter fra hverandre i gruppetiden “Core strength” fylt til randen av 53 vanetrenere. Pliktløpet er bra for helsen. Hans gode helse er bra for hennes. Selvmedlidenhet og hypokonderi blir mindre utrert. Kanskje skal han dø tiligere av sykdom hypokonderi ville avslørt, men de lever bedre frem til det. Er
 #### p. 217
 ikke lenger av kjærlighet hun gjør det. Mange år siden.
 Arbeidsbesparende. Sammen i plankestilling hver søndag.
 Kerry og Kim Just like heaven, The Cure
+🎵 [Just Like Heaven; The Cure](https://aigap.no/mjlh)
 trener klokken 15 for …
 Logan og Lumi Just like heaven, The Cure
+🎵 [Just Like Heaven; The Cure](https://aigap.no/mjlh)
 trener klokken 16 for …
 Milan og Marley Glamorous, Fergie
+🎵 [Glamorous; Fergie](https://aigap.no/mg)
 trener klokken 17 for å vise at de er fremgangsrike. Han går på spinning hele året for å være god på Birken, bruker skimaskinen hele året av samme grunn. Hun har beste “Personal Trainer” fordi hun kan, og sikrer at etter-sex sminken ser bra ut etter svetting. Selfie på SoMe er viktigere enn trening. Alle som betyr noe trykker “like” på bildet etter trening. De er suksess!
 Nour og Nicky Just like heaven, The Cure
+🎵 [Just Like Heaven; The Cure](https://aigap.no/mjlh)
 trener klokken 18 for …
 Oakley og Ori Just like heaven, The Cure
+🎵 [Just Like Heaven; The Cure](https://aigap.no/mjlh)
 trener klokken 19 for …
 #### p. 218
 Paris og Peri Money Changes Everything, Cyndi Lauper
+🎵 [Money Changes Everything; Cyndi Lauper](https://aigap.no/mmce)
 trener klokken 20 for å møte den rette. Begge har stått i den fulle heisen. Tre etasjer ned fra gaten, en etasje opp fra parkeringen på SATS Colosseum. Begge topp ti prosent mest attraktiv på Tinder, ingen av dem topp syv prosent. Far lot ham bli mann da han vokste til 160 cm. Han fikk lov til å gå på treningsstudio og bli “Alpha” slik som ham. Far er 164 cm i sokkelessen, men har alltid innlegg i skoene. Sønn trener høyinsentiv og har gjort det fem år. Oslo Marathon og Birken blir Peace of Cake når arbeidslivet kommer. Kliner med henne på basketbanen. Hun som gjør boksing og yoga og har hatt fast følge med noen andre i fire år. Hun skal avansere til ham når alt er på stell. Når han er økonom som far, skal de ha HHBB, tre barn og puddel.
 #### p. 219
 Quan og Quincy Just like heaven, The Cure
+🎵 [Just Like Heaven; The Cure](https://aigap.no/mjlh)
 trener klokken 21 for …
 Robin og Rei Just like heaven, The Cure
+🎵 [Just Like Heaven; The Cure](https://aigap.no/mjlh)
 trener klokken 22 for …
 Shannon og Sydney Just like heaven, The Cure
+🎵 [Just Like Heaven; The Cure](https://aigap.no/mjlh)
 trener klokken 23 for …
 #### p. 220
 ### Intellektuell astrolog

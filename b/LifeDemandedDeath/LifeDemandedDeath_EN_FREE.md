@@ -306,7 +306,7 @@ Clutter is inherited. At home it's messy; at a brother's and two sisters' it's m
 The bike is broken, attempted stolen. I might as well clean up.
 #### p. 70
 ### Physical Hierarchy
-🎵 [Magic Arrow; Timber Timbre](https://aigap.no/ma)
+🎵 [Angel; Gothminister](https://aigap.no/ma)
 At the Christmas party. House party after I started training half a year ago. I am taller than the others, 185 cm, now strong, not just tallest.
 Suddenly someone wants to be led by me. "I followed you here," someone says. "I do as you say," interested in safety. The way home in the night with male dogs and aggression I don't see, but he does. He is afraid.
 "Why do they hang after you for safety?" I asked two months ago my friend who is 199 cm. He shook his head.
@@ -1071,55 +1071,76 @@ don't want to know what they're talking about; it's important and exciting for e
 She is tall and uses the ski machine to prepare for the winter trips with mom and dad. Feels clumsy on other machines; the ski machine works.
 Soon winter will finally come.
 Cory and Chris Everyday People,Sly&the Family Stone
+🎵 [Everyday People; Sly & the Family Stone](https://aigap.no/mep)
 train at 07 o'clock to continue life together. She sits in studio 2 at Majorstua Yoga from half past six and gets her daily lonely minutes.
 The children are driven to kindergarten by him, who arrives one minute late. They have trained for twelve years and met each other at the push-up bar nine years ago.
 Dakota and Dominique Just like heaven, The Cure
+🎵 [Just Like Heaven; The Cure](https://aigap.no/mjlh)
 train at 8 o'clock to make the most of Sunday. He does yoga as the only man; she does powerlifting as the only woman. The female yoga instructor corrects him five times, "womansplains," how he should do Yin. "Only five?" the powerlifter is to comment when he later tells her about it. He didn't know that "mansplaining" is as common as "womansplaining" is rare.
 #### p. 215
 Eden and Eli Bizarre Love Triangle, New Order
+🎵 [Bizarre Love Triangle; New Order](https://aigap.no/mblt)
 train at 09 o'clock to have something to do on Saturday morning. He has large upper arms trained his entire adult life. Breaks existence from loneliness. A 22-square-meter home on Furuholmen. Aker Brygge Yoga and her. She from a home with covering of hair. Doesn't hide. Ten years of yoga, finally an instructor. Instructs him in a new stretching exercise.
 Perfect. In a week they'll see each other again.
 Frida and Finley Physical, Olivia Newton-Joh
+🎵 [Physical; Olivia Newton-John](https://aigap.no/mp)
 train at 10 o'clock to stay in shape before old age. She is a physiotherapist; he is a hand therapist. Knitting and bodyweight are weights enough; as experts in exercise technique, they get a complete walkthrough of all muscle groups with 25 minutes of training per week; showering and changing take five minutes.
 Gale and Gurli In the Waiting Linem Zero 7
+🎵 [In the Waiting Line; Zero 7](https://aigap.no/mitwl)
 train at 11 o'clock to find time together. Father and daughter spend lunch two days a week at an elitist gym. The unnamed center has a pool, hot tub, and Finnish sauna. Most use a personal trainer, but not father and daughter; they have their own program. She gets Dad 100%, and he gets to be the father he didn't take the time to be when she was growing up. It says "1-1 sustainability" in both of their calendar entries.
 #### p. 216
 Hikaru and Hayden Harder, Better, Faster, Stronger, Daft Punk
+🎵 [Harder, Better, Faster, Stronger; Daft Punk](https://aigap.no/mhbfs)
 train at 12 o'clock to stretch out with yoga. She trains Thai boxing at Frontline; he does BJJ. Because Joe Rogan has said yoga is good, they do it. They also drink the vitamin water he advertises and dream of stem cell treatment in the future.
 Ingrid and Inès Business Time; Flight of the Conchords
+🎵 [Business Time; Flight of the Conchords](https://aigap.no/mbt)
 train at 13 o'clock to take advantage of being able to log two hours of training as working time each week. "Can't write in a woman's voice, but attempted an angle when the woman at pilates was over at my spot the whole time, even though I was as far away from her as possible and just wanted to stretch in peace," he wrote in the weekly newsletter at work. "Ready for the Holmenkoll relay; have brought three reserves from the health studio today," she wrote.
 Jamie and Jude Just like heaven, The Cure
+🎵 [Just Like Heaven; The Cure](https://aigap.no/mjlh)
 train at 14 o'clock to recover from the Christmas party. One meter apart in the group session "Core strength," filled to the brim with 53 habitual exercisers. The duty grind is good for the health. His good health is good for hers. Self-pity and hypochondria become less provoked. Maybe he will die earlier from the illness hypochondria would have revealed, but they live
 #### p. 217
 better until then. It is no longer out of love she does it. Many years ago.
 Labor-saving. Together in plank position every Sunday.
 Kerry and Kim Just like heaven, The Cure
+🎵 [Just Like Heaven; The Cure](https://aigap.no/mjlh)
 train at 15 o'clock for …
 Logan and Lumi Just like heaven, The Cure
+🎵 [Just Like Heaven; The Cure](https://aigap.no/mjlh)
 train at 16 o'clock for …
 Milan and Marley Just like heaven, The Cure
+🎵 [Just Like Heaven; The Cure](https://aigap.no/mjlh)
 train at 17 o'clock to show that they are successful. He does spinning all year to be good at Birken, uses the ski machine all year for the same reason. She has the best "Personal Trainer" because she can, and ensures that the after-sex makeup looks good after sweating. Selfie on social media is more important than training. Everyone who matters presses "like" on the picture after training. They are success!
 Nour and Nicky Just like heaven, The Cure
+🎵 [Just Like Heaven; The Cure](https://aigap.no/mjlh)
 train at 18 o'clock for …
 Oakley og Ori Just like heaven, The Cure
+🎵 [Just Like Heaven; The Cure](https://aigap.no/mjlh)
 train at 19 o'clock for …
 #### p. 218
 Paris and Peri Just like heaven, The Cure
+🎵 [Just Like Heaven; The Cure](https://aigap.no/mjlh)
 train at 20 o'clock to meet the right one. Both have stood in the crowded elevator. Three floors down from the street, two floors up from the parking garage at SATS Colosseum. Both in the top ten percent most attractive on Tinder; neither in the top seven percent. Father let him become a man when he grew to 160 cm. Father said he could go to the gym and become Alpha like him. Father is 164 cm in his socks but always has inserts in his shoes. The son does high-intensity training and has done so for five years. The Oslo Marathon and Birken become a piece of cake when working life comes. Makes out with her on the basketball court. She who does boxing and yoga and has had a steady partner with someone else for four years. She will advance to him when everything is in order. When he is an economist like his father, they will have a house, a cabin, a car, and a boat, three children, and a poodle.
 Quan and Quincy Just like heaven, The Cure
+🎵 [Just Like Heaven; The Cure](https://aigap.no/mjlh)
 train at 21 o'clock for …
 Robin and Rei Just like heaven, The Cure
+🎵 [Just Like Heaven; The Cure](https://aigap.no/mjlh)
 train at 22 o'clock for …
 Shannon and Sydney Just like heaven, The Cure
+🎵 [Just Like Heaven; The Cure](https://aigap.no/mjlh)
 train at 23 o'clock for …
 #### p. 219
 Paris and Peri Just like heaven, The Cure
+🎵 [Just Like Heaven; The Cure](https://aigap.no/mjlh)
 train at 20 o'clock to meet the right one. Both have stood in the crowded elevator. Three floors down from the street, two floors up from the parking garage at SATS Colosseum. Both in the top ten percent most attractive on Tinder; neither in the top seven percent. Father let him become a man when he grew to 160 cm. Father said he could go to the gym and become Alpha like him. Father is 164 cm in his socks but always has inserts in his shoes. The son does high-intensity training and has done so for five years. The Oslo Marathon and Birken become a piece of cake when working life comes. Makes out with her on the basketball court. She who does boxing and yoga and has had a steady partner with someone else for four years. She will advance to him when everything is in order. When he is an economist like his father, they will have a house, a cabin, a car, and a boat, three children, and a poodle.
 Quan and Quincy Just like heaven, The Cure
+🎵 [Just Like Heaven; The Cure](https://aigap.no/mjlh)
 train at 21 o'clock for …
 Robin and Rei Just like heaven, The Cure
+🎵 [Just Like Heaven; The Cure](https://aigap.no/mjlh)
 train at 22 o'clock for …
 Shannon and Sydney Just like heaven, The Cure
+🎵 [Just Like Heaven; The Cure](https://aigap.no/mjlh)
 train at 23 o'clock for …
 #### p. 220
 ### Subchapter Title

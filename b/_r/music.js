@@ -75,13 +75,15 @@ const music={
                 const all={};
                 (data||[]).forEach(r=>{if(r.id)all[String(r.id).toLowerCase()]=(r.url||'').trim();});
                 music.Redir=all;music._redirLoaded=true;
-                (data||[]).filter(r=>/music|playlist/i.test(String(r.group||'').trim())).forEach(r=>{
-                    if(!r.id)return;
-                    m[r.id]=r.url;
-                    if(r.id[0]==='m')m[r.id.slice(1)]=r.url;
-                    else m['m'+r.id]=r.url;
-                    if(r.id.endsWith('qr'))m[r.id.slice(0,-2)]=r.url;
-                    if(r.id.endsWith('qra'))m[r.id.slice(0,-3)]=r.url;
+                const mus=(data||[]).filter(r=>/music|playlist/i.test(String(r.group||'').trim())&&r.id);
+                mus.forEach(r=>{m[r.id]=r.url;}); // exact ids first – a short id like mg must not be shadowed by another row's m-alias (mmg)
+                mus.forEach(r=>{
+                    const alias=[];
+                    if(r.id[0]==='m')alias.push(r.id.slice(1));
+                    else alias.push('m'+r.id);
+                    if(r.id.endsWith('qr'))alias.push(r.id.slice(0,-2));
+                    if(r.id.endsWith('qra'))alias.push(r.id.slice(0,-3));
+                    alias.forEach(k=>{if(k&&!(k in m))m[k]=r.url;});
                 });
             }catch(e){console.error('[music] supabase',e);}
         }
@@ -368,10 +370,13 @@ const music={
                 });
             }catch(e){}
             const half=b.view.width/2,left=books.book.hAlign._;
-            list.forEach(s=>{
+            const used=new Set();
+            list.forEach(s=>{ // repeated songs on the same page (e.g. «Just like heaven») pair with their own annotation, top to bottom
                 const hits=anns.filter(a=>a.key===kOf(s.url));
-                const pick=hits.find(a=>left?a.x<half:a.x>=half)||(hits.length===1?hits[0]:null);
+                const side=hits.filter(a=>left?a.x<half:a.x>=half).sort((a,b)=>a.y-b.y);
+                const pick=side.find(a=>!used.has(a))||(!side.length&&hits.length===1?hits[0]:null);
                 if(pick){
+                    used.add(pick);
                     s.y=Math.min(.98,Math.max(.02,pick.y));
                     s.xl=Math.min(.98,Math.max(0,(left?pick.x0:pick.x0-half)/half)); // where the URL starts on the visible sheet
                     s.link={y0:pick.y0,h:pick.y1-pick.y0,w:(pick.x1-pick.x0)/half}; // the printed URL's clickable rectangle
