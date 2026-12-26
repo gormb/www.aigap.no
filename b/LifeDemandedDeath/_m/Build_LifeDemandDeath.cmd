@@ -32,7 +32,7 @@ echo Build: [1/5] BC Shipping build + cook + stage + package
 call "%UAT%" BuildCookRun -project="%PROJECT%" -noP4 ^
  -platform=Wasm -clientconfig=Shipping -serverconfig=Shipping ^
  -build -cook -map=%MAP% -stage -pak -iostore -package -nodebuginfo ^
- -stagingdirectory="%BC%" -unattended -utf8output
+ -stagingdirectory="%BC%" -nocompileeditor -unattended -utf8output
 if errorlevel 1 exit /b 1
 if not exist "%BC%\Wasm\index.html" (
   echo Build: BC stage missing: "%BC%\Wasm\index.html"

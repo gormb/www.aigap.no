@@ -695,7 +695,7 @@ const PIECE_STALL_MS = 5000;
 function isGamePage(url) {
   const path = new URL(url).pathname;
   const scope = new URL(self.registration.scope).pathname;
-  return path === scope || path === scope + 'index.html';
+  return path === scope || /^[^/]+\.html$/.test(path.slice(scope.length)); // any page at the stage root (index.html, index2.html, ...)
 }
 function isolated(response, request) {
   if (!ISOLATE || !response || response.type === 'opaque' || response.type === 'cors' || response.status === 0) return response;

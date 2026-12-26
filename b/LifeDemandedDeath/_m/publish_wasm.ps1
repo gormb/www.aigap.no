@@ -76,6 +76,8 @@ Say ("module: {0} ({1:N1} MB)" -f $gz.Name, ($gz.Length / 1MB))
 $shimSrc = Join-Path $PSScriptRoot 'Build_Overwrite\wasm-gzshim.js'
 if (-not (Test-Path -LiteralPath $shimSrc)) { throw "shim missing: $shimSrc" }
 Copy-Item -LiteralPath $shimSrc -Destination (Join-Path $Site 'wasm-gzshim.js') -Force
+# the local stage's copy of the project template's index2.html names the shim too (raw .wasm here: it falls back to it)
+if (Test-Path -LiteralPath $Local) { Copy-Item -LiteralPath $shimSrc -Destination (Join-Path $Local 'wasm-gzshim.js') -Force }
 
 $index = Join-Path $Site 'index.html'
 $page = [IO.File]::ReadAllText($index)
