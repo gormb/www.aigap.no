@@ -1074,8 +1074,10 @@ Han tenkte på “Gullgravingsoppdraget” på Ullevål sykehus.
 🎵 [Call on Me; Eric Prydz](https://aigap.no/mcom)
 🎵 [The Model; Kraftwerk](https://aigap.no/mtm)
 🎵 [Suburbia; Pet Shop Boys](https://aigap.no/ms)
-Aya og Andrea The Model,  Kraftwerk trener klokken 05 for å se bra ut. Han sminker seg subtilt. Skal se bra ut under trening, og etter svetting. Trening og sex: han ser best ut etterpå. Hun ser best ut før. Operert J.Lo rompe fra 18-års dagen holdt ved like som 40-åring.
-Bo og Basma Suburbia, Pet Shop Boys trener klokken 06 fordi det er oppskriften på å leve riktig konformt. Han står for det meste mellom apparatene og snakker med kollega fra et “Big four” konsulentselskap, de fire forherligende vikarbyråene som forlenger det offentlige med fleksibel arbeidskraft. Tre promille av de ansatte blir rike, resten får innpass i mellomledelse hos kundene. Du vil ikke
+Aya og Andrea The Model,  Kraftwerk
+trener klokken 05 for å se bra ut. Han sminker seg subtilt. Skal se bra ut under trening, og etter svetting. Trening og sex: han ser best ut etterpå. Hun ser best ut før. Operert J.Lo rompe fra 18-års dagen holdt ved like som 40-åring.
+Bo og Basma Suburbia, Pet Shop Boys
+trener klokken 06 fordi det er oppskriften på å leve riktig konformt. Han står for det meste mellom apparatene og snakker med kollega fra et “Big four” konsulentselskap, de fire forherligende vikarbyråene som forlenger det offentlige med fleksibel arbeidskraft. Tre promille av de ansatte blir rike, resten får innpass i mellomledelse hos kundene. Du vil ikke
 #### p. 214
 vite hva de snakker om, det er viktig og spennende for akkurat dem, ikke andre. IT. Finans.
 Hun er høy og bruker skimaskinen for å forberede seg til vinterturene med mor og far. Føler seg keitete på andre apparater, skimaskin virker. Snart kommer vinteren.
@@ -1135,7 +1137,8 @@ Quan og Quincy Just like heaven, The Cure
 trener klokken 21 for …
 Robin og Rei Just like heaven, The Cure
 🎵 [Just Like Heaven; The Cure](https://aigap.no/mjlh)
-trener klokken 22 for …
+trener klokken 22 for å være på topp når de skal ut. Når de danser skal kroppen vises og den skal være riktig. Han strekker seg mer enn å løfte, hun løfter mer enn å strekke seg.
+Elegansen hans blir hemmet av for store overarmer og hennes dansende vesen har godt av å være litt støl på gulvet. Vennene deres er så dumme at de er på vorspiel, R&R skal imponere mest igjen.
 Shannon og Sydney Just like heaven, The Cure
 🎵 [Just Like Heaven; The Cure](https://aigap.no/mjlh)
 trener klokken 23 for …
