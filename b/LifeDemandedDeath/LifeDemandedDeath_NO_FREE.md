@@ -91,7 +91,7 @@ Men jeg har hoppet over noen historier.
 #### p. 14
 ### Vittig på bensinstasjonen
 🎵 [Sola Skinner; Jokke & Valentinerne](https://aigap.no/mss)
-Det regner litt, jeg stopper for å fylle bensin. Jeg gjengir smilet til dama bak disken. “Kan du skru av det regnet her?”. “Ja, jeg bare skrur av her", sier hun vennlig.
+Det regner litt, jeg stopper for å fylle bensin. “Kan du skru av det regnet her?” spør jeg dama bak disken og gjengir smilet hennes. “Ja, jeg bare skrur av her", sier hun vennlig.
 “Jeg kan ikke skru av, men vet når det skal begynne å regne, det blir nemli fuktig her inne før regn”, fortsetter hun varmt.
 Jeg blir med på leken. “Det var interessant, fuktigheten starter inne og så blir til regn, så rart”, svarer jeg engasjert. “Men stoppe det, det går ikke”.
 “Jeg hører alle de andre som har sånne fryseanlegg på taket har det sånn, da kommer fuktigheten inne først”.
@@ -1074,10 +1074,8 @@ Han tenkte på “Gullgravingsoppdraget” på Ullevål sykehus.
 🎵 [Call on Me; Eric Prydz](https://aigap.no/mcom)
 🎵 [The Model; Kraftwerk](https://aigap.no/mtm)
 🎵 [Suburbia; Pet Shop Boys](https://aigap.no/ms)
-Aya og Andrea The Model,  Kraftwerk
-trener klokken 05 for å se bra ut. Han sminker seg subtilt. Skal se bra ut under trening, og etter svetting. Trening og sex: han ser best ut etterpå. Hun ser best ut før. Operert J.Lo rompe fra 18-års dagen holdt ved like som 40-åring.
-Bo og Basma Suburbia, Pet Shop Boys
-trener klokken 06 fordi det er oppskriften på å leve riktig konformt. Han står for det meste mellom apparatene og snakker med kollega fra et “Big four” konsulentselskap, de fire forherligende vikarbyråene som forlenger det offentlige med fleksibel arbeidskraft. Tre promille av de ansatte blir rike, resten får innpass i mellomledelse hos kundene. Du vil ikke
+Aya og Andrea The Model,  Kraftwerk trener klokken 05 for å se bra ut. Han sminker seg subtilt. Skal se bra ut under trening, og etter svetting. Trening og sex: han ser best ut etterpå. Hun ser best ut før. Operert J.Lo rompe fra 18-års dagen holdt ved like som 40-åring.
+Bo og Basma Suburbia, Pet Shop Boys trener klokken 06 fordi det er oppskriften på å leve riktig konformt. Han står for det meste mellom apparatene og snakker med kollega fra et “Big four” konsulentselskap, de fire forherligende vikarbyråene som forlenger det offentlige med fleksibel arbeidskraft. Tre promille av de ansatte blir rike, resten får innpass i mellomledelse hos kundene. Du vil ikke
 #### p. 214
 vite hva de snakker om, det er viktig og spennende for akkurat dem, ikke andre. IT. Finans.
 Hun er høy og bruker skimaskinen for å forberede seg til vinterturene med mor og far. Føler seg keitete på andre apparater, skimaskin virker. Snart kommer vinteren.

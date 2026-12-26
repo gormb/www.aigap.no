@@ -268,12 +268,14 @@ const music={
             stream?.getTracks().forEach(t=>t.stop());
             music._rec=null;
             console.error('[music] recording',e);
+            const policy=document.permissionsPolicy||document.featurePolicy;
+            const policyBlocksMic=!!policy&&typeof policy.allowsFeature==='function'&&!policy.allowsFeature('microphone');
             const denied=e.name==='NotAllowedError'||e.name==='SecurityError';
-            const help=denied
-                ?(window.top===window.self
-                    ?'Tillat mikrofontilgang for aigap.no i nettleserens nettstedinnstillinger, og prøv igjen.'
-                    :'Leseren kjører i en iframe. Vertssiden må tillate mikrofon med allow="microphone".')
-                :'Kontroller at en mikrofon er tilkoblet og tilgjengelig.';
+            const help=policyBlocksMic
+                ?'Nettleseren blokkerer mikrofonen i denne innebygde visningen. Åpne leseren direkte, eller be vertssiden tillate microphone.'
+                :denied
+                    ?'Tillat mikrofontilgang for aigap.no i nettleserens nettstedinnstillinger. Hvis leseren er innebygd, åpne den direkte i nettleseren og prøv igjen.'
+                    :'Kontroller at en mikrofon er tilkoblet og tilgjengelig.';
             alert('Kunne ikke starte opptak: '+(e.message||e.name)+'\n\n'+help);
         }
     }
@@ -466,6 +468,7 @@ const ueStartAudio=()=>ueAudio.play().catch(e=>{
     else console.error('[ue music] playback failed',e);
 });
 window.uePlay=(url,volume=1)=>{
+    if(!url)return;
     ueMusicWanted=true;
     ueAudio.src=new URL(url,location.href).href;
     ueAudio.volume=Math.max(0,Math.min(1,Number.isFinite(Number(volume))?Number(volume):1));
@@ -476,7 +479,11 @@ window.ueStop=()=>{
     ueAudio.pause();
     ueAudio.currentTime=0;
 };
-window.ueMusicPlay=()=>ueMusicWanted?ueStartAudio():window.uePlay(ueAudio.src,ueAudio.volume);
+window.ueMusicPlay=()=>{
+    if(!ueAudio.src)return;
+    ueMusicWanted=true;
+    ueStartAudio();
+};
 window.ueMusicToggle=()=>ueMusicWanted?window.ueStop():window.ueMusicPlay();
 for(const type of ['pointerdown','keydown','touchend'])window.addEventListener(type,()=>{
     if(ueMusicWanted&&ueAudio.paused)ueStartAudio();
