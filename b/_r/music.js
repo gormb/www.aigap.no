@@ -103,7 +103,7 @@ const music={
         if(!force&&Object.prototype.hasOwnProperty.call(music._videos,key))return music._videos[key];
         const url='https://aigap.no/i/'+key+'.m4a';
         try{
-            const r=await fetch(url,{method:'HEAD',cache:'no-store'});
+            const r=await fetch(url+'?t='+Date.now(),{method:'HEAD',cache:'no-store'});
             return music._videos[key]=r.ok?url:r.status===404?'':null;
         }catch(e){return music._videos[key]=null;}
     }
@@ -281,7 +281,7 @@ const music={
         });
         const r2=await fetch(api,{method:'PUT',headers,body:JSON.stringify({message:'Add sound book '+key,content,branch:'main'})});
         if(!r2.ok)throw new Error('GitHub upload failed: '+((await r2.json().catch(()=>({}))).message||r2.status));
-        for(let i=0;i<24;i++){
+        for(let i=0;i<120;i++){
             const url=await music.VideoExists(key,true);
             if(url){
                 music._publishing='';
