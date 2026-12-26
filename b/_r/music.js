@@ -60,16 +60,21 @@ const music={
     ,Key:sp.Key
     ,Map:null
     ,Redir:null // every redir row by lowercase id – used to check that other media (v…) really exists
+    ,_redirLoaded:false
+    ,_videos:{}
+    ,_rec:null
+    ,_publishing:''
     ,Load:async function(force=false){
         if(music.Map&&!force)return music.Map;
         const m={},cfg=window.SUPABASE||{};
         if(cfg.url&&!cfg.url.includes('YOUR-')){
             try{
                 const{createClient}=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js/+esm');
-                const{data}=await createClient(cfg.url,cfg.publishableKey).from('redir').select('id,url,"group"');
+                const{data,error}=await createClient(cfg.url,cfg.publishableKey).from('redir').select('id,url,"group"');
+                if(error)throw error;
                 const all={};
                 (data||[]).forEach(r=>{if(r.id)all[String(r.id).toLowerCase()]=(r.url||'').trim();});
-                music.Redir=all;
+                music.Redir=all;music._redirLoaded=true;
                 (data||[]).filter(r=>/music|playlist/i.test(String(r.group||'').trim())).forEach(r=>{
                     if(!r.id)return;
                     m[r.id]=r.url;
@@ -94,6 +99,14 @@ const music={
         return k?(music.Map?.[k]||music.Redir?.[k.toLowerCase()]||u):u;
     }
     ,VideoKey:k=>/^m/i.test(k||'')?'v'+String(k).slice(1):'' // same short url with the initial m changed to v
+    ,VideoExists:async(key,force=false)=>{
+        if(!force&&Object.prototype.hasOwnProperty.call(music._videos,key))return music._videos[key];
+        const url='https://aigap.no/i/'+key+'.m4a';
+        try{
+            const r=await fetch(url,{method:'HEAD',cache:'no-store'});
+            return music._videos[key]=r.ok?url:r.status===404?'':null;
+        }catch(e){return music._videos[key]=null;}
+    }
     ,EmbedVideo:u=>{
         const s=String(u||'').trim();
         const m=s.match(/(?:youtube\.com\/(?:shorts\/|watch\?(?:.*&)?v=|embed\/|live\/)|youtu\.be\/)([A-Za-z0-9_-]{6,})/i);
@@ -190,12 +203,96 @@ const music={
     }
     ,Media:el=>{ // "other media": toggles the same on-page frame as the music note
         const v=el&&el.dataset&&el.dataset.v;if(!v)return;
+        if(/\/i\/v[a-z0-9]+\.m4a(?:$|\?)/i.test(v)){
+            const f=document.getElementById('_spPlayer');
+            if(f?.dataset.where==='parked'&&f.dataset.kind==='audio'&&f.dataset.mk===el.dataset.mk){music.Attach(el,f);music.Btn();return;}
+            if(f?.dataset.where==='page'&&f.style.display!=='none'&&f.dataset.kind==='audio'&&f.dataset.mk===el.dataset.mk){music.Stop();return;}
+            music.Stop();music.Show(el,'audio',el.dataset.mk||'',v,v,true,true);music.Btn();return;
+        }
         const f=music.Frame();
         if(f.dataset.where==='parked'&&f.dataset.kind==='video'&&f.dataset.mk===el.dataset.mk){
             music.Attach(el,f);music.Btn();return;
         }
         if(f.dataset.where==='page'&&f.style.display!=='none'&&f.dataset.kind==='video'&&f.dataset.mk===el.dataset.mk){music.Stop();return;}
         music.Stop();music.Show(el,'video',el.dataset.mk||'',music.EmbedVideo(v),'');
+    }
+    ,Record:async el=>{
+        const key=el.dataset.vk;
+        if(music._rec){
+            if(music._rec.key===key)music._rec.recorder.stop();
+            return;
+        }
+        if(!books.book.prem._||!confirm('Ta opp lyd?'))return;
+        if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder||!MediaRecorder.isTypeSupported('audio/mp4')){
+            alert('Opptak av audio/mp4 støttes ikke i denne nettleseren.');
+            return;
+        }
+        let stream;
+        try{
+            stream=await navigator.mediaDevices.getUserMedia({audio:true});
+            const chunks=[],recorder=new MediaRecorder(stream,{mimeType:'audio/mp4'});
+            music._rec={key,recorder};
+            el.classList.add('recording');
+            recorder.ondataavailable=e=>{if(e.data.size)chunks.push(e.data);};
+            recorder.onerror=e=>{console.error('[music] recording',e.error||e);if(recorder.state!=='inactive')recorder.stop();};
+            recorder.onstop=()=>{
+                stream.getTracks().forEach(t=>t.stop());
+                document.querySelectorAll('.vplay.recording').forEach(b=>b.classList.remove('recording'));
+                music._rec=null;
+                const blob=new Blob(chunks,{type:'audio/mp4'});
+                if(!blob.size){alert('Ingen lyd ble tatt opp.');return;}
+                if(confirm('Lagre for alle?')){
+                    music._publishing=key;
+                    el.classList.remove('recording');el.classList.add('publishing');
+                    music.SaveAudio(key,blob).catch(e=>{
+                        console.error('[music] upload',e);
+                        music._publishing='';
+                        el.classList.remove('publishing');
+                        music.Play().catch(x=>console.error('[music] Play',x));
+                        alert('Kunne ikke lagre lyd: '+e.message);
+                    });
+                }else music.Play().catch(e=>console.error('[music] Play',e));
+            };
+            recorder.start();
+        }catch(e){
+            stream?.getTracks().forEach(t=>t.stop());
+            music._rec=null;
+            console.error('[music] recording',e);
+            alert('Kunne ikke starte opptak: '+e.message);
+        }
+    }
+    ,SaveAudio:async(key,blob)=>{
+        const cfg=window.SUPABASE;
+        if(!cfg?.url||!cfg.publishableKey)throw new Error('Supabase configuration is missing');
+        const r=await fetch(cfg.url+'/rest/v1/cfg?select=val&id=eq.ghtoken',{headers:{apikey:cfg.publishableKey,Authorization:'Bearer '+cfg.publishableKey}});
+        if(!r.ok)throw new Error('GitHub token lookup failed: '+r.status);
+        const token=(await r.json())[0]?.val;
+        if(!token)throw new Error('No GitHub token is configured');
+        const path='i/'+key+'.m4a',api='https://api.github.com/repos/gormb/www.aigap.no/contents/'+path;
+        const headers={Authorization:'Bearer '+token,Accept:'application/vnd.github+json','Content-Type':'application/json'};
+        const existing=await fetch(api+'?ref=main',{headers});
+        if(existing.ok)throw new Error('A sound book already exists for this music link');
+        if(existing.status!==404)throw new Error('GitHub file check failed: '+existing.status);
+        const content=await new Promise((resolve,reject)=>{
+            const reader=new FileReader();
+            reader.onload=()=>resolve(reader.result.split(',')[1]);
+            reader.onerror=()=>reject(reader.error||new Error('Could not read recording'));
+            reader.readAsDataURL(blob);
+        });
+        const r2=await fetch(api,{method:'PUT',headers,body:JSON.stringify({message:'Add sound book '+key,content,branch:'main'})});
+        if(!r2.ok)throw new Error('GitHub upload failed: '+((await r2.json().catch(()=>({}))).message||r2.status));
+        for(let i=0;i<24;i++){
+            const url=await music.VideoExists(key,true);
+            if(url){
+                music._publishing='';
+                music.Play().catch(e=>console.error('[music] Play',e));
+                return url;
+            }
+            await new Promise(resolve=>setTimeout(resolve,5000));
+        }
+        music._publishing='';
+        music.Play().catch(e=>console.error('[music] Play',e));
+        throw new Error('GitHub accepted the file, but the published audio was not found yet');
     }
     ,Page:async key=>{
         // resolve a song key → page from the .md sidecar (never the pdf): one cheap string pass
@@ -288,6 +385,11 @@ const music={
         await mapPromise;
         if(tok!==music._playTok)return;
         music._spots.list.forEach(s=>s.url=music.Now(s.url));
+        const videos=await Promise.all(music._spots.list.map(s=>{
+            const key=music.VideoKey(s.key),url=key&&music.Redir&&music.Redir[key.toLowerCase()];
+            return url?url:key?music.VideoExists(key):'';
+        }));
+        if(tok!==music._playTok)return;
         const right=!books.book.hAlign._; // the English copy is the right half
         const top0=_cBook.offsetTop,h=box.clientHeight||1; // % of the overlay – the same relative measure the reader uses elsewhere
         for(const s of music._spots.list){
@@ -312,16 +414,20 @@ const music={
             if(tok!==music._playTok)return;
             const notes=[...box.querySelectorAll('a.play')];
             notes.forEach(a=>{a.dataset.u=music.Now(a.dataset.u||a.href);});
-            for(const a of notes){ // other media: same key with initial m→v, only if that id is in the redir table
-                const mk=a.dataset.mk||'',vk=music.VideoKey(mk),vu=vk&&music.Redir&&music.Redir[vk.toLowerCase()];
-                if(!vu)continue;
+            for(let i=0;i<notes.length;i++){
+                const a=notes[i],mk=a.dataset.mk||'',vk=music.VideoKey(mk),vu=videos[i];
+                const recordable=music._redirLoaded&&vu===''&&(books.book.prem._||music._rec?.key===vk||music._publishing===vk);
+                if(!vu&&!recordable)continue;
                 const v=document.createElement('a');
-                v.className='vplay';v.id=`${mk}_v_${right?'r':'l'}`;v.href='#';
-                v.dataset.u=map[mk]||a.dataset.u||a.href;v.dataset.v=vu;v.dataset.mk=mk;v.dataset.x=a.dataset.x;v.dataset.top=a.dataset.top;
+                v.className='vplay'+(recordable?' recordable':'');v.id=`${mk}_v_${right?'r':'l'}`;v.href='#';
+                v.dataset.u=map[mk]||a.dataset.u||a.href;v.dataset.v=vu||'';v.dataset.vk=vk;v.dataset.recordable=recordable?'1':'';
+                v.dataset.mk=mk;v.dataset.x=a.dataset.x;v.dataset.top=a.dataset.top;
                 v.style.setProperty('--top',a.dataset.top+'%');
                 v.style.setProperty('--vx',a.dataset.vx||'45%'); // right of the printed URL
-                v.title='Other media';v.setAttribute('aria-label','Other media');v.textContent='\u221E';
-                v.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();music.Media(v);});
+                if(music._rec?.key===vk)v.classList.add('recording');
+                if(music._publishing===vk)v.classList.add('publishing');
+                v.title=recordable?'Record sound book':'Other media';v.setAttribute('aria-label',v.title);v.textContent='\u221E';
+                v.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();v.dataset.recordable?music.Record(v):music.Media(v);});
                 box.appendChild(v);
             }
             const f=document.getElementById('_spPlayer'); // an open frame follows the re-laid-out buttons on resize/zoom

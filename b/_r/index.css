@@ -37,8 +37,12 @@ button { font-size:var(--fsMenu); padding:var(--padMenu);}
     a.play{left:5.8vw;font-size:2.6vw;color:#555;
         &.right{left:auto;right:5.8vw}}
     a.vplay{left:calc(var(--vx,45%) + .15em);top:calc(var(--top,0%) + .06em);font-size:5.4vw;z-index:1}
+    a.vplay.recordable{color:#d00;filter:none}
+    a.vplay.recording{animation:recblink .8s steps(2,end) infinite}
+    a.vplay.publishing{color:#06c;filter:none;animation:recblink .8s steps(2,end) infinite}
     a.mlink{position:absolute;left:var(--lx);top:var(--ly);width:var(--lw);height:var(--lh);pointer-events:auto;display:block;border-radius:.2vw}
     a.mlink:hover{background:rgba(0,0,0,.06)}}
+@keyframes recblink{50%{opacity:.15}}
 #_spPlayer.onpage{position:absolute;left:var(--fx,9.5%);top:calc(var(--fy,0%) + var(--fsMenu)*.8 + 1vw);width:calc(24mm*(100vw/105mm));height:calc(10.4mm*(100vw/105mm));z-index:4;border:0;border-radius:1vw;background:transparent;display:block;pointer-events:auto}
 #_spPlayer.onpage.audio-file{width:calc(35mm*(100vw/105mm));height:calc(10mm*(100vw/105mm));background:transparent}
 #_spPlayer.onpage.video-file{width:calc(15.1875mm*(100vw/105mm));height:calc(27mm*(100vw/105mm))}
