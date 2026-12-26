@@ -242,19 +242,23 @@
 
       for (const lvl of LEVELS) {
         const img = imgMap.get(lvl.z);
-        if (lod5 && (lvl.z > activeZ + LOD_UP || lvl.z < activeZ - LOD_DOWN)) {
-          img.style.display = "none";
-          continue;
-        }
-        if (!lod5 && !showParents.checked && lvl.z > activeZ) {
-          img.style.display = "none";
-          continue;
-        }
+        const isParent = lvl.z > activeZ;
         const size = layerSizePx(lvl, basePx);
-        const belowDetailLimit = lvl.z < activeZ - levelsDown;
-        if (!lod5 && ((belowDetailLimit && size < minVisiblePx) || size > maxVisiblePx)) {
-          img.style.display = "none";
-          continue;
+        // "Show parents" always wins: every coarser level is shown regardless of 5 LOD / size culling.
+        if (!(isParent && showParents.checked)) {
+          if (lod5 && (lvl.z > activeZ + LOD_UP || lvl.z < activeZ - LOD_DOWN)) {
+            img.style.display = "none";
+            continue;
+          }
+          if (!lod5 && !showParents.checked && isParent) {
+            img.style.display = "none";
+            continue;
+          }
+          const belowDetailLimit = lvl.z < activeZ - levelsDown;
+          if (!lod5 && ((belowDetailLimit && size < minVisiblePx) || size > maxVisiblePx)) {
+            img.style.display = "none";
+            continue;
+          }
         }
         shown++;
         img.style.display = "block";

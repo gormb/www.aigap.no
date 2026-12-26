@@ -5,46 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LDD</title>
 <meta name="ue-project" content="LifeDemandDeath">
-<meta name="ue-game" content="LifeDemandDeath">
-<meta name="ue-args" content="-TaskGraphUseDynamicThreadCreation=1 -oversubscriptionratio=1.25 -NoLogThread">
-<meta name="ue-query-args" content="safe">
-<meta name="ue-max-dpr" content="1">
-<meta name="ue-touch-dpr" content="2">
-<meta name="ue-start" content="auto">
-<meta name="ue-start-gate" content="auto">
-<meta name="ue-pipeline-hold" content="engine">
-<meta name="ue-ready" content="engine">
-<meta name="ue-ready-wait" content="60">
-<meta name="ue-pipeline-fallback" content="mobile">
-<meta name="ue-device-lost" content="stop">
-<meta name="ue-threads-ios" content="single">
 <meta name="ue-threads-android" content="single">
 <meta name="ue-threads-desktop" content="single">
-<meta name="ue-sound-ios" content="1">
-<meta name="ue-sound-android" content="1">
-<meta name="ue-sound-desktop" content="1">
-<meta name="ue-pool-ios" content="0">
-<meta name="ue-pool-android" content="0">
-<meta name="ue-pool-desktop" content="0">
-<meta name="ue-gpucheck" content="0">
-<meta name="ue-default-tier" content="auto">
 <meta name="ue-min-cpus" content="0">
 <meta name="ue-min-memory-gb" content="0">
-<meta name="ue-texture-formats" content="texture-compression-bc">
 <meta name="ue-mobile" content="allow">
-<meta name="ue-min-apple-version" content="26">
-<meta name="ue-persist" content="load">
-<meta name="ue-sw-late-fill" content="release">
-<meta name="ue-sw-waves" content="0">
-<meta name="ue-prime-when" content="first">
 <meta name="ue-sw-isolation" content="1">
-<meta name="ue-crash-consent" content="ask">
-<meta name="ue-crash-format" content="json">
-<meta name="ue-crash-ensures" content="0">
-<meta name="ue-crash-oom" content="0">
-<meta name="ue-crash-detail" content="minimal">
-<meta name="ue-crash-send-log" content="1">
-<meta name="ue-orientation" content="any">
 <meta name="ue-texture-sets" content="bc=texture-compression-bc;astc=texture-compression-astc">
 <meta name="ue-audio-thread" content="1">
 <meta name="ue-audio-thread-ios26" content="0">
@@ -74,7 +40,6 @@ body{display:flex;align-items:center;justify-content:center}
 <div id="wrap">
 <canvas id="canvas" tabindex="0"></canvas>
 <div id="cover">
-<h1 id="cover-title" hidden>LDD</h1>
 <div id="loader">
 <div id="progressbar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Loading"><div id="bar"></div><div id="progress-text" role="status" aria-live="polite">Loading…</div></div>
 </div>
@@ -89,27 +54,13 @@ body{display:flex;align-items:center;justify-content:center}
 </div>
 <script>
 const $ = (id) => document.getElementById(id);
-const uePageLanguages = (() => { const l = (navigator.language || 'en').toLowerCase(); return [l, l.split('-')[0]]; })();
-const T = (text) => { for (const l of uePageLanguages) { const t = (window.ueStrings || {})[l]; if (t && t[text]) return t[text]; } return text; };
+const T = (text) => text;
 const query = new URLSearchParams(location.search);
 const pageMeta = (name, fallback = '') => { const m = document.querySelector('meta[name="' + name + '"]'); return m ? m.content : fallback; };
 const ueDiagnostics = pageMeta('ue-query-args', 'safe') === 'all' || window.__ueHarnessRun === true;
 const ueHarnessRun = query.get('harness') === '1' && ueDiagnostics;
 const megabytes = (n) => (n / 1e6).toFixed(1);
 for (const type of ['gesturestart', 'gesturechange', 'gestureend']) document.addEventListener(type, (e) => e.preventDefault(), { passive: false });
-const pageLog = [];
-for (const level of ['log', 'warn', 'error']) {
-  const write = console[level];
-  if (typeof write !== 'function') continue;
-  console[level] = function (...items) {
-    try {
-      const text = items.map((a) => (typeof a === 'string' ? a : a instanceof Error ? String(a) : (() => { try { return JSON.stringify(a); } catch (e) { return String(a); } })())).join(' ');
-      pageLog.push((performance.now() / 1000).toFixed(3).padStart(8) + (level === 'log' ? ' ' : ' [' + level + '] ') + text.slice(0, 500));
-      if (pageLog.length > 1000) pageLog.shift();
-    } catch (e) {}
-    return write.apply(this, items);
-  };
-}
 </script>
 <script src="wasm-profile.js"></script>
 <script src="wasm-harness.js"></script>
