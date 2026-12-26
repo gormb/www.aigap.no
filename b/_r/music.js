@@ -225,7 +225,15 @@ const music={
             return;
         }
         if(!books.book.prem._||!confirm('Ta opp lyd?'))return;
-        if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder||!MediaRecorder.isTypeSupported('audio/mp4')){
+        if(!window.isSecureContext){
+            alert('Opptak krever en sikker HTTPS-forbindelse.');
+            return;
+        }
+        if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder){
+            alert('Opptak av audio/mp4 støttes ikke i denne nettleseren.');
+            return;
+        }
+        if(!MediaRecorder.isTypeSupported('audio/mp4')){
             alert('Opptak av audio/mp4 støttes ikke i denne nettleseren.');
             return;
         }
@@ -260,7 +268,13 @@ const music={
             stream?.getTracks().forEach(t=>t.stop());
             music._rec=null;
             console.error('[music] recording',e);
-            alert('Kunne ikke starte opptak: '+e.message);
+            const denied=e.name==='NotAllowedError'||e.name==='SecurityError';
+            const help=denied
+                ?(window.top===window.self
+                    ?'Tillat mikrofontilgang for aigap.no i nettleserens nettstedinnstillinger, og prøv igjen.'
+                    :'Leseren kjører i en iframe. Vertssiden må tillate mikrofon med allow="microphone".')
+                :'Kontroller at en mikrofon er tilkoblet og tilgjengelig.';
+            alert('Kunne ikke starte opptak: '+(e.message||e.name)+'\n\n'+help);
         }
     }
     ,SaveAudio:async(key,blob)=>{
@@ -444,11 +458,31 @@ const music={
     }
 };
 
-// Unreal Wasm bridge (?music=/i/mod.m4a): the game calls window.uePlay(url,vol)/window.ueStop() through LddMusicBridge.cpp
-const ueAudio=new Audio;let ueOn=0;const ueTry=()=>ueAudio.play().catch(()=>{});
-window.uePlay=(u,vol=1)=>{ueOn=1;ueAudio.src=u;ueAudio.volume=vol;ueTry();};
-window.ueStop=()=>{ueOn=0;ueAudio.pause();ueAudio.currentTime=0;};
-for(const t of ['pointerdown','keydown','touchend'])addEventListener(t,()=>ueOn&&ueAudio.paused&&ueTry(),true);
+// Unreal Wasm: ?music=/i/mod.m4a autoplays; Unreal calls ueMusicToggle() through LddMusicBridge.cpp.
+const ueAudio=new Audio;
+let ueMusicWanted=false;
+const ueStartAudio=()=>ueAudio.play().catch(e=>{
+    if(e.name==='NotAllowedError')console.info('[ue music] playback awaits a user gesture');
+    else console.error('[ue music] playback failed',e);
+});
+window.uePlay=(url,volume=1)=>{
+    ueMusicWanted=true;
+    ueAudio.src=new URL(url,location.href).href;
+    ueAudio.volume=Math.max(0,Math.min(1,Number.isFinite(Number(volume))?Number(volume):1));
+    ueStartAudio();
+};
+window.ueStop=()=>{
+    ueMusicWanted=false;
+    ueAudio.pause();
+    ueAudio.currentTime=0;
+};
+window.ueMusicPlay=()=>ueMusicWanted?ueStartAudio():window.uePlay(ueAudio.src,ueAudio.volume);
+window.ueMusicToggle=()=>ueMusicWanted?window.ueStop():window.ueMusicPlay();
+for(const type of ['pointerdown','keydown','touchend'])window.addEventListener(type,()=>{
+    if(ueMusicWanted&&ueAudio.paused)ueStartAudio();
+},{capture:true});
+const ueMusicUrl=new URLSearchParams(location.search).get('music');
+if(ueMusicUrl)window.uePlay(ueMusicUrl);
 
 window.music=music;
 export {music,sp,jz,fma};

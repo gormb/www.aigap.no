@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" style="background:#fff">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -15,39 +15,22 @@
 <meta name="ue-audio-thread" content="1">
 <meta name="ue-audio-thread-ios26" content="0">
 <meta name="ue-memory64" content="lowered">
-<style>
-html,body{margin:0;height:100%;background:#000;overflow:hidden}
-body{display:flex;align-items:center;justify-content:center}
-#wrap{position:relative;width:min(61.8%,calc(100vh*16/9));aspect-ratio:16/9;background:#000;overflow:hidden}
-#wrap>canvas{display:block;width:100%;height:100%;outline:none;touch-action:none;-webkit-user-select:none;user-select:none}
-#cover{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:#000;color:#fff;font:600 14px system-ui,sans-serif;container-type:size;transition:opacity .4s}
-#cover.lifting{opacity:0;pointer-events:none}
-#cover[hidden]{display:none}
-#loader{width:74%}
-#progressbar{position:relative;height:clamp(18px,7cqh,34px);border:1px solid #333;border-radius:99px;background:#151515;overflow:hidden}
-#bar{position:absolute;left:0;top:0;bottom:0;width:0;background:#f0b429;transition:width .3s}
-#progress-text{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#fff;text-shadow:0 1px 2px #000;font-size:clamp(11px,4.5cqh,16px)}
-#error{display:none;position:absolute;inset:0;padding:9%;box-sizing:border-box;text-align:center;background:#000;overflow:auto}
-#error-title{display:block;font-size:clamp(14px,5cqh,22px)}
-#error details{margin:.7em 0}
-#error summary{cursor:pointer;color:#f0b429;font-weight:500}
-#error-text{white-space:pre-wrap;word-break:break-word;text-align:left;font:12px/1.45 ui-monospace,monospace;color:#aaa;margin:.5em 0;max-height:36cqh;overflow:auto}
-#error button,#error a{font:inherit;padding:.4em .9em;margin:.15em;border-radius:6px;border:1px solid #444;background:#222;color:#fff;text-decoration:none;cursor:pointer}
-[hidden],#cover-title,#steps,#art,#shell,#notice,#corner,#hint,#toast,#rotate,#status,#openurl,#ended,#report-note,#report-dialog,#compat-json,#compat-copy{display:none!important}
-</style>
 </head>
-<body>
-<div id="wrap">
-<canvas id="canvas" tabindex="0"></canvas>
-<div id="cover">
-<div id="loader">
-<div id="progressbar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Loading"><div id="bar"></div><div id="progress-text" role="status" aria-live="polite">Loading…</div></div>
+<body style="margin:0;height:100vh;display:flex;align-items:center;justify-content:center;background:#fff;overflow:hidden">
+<div id="wrap" style="position:relative;width:min(61.8%,calc(100vh*16/9));aspect-ratio:16/9;background:#fff;overflow:hidden">
+<canvas id="canvas" tabindex="0" style="display:block;width:100%;height:100%;outline:none;touch-action:none"></canvas>
+<div id="cover" style="position:absolute;inset:0;background:#fff;color:#222;font:600 13px system-ui,sans-serif">
+<div id="loader" style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:72%">
+<div id="progressbar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Loading" style="position:relative;height:24px;border:1px solid #bbb;border-radius:99px;background:#f3f3f3;overflow:hidden">
+<div id="bar" style="position:absolute;left:0;top:0;bottom:0;width:0;background:#a8d5ff"></div>
+<div id="progress-text" role="status" aria-live="polite" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:0 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Loading…</div>
 </div>
-<div id="error" role="alert">
-<strong id="error-title">The game stopped.</strong>
-<details><summary>Details</summary><pre id="error-text"></pre></details>
-<div><button id="reload" type="button">Reload</button><button id="log" type="button" hidden>Download log</button><button id="report" type="button" hidden>Send report</button></div>
-<div id="error-fix" hidden><button id="error-copy" type="button">Copy link</button><a id="error-get" href="https://www.google.com/chrome/" target="_blank" rel="noopener">Get Chrome</a></div>
+</div>
+<div id="error" role="alert" hidden style="position:absolute;inset:0;padding:8%;box-sizing:border-box;text-align:center;background:#fff;color:#222;font:500 14px system-ui,sans-serif;overflow:auto">
+<strong id="error-title" style="display:block;font-size:18px">The game stopped.</strong>
+<details style="margin:.7em 0"><summary style="cursor:pointer;color:#06c;font-weight:600">Details</summary><pre id="error-text" style="white-space:pre-wrap;word-break:break-word;text-align:left;font:12px/1.45 ui-monospace,monospace;color:#555;margin:.6em 0;max-height:30vh;overflow:auto"></pre></details>
+<div><button id="reload" type="button" style="font:inherit;padding:6px 14px;margin:3px;border:1px solid #bbb;border-radius:6px;background:#f5f5f5;color:#222;cursor:pointer">Reload</button><button id="log" type="button" hidden style="font:inherit;padding:6px 14px;margin:3px;border:1px solid #bbb;border-radius:6px;background:#f5f5f5;color:#222;cursor:pointer">Download log</button><button id="report" type="button" hidden style="font:inherit;padding:6px 14px;margin:3px;border:1px solid #bbb;border-radius:6px;background:#f5f5f5;color:#222;cursor:pointer">Send report</button></div>
+<div id="error-fix" hidden><button id="error-copy" type="button" style="font:inherit;padding:6px 14px;margin:3px;border:1px solid #bbb;border-radius:6px;background:#f5f5f5;color:#222;cursor:pointer">Copy link</button><a id="error-get" href="https://www.google.com/chrome/" target="_blank" rel="noopener" style="padding:6px 14px;margin:3px;color:#06c">Get Chrome</a></div>
 </div>
 </div>
 <div hidden><ol id="steps"></ol><div id="art"></div><div id="shell"></div><div id="notice"></div><div id="corner"><div id="hint"><span id="hint-keys"></span><span id="hint-sound"></span></div><div id="toast"><span id="toast-text"></span><button id="toast-close" type="button">&times;</button></div></div><div id="rotate"></div><div id="status"></div><div id="openurl"></div><div id="ended"><h1 id="ended-title"></h1><p id="ended-sub"></p><p id="ended-why"></p><a id="ended-link"></a><button id="again" type="button"></button></div><div id="report-note"></div><div id="report-dialog"><strong id="report-dialog-title"></strong></div><div id="compat-json"></div><button id="compat-copy" type="button"></button></div>
