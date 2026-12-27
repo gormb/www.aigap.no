@@ -520,11 +520,12 @@
                     _dTocList.innerHTML='…';
                     const bk=await nav.BookVersions();
                     if(!bk){_dTocList.dataset.bk='';_dTocList.innerHTML='⚠ could not load books';return;}
-                    // real deep links + TOC rows (flag + localized title); nLg0=NO, nLg1=EN. Books and their variants sit on the same level – one row per title, NO/EN at the ends.
-                    const href=(src,no)=>'https://aigap.no/b/_r?book='+encodeURIComponent(src)+'&page='+(cBook.pn||1)+'&c=w,1000,'+(no?'nLg0':'nLg1');
+                    // real deep links + TOC rows (flag + localized title). Clean links: only ?book=; the chosen language is stored for the target book on click.
+                    const href=src=>'https://aigap.no/b/_r?book='+encodeURIComponent(src);
                     const H=h=>h.replace(/&/g,'&amp;');
                     const esc=nav.esc;
-                    const a=(src,t,no)=>`<a class="toc-nav" href="${H(href(src,no))}"><span>${no?'🇳🇴 ':''}${esc(t)}${no?'':' 🇬🇧'}</span></a>`; // NO: flag first · EN: flag last
+                    const bookName=src=>{const p=src.split('/');return p.length>2?p[p.length-2]:p[p.length-1].replace(/\.pdf$/i,'');};
+                    const a=(src,t,no)=>`<a class="toc-nav" href="${H(href(src))}" data-lang-book="${esc(bookName(src))}" data-lang="${no?'true':'false'}" onclick="try{localStorage.setItem('LdD.'+this.dataset.langBook+'.lang',this.dataset.lang)}catch(e){}"><span>${no?'🇳🇴 ':''}${esc(t)}${no?'':' 🇬🇧'}</span></a>`; // NO: flag first · EN: flag last
                     nav._bk=bk;
                     const ttl=(vs,no)=>{const v=(vs||[]).find(x=>nav.no(x.version)===no);return (v&&v.name)||'';};
                     const rows=Object.keys(bk).sort().map(b=>{const e=bk[b],nt=ttl(e.vers,true)||b,et=ttl(e.vers,false)||nt;
