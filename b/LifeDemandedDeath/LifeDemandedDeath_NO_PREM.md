@@ -91,7 +91,7 @@ Men jeg har hoppet over noen historier.
 #### p. 14
 ### Vittig på bensinstasjonen
 🎵 [Sola Skinner; Jokke & Valentinerne](https://aigap.no/mss)
-Det regner litt, jeg stopper for å fylle bensin. Jeg gjengir smilet til dama bak disken. “Kan du skru av det regnet her?”. “Ja, jeg bare skrur av her", sier hun vennlig.
+Det regner litt, jeg stopper for å fylle bensin. “Kan du skru av det regnet her?” spør jeg dama bak disken og gjengir smilet hennes. “Ja, jeg bare skrur av her", sier hun vennlig.
 “Jeg kan ikke skru av, men vet når det skal begynne å regne, det blir nemli fuktig her inne før regn”, fortsetter hun varmt.
 Jeg blir med på leken. “Det var interessant, fuktigheten starter inne og så blir til regn, så rart”, svarer jeg engasjert. “Men stoppe det, det går ikke”.
 “Jeg hører alle de andre som har sånne fryseanlegg på taket har det sånn, da kommer fuktigheten inne først”.
@@ -1485,7 +1485,8 @@ Quan og Quincy Just like heaven, The Cure
 trener klokken 21 for …
 Robin og Rei Just like heaven, The Cure
 🎵 [Just Like Heaven; The Cure](https://aigap.no/mjlh)
-trener klokken 22 for …
+trener klokken 22 for å være på topp når de skal ut. Når de danser skal kroppen vises og den skal være riktig. Han strekker seg mer enn å løfte, hun løfter mer enn å strekke seg.
+Elegansen hans blir hemmet av for store overarmer og hennes dansende vesen har godt av å være litt støl på gulvet. Vennene deres er så dumme at de er på vorspiel, R&R skal imponere mest igjen.
 Shannon og Sydney Just like heaven, The Cure
 🎵 [Just Like Heaven; The Cure](https://aigap.no/mjlh)
 trener klokken 23 for …
@@ -1493,8 +1494,8 @@ trener klokken 23 for …
 ### Intellektuell astrolog
 🎵 [Meta for bok, musikk og mer](https://aigap.no/mx)
 🎵 [Spotify Playlist](https://aigap.no/mlist)
-“Barnets magiske tankegang har overlevet i henne” sa hun.
-Noen hadde diskutert tankemodeller bygget på stjernetegn og egne erfaringer med fortreffeligheten til folk født i skorpionens tegn og dere nyskapende aura.
+“Barnets magiske tankegang har overlevd i henne”, sa hun.
+Noen hadde diskutert tankemodeller bygget på stjernetegn og egne erfaringer med fortreffeligheten til folk født i skorpionens tegn og deres nyskapende aura.
 #### p. 221
 Gjenfødelse uten død miste identitet uten å miste meg selv finne nytt liv ikke late som gamle aldri eksisterte
 Oppdage man kan leve videre som annen Ikke om å komme tilbake til liv man hadde
