@@ -32,8 +32,8 @@
   })();
 })();
 </script></head>
-<body style="margin:0;height:100vh;display:flex;align-items:center;justify-content:center;background:#fff;overflow:hidden">
-<div id="wrap" style="position:relative;width:min(61.8%,calc(100vh*16/9));aspect-ratio:16/9;background:#fff;overflow:hidden">
+<body style="margin:0;height:100vh;background:#fff;overflow:hidden">
+<div id="wrap" style="position:relative;width:100%;height:100%;background:#fff;overflow:hidden">
 <canvas id="canvas" tabindex="0" style="display:block;width:100%;height:100%;outline:none;touch-action:none"></canvas>
 <div id="cover" style="position:absolute;inset:0;background:#fff;color:#222;font:600 13px system-ui,sans-serif">
 <div id="loader" style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:72%">
@@ -88,7 +88,7 @@ for (const type of ['gesturestart', 'gesturechange', 'gestureend']) document.add
   document.addEventListener('click', install, true);
   canvas.addEventListener('mousedown', () => { install(); if ($('cover').hidden) window.Module && Module.ueWebPage && Module.ueWebPage.lock(); });
 
-  // 16:9 drawing buffer sized from the CSS box until the engine takes over (it resizes the canvas itself from then on)
+  // drawing buffer sized from the CSS box (whatever its aspect) until the engine takes over (it resizes the canvas itself from then on)
   let timer;
   const dpr = () => {
     const dev = window.devicePixelRatio || 1, scene = Math.min(dev, Number(pageMeta('ue-max-dpr')) || 1);
@@ -98,7 +98,7 @@ for (const type of ['gesturestart', 'gesturechange', 'gestureend']) document.add
   const size = () => {
     if (window.Module) return;
     const r = canvas.getBoundingClientRect(), s = dpr();
-    const w = Math.max(1, Math.round(r.width * s)), h = Math.max(1, Math.round(w * 9 / 16));
+    const w = Math.max(1, Math.round(r.width * s)), h = Math.max(1, Math.round(r.height * s));
     if (canvas.width !== w) canvas.width = w;
     if (canvas.height !== h) canvas.height = h;
   };
