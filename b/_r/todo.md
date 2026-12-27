@@ -10,7 +10,7 @@ Både i TOC og som parameter kan man velkge bok
 - Tittel i TOC (`#_dTocTitle`) er lenke → `nav.Books()`: samme `#_dTocList` bytter fra kapittelliste til bokvelger (`dataset.bk='1'`), og tilbake igjen.
 - 🎲 til høyre for TOC-tittelen (`#_dTocRnd`) → `nav.RandSub()`: hopper til et tilfeldig underkapittel i gjeldende bok, og unngår gjeldende side når det finnes andre.
 - Bokvelgeren leser `books` (publiserte PDF-er) og `book_versions` (lokaliserte navn) direkte fra Supabase; PDF-stien tas fra `books.deployed`, ikke gjettet.
-- Hver bok får to rader (🇳🇴 og 🇬🇧) som dyp-lenker til `https://aigap.no/b/_r?book=…&page=…&c=w,1000,nLg0|nLg1`.
+- Hver bok får to rader (🇳🇴 og 🇬🇧) som lenker til `https://aigap.no/b/_r?book=…` (uten `page`/`c`); klikket lagrer valgt språk for mål-boken.
 - Valgt bok huskes i `localStorage` (`LdD.book`) og kan overstyres med `?book=<sti>`.
 - Kapittel-TOC caches i `nav._tocHtml` og gjenopprettes når man går tilbake fra bokvelgeren.
 ### Vise boka
@@ -80,6 +80,7 @@ Både i TOC og som parameter kan man velkge bok
 - `music.js` (Spotify/Jamendo/FMA): `♪` per sanglinje i sidecaren plasseres på sida etter anslag av hvor sangen står, og `♫` i TOC.
 - Avspilling i innebygd Spotify-iframe inne i TOC, med 🎶-knapp for stopp (`#_spCollapse`).
 - `music.Play()` kalles etter hver sidelaging; `music.Page(key)` brukes av dyp-lenker med musiknøkkel (`m…`) og hopper til sida der sangen står.
+- Erfaring: musikknøkkel `m…` → `x…` (f.eks. `xod`) i redir gir `※` rett under musikknoten (en linje ned); klikk veksler en 16:9-iframe (48×27 mm) på samme anker som video.
 - 🎵-knappen i menyen (`nMu`) er skjult for tiden (`uishow(nMu,0)`).
 ### Meny og UI-oppførsel
 - ⏷/⏶ (`nMt`) utvider/skjuler knapperaden; tilstanden huskes (`LdD.menu`).

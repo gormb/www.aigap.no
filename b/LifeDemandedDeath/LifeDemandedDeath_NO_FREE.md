@@ -354,12 +354,13 @@ Sjakk hadde lært meg at uansett hvor bra man tror ting går kan alt endre seg p
 ### Selvhatende prokrastinerer
 🎵 [Time Is on My Side; The Rolling Stones](https://aigap.no/mtims)
 “Til tjeneste, kjære”. Hun vet jeg lyver. Jeg vet det ikke. Skal tenke på hvordan jeg skal fikse det ødelagte klesskapet hele dagen.
-“Jeg planlegger å legge en ekstra planke”. Hun svarer med bebreidende blikk. “Det kan limes. Må avgjøre hviklen type lim. slå i en spiker? skru inn en skrue? med drill?
+“Jeg planlegger å legge en ekstra planke”. Hun svarer med bebreidende blikk. “Det kan limes. Må avgjøre hvilken type lim. slå i en spiker? skru inn en skrue? med drill?
 “Du er tvangsmessig perfeksjonist”, hun er sint fordi planleggingen tar mer tid enn å fikse skapet, uansett hvordan.
 Hele reparasjonen er prokrastinering unna det jeg egentlig burde gjøre. Ferdigstille plan for oppussing av hytta.
-“Jeg liker å prokrastinere”, sker jeg. “Bra for meg. De tåler det ikke i jobben min”. På hjemmeplan slipper jeg villdyret løs.
-Pl l i l h dli Di k j
+“
 #### p. 74
+Jeg liker å prokrastinere”, sier jeg. “Bra for meg. De tåler det ikke i jobben min”. På hjemmeplan slipper jeg villdyret løs.
+Planer om planer i planer uten handling. Distraksjon.
 På jobben er ikke prokrastionering tillatt. Så jeg er aldri sen, aldri upresis; den selvdiggende prokrastinatoren får ikke komme frem mellom åtte og seksten. Så jeg gir “sambo” all svakheten. Hun er glad for å kunne fylle behovet uendelig tålmodig.
 Bra dame.
 En gang skal vi pensjonere oss. Ventilen jeg trenger i dag, for svakheter som ikke kan komme ut i det profesjonelle liv, blir unødvendig.
@@ -1074,8 +1075,10 @@ Han tenkte på “Gullgravingsoppdraget” på Ullevål sykehus.
 🎵 [Call on Me; Eric Prydz](https://aigap.no/mcom)
 🎵 [The Model; Kraftwerk](https://aigap.no/mtm)
 🎵 [Suburbia; Pet Shop Boys](https://aigap.no/ms)
-Aya og Andrea The Model,  Kraftwerk trener klokken 05 for å se bra ut. Han sminker seg subtilt. Skal se bra ut under trening, og etter svetting. Trening og sex: han ser best ut etterpå. Hun ser best ut før. Operert J.Lo rompe fra 18-års dagen holdt ved like som 40-åring.
-Bo og Basma Suburbia, Pet Shop Boys trener klokken 06 fordi det er oppskriften på å leve riktig konformt. Han står for det meste mellom apparatene og snakker med kollega fra et “Big four” konsulentselskap, de fire forherligende vikarbyråene som forlenger det offentlige med fleksibel arbeidskraft. Tre promille av de ansatte blir rike, resten får innpass i mellomledelse hos kundene. Du vil ikke
+Aya og Andrea The Model,  Kraftwerk
+trener klokken 05 for å se bra ut. Han sminker seg subtilt. Skal se bra ut under trening, og etter svetting. Trening og sex: han ser best ut etterpå. Hun ser best ut før. Operert J.Lo rompe fra 18-års dagen holdt ved like som 40-åring.
+Bo og Basma Suburbia, Pet Shop Boys
+trener klokken 06 fordi det er oppskriften på å leve riktig konformt. Han står for det meste mellom apparatene og snakker med kollega fra et “Big four” konsulentselskap, de fire forherligende vikarbyråene som forlenger det offentlige med fleksibel arbeidskraft. Tre promille av de ansatte blir rike, resten får innpass i mellomledelse hos kundene. Du vil ikke
 #### p. 214
 vite hva de snakker om, det er viktig og spennende for akkurat dem, ikke andre. IT. Finans.
 Hun er høy og bruker skimaskinen for å forberede seg til vinterturene med mor og far. Føler seg keitete på andre apparater, skimaskin virker. Snart kommer vinteren.
@@ -1135,7 +1138,8 @@ Quan og Quincy Just like heaven, The Cure
 trener klokken 21 for …
 Robin og Rei Just like heaven, The Cure
 🎵 [Just Like Heaven; The Cure](https://aigap.no/mjlh)
-trener klokken 22 for …
+trener klokken 22 for å være på topp når de skal ut. Når de danser skal kroppen vises og den skal være riktig. Han strekker seg mer enn å løfte, hun løfter mer enn å strekke seg.
+Elegansen hans blir hemmet av for store overarmer og hennes dansende vesen har godt av å være litt støl på gulvet. Vennene deres er så dumme at de er på vorspiel, R&R skal imponere mest igjen.
 Shannon og Sydney Just like heaven, The Cure
 🎵 [Just Like Heaven; The Cure](https://aigap.no/mjlh)
 trener klokken 23 for …

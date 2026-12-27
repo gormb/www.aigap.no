@@ -101,6 +101,7 @@ const music={
         return k?(music.Map?.[k]||music.Redir?.[k.toLowerCase()]||u):u;
     }
     ,VideoKey:k=>/^m/i.test(k||'')?'v'+String(k).slice(1):'' // same short url with the initial m changed to v
+    ,XKey:k=>/^m/i.test(k||'')?'x'+String(k).slice(1):'' // experience: same short url with the initial m changed to x
     ,VideoExists:async(key,force=false)=>{
         if(!force&&Object.prototype.hasOwnProperty.call(music._videos,key))return music._videos[key];
         const url='https://aigap.no/i/'+key+'.m4a';
@@ -158,7 +159,7 @@ const music={
         f.style.cssText='display:block;'+size+'margin:.4em 0 .5em 1.5em;border:0;border-radius:1vw;';
     }
     ,Attach:(el,f)=>{
-        const type=f.dataset.kind==='video'?'video-file':/^https:\/\/open\.spotify\.com\//i.test(f.dataset.u)?'':'audio-file';
+        const type=f.dataset.kind==='video'?'video-file':f.dataset.kind==='experience'?'experience-file':/^https:\/\/open\.spotify\.com\//i.test(f.dataset.u)?'':'audio-file';
         f.className='spotify-inline onpage'+(type?' '+type:'');
         f.dataset.where='page';f.dataset.pn=String(books.book.pn());
         music.Pos(f,el);
@@ -170,7 +171,7 @@ const music={
     ,Show:(el,kind,key,src,u,compact=false,audio=false,toc=false)=>{
         const f=music.Frame(audio),box=document.getElementById('_dPlay');
         if(toc)f.className='spotify-inline';
-        else{box.appendChild(f);f.className='spotify-inline onpage'+(kind==='video'?' video-file':compact?' audio-file':'');}
+        else{box.appendChild(f);const type=kind==='video'?'video-file':kind==='experience'?'experience-file':compact?'audio-file':'';f.className='spotify-inline onpage'+(type?' '+type:'');}
         f.removeAttribute('style');
         if(audio)f.controls=true;
         f.dataset.kind=kind;f.dataset.mk=key||'';f.dataset.u=u||'';f.dataset.where=toc?'toc':'page';f.dataset.pn=String(books.book.pn());
@@ -217,6 +218,15 @@ const music={
         }
         if(f.dataset.where==='page'&&f.style.display!=='none'&&f.dataset.kind==='video'&&f.dataset.mk===el.dataset.mk){music.Stop();return;}
         music.Stop();music.Show(el,'video',el.dataset.mk||'',music.EmbedVideo(v),'');
+    }
+    ,Experience:el=>{ // experience: toggles a 16:9 on-page iframe (same anchor as the media frame)
+        const u=el&&el.dataset&&el.dataset.u;if(!u)return;
+        const f=music.Frame();
+        if(f.dataset.where==='parked'&&f.dataset.kind==='experience'&&f.dataset.mk===el.dataset.mk){
+            music.Attach(el,f);music.Btn();return;
+        }
+        if(f.dataset.where==='page'&&f.style.display!=='none'&&f.dataset.kind==='experience'&&f.dataset.mk===el.dataset.mk){music.Stop();return;}
+        music.Stop();music.Show(el,'experience',el.dataset.mk||'',u,u);
     }
     ,Record:async el=>{
         const key=el.dataset.vk;
@@ -347,7 +357,7 @@ const music={
     ,_spots:null
     ,Play:async function(){
         const b=window.cBook,box=document.getElementById('_dPlay');
-        const clearNotes=()=>box.querySelectorAll('a.play,a.vplay,a.mlink').forEach(a=>a.remove());
+        const clearNotes=()=>box.querySelectorAll('a.play,a.vplay,a.xplay,a.mlink').forEach(a=>a.remove());
         const tok=music._playTok=(music._playTok||0)+1; // only the newest Play may draw
         const f=document.getElementById('_spPlayer');
         if(f&&f.dataset.where==='page'&&Number(f.dataset.pn)!==Number(b.pn))music.Park();
@@ -410,6 +420,10 @@ const music={
             const key=music.VideoKey(s.key),url=key&&music.Redir&&music.Redir[key.toLowerCase()];
             return url?url:key?music.VideoExists(key):'';
         }));
+        const experiences=await Promise.all(music._spots.list.map(s=>{
+            const key=music.XKey(s.key);
+            return key?music.Redir?.[key.toLowerCase()]||'':'';
+        }));
         if(tok!==music._playTok)return;
         const right=!books.book.hAlign._; // the English copy is the right half
         const top0=_cBook.offsetTop,h=box.clientHeight||1; // % of the overlay – the same relative measure the reader uses elsewhere
@@ -451,9 +465,20 @@ const music={
                 v.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();v.dataset.recordable?music.Record(v):music.Media(v);});
                 box.appendChild(v);
             }
+            for(let i=0;i<notes.length;i++){
+                const a=notes[i],mk=a.dataset.mk||'',xu=experiences[i];
+                if(!xu)continue;
+                const x=document.createElement('a');
+                x.className='xplay'+(right?' right':'');x.id=`${mk}_x_${right?'r':'l'}`;x.href='#';
+                x.dataset.u=xu;x.dataset.mk=mk;x.dataset.xk=music.XKey(mk);x.dataset.x=a.dataset.x;x.dataset.top=a.dataset.top;
+                x.style.setProperty('--top',a.dataset.top+'%');
+                x.title='Experience';x.setAttribute('aria-label',x.title);x.textContent='\u203B';
+                x.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();music.Experience(x);});
+                box.appendChild(x);
+            }
             const f=document.getElementById('_spPlayer'); // an open frame follows the re-laid-out buttons on resize/zoom
             if(f&&f.dataset.where==='page'&&f.style.display!=='none'){
-                const el=[...box.querySelectorAll('.play,.vplay')].find(a=>a.dataset.mk===f.dataset.mk);
+                const el=[...box.querySelectorAll('.play,.vplay,.xplay')].find(a=>a.dataset.mk===f.dataset.mk);
                 if(el)music.Pos(f,el);
             }
         });

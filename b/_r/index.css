@@ -32,11 +32,13 @@ button { font-size:var(--fsMenu); padding:var(--padMenu);}
 #_dExport { position:fixed;inset:0;overflow:auto;background:#fff;}
 .qr { width:var(--qrWidth);}
 #_dPlay{position:absolute;inset:0;z-index:3;pointer-events:none;
-    a.play,a.vplay{position:absolute;top:var(--top,0%);pointer-events:auto;display:block;
+    a.play,a.vplay,a.xplay{position:absolute;top:var(--top,0%);pointer-events:auto;display:block;
         line-height:1;text-decoration:none;filter:grayscale(1);cursor:pointer;transform:translateY(-50%)}
     a.play{left:5.8vw;font-size:2.6vw;color:#555;
         &.right{left:auto;right:5.8vw}}
     a.vplay{left:calc(var(--vx,45%) + .15em);top:calc(var(--top,0%) + .06em);font-size:5.4vw;z-index:1}
+    a.xplay{left:calc(5.8vw - .25em);top:calc(var(--top,0%) + 4.2vw);font-size:2.6vw;color:#555;z-index:1}
+    a.xplay.right{left:auto;right:calc(5.8vw - .25em)}
     a.vplay.recordable{color:#d00;filter:none}
     a.vplay.recording{animation:recblink .8s steps(2,end) infinite}
     a.vplay.publishing{color:#06c;filter:none;animation:recblink .8s steps(2,end) infinite}
@@ -46,6 +48,7 @@ button { font-size:var(--fsMenu); padding:var(--padMenu);}
 #_spPlayer.onpage{position:absolute;left:var(--fx,9.5%);top:calc(var(--fy,0%) + var(--fsMenu)*.8 + 1vw);width:calc(24mm*(100vw/105mm));height:calc(10.4mm*(100vw/105mm));z-index:4;border:0;border-radius:1vw;background:transparent;display:block;pointer-events:auto}
 #_spPlayer.onpage.audio-file{width:calc(35mm*(100vw/105mm));height:calc(10mm*(100vw/105mm));background:transparent}
 #_spPlayer.onpage.video-file{width:calc(15.1875mm*(100vw/105mm));height:calc(27mm*(100vw/105mm))}
+#_spPlayer.onpage.experience-file{width:calc(48mm*(100vw/105mm));height:calc(27mm*(100vw/105mm));background:transparent}
 #_spPlayer.parked{position:fixed;left:-200vw;top:0;pointer-events:none}
 #_spCollapse { position:fixed; left:0; top:60%; transform:translateY(-50%) scale(.7); filter:grayscale(1); z-index:100;
     background:transparent; border:0; box-shadow:none; padding:0; }

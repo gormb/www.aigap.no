@@ -15,22 +15,38 @@
 <meta name="ue-audio-thread" content="1">
 <meta name="ue-audio-thread-ios26" content="0">
 <meta name="ue-memory64" content="lowered">
-</head>
-<body style="margin:0;height:100vh;display:flex;align-items:center;justify-content:center;background:#fff;overflow:hidden">
-<div id="wrap" style="position:relative;width:min(61.8%,calc(100vh*16/9));aspect-ratio:16/9;background:#fff;overflow:hidden">
+<script>
+(() => {
+  if (window.crossOriginIsolated || !('serviceWorker' in navigator)) return;
+  (async () => {
+    try {
+      const here = location.origin + new URL('./', location.href).pathname;
+      for (const r of await navigator.serviceWorker.getRegistrations()) if (r.scope === here) await r.unregister();
+      const reg = await navigator.serviceWorker.register('sw.js?isolate=1');
+      await new Promise((ok) => {
+        const t = setInterval(() => { if (reg.active && reg.active.state === 'activated' && /isolate=1/.test(reg.active.scriptURL)) { clearInterval(t); ok(); } }, 25);
+        setTimeout(() => { clearInterval(t); ok(); }, 5000);
+      });
+      location.reload();
+    } catch (e) {}
+  })();
+})();
+</script></head>
+<body style="margin:0;height:100vh;background:#fff;overflow:hidden">
+<div id="wrap" style="position:relative;width:100%;height:100%;background:#fff;overflow:hidden">
 <canvas id="canvas" tabindex="0" style="display:block;width:100%;height:100%;outline:none;touch-action:none"></canvas>
 <div id="cover" style="position:absolute;inset:0;background:#fff;color:#222;font:600 13px system-ui,sans-serif">
 <div id="loader" style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:72%">
 <div id="progressbar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Loading" style="position:relative;height:24px;border:1px solid #bbb;border-radius:99px;background:#f3f3f3;overflow:hidden">
 <div id="bar" style="position:absolute;left:0;top:0;bottom:0;width:0;background:#a8d5ff"></div>
-<div id="progress-text" role="status" aria-live="polite" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:0 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Loading…</div>
+<div id="progress-text" role="status" aria-live="polite" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:0 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">0%</div>
 </div>
 </div>
 <div id="error" role="alert" hidden style="position:absolute;inset:0;padding:8%;box-sizing:border-box;text-align:center;background:#fff;color:#222;font:500 14px system-ui,sans-serif;overflow:auto">
-<strong id="error-title" style="display:block;font-size:18px">The game stopped.</strong>
-<details style="margin:.7em 0"><summary style="cursor:pointer;color:#06c;font-weight:600">Details</summary><pre id="error-text" style="white-space:pre-wrap;word-break:break-word;text-align:left;font:12px/1.45 ui-monospace,monospace;color:#555;margin:.6em 0;max-height:30vh;overflow:auto"></pre></details>
-<div><button id="reload" type="button" style="font:inherit;padding:6px 14px;margin:3px;border:1px solid #bbb;border-radius:6px;background:#f5f5f5;color:#222;cursor:pointer">Reload</button><button id="log" type="button" hidden style="font:inherit;padding:6px 14px;margin:3px;border:1px solid #bbb;border-radius:6px;background:#f5f5f5;color:#222;cursor:pointer">Download log</button><button id="report" type="button" hidden style="font:inherit;padding:6px 14px;margin:3px;border:1px solid #bbb;border-radius:6px;background:#f5f5f5;color:#222;cursor:pointer">Send report</button></div>
-<div id="error-fix" hidden><button id="error-copy" type="button" style="font:inherit;padding:6px 14px;margin:3px;border:1px solid #bbb;border-radius:6px;background:#f5f5f5;color:#222;cursor:pointer">Copy link</button><a id="error-get" href="https://www.google.com/chrome/" target="_blank" rel="noopener" style="padding:6px 14px;margin:3px;color:#06c">Get Chrome</a></div>
+<strong id="error-title" style="display:block;font-size:26px">⚠</strong>
+<details style="margin:.7em 0"><summary style="cursor:pointer;color:#06c;font-weight:600">ⓘ</summary><pre id="error-text" style="white-space:pre-wrap;word-break:break-word;text-align:left;font:12px/1.45 ui-monospace,monospace;color:#555;margin:.6em 0;max-height:30vh;overflow:auto"></pre></details>
+<div><button id="reload" type="button" style="font:inherit;padding:6px 14px;margin:3px;border:1px solid #bbb;border-radius:6px;background:#f5f5f5;color:#222;cursor:pointer">↻</button><button id="log" type="button" hidden style="font:inherit;padding:6px 14px;margin:3px;border:1px solid #bbb;border-radius:6px;background:#f5f5f5;color:#222;cursor:pointer">⬇</button><button id="report" type="button" hidden style="font:inherit;padding:6px 14px;margin:3px;border:1px solid #bbb;border-radius:6px;background:#f5f5f5;color:#222;cursor:pointer">✉</button></div>
+<div id="error-fix" hidden><button id="error-copy" type="button" style="font:inherit;padding:6px 14px;margin:3px;border:1px solid #bbb;border-radius:6px;background:#f5f5f5;color:#222;cursor:pointer">🔗</button><a id="error-get" href="https://www.google.com/chrome/" target="_blank" rel="noopener" style="padding:6px 14px;margin:3px;color:#06c">🌐</a></div>
 </div>
 </div>
 <div hidden><ol id="steps"></ol><div id="art"></div><div id="shell"></div><div id="notice"></div><div id="corner"><div id="hint"><span id="hint-keys"></span><span id="hint-sound"></span></div><div id="toast"><span id="toast-text"></span><button id="toast-close" type="button">&times;</button></div></div><div id="rotate"></div><div id="status"></div><div id="openurl"></div><div id="ended"><h1 id="ended-title"></h1><p id="ended-sub"></p><p id="ended-why"></p><a id="ended-link"></a><button id="again" type="button"></button></div><div id="report-note"></div><div id="report-dialog"><strong id="report-dialog-title"></strong></div><div id="compat-json"></div><button id="compat-copy" type="button"></button></div>
@@ -72,7 +88,7 @@ for (const type of ['gesturestart', 'gesturechange', 'gestureend']) document.add
   document.addEventListener('click', install, true);
   canvas.addEventListener('mousedown', () => { install(); if ($('cover').hidden) window.Module && Module.ueWebPage && Module.ueWebPage.lock(); });
 
-  // 16:9 drawing buffer sized from the CSS box until the engine takes over (it resizes the canvas itself from then on)
+  // drawing buffer sized from the CSS box (whatever its aspect) until the engine takes over (it resizes the canvas itself from then on)
   let timer;
   const dpr = () => {
     const dev = window.devicePixelRatio || 1, scene = Math.min(dev, Number(pageMeta('ue-max-dpr')) || 1);
@@ -82,12 +98,21 @@ for (const type of ['gesturestart', 'gesturechange', 'gestureend']) document.add
   const size = () => {
     if (window.Module) return;
     const r = canvas.getBoundingClientRect(), s = dpr();
-    const w = Math.max(1, Math.round(r.width * s)), h = Math.max(1, Math.round(w * 9 / 16));
+    const w = Math.max(1, Math.round(r.width * s)), h = Math.max(1, Math.round(r.height * s));
     if (canvas.width !== w) canvas.width = w;
     if (canvas.height !== h) canvas.height = h;
   };
   size();
   addEventListener('resize', () => { clearTimeout(timer); timer = setTimeout(size, 150); });
+
+  // symbols instead of words: the bar shows the percentage, the error card shows a warning sign (the engine writes English text there)
+  const pt = $('progress-text'), bar = $('bar');
+  const pct = () => { const s = Math.round(parseFloat(bar.style.width) || 0) + '%'; if (pt.textContent !== s) pt.textContent = s; };
+  new MutationObserver(() => { if (!/^\d+%$/.test(pt.textContent)) pct(); }).observe(pt, { childList: true, characterData: true, subtree: true });
+  new MutationObserver(pct).observe(bar, { attributes: true, attributeFilter: ['style'] });
+  pct();
+  const title = $('error-title');
+  new MutationObserver(() => { if (title.textContent !== '⚠') title.textContent = '⚠'; }).observe(title, { childList: true, characterData: true, subtree: true });
 })();
 </script>
 </body>
