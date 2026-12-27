@@ -492,12 +492,13 @@ Sjakk hadde lært meg at uansett hvor bra man tror ting går kan alt endre seg p
 ### Selvhatende prokrastinerer
 🎵 [Time Is on My Side; The Rolling Stones](https://aigap.no/mtims)
 “Til tjeneste, kjære”. Hun vet jeg lyver. Jeg vet det ikke. Skal tenke på hvordan jeg skal fikse det ødelagte klesskapet hele dagen.
-“Jeg planlegger å legge en ekstra planke”. Hun svarer med bebreidende blikk. “Det kan limes. Må avgjøre hviklen type lim. slå i en spiker? skru inn en skrue? med drill?
+“Jeg planlegger å legge en ekstra planke”. Hun svarer med bebreidende blikk. “Det kan limes. Må avgjøre hvilken type lim. slå i en spiker? skru inn en skrue? med drill?
 “Du er tvangsmessig perfeksjonist”, hun er sint fordi planleggingen tar mer tid enn å fikse skapet, uansett hvordan.
 Hele reparasjonen er prokrastinering unna det jeg egentlig burde gjøre. Ferdigstille plan for oppussing av hytta.
-“Jeg liker å prokrastinere”, sker jeg. “Bra for meg. De tåler det ikke i jobben min”. På hjemmeplan slipper jeg villdyret løs.
-Pl l i l h dli Di k j
+“
 #### p. 74
+Jeg liker å prokrastinere”, sier jeg. “Bra for meg. De tåler det ikke i jobben min”. På hjemmeplan slipper jeg villdyret løs.
+Planer om planer i planer uten handling. Distraksjon.
 På jobben er ikke prokrastionering tillatt. Så jeg er aldri sen, aldri upresis; den selvdiggende prokrastinatoren får ikke komme frem mellom åtte og seksten. Så jeg gir “sambo” all svakheten. Hun er glad for å kunne fylle behovet uendelig tålmodig.
 Bra dame.
 En gang skal vi pensjonere oss. Ventilen jeg trenger i dag, for svakheter som ikke kan komme ut i det profesjonelle liv, blir unødvendig.
