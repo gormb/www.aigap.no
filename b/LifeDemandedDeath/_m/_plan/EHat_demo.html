@@ -20,7 +20,7 @@
     }
     #fractionSlider { touch-action: none; cursor: ew-resize; }
     .hud { position: fixed; left: 12px; bottom: 12px; pointer-events: none; }
-    .bar button.active, #lod5Btn[aria-pressed="true"] { background: #1f6feb; border-color: #1f6feb; color: #fff; }
+    .bar button.active, #lod5Btn[aria-pressed="true"], #shapeBtn[aria-pressed="true"] { background: #1f6feb; border-color: #1f6feb; color: #fff; }
   </style>
 </head>
 <body>
@@ -48,6 +48,7 @@
         Show parents
       </label>
       <button id="lod5Btn" type="button" aria-pressed="true" title="Show one level up, current and three down (5 LOD)">5 LOD</button>
+      <button id="shapeBtn" type="button" aria-pressed="false" title="Swap layer images for placeholder tile shapes (kites, hats, meta, n-super hats)">Shapes</button>
       <button id="resetBtn" type="button">Reset</button>
     </div>
     <div class="stage" id="stage"></div>
@@ -92,12 +93,14 @@
     const showParents = document.getElementById("showParents");
     const resetBtn = document.getElementById("resetBtn");
     const lod5Btn = document.getElementById("lod5Btn");
+    const shapeBtn = document.getElementById("shapeBtn");
     const fractionSlider = document.getElementById("fractionSlider");
     const fractionReadout = document.getElementById("fractionReadout");
     const hud = document.getElementById("hud");
     const LOD_UP = 1;
     const LOD_DOWN = 3;
     let lod5 = true;
+    let showShapes = false;
 
     const FIT_FRACTION = 1; // current layer exactly fills the smaller stage side at zoom 1
     const MAX_ZOOM = 1500;
@@ -117,6 +120,36 @@
 
     const btnMap = new Map();
     const imgMap = new Map();
+    const shapeMap = new Map();
+
+    const SHAPE_STYLE = "fill='rgba(31,111,235,0.18)' stroke='#1f6feb' stroke-width='1.5' stroke-linejoin='round'";
+
+    function diamond(cx, cy, rx, ry) {
+      return `<polygon points="${cx},${cy - ry} ${cx + rx},${cy} ${cx},${cy + ry} ${cx - rx},${cy}" ${SHAPE_STYLE}/>`;
+    }
+
+    function hexPoints(cx, cy, r) {
+      return Array.from({ length: 6 }, (_, i) => {
+        const a = Math.PI / 180 * (60 * i - 30);
+        return `${(cx + r * Math.cos(a)).toFixed(2)},${(cy + r * Math.sin(a)).toFixed(2)}`;
+      }).join(" ");
+    }
+
+    // Placeholder forms until real tile geometry is wired in.
+    function shapeMarkup(z) {
+      if (z === -3) return diamond(50, 50, 14, 34);
+      if (z === -2) return diamond(50, 50, 28, 44) + diamond(50, 50, 14, 22);
+      if (z === -1) return diamond(50, 50, 32, 46);
+      if (z === 0) return `<polygon points="18,72 26,34 38,16 50,26 62,16 74,34 82,72 68,84 50,74 32,84" ${SHAPE_STYLE}/>`;
+      if (z === 1) return diamond(34, 30, 12, 20) + diamond(66, 30, 12, 20) + diamond(34, 70, 12, 20) + diamond(66, 70, 12, 20);
+      const rings = Math.min(z - 1, 8);
+      let out = "";
+      for (let k = rings; k >= 0; k--) {
+        const r = 46 * (k + 1) / (rings + 1);
+        out += `<polygon points="${hexPoints(50, 50, r)}" ${SHAPE_STYLE}/>`;
+      }
+      return out;
+    }
 
     for (const lvl of LEVELS) {
       const img = document.createElement("img");
@@ -129,6 +162,15 @@
 
       stage.appendChild(img);
       imgMap.set(lvl.z, img);
+
+      const shape = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+      shape.setAttribute("class", "layer shape");
+      shape.setAttribute("viewBox", "0 0 100 100");
+      shape.setAttribute("aria-label", lvl.id + " placeholder shape");
+      shape.style.display = "none";
+      shape.innerHTML = shapeMarkup(lvl.z);
+      stage.appendChild(shape);
+      shapeMap.set(lvl.z, shape);
 
       const btn = document.createElement("button");
       btn.type = "button";
@@ -242,31 +284,41 @@
 
       for (const lvl of LEVELS) {
         const img = imgMap.get(lvl.z);
+        const shape = shapeMap.get(lvl.z);
+        const setDisplay = (visible) => {
+          const showImg = visible && !showShapes;
+          const showShape = visible && showShapes;
+          img.style.display = showImg ? "block" : "none";
+          shape.style.display = showShape ? "block" : "none";
+          if (!visible) return;
+          for (const el of [img, shape]) {
+            el.style.width = size + "px";
+            el.style.height = size + "px";
+            el.style.opacity = lvl.z > activeZ ? "0.28" : "1";
+            el.style.zIndex = String(200 - lvl.z);
+          }
+          img.style.objectFit = "contain";
+        };
         const isParent = lvl.z > activeZ;
         const size = layerSizePx(lvl, basePx);
         // "Show parents" always wins: every coarser level is shown regardless of 5 LOD / size culling.
         if (!(isParent && showParents.checked)) {
           if (lod5 && (lvl.z > activeZ + LOD_UP || lvl.z < activeZ - LOD_DOWN)) {
-            img.style.display = "none";
+            setDisplay(false);
             continue;
           }
           if (!lod5 && !showParents.checked && isParent) {
-            img.style.display = "none";
+            setDisplay(false);
             continue;
           }
           const belowDetailLimit = lvl.z < activeZ - levelsDown;
           if (!lod5 && ((belowDetailLimit && size < minVisiblePx) || size > maxVisiblePx)) {
-            img.style.display = "none";
+            setDisplay(false);
             continue;
           }
         }
         shown++;
-        img.style.display = "block";
-        img.style.width = size + "px";
-        img.style.height = size + "px";
-        img.style.objectFit = "contain";
-        img.style.opacity = lvl.z > activeZ ? "0.28" : "1";
-        img.style.zIndex = String(200 - lvl.z);
+        setDisplay(true);
       }
 
       const next = byZ.get(activeZ + 1);
@@ -276,6 +328,7 @@
         `<strong>${current.id}</strong> (${current.file}) · est. ${formatArea(current.areaCm2)} · ` +
         `mode: <strong>${modeSelect.value}</strong> · ${superTag(current.z)} · next: ${stepFactor} · ` +
         `${lod5 ? "5 LOD: Z" + Math.max(LEVELS[0].z, activeZ - LOD_DOWN) + "–Z" + Math.min(LEVELS[LEVELS.length - 1].z, activeZ + LOD_UP) : "full"} · ${shown} layers · ` +
+        `view: <strong>${showShapes ? "shapes (placeholder)" : "images"}</strong> · ` +
         `visible: ${formatLength(shownCm)} · LOD zoom: ${zoom.toFixed(2)}x`;
     }
 
@@ -426,6 +479,11 @@
     lod5Btn.addEventListener("click", () => {
       lod5 = !lod5;
       lod5Btn.setAttribute("aria-pressed", String(lod5));
+      render();
+    });
+    shapeBtn.addEventListener("click", () => {
+      showShapes = !showShapes;
+      shapeBtn.setAttribute("aria-pressed", String(showShapes));
       render();
     });
     resetBtn.addEventListener("click", () => {

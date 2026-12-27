@@ -39,14 +39,14 @@
 <div id="loader" style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:72%">
 <div id="progressbar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Loading" style="position:relative;height:24px;border:1px solid #bbb;border-radius:99px;background:#f3f3f3;overflow:hidden">
 <div id="bar" style="position:absolute;left:0;top:0;bottom:0;width:0;background:#a8d5ff"></div>
-<div id="progress-text" role="status" aria-live="polite" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:0 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Loading…</div>
+<div id="progress-text" role="status" aria-live="polite" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:0 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">0%</div>
 </div>
 </div>
 <div id="error" role="alert" hidden style="position:absolute;inset:0;padding:8%;box-sizing:border-box;text-align:center;background:#fff;color:#222;font:500 14px system-ui,sans-serif;overflow:auto">
-<strong id="error-title" style="display:block;font-size:18px">The game stopped.</strong>
-<details style="margin:.7em 0"><summary style="cursor:pointer;color:#06c;font-weight:600">Details</summary><pre id="error-text" style="white-space:pre-wrap;word-break:break-word;text-align:left;font:12px/1.45 ui-monospace,monospace;color:#555;margin:.6em 0;max-height:30vh;overflow:auto"></pre></details>
-<div><button id="reload" type="button" style="font:inherit;padding:6px 14px;margin:3px;border:1px solid #bbb;border-radius:6px;background:#f5f5f5;color:#222;cursor:pointer">Reload</button><button id="log" type="button" hidden style="font:inherit;padding:6px 14px;margin:3px;border:1px solid #bbb;border-radius:6px;background:#f5f5f5;color:#222;cursor:pointer">Download log</button><button id="report" type="button" hidden style="font:inherit;padding:6px 14px;margin:3px;border:1px solid #bbb;border-radius:6px;background:#f5f5f5;color:#222;cursor:pointer">Send report</button></div>
-<div id="error-fix" hidden><button id="error-copy" type="button" style="font:inherit;padding:6px 14px;margin:3px;border:1px solid #bbb;border-radius:6px;background:#f5f5f5;color:#222;cursor:pointer">Copy link</button><a id="error-get" href="https://www.google.com/chrome/" target="_blank" rel="noopener" style="padding:6px 14px;margin:3px;color:#06c">Get Chrome</a></div>
+<strong id="error-title" style="display:block;font-size:26px">⚠</strong>
+<details style="margin:.7em 0"><summary style="cursor:pointer;color:#06c;font-weight:600">ⓘ</summary><pre id="error-text" style="white-space:pre-wrap;word-break:break-word;text-align:left;font:12px/1.45 ui-monospace,monospace;color:#555;margin:.6em 0;max-height:30vh;overflow:auto"></pre></details>
+<div><button id="reload" type="button" style="font:inherit;padding:6px 14px;margin:3px;border:1px solid #bbb;border-radius:6px;background:#f5f5f5;color:#222;cursor:pointer">↻</button><button id="log" type="button" hidden style="font:inherit;padding:6px 14px;margin:3px;border:1px solid #bbb;border-radius:6px;background:#f5f5f5;color:#222;cursor:pointer">⬇</button><button id="report" type="button" hidden style="font:inherit;padding:6px 14px;margin:3px;border:1px solid #bbb;border-radius:6px;background:#f5f5f5;color:#222;cursor:pointer">✉</button></div>
+<div id="error-fix" hidden><button id="error-copy" type="button" style="font:inherit;padding:6px 14px;margin:3px;border:1px solid #bbb;border-radius:6px;background:#f5f5f5;color:#222;cursor:pointer">🔗</button><a id="error-get" href="https://www.google.com/chrome/" target="_blank" rel="noopener" style="padding:6px 14px;margin:3px;color:#06c">🌐</a></div>
 </div>
 </div>
 <div hidden><ol id="steps"></ol><div id="art"></div><div id="shell"></div><div id="notice"></div><div id="corner"><div id="hint"><span id="hint-keys"></span><span id="hint-sound"></span></div><div id="toast"><span id="toast-text"></span><button id="toast-close" type="button">&times;</button></div></div><div id="rotate"></div><div id="status"></div><div id="openurl"></div><div id="ended"><h1 id="ended-title"></h1><p id="ended-sub"></p><p id="ended-why"></p><a id="ended-link"></a><button id="again" type="button"></button></div><div id="report-note"></div><div id="report-dialog"><strong id="report-dialog-title"></strong></div><div id="compat-json"></div><button id="compat-copy" type="button"></button></div>
@@ -104,6 +104,15 @@ for (const type of ['gesturestart', 'gesturechange', 'gestureend']) document.add
   };
   size();
   addEventListener('resize', () => { clearTimeout(timer); timer = setTimeout(size, 150); });
+
+  // symbols instead of words: the bar shows the percentage, the error card shows a warning sign (the engine writes English text there)
+  const pt = $('progress-text'), bar = $('bar');
+  const pct = () => { const s = Math.round(parseFloat(bar.style.width) || 0) + '%'; if (pt.textContent !== s) pt.textContent = s; };
+  new MutationObserver(() => { if (!/^\d+%$/.test(pt.textContent)) pct(); }).observe(pt, { childList: true, characterData: true, subtree: true });
+  new MutationObserver(pct).observe(bar, { attributes: true, attributeFilter: ['style'] });
+  pct();
+  const title = $('error-title');
+  new MutationObserver(() => { if (title.textContent !== '⚠') title.textContent = '⚠'; }).observe(title, { childList: true, characterData: true, subtree: true });
 })();
 </script>
 </body>
