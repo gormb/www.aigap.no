@@ -236,8 +236,11 @@ const music={
         if(f.dataset.where==='page'&&f.style.display!=='none'&&f.dataset.kind==='video'&&f.dataset.mk===el.dataset.mk){music.Stop();return;}
         music.Stop();music.Show(el,'video',el.dataset.mk||'',music.EmbedVideo(v),'');
     }
-    ,Experience:el=>{ // experience: an independent 16:9 iframe, toggled only by its own button
+    ,Experience:el=>{ // experience: an independent 16:9 iframe (or a new tab where COEP credentialless is unavailable, e.g. Safari)
         const u=el&&el.dataset&&el.dataset.u;if(!u)return;
+        if(!('credentialless' in HTMLIFrameElement.prototype)){ // Safari/iOS: iframes cannot be cross-origin isolated; Wasm isolates itself top-level
+            const w=window.open(u,'_blank');if(w)w.opener=null;return;
+        }
         const box=document.getElementById('_dPlay'),mk=el.dataset.mk||'';
         let f=document.getElementById('_xpPlayer');
         const same=!!f&&f.dataset.u===u&&f.dataset.mk===mk;

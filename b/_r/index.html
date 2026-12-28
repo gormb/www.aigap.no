@@ -12,7 +12,13 @@
         <meta name="theme-color" content="#000000">
         <script>
             (()=>{ // cross-origin isolation for the Wasm experience iframe (COOP/COEP via sw.js; GitHub Pages sends no headers)
-                if(location.protocol==='file:'||window.crossOriginIsolated||!('serviceWorker' in navigator))return;
+                if(location.protocol==='file:')return;
+                const CRED='credentialless' in HTMLIFrameElement.prototype;
+                if(!CRED){ // Safari/iOS/Firefox: no COEP credentialless -> keep the reader un-isolated, drop an old isolation worker
+                    try{navigator.serviceWorker?.getRegistrations?.().then(rs=>rs.forEach(r=>{if(/\/b\/(_r\/)?$/.test(new URL(r.scope).pathname))r.unregister();})).catch(()=>{});}catch(e){}
+                    return;
+                }
+                if(window.crossOriginIsolated||!('serviceWorker' in navigator))return;
                 const KEY='LdD.isolation.retry',DELAY=30000;let last=0;try{last=Number(sessionStorage.getItem(KEY))||0;}catch(e){return;}
                 if(Date.now()-last<DELAY)return; // at most one attempt every 30 s
                 (async()=>{
@@ -28,7 +34,7 @@
                 })();
             })();
         </script>
-        <script type="module" src="index.js?v=93"></script>
+        <script type="module" src="index.js?v=94"></script>
         <link rel="stylesheet" href="index.css?v=49">
         <link rel="stylesheet" href="books.map.css?v=9">
         <script src="books.map.js?v=88"></script>

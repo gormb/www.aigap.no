@@ -3,11 +3,14 @@
 const SCOPE = new URL(self.registration.scope);
 const READER = new URL('_r/', SCOPE).pathname;
 const WASM = new URL('LifeDemandedDeath/Wasm/', SCOPE).pathname;
+const UA = (self.navigator && self.navigator.userAgent) || '';
+const NO_CRED = /iPhone|iPad|iPod|Firefox|FxiOS/.test(UA) || (/Safari/i.test(UA) && !/Chrome|Chromium|CriOS|Edg|OPR|Android/i.test(UA)); // Safari/iOS (and Firefox) lack iframe credentialless
 
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 
 self.addEventListener('fetch', e => {
+    if (NO_CRED) return; // keep the reader un-isolated where COEP credentialless is unsupported
     const req = e.request;
     if (req.mode !== 'navigate') return;
     const url = new URL(req.url);
