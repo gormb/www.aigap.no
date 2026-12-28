@@ -2,6 +2,7 @@ const req=async(u,o={})=>{
     try{const r=await fetch(u,o);return r.ok?await r.json():null;}catch(e){return null;}
 };
 const qs=(o={})=>Object.entries(o).filter(([,v])=>v!=null&&v!=='').map(([k,v])=>k+'='+encodeURIComponent(v)).join('&');
+const NO_CRED=(()=>{const u=navigator.userAgent||'';return /iPhone|iPad|iPod|Firefox|FxiOS/.test(u)||(/Safari/i.test(u)&&!/Chrome|Chromium|CriOS|Edg|OPR|Android/i.test(u));})(); // no COEP/iframe credentialless
 
 const sp={
     tok:''
@@ -238,7 +239,7 @@ const music={
     }
     ,Experience:el=>{ // experience: an independent 16:9 iframe (or a new tab where COEP credentialless is unavailable, e.g. Safari)
         const u=el&&el.dataset&&el.dataset.u;if(!u)return;
-        if(!('credentialless' in HTMLIFrameElement.prototype)){ // Safari/iOS: iframes cannot be cross-origin isolated; Wasm isolates itself top-level
+        if(NO_CRED){ // Safari/iOS/Firefox: iframes cannot be cross-origin isolated; Wasm isolates itself top-level
             const w=window.open(u,'_blank');if(w)w.opener=null;return;
         }
         const box=document.getElementById('_dPlay'),mk=el.dataset.mk||'';
