@@ -80,7 +80,7 @@ Både i TOC og som parameter kan man velkge bok
 - `music.js` (Spotify/Jamendo/FMA): `♪` per sanglinje i sidecaren plasseres på sida etter anslag av hvor sangen står, og `♫` i TOC.
 - Avspilling i innebygd Spotify-iframe inne i TOC, med 🎶-knapp for stopp (`#_spCollapse`).
 - `music.Play()` kalles etter hver sidelaging; `music.Page(key)` brukes av dyp-lenker med musiknøkkel (`m…`) og hopper til sida der sangen står.
-- Erfaring: musikknøkkel `m…` → `x…` (f.eks. `xod`) i redir gir `※` rett under musikknoten (en linje ned); klikk veksler en 16:9-iframe (48×27 mm) på samme anker som video.
+- Erfaring: musikknøkkel `m…` → `x…` (f.eks. `xod`) i redir gir `※` rett under musikknoten (en linje ned); klikk veksler en egen 16:9-iframe (48×27 mm, samme anker som video) uten å påvirke musikk/opptak.
 - 🎵-knappen i menyen (`nMu`) er skjult for tiden (`uishow(nMu,0)`).
 ### Meny og UI-oppførsel
 - ⏷/⏶ (`nMt`) utvider/skjuler knapperaden; tilstanden huskes (`LdD.menu`).
