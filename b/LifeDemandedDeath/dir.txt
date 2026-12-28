@@ -1,0 +1,1375 @@
+ Volume in drive C is OS
+ Volume Serial Number is 4CF9-F150
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath
+
+28/12/2026  16:41    <DIR>          .
+28/12/2026  01:10    <DIR>          ..
+28/12/2026  16:41                 0 dir.txt
+26/12/2026  20:34    <DIR>          LddEtterbrenning
+22/12/2026  13:25    <DIR>          LddInnovKi
+22/12/2026  13:25    <DIR>          LddManus
+22/12/2026  13:25    <DIR>          LddPortrett
+22/12/2026  13:25    <DIR>          LddReflekt
+25/12/2026  01:11    <DIR>          LddSignal27
+02/10/2026  14:18            50,391 LifeDemandedDeath.jpg
+28/12/2026  01:31        13,482,196 LifeDemandedDeath.pdf
+02/10/2026  14:18           306,297 LifeDemandedDeath.png
+02/10/2026  14:18            19,443 LifeDemandedDeath2.png
+02/10/2026  14:18         2,475,011 LifeDemandedDeath260724.pdf
+02/10/2026  14:18         7,687,767 LifeDemandedDeath260822.pdf
+02/10/2026  14:18         9,253,459 LifeDemandedDeath260824.pdf
+02/10/2026  14:18            12,029 LifeDemandedDeathqr.png
+02/10/2026  14:18            20,976 LifeDemandedDeathqrmid.png
+26/12/2026  15:41           131,458 LifeDemandedDeath_EN_FREE.md
+28/12/2026  02:56         5,013,199 LifeDemandedDeath_EN_FREE.pdf
+26/12/2026  15:41           212,907 LifeDemandedDeath_EN_PREM.md
+28/12/2026  02:56         4,802,403 LifeDemandedDeath_EN_PREM.pdf
+02/10/2026  14:18         3,657,831 LifeDemandedDeath_NO_FREE-2026-09-21.pdf
+27/12/2026  13:47           127,792 LifeDemandedDeath_NO_FREE.md
+28/12/2026  02:56         5,003,897 LifeDemandedDeath_NO_FREE.pdf
+28/12/2026  01:31           207,854 LifeDemandedDeath_NO_PREM.md
+28/12/2026  02:56         4,799,232 LifeDemandedDeath_NO_PREM.pdf
+26/12/2026  11:31    <DIR>          Wasm
+18/12/2026  14:03    <DIR>          _astc
+26/12/2026  16:58    <DIR>          _m
+              19 File(s)     57,264,142 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\LddEtterbrenning
+
+26/12/2026  20:34    <DIR>          .
+28/12/2026  16:41    <DIR>          ..
+26/12/2026  20:34            16,276 LddEtterbrenning.jpg
+26/12/2026  20:34         4,672,933 LddEtterbrenning.pdf
+26/12/2026  20:34            33,025 LddEtterbrenning_EN_FREE.md
+26/12/2026  20:34         4,358,847 LddEtterbrenning_EN_FREE.pdf
+26/12/2026  20:34            72,746 LddEtterbrenning_EN_PREM.md
+26/12/2026  20:34         4,275,982 LddEtterbrenning_EN_PREM.pdf
+26/12/2026  20:34            31,469 LddEtterbrenning_NO_FREE.md
+26/12/2026  20:34         4,352,410 LddEtterbrenning_NO_FREE.pdf
+26/12/2026  20:34            71,708 LddEtterbrenning_NO_PREM.md
+26/12/2026  20:34         4,275,589 LddEtterbrenning_NO_PREM.pdf
+              10 File(s)     22,160,985 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\LddInnovKi
+
+22/12/2026  13:25    <DIR>          .
+28/12/2026  16:41    <DIR>          ..
+01/12/2026  14:55            18,624 LddInnovKi.jpg
+27/11/2026  13:31            26,197 LddInnovKi.md
+22/12/2026  13:25         2,784,163 LddInnovKi.pdf
+22/12/2026  13:25            21,837 LddInnovKi_EN_FREE.md
+22/12/2026  13:25         2,256,285 LddInnovKi_EN_FREE.pdf
+22/12/2026  13:25            30,279 LddInnovKi_EN_PREM.md
+22/12/2026  13:25         2,235,540 LddInnovKi_EN_PREM.pdf
+22/12/2026  13:25            23,373 LddInnovKi_NO_FREE.md
+22/12/2026  13:25         2,234,080 LddInnovKi_NO_FREE.pdf
+22/12/2026  13:25            29,613 LddInnovKi_NO_PREM.md
+22/12/2026  13:25         2,235,311 LddInnovKi_NO_PREM.pdf
+              11 File(s)     11,895,302 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\LddManus
+
+22/12/2026  13:25    <DIR>          .
+28/12/2026  16:41    <DIR>          ..
+15/12/2026  15:43            14,159 LddManus.jpg
+22/12/2026  13:25         2,112,275 LddManus.pdf
+17/12/2026  22:33            10,455 LddManus_EN_FREE.md
+22/12/2026  13:25         1,573,635 LddManus_EN_FREE.pdf
+17/12/2026  22:33            10,455 LddManus_EN_PREM.md
+22/12/2026  13:25         1,573,682 LddManus_EN_PREM.pdf
+22/12/2026  13:25            10,668 LddManus_NO_FREE.md
+22/12/2026  13:25         1,573,601 LddManus_NO_FREE.pdf
+22/12/2026  13:25            10,668 LddManus_NO_PREM.md
+22/12/2026  13:25         1,573,597 LddManus_NO_PREM.pdf
+              10 File(s)      8,463,195 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\LddPortrett
+
+22/12/2026  13:25    <DIR>          .
+28/12/2026  16:41    <DIR>          ..
+01/12/2026  14:55            18,990 LddPortrett.jpg
+22/12/2026  13:25         7,999,676 LddPortrett.pdf
+22/12/2026  13:25            60,191 LddPortrett_EN_FREE.md
+22/12/2026  13:25         7,561,491 LddPortrett_EN_FREE.pdf
+22/12/2026  13:25            83,907 LddPortrett_EN_PREM.md
+22/12/2026  13:25         7,513,211 LddPortrett_EN_PREM.pdf
+22/12/2026  13:25            61,996 LddPortrett_NO_FREE.md
+22/12/2026  13:25         7,554,704 LddPortrett_NO_FREE.pdf
+22/12/2026  13:25            81,184 LddPortrett_NO_PREM.md
+22/12/2026  13:25         7,513,137 LddPortrett_NO_PREM.pdf
+              10 File(s)     38,448,487 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\LddReflekt
+
+22/12/2026  13:25    <DIR>          .
+28/12/2026  16:41    <DIR>          ..
+01/12/2026  14:55            18,404 LddReflekt.jpg
+22/12/2026  13:25         4,689,859 LddReflekt.pdf
+22/12/2026  13:25            37,050 LddReflekt_EN_FREE.md
+22/12/2026  13:25         4,505,946 LddReflekt_EN_FREE.pdf
+22/12/2026  13:25            64,803 LddReflekt_EN_PREM.md
+22/12/2026  13:25         4,432,589 LddReflekt_EN_PREM.pdf
+22/12/2026  13:25            34,392 LddReflekt_NO_FREE.md
+22/12/2026  13:25         4,484,350 LddReflekt_NO_FREE.pdf
+22/12/2026  13:25            63,478 LddReflekt_NO_PREM.md
+22/12/2026  13:25         4,432,212 LddReflekt_NO_PREM.pdf
+              10 File(s)     22,763,083 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\LddSignal27
+
+25/12/2026  01:11    <DIR>          .
+28/12/2026  16:41    <DIR>          ..
+01/12/2026  14:55            19,693 LddSignal27.jpg
+27/11/2026  12:07            38,507 LddSignal27.md
+25/12/2026  01:11         2,710,724 LddSignal27.pdf
+25/12/2026  01:11            14,992 LddSignal27_EN_FREE.md
+25/12/2026  01:11         2,327,125 LddSignal27_EN_FREE.pdf
+25/12/2026  01:11            39,080 LddSignal27_EN_PREM.md
+25/12/2026  01:11         2,299,869 LddSignal27_EN_PREM.pdf
+25/12/2026  01:11            14,609 LddSignal27_NO_FREE.md
+25/12/2026  01:11         2,331,881 LddSignal27_NO_FREE.pdf
+25/12/2026  01:11            38,888 LddSignal27_NO_PREM.md
+25/12/2026  01:11         2,299,728 LddSignal27_NO_PREM.pdf
+              11 File(s)     12,135,096 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\Wasm
+
+26/12/2026  11:31    <DIR>          .
+28/12/2026  16:41    <DIR>          ..
+26/12/2026  02:25    <DIR>          Engine
+26/12/2026  11:31            39,020 index.html
+26/12/2026  11:31            11,773 index.html.br
+28/12/2026  01:16             9,271 index2.html
+26/12/2026  02:25    <DIR>          LifeDemandDeath
+16/12/2026  18:52               111 NOTICES.txt
+26/12/2026  11:36           166,773 sw.js
+26/12/2026  11:31            41,952 sw.js.br
+26/12/2026  02:25                60 UECommandLine.txt
+26/12/2026  11:31            14,473 wasm-cache.json
+17/12/2026  01:29           117,278 wasm-compat.js
+26/12/2026  02:25            32,300 wasm-compat.js.br
+17/12/2026  01:29             2,969 wasm-debug.js
+26/12/2026  02:25             1,268 wasm-debug.js.br
+17/12/2026  01:29             6,780 wasm-gate.js
+26/12/2026  02:25             2,159 wasm-gate.js.br
+24/11/2026  12:36             1,148 wasm-gzshim.js
+17/12/2026  01:29             7,321 wasm-harness.js
+26/12/2026  02:25             2,539 wasm-harness.js.br
+17/12/2026  01:29            84,805 wasm-loader.js
+26/12/2026  02:25            23,517 wasm-loader.js.br
+26/12/2026  11:31            19,204 wasm-manifest.json
+26/12/2026  11:31             2,834 wasm-manifest.json.br
+17/12/2026  01:29            11,034 wasm-memory.js
+26/12/2026  02:25             3,696 wasm-memory.js.br
+17/12/2026  01:29           171,557 wasm-play.js
+26/12/2026  02:25            47,597 wasm-play.js.br
+17/12/2026  01:29            55,703 wasm-prewarm.js
+26/12/2026  02:25            14,746 wasm-prewarm.js.br
+17/12/2026  01:29            15,375 wasm-profile.js
+26/12/2026  02:25             4,923 wasm-profile.js.br
+17/12/2026  01:29             1,298 wasm-strings.js
+26/12/2026  02:25               581 wasm-strings.js.br
+26/12/2026  02:25             5,205 wasm-texture-sets.json
+26/12/2026  02:25               378 wasm-texture-sets.json.br
+26/12/2026  02:25               211 wasm-tiers.json
+17/12/2026  01:29               582 _headers
+              35 File(s)        920,441 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\Wasm\Engine
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  11:31    <DIR>          ..
+26/12/2026  02:25    <DIR>          Config
+26/12/2026  02:25    <DIR>          Content
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\Wasm\Engine\Config
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:25                 3 StagedBuild_LifeDemandDeath.ini
+               1 File(s)              3 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\Wasm\Engine\Content
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:25    <DIR>          Renderer
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\Wasm\Engine\Content\Renderer
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+16/12/2026  18:38           259,568 TessellationTable.bin
+26/12/2026  02:25           100,032 TessellationTable.bin.br
+               2 File(s)        359,600 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\Wasm\LifeDemandDeath
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  11:31    <DIR>          ..
+26/12/2026  02:25    <DIR>          Binaries
+26/12/2026  02:25    <DIR>          Content
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\Wasm\LifeDemandDeath\Binaries
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  11:31    <DIR>          Wasm
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\Wasm\LifeDemandDeath\Binaries\Wasm
+
+26/12/2026  11:31    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  11:31           278,096 LifeDemandDeath-Wasm-Shipping.js
+26/12/2026  11:31            55,305 LifeDemandDeath-Wasm-Shipping.js.br
+26/12/2026  11:31        38,096,081 LifeDemandDeath-Wasm-Shipping.wasm.gz
+               3 File(s)     38,429,482 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\Wasm\LifeDemandDeath\Content
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  11:31    <DIR>          Paks
+26/12/2026  02:25    <DIR>          TierPaks
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\Wasm\LifeDemandDeath\Content\Paks
+
+26/12/2026  11:31    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  11:31    <DIR>          ASTC
+26/12/2026  02:25                16 global.ucas
+26/12/2026  02:25               206 global.utoc
+26/12/2026  02:25         4,603,327 pakchunk0-Wasm.pak
+26/12/2026  02:25           568,416 pakchunk0-Wasm.ucas
+26/12/2026  02:25             8,931 pakchunk0-Wasm.utoc
+26/12/2026  02:25             4,702 pakchunk0-Wasm.utoc.br
+26/12/2026  02:25         2,091,969 pakchunk0_s1-Wasm.pak
+26/12/2026  02:25           434,592 pakchunk0_s1-Wasm.ucas
+26/12/2026  02:25             4,182 pakchunk0_s1-Wasm.utoc
+26/12/2026  02:25             2,023 pakchunk0_s1-Wasm.utoc.br
+26/12/2026  02:25               339 pakchunk0_s2-Wasm.pak
+26/12/2026  02:25         4,438,048 pakchunk0_s2-Wasm.ucas
+26/12/2026  02:25             5,837 pakchunk0_s2-Wasm.utoc
+26/12/2026  02:25             2,993 pakchunk0_s2-Wasm.utoc.br
+26/12/2026  02:25               339 pakchunk0_s3-Wasm.pak
+26/12/2026  02:25         2,484,208 pakchunk0_s3-Wasm.ucas
+26/12/2026  02:25             8,368 pakchunk0_s3-Wasm.utoc
+26/12/2026  02:25             4,423 pakchunk0_s3-Wasm.utoc.br
+26/12/2026  02:25               339 pakchunk0_s4-Wasm.pak
+26/12/2026  02:25         3,306,096 pakchunk0_s4-Wasm.ucas
+26/12/2026  02:25             2,455 pakchunk0_s4-Wasm.utoc
+26/12/2026  02:25             1,198 pakchunk0_s4-Wasm.utoc.br
+26/12/2026  02:25               339 pakchunk0_s5-Wasm.pak
+26/12/2026  02:25         7,011,712 pakchunk0_s5-Wasm.ucas
+26/12/2026  02:25            10,886 pakchunk0_s5-Wasm.utoc
+26/12/2026  02:25             5,721 pakchunk0_s5-Wasm.utoc.br
+26/12/2026  02:25               339 pakchunk0_s6-Wasm.pak
+26/12/2026  02:25         3,240,752 pakchunk0_s6-Wasm.ucas
+26/12/2026  02:25            26,309 pakchunk0_s6-Wasm.utoc
+26/12/2026  02:25            13,446 pakchunk0_s6-Wasm.utoc.br
+26/12/2026  02:25               339 pakchunk0_s7-Wasm.pak
+26/12/2026  02:25         6,329,104 pakchunk0_s7-Wasm.ucas
+26/12/2026  02:25             6,612 pakchunk0_s7-Wasm.utoc
+26/12/2026  02:25             3,424 pakchunk0_s7-Wasm.utoc.br
+26/12/2026  02:25               339 pakchunk0_s8-Wasm.pak
+26/12/2026  02:25         5,163,504 pakchunk0_s8-Wasm.ucas
+26/12/2026  02:25             6,662 pakchunk0_s8-Wasm.utoc
+26/12/2026  02:25             3,562 pakchunk0_s8-Wasm.utoc.br
+26/12/2026  02:25               339 pakchunk0_s9-Wasm.pak
+26/12/2026  11:31         1,723,968 pakchunk0_s9-Wasm.ucas
+26/12/2026  11:31             4,848 pakchunk0_s9-Wasm.utoc
+26/12/2026  11:31             2,715 pakchunk0_s9-Wasm.utoc.br
+26/12/2026  02:25         2,335,595 pakchunk99-Wasm.pak
+26/12/2026  02:25                64 pakchunk99-Wasm.ucas
+26/12/2026  02:25               240 pakchunk99-Wasm.utoc
+26/12/2026  02:25             1,156 WasmPakLayout.json
+26/12/2026  02:25               265 WasmPakLayout.json.br
+              47 File(s)     43,865,247 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\Wasm\LifeDemandDeath\Content\Paks\ASTC
+
+26/12/2026  11:31    <DIR>          .
+26/12/2026  11:31    <DIR>          ..
+26/12/2026  02:17         4,603,327 pakchunk0-Wasm_ASTC.pak
+26/12/2026  02:17           727,728 pakchunk0-Wasm_ASTC.ucas
+26/12/2026  02:17             9,303 pakchunk0-Wasm_ASTC.utoc
+26/12/2026  02:25             4,816 pakchunk0-Wasm_ASTC.utoc.br
+26/12/2026  02:17         2,091,969 pakchunk0_s1-Wasm_ASTC.pak
+26/12/2026  02:17           444,992 pakchunk0_s1-Wasm_ASTC.ucas
+26/12/2026  02:17             3,929 pakchunk0_s1-Wasm_ASTC.utoc
+26/12/2026  02:25             1,905 pakchunk0_s1-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s10-Wasm_ASTC.pak
+26/12/2026  11:31         1,835,456 pakchunk0_s10-Wasm_ASTC.ucas
+26/12/2026  11:31             5,222 pakchunk0_s10-Wasm_ASTC.utoc
+26/12/2026  11:31             2,873 pakchunk0_s10-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s2-Wasm_ASTC.pak
+26/12/2026  02:17         1,687,696 pakchunk0_s2-Wasm_ASTC.ucas
+26/12/2026  02:17             3,901 pakchunk0_s2-Wasm_ASTC.utoc
+26/12/2026  02:25             1,926 pakchunk0_s2-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s3-Wasm_ASTC.pak
+26/12/2026  02:17         4,291,632 pakchunk0_s3-Wasm_ASTC.ucas
+26/12/2026  02:17             9,122 pakchunk0_s3-Wasm_ASTC.utoc
+26/12/2026  02:25             4,822 pakchunk0_s3-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s4-Wasm_ASTC.pak
+26/12/2026  02:17         4,376,624 pakchunk0_s4-Wasm_ASTC.ucas
+26/12/2026  02:17             3,661 pakchunk0_s4-Wasm_ASTC.utoc
+26/12/2026  02:25             1,820 pakchunk0_s4-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s5-Wasm_ASTC.pak
+26/12/2026  02:17         6,987,488 pakchunk0_s5-Wasm_ASTC.ucas
+26/12/2026  02:17            10,862 pakchunk0_s5-Wasm_ASTC.utoc
+26/12/2026  02:25             5,731 pakchunk0_s5-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s6-Wasm_ASTC.pak
+26/12/2026  02:17         3,238,864 pakchunk0_s6-Wasm_ASTC.ucas
+26/12/2026  02:17            26,309 pakchunk0_s6-Wasm_ASTC.utoc
+26/12/2026  02:25            13,453 pakchunk0_s6-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s7-Wasm_ASTC.pak
+26/12/2026  02:17         8,001,232 pakchunk0_s7-Wasm_ASTC.ucas
+26/12/2026  02:17             4,384 pakchunk0_s7-Wasm_ASTC.utoc
+26/12/2026  02:25             2,274 pakchunk0_s7-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s8-Wasm_ASTC.pak
+26/12/2026  02:17         8,515,856 pakchunk0_s8-Wasm_ASTC.ucas
+26/12/2026  02:17             4,396 pakchunk0_s8-Wasm_ASTC.utoc
+26/12/2026  02:25             2,280 pakchunk0_s8-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s9-Wasm_ASTC.pak
+26/12/2026  02:17         6,812,288 pakchunk0_s9-Wasm_ASTC.ucas
+26/12/2026  02:17             6,420 pakchunk0_s9-Wasm_ASTC.utoc
+26/12/2026  02:25             3,472 pakchunk0_s9-Wasm_ASTC.utoc.br
+26/12/2026  02:17         2,335,595 pakchunk99-Wasm_ASTC.pak
+26/12/2026  02:17                64 pakchunk99-Wasm_ASTC.ucas
+26/12/2026  02:17               240 pakchunk99-Wasm_ASTC.utoc
+              47 File(s)     56,086,983 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\Wasm\LifeDemandDeath\Content\TierPaks
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:25    <DIR>          deferred
+26/12/2026  02:25    <DIR>          forward
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\Wasm\LifeDemandDeath\Content\TierPaks\deferred
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:25    <DIR>          Paks
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\Wasm\LifeDemandDeath\Content\TierPaks\deferred\Paks
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:25    <DIR>          ASTC
+26/12/2026  02:25           131,518 pakchunk97-Wasm.pak
+26/12/2026  02:25         3,172,208 pakchunk97-Wasm.ucas
+26/12/2026  02:25            22,812 pakchunk97-Wasm.utoc
+26/12/2026  02:25            15,302 pakchunk97-Wasm.utoc.br
+               4 File(s)      3,341,840 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\Wasm\LifeDemandDeath\Content\TierPaks\deferred\Paks\ASTC
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:17           131,518 pakchunk97-Wasm_ASTC.pak
+26/12/2026  02:17         3,172,208 pakchunk97-Wasm_ASTC.ucas
+26/12/2026  02:17            22,812 pakchunk97-Wasm_ASTC.utoc
+26/12/2026  02:25            15,258 pakchunk97-Wasm_ASTC.utoc.br
+               4 File(s)      3,341,796 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\Wasm\LifeDemandDeath\Content\TierPaks\forward
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:25    <DIR>          Paks
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\Wasm\LifeDemandDeath\Content\TierPaks\forward\Paks
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:25    <DIR>          ASTC
+26/12/2026  02:25           129,317 pakchunk98-Wasm.pak
+26/12/2026  02:25         3,355,184 pakchunk98-Wasm.ucas
+26/12/2026  02:25            22,608 pakchunk98-Wasm.utoc
+26/12/2026  02:25            15,233 pakchunk98-Wasm.utoc.br
+               4 File(s)      3,522,342 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\Wasm\LifeDemandDeath\Content\TierPaks\forward\Paks\ASTC
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:17           129,317 pakchunk98-Wasm_ASTC.pak
+26/12/2026  02:17         3,355,184 pakchunk98-Wasm_ASTC.ucas
+26/12/2026  02:17            22,608 pakchunk98-Wasm_ASTC.utoc
+26/12/2026  02:25            15,257 pakchunk98-Wasm_ASTC.utoc.br
+               4 File(s)      3,522,366 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_astc
+
+18/12/2026  14:03    <DIR>          .
+28/12/2026  16:41    <DIR>          ..
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m
+
+26/12/2026  16:58    <DIR>          .
+28/12/2026  16:41    <DIR>          ..
+16/12/2026  21:12    <DIR>          Blender
+26/12/2026  01:56             2,611 Build_LifeDemandDeath.cmd
+19/12/2026  15:59             1,013 Build_LifeDemandDeath_Clean.cmd
+19/12/2026  12:18    <DIR>          Build_Overwrite
+19/12/2026  15:54               935 patch_astc_meta.ps1
+14/12/2026  12:00               387 plan.md
+19/12/2026  12:22           123,446 plan_arEinsteinHats.md
+14/12/2026  12:00           107,643 plan_arEinsteinHats_einsteinhat.jpeg
+14/12/2026  15:29             1,503 play-lifedemanddeath.sh
+14/12/2026  15:29             2,170 Play_LifeDemandDeath.bat
+23/12/2026  17:33            38,424 Play_LifeDemandDeath.md
+19/12/2026  15:46            61,397 Play_LifeDemandDeath_gap.html
+19/12/2026  02:49    <DIR>          proto
+26/12/2026  21:12             6,386 publish_wasm.ps1
+19/12/2026  16:19             8,985 release_check.py
+21/11/2026  18:40            62,894 serve.py
+26/12/2026  16:58    <DIR>          Wasm
+23/12/2026  16:46             6,990 _build_touch.log
+23/12/2026  17:14           209,908 _build_touch_astc.log
+23/12/2026  16:55           199,410 _build_touch_bc.log
+26/12/2026  02:17    <DIR>          _dual
+22/12/2026  02:41    <DIR>          _plan
+19/12/2026  17:19           755,820 _verify_cdp.png
+19/12/2026  17:19            31,831 _verify_site.png
+              18 File(s)      1,621,753 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\Blender
+
+16/12/2026  21:12    <DIR>          .
+26/12/2026  16:58    <DIR>          ..
+16/12/2026  21:12            95,316 _template.blend
+16/12/2026  21:10            95,346 _template.blend1
+16/12/2026  21:11            11,848 _template.py
+               3 File(s)        202,510 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\Build_Overwrite
+
+19/12/2026  12:18    <DIR>          .
+26/12/2026  16:58    <DIR>          ..
+14/12/2026  13:18             6,172 coi-serviceworker.js
+14/12/2026  13:18               466 wasm-br-worker.js
+24/11/2026  12:36             1,148 wasm-gzshim.js
+               3 File(s)          7,786 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\proto
+
+19/12/2026  02:49    <DIR>          .
+26/12/2026  16:58    <DIR>          ..
+19/12/2026  02:32            14,714 demo-frame.html
+19/12/2026  02:33            14,664 index.html
+19/12/2026  02:28            10,842 ldd-bridge.js
+19/12/2026  02:30            13,293 music.html
+19/12/2026  02:51            13,975 qr.html
+19/12/2026  02:40            18,251 reader.html
+               6 File(s)         85,739 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\Wasm
+
+26/12/2026  16:58    <DIR>          .
+26/12/2026  16:58    <DIR>          ..
+26/12/2026  02:25    <DIR>          Engine
+26/12/2026  11:31            39,020 index.html
+26/12/2026  11:31            11,773 index.html.br
+27/12/2026  14:55             8,852 index2.html
+26/12/2026  17:31             3,901 index3.html
+26/12/2026  02:25    <DIR>          LifeDemandDeath
+16/12/2026  18:52               111 NOTICES.txt
+26/12/2026  11:36           166,773 sw.js
+26/12/2026  11:31            41,952 sw.js.br
+26/12/2026  02:25                60 UECommandLine.txt
+26/12/2026  11:31            14,473 wasm-cache.json
+17/12/2026  01:29           117,278 wasm-compat.js
+26/12/2026  02:25            32,300 wasm-compat.js.br
+17/12/2026  01:29             2,969 wasm-debug.js
+26/12/2026  02:25             1,268 wasm-debug.js.br
+17/12/2026  01:29             6,780 wasm-gate.js
+26/12/2026  02:25             2,159 wasm-gate.js.br
+24/11/2026  12:36             1,148 wasm-gzshim.js
+17/12/2026  01:29             7,321 wasm-harness.js
+26/12/2026  02:25             2,539 wasm-harness.js.br
+17/12/2026  01:29            84,805 wasm-loader.js
+26/12/2026  02:25            23,517 wasm-loader.js.br
+26/12/2026  11:31            19,204 wasm-manifest.json
+26/12/2026  11:31             2,834 wasm-manifest.json.br
+17/12/2026  01:29            11,034 wasm-memory.js
+26/12/2026  02:25             3,696 wasm-memory.js.br
+17/12/2026  01:29           171,557 wasm-play.js
+26/12/2026  02:25            47,597 wasm-play.js.br
+17/12/2026  01:29            55,703 wasm-prewarm.js
+26/12/2026  02:25            14,746 wasm-prewarm.js.br
+17/12/2026  01:29            15,375 wasm-profile.js
+26/12/2026  02:25             4,923 wasm-profile.js.br
+17/12/2026  01:29             1,298 wasm-strings.js
+26/12/2026  02:25               581 wasm-strings.js.br
+26/12/2026  02:25             5,205 wasm-texture-sets.json
+26/12/2026  02:25               378 wasm-texture-sets.json.br
+26/12/2026  02:25               211 wasm-tiers.json
+17/12/2026  01:29               582 _headers
+              36 File(s)        923,923 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\Wasm\Engine
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  16:58    <DIR>          ..
+26/12/2026  02:25    <DIR>          Config
+26/12/2026  02:25    <DIR>          Content
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\Wasm\Engine\Config
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:25                 3 StagedBuild_LifeDemandDeath.ini
+               1 File(s)              3 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\Wasm\Engine\Content
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:25    <DIR>          Renderer
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\Wasm\Engine\Content\Renderer
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+16/12/2026  18:38           259,568 TessellationTable.bin
+26/12/2026  02:25           100,032 TessellationTable.bin.br
+               2 File(s)        359,600 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\Wasm\LifeDemandDeath
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  16:58    <DIR>          ..
+26/12/2026  02:25    <DIR>          Binaries
+26/12/2026  02:25    <DIR>          Content
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\Wasm\LifeDemandDeath\Binaries
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  11:33    <DIR>          Wasm
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\Wasm\LifeDemandDeath\Binaries\Wasm
+
+26/12/2026  11:33    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  11:31           278,096 LifeDemandDeath-Wasm-Shipping.js
+26/12/2026  11:31            55,305 LifeDemandDeath-Wasm-Shipping.js.br
+26/12/2026  11:31        38,096,081 LifeDemandDeath-Wasm-Shipping.wasm.gz
+               3 File(s)     38,429,482 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\Wasm\LifeDemandDeath\Content
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  11:31    <DIR>          Paks
+26/12/2026  02:25    <DIR>          TierPaks
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\Wasm\LifeDemandDeath\Content\Paks
+
+26/12/2026  11:31    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  11:31    <DIR>          ASTC
+26/12/2026  02:25                16 global.ucas
+26/12/2026  02:25               206 global.utoc
+26/12/2026  02:25         4,603,327 pakchunk0-Wasm.pak
+26/12/2026  02:25           568,416 pakchunk0-Wasm.ucas
+26/12/2026  02:25             8,931 pakchunk0-Wasm.utoc
+26/12/2026  02:25             4,702 pakchunk0-Wasm.utoc.br
+26/12/2026  02:25         2,091,969 pakchunk0_s1-Wasm.pak
+26/12/2026  02:25           434,592 pakchunk0_s1-Wasm.ucas
+26/12/2026  02:25             4,182 pakchunk0_s1-Wasm.utoc
+26/12/2026  02:25             2,023 pakchunk0_s1-Wasm.utoc.br
+26/12/2026  02:25               339 pakchunk0_s2-Wasm.pak
+26/12/2026  02:25         4,438,048 pakchunk0_s2-Wasm.ucas
+26/12/2026  02:25             5,837 pakchunk0_s2-Wasm.utoc
+26/12/2026  02:25             2,993 pakchunk0_s2-Wasm.utoc.br
+26/12/2026  02:25               339 pakchunk0_s3-Wasm.pak
+26/12/2026  02:25         2,484,208 pakchunk0_s3-Wasm.ucas
+26/12/2026  02:25             8,368 pakchunk0_s3-Wasm.utoc
+26/12/2026  02:25             4,423 pakchunk0_s3-Wasm.utoc.br
+26/12/2026  02:25               339 pakchunk0_s4-Wasm.pak
+26/12/2026  02:25         3,306,096 pakchunk0_s4-Wasm.ucas
+26/12/2026  02:25             2,455 pakchunk0_s4-Wasm.utoc
+26/12/2026  02:25             1,198 pakchunk0_s4-Wasm.utoc.br
+26/12/2026  02:25               339 pakchunk0_s5-Wasm.pak
+26/12/2026  02:25         7,011,712 pakchunk0_s5-Wasm.ucas
+26/12/2026  02:25            10,886 pakchunk0_s5-Wasm.utoc
+26/12/2026  02:25             5,721 pakchunk0_s5-Wasm.utoc.br
+26/12/2026  02:25               339 pakchunk0_s6-Wasm.pak
+26/12/2026  02:25         3,240,752 pakchunk0_s6-Wasm.ucas
+26/12/2026  02:25            26,309 pakchunk0_s6-Wasm.utoc
+26/12/2026  02:25            13,446 pakchunk0_s6-Wasm.utoc.br
+26/12/2026  02:25               339 pakchunk0_s7-Wasm.pak
+26/12/2026  02:25         6,329,104 pakchunk0_s7-Wasm.ucas
+26/12/2026  02:25             6,612 pakchunk0_s7-Wasm.utoc
+26/12/2026  02:25             3,424 pakchunk0_s7-Wasm.utoc.br
+26/12/2026  02:25               339 pakchunk0_s8-Wasm.pak
+26/12/2026  02:25         5,163,504 pakchunk0_s8-Wasm.ucas
+26/12/2026  02:25             6,662 pakchunk0_s8-Wasm.utoc
+26/12/2026  02:25             3,562 pakchunk0_s8-Wasm.utoc.br
+26/12/2026  02:25               339 pakchunk0_s9-Wasm.pak
+26/12/2026  11:31         1,723,968 pakchunk0_s9-Wasm.ucas
+26/12/2026  11:31             4,848 pakchunk0_s9-Wasm.utoc
+26/12/2026  11:31             2,715 pakchunk0_s9-Wasm.utoc.br
+26/12/2026  02:25         2,335,595 pakchunk99-Wasm.pak
+26/12/2026  02:25                64 pakchunk99-Wasm.ucas
+26/12/2026  02:25               240 pakchunk99-Wasm.utoc
+26/12/2026  02:25             1,156 WasmPakLayout.json
+26/12/2026  02:25               265 WasmPakLayout.json.br
+              47 File(s)     43,865,247 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\Wasm\LifeDemandDeath\Content\Paks\ASTC
+
+26/12/2026  11:31    <DIR>          .
+26/12/2026  11:31    <DIR>          ..
+26/12/2026  02:17         4,603,327 pakchunk0-Wasm_ASTC.pak
+26/12/2026  02:17           727,728 pakchunk0-Wasm_ASTC.ucas
+26/12/2026  02:17             9,303 pakchunk0-Wasm_ASTC.utoc
+26/12/2026  02:25             4,816 pakchunk0-Wasm_ASTC.utoc.br
+26/12/2026  02:17         2,091,969 pakchunk0_s1-Wasm_ASTC.pak
+26/12/2026  02:17           444,992 pakchunk0_s1-Wasm_ASTC.ucas
+26/12/2026  02:17             3,929 pakchunk0_s1-Wasm_ASTC.utoc
+26/12/2026  02:25             1,905 pakchunk0_s1-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s10-Wasm_ASTC.pak
+26/12/2026  11:31         1,835,456 pakchunk0_s10-Wasm_ASTC.ucas
+26/12/2026  11:31             5,222 pakchunk0_s10-Wasm_ASTC.utoc
+26/12/2026  11:31             2,873 pakchunk0_s10-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s2-Wasm_ASTC.pak
+26/12/2026  02:17         1,687,696 pakchunk0_s2-Wasm_ASTC.ucas
+26/12/2026  02:17             3,901 pakchunk0_s2-Wasm_ASTC.utoc
+26/12/2026  02:25             1,926 pakchunk0_s2-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s3-Wasm_ASTC.pak
+26/12/2026  02:17         4,291,632 pakchunk0_s3-Wasm_ASTC.ucas
+26/12/2026  02:17             9,122 pakchunk0_s3-Wasm_ASTC.utoc
+26/12/2026  02:25             4,822 pakchunk0_s3-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s4-Wasm_ASTC.pak
+26/12/2026  02:17         4,376,624 pakchunk0_s4-Wasm_ASTC.ucas
+26/12/2026  02:17             3,661 pakchunk0_s4-Wasm_ASTC.utoc
+26/12/2026  02:25             1,820 pakchunk0_s4-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s5-Wasm_ASTC.pak
+26/12/2026  02:17         6,987,488 pakchunk0_s5-Wasm_ASTC.ucas
+26/12/2026  02:17            10,862 pakchunk0_s5-Wasm_ASTC.utoc
+26/12/2026  02:25             5,731 pakchunk0_s5-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s6-Wasm_ASTC.pak
+26/12/2026  02:17         3,238,864 pakchunk0_s6-Wasm_ASTC.ucas
+26/12/2026  02:17            26,309 pakchunk0_s6-Wasm_ASTC.utoc
+26/12/2026  02:25            13,453 pakchunk0_s6-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s7-Wasm_ASTC.pak
+26/12/2026  02:17         8,001,232 pakchunk0_s7-Wasm_ASTC.ucas
+26/12/2026  02:17             4,384 pakchunk0_s7-Wasm_ASTC.utoc
+26/12/2026  02:25             2,274 pakchunk0_s7-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s8-Wasm_ASTC.pak
+26/12/2026  02:17         8,515,856 pakchunk0_s8-Wasm_ASTC.ucas
+26/12/2026  02:17             4,396 pakchunk0_s8-Wasm_ASTC.utoc
+26/12/2026  02:25             2,280 pakchunk0_s8-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s9-Wasm_ASTC.pak
+26/12/2026  02:17         6,812,288 pakchunk0_s9-Wasm_ASTC.ucas
+26/12/2026  02:17             6,420 pakchunk0_s9-Wasm_ASTC.utoc
+26/12/2026  02:25             3,472 pakchunk0_s9-Wasm_ASTC.utoc.br
+26/12/2026  02:17         2,335,595 pakchunk99-Wasm_ASTC.pak
+26/12/2026  02:17                64 pakchunk99-Wasm_ASTC.ucas
+26/12/2026  02:17               240 pakchunk99-Wasm_ASTC.utoc
+              47 File(s)     56,086,983 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\Wasm\LifeDemandDeath\Content\TierPaks
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:25    <DIR>          deferred
+26/12/2026  02:25    <DIR>          forward
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\Wasm\LifeDemandDeath\Content\TierPaks\deferred
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:25    <DIR>          Paks
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\Wasm\LifeDemandDeath\Content\TierPaks\deferred\Paks
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:25    <DIR>          ASTC
+26/12/2026  02:25           131,518 pakchunk97-Wasm.pak
+26/12/2026  02:25         3,172,208 pakchunk97-Wasm.ucas
+26/12/2026  02:25            22,812 pakchunk97-Wasm.utoc
+26/12/2026  02:25            15,302 pakchunk97-Wasm.utoc.br
+               4 File(s)      3,341,840 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\Wasm\LifeDemandDeath\Content\TierPaks\deferred\Paks\ASTC
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:17           131,518 pakchunk97-Wasm_ASTC.pak
+26/12/2026  02:17         3,172,208 pakchunk97-Wasm_ASTC.ucas
+26/12/2026  02:17            22,812 pakchunk97-Wasm_ASTC.utoc
+26/12/2026  02:25            15,258 pakchunk97-Wasm_ASTC.utoc.br
+               4 File(s)      3,341,796 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\Wasm\LifeDemandDeath\Content\TierPaks\forward
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:25    <DIR>          Paks
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\Wasm\LifeDemandDeath\Content\TierPaks\forward\Paks
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:25    <DIR>          ASTC
+26/12/2026  02:25           129,317 pakchunk98-Wasm.pak
+26/12/2026  02:25         3,355,184 pakchunk98-Wasm.ucas
+26/12/2026  02:25            22,608 pakchunk98-Wasm.utoc
+26/12/2026  02:25            15,233 pakchunk98-Wasm.utoc.br
+               4 File(s)      3,522,342 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\Wasm\LifeDemandDeath\Content\TierPaks\forward\Paks\ASTC
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:17           129,317 pakchunk98-Wasm_ASTC.pak
+26/12/2026  02:17         3,355,184 pakchunk98-Wasm_ASTC.ucas
+26/12/2026  02:17            22,608 pakchunk98-Wasm_ASTC.utoc
+26/12/2026  02:25            15,257 pakchunk98-Wasm_ASTC.utoc.br
+               4 File(s)      3,522,366 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual
+
+26/12/2026  02:17    <DIR>          .
+26/12/2026  16:58    <DIR>          ..
+26/12/2026  02:17    <DIR>          Astc
+26/12/2026  02:25    <DIR>          Bc
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Astc
+
+26/12/2026  02:17    <DIR>          .
+26/12/2026  02:17    <DIR>          ..
+26/12/2026  02:25    <DIR>          Wasm_ASTC
+26/12/2026  02:17    <DIR>          Wasm_ASTC-Debug
+26/12/2026  02:17                 0 Wasm_ASTC.lock
+               1 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Astc\Wasm_ASTC
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:17    <DIR>          ..
+26/12/2026  02:17    <DIR>          Engine
+26/12/2026  02:25            38,949 index.html
+26/12/2026  02:17            11,836 index.html.br
+26/12/2026  00:07            40,896 index2.html
+26/12/2026  02:17            12,463 index2.html.br
+26/12/2026  02:17    <DIR>          LifeDemandDeath
+16/12/2026  18:52               111 NOTICES.txt
+26/12/2026  01:39           166,773 sw.js
+26/12/2026  02:17            41,965 sw.js.br
+26/12/2026  02:17                60 UECommandLine.txt
+26/12/2026  02:25             7,338 wasm-cache.json
+17/12/2026  01:29           117,278 wasm-compat.js
+26/12/2026  02:17            32,300 wasm-compat.js.br
+17/12/2026  01:29             2,969 wasm-debug.js
+26/12/2026  02:17             1,268 wasm-debug.js.br
+17/12/2026  01:29             6,780 wasm-gate.js
+26/12/2026  02:17             2,159 wasm-gate.js.br
+17/12/2026  01:29             7,321 wasm-harness.js
+26/12/2026  02:17             2,539 wasm-harness.js.br
+17/12/2026  01:29            84,805 wasm-loader.js
+26/12/2026  02:17            23,517 wasm-loader.js.br
+26/12/2026  02:17             9,688 wasm-manifest.json
+26/12/2026  02:17             1,639 wasm-manifest.json.br
+17/12/2026  01:29            11,034 wasm-memory.js
+26/12/2026  02:17             3,696 wasm-memory.js.br
+17/12/2026  01:29           171,557 wasm-play.js
+26/12/2026  02:17            47,597 wasm-play.js.br
+17/12/2026  01:29            55,703 wasm-prewarm.js
+26/12/2026  02:17            14,746 wasm-prewarm.js.br
+17/12/2026  01:29            15,375 wasm-profile.js
+26/12/2026  02:17             4,923 wasm-profile.js.br
+17/12/2026  01:29             1,298 wasm-strings.js
+26/12/2026  02:17               581 wasm-strings.js.br
+26/12/2026  02:17               211 wasm-tiers.json
+17/12/2026  01:29               582 _headers
+              33 File(s)        939,957 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Astc\Wasm_ASTC\Engine
+
+26/12/2026  02:17    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:17    <DIR>          Config
+26/12/2026  02:17    <DIR>          Content
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Astc\Wasm_ASTC\Engine\Config
+
+26/12/2026  02:17    <DIR>          .
+26/12/2026  02:17    <DIR>          ..
+26/12/2026  02:17                 3 StagedBuild_LifeDemandDeath.ini
+               1 File(s)              3 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Astc\Wasm_ASTC\Engine\Content
+
+26/12/2026  02:17    <DIR>          .
+26/12/2026  02:17    <DIR>          ..
+26/12/2026  02:17    <DIR>          Renderer
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Astc\Wasm_ASTC\Engine\Content\Renderer
+
+26/12/2026  02:17    <DIR>          .
+26/12/2026  02:17    <DIR>          ..
+16/12/2026  18:38           259,568 TessellationTable.bin
+26/12/2026  02:17           100,032 TessellationTable.bin.br
+               2 File(s)        359,600 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Astc\Wasm_ASTC\LifeDemandDeath
+
+26/12/2026  02:17    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:17    <DIR>          Binaries
+26/12/2026  02:17    <DIR>          Content
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Astc\Wasm_ASTC\LifeDemandDeath\Binaries
+
+26/12/2026  02:17    <DIR>          .
+26/12/2026  02:17    <DIR>          ..
+26/12/2026  02:25    <DIR>          Wasm
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Astc\Wasm_ASTC\LifeDemandDeath\Binaries\Wasm
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:17    <DIR>          ..
+25/12/2026  17:35           278,597 LifeDemandDeath-Wasm-Shipping.js
+26/12/2026  02:17            55,464 LifeDemandDeath-Wasm-Shipping.js.br
+25/12/2026  17:35       136,123,700 LifeDemandDeath-Wasm-Shipping.wasm
+26/12/2026  02:25        25,047,022 LifeDemandDeath-Wasm-Shipping.wasm.br
+               4 File(s)    161,504,783 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Astc\Wasm_ASTC\LifeDemandDeath\Content
+
+26/12/2026  02:17    <DIR>          .
+26/12/2026  02:17    <DIR>          ..
+26/12/2026  02:17    <DIR>          Paks
+26/12/2026  02:17    <DIR>          TierPaks
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Astc\Wasm_ASTC\LifeDemandDeath\Content\Paks
+
+26/12/2026  02:17    <DIR>          .
+26/12/2026  02:17    <DIR>          ..
+26/12/2026  02:17                16 global.ucas
+26/12/2026  02:17               206 global.utoc
+26/12/2026  02:17         4,603,327 pakchunk0-Wasm_ASTC.pak
+26/12/2026  02:17           727,728 pakchunk0-Wasm_ASTC.ucas
+26/12/2026  02:17             9,303 pakchunk0-Wasm_ASTC.utoc
+26/12/2026  02:17             4,816 pakchunk0-Wasm_ASTC.utoc.br
+26/12/2026  02:17         2,091,969 pakchunk0_s1-Wasm_ASTC.pak
+26/12/2026  02:17           444,992 pakchunk0_s1-Wasm_ASTC.ucas
+26/12/2026  02:17             3,929 pakchunk0_s1-Wasm_ASTC.utoc
+26/12/2026  02:17             1,905 pakchunk0_s1-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s10-Wasm_ASTC.pak
+26/12/2026  02:17         1,838,048 pakchunk0_s10-Wasm_ASTC.ucas
+26/12/2026  02:17             5,222 pakchunk0_s10-Wasm_ASTC.utoc
+26/12/2026  02:17             2,877 pakchunk0_s10-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s2-Wasm_ASTC.pak
+26/12/2026  02:17         1,687,696 pakchunk0_s2-Wasm_ASTC.ucas
+26/12/2026  02:17             3,901 pakchunk0_s2-Wasm_ASTC.utoc
+26/12/2026  02:17             1,926 pakchunk0_s2-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s3-Wasm_ASTC.pak
+26/12/2026  02:17         4,291,632 pakchunk0_s3-Wasm_ASTC.ucas
+26/12/2026  02:17             9,122 pakchunk0_s3-Wasm_ASTC.utoc
+26/12/2026  02:17             4,822 pakchunk0_s3-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s4-Wasm_ASTC.pak
+26/12/2026  02:17         4,376,624 pakchunk0_s4-Wasm_ASTC.ucas
+26/12/2026  02:17             3,661 pakchunk0_s4-Wasm_ASTC.utoc
+26/12/2026  02:17             1,820 pakchunk0_s4-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s5-Wasm_ASTC.pak
+26/12/2026  02:17         6,987,488 pakchunk0_s5-Wasm_ASTC.ucas
+26/12/2026  02:17            10,862 pakchunk0_s5-Wasm_ASTC.utoc
+26/12/2026  02:17             5,731 pakchunk0_s5-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s6-Wasm_ASTC.pak
+26/12/2026  02:17         3,238,864 pakchunk0_s6-Wasm_ASTC.ucas
+26/12/2026  02:17            26,309 pakchunk0_s6-Wasm_ASTC.utoc
+26/12/2026  02:17            13,453 pakchunk0_s6-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s7-Wasm_ASTC.pak
+26/12/2026  02:17         8,001,232 pakchunk0_s7-Wasm_ASTC.ucas
+26/12/2026  02:17             4,384 pakchunk0_s7-Wasm_ASTC.utoc
+26/12/2026  02:17             2,274 pakchunk0_s7-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s8-Wasm_ASTC.pak
+26/12/2026  02:17         8,515,856 pakchunk0_s8-Wasm_ASTC.ucas
+26/12/2026  02:17             4,396 pakchunk0_s8-Wasm_ASTC.utoc
+26/12/2026  02:17             2,280 pakchunk0_s8-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s9-Wasm_ASTC.pak
+26/12/2026  02:17         6,812,288 pakchunk0_s9-Wasm_ASTC.ucas
+26/12/2026  02:17             6,420 pakchunk0_s9-Wasm_ASTC.utoc
+26/12/2026  02:17             3,472 pakchunk0_s9-Wasm_ASTC.utoc.br
+26/12/2026  02:17         2,335,595 pakchunk99-Wasm_ASTC.pak
+26/12/2026  02:17                64 pakchunk99-Wasm_ASTC.ucas
+26/12/2026  02:17               240 pakchunk99-Wasm_ASTC.utoc
+26/12/2026  02:17             1,150 WasmPakLayout.json
+26/12/2026  02:17               259 WasmPakLayout.json.br
+              51 File(s)     56,091,210 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Astc\Wasm_ASTC\LifeDemandDeath\Content\TierPaks
+
+26/12/2026  02:17    <DIR>          .
+26/12/2026  02:17    <DIR>          ..
+26/12/2026  02:17    <DIR>          deferred
+26/12/2026  02:17    <DIR>          forward
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Astc\Wasm_ASTC\LifeDemandDeath\Content\TierPaks\deferred
+
+26/12/2026  02:17    <DIR>          .
+26/12/2026  02:17    <DIR>          ..
+26/12/2026  02:17    <DIR>          Paks
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Astc\Wasm_ASTC\LifeDemandDeath\Content\TierPaks\deferred\Paks
+
+26/12/2026  02:17    <DIR>          .
+26/12/2026  02:17    <DIR>          ..
+26/12/2026  02:17           131,518 pakchunk97-Wasm_ASTC.pak
+26/12/2026  02:17         3,172,208 pakchunk97-Wasm_ASTC.ucas
+26/12/2026  02:17            22,812 pakchunk97-Wasm_ASTC.utoc
+26/12/2026  02:17            15,258 pakchunk97-Wasm_ASTC.utoc.br
+               4 File(s)      3,341,796 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Astc\Wasm_ASTC\LifeDemandDeath\Content\TierPaks\forward
+
+26/12/2026  02:17    <DIR>          .
+26/12/2026  02:17    <DIR>          ..
+26/12/2026  02:17    <DIR>          Paks
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Astc\Wasm_ASTC\LifeDemandDeath\Content\TierPaks\forward\Paks
+
+26/12/2026  02:17    <DIR>          .
+26/12/2026  02:17    <DIR>          ..
+26/12/2026  02:17           129,317 pakchunk98-Wasm_ASTC.pak
+26/12/2026  02:17         3,355,184 pakchunk98-Wasm_ASTC.ucas
+26/12/2026  02:17            22,608 pakchunk98-Wasm_ASTC.utoc
+26/12/2026  02:17            15,257 pakchunk98-Wasm_ASTC.utoc.br
+               4 File(s)      3,522,366 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Astc\Wasm_ASTC-Debug
+
+26/12/2026  02:17    <DIR>          .
+26/12/2026  02:17    <DIR>          ..
+26/12/2026  02:17             1,609 Manifest_NonUFSFiles_Wasm.txt
+26/12/2026  02:17           208,647 Manifest_UFSFiles_Wasm.txt
+               2 File(s)        210,256 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Bc
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:17    <DIR>          ..
+26/12/2026  02:35    <DIR>          Wasm
+26/12/2026  02:25    <DIR>          Wasm-Debug
+26/12/2026  02:03                 0 Wasm.lock
+               1 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Bc\Wasm
+
+26/12/2026  02:35    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:25    <DIR>          Engine
+26/12/2026  02:25            39,043 index.html
+26/12/2026  02:25            11,849 index.html.br
+26/12/2026  00:07            40,896 index2.html
+26/12/2026  02:25            12,463 index2.html.br
+26/12/2026  02:25    <DIR>          LifeDemandDeath
+16/12/2026  18:52               111 NOTICES.txt
+26/12/2026  01:39           166,773 sw.js
+26/12/2026  02:25            41,965 sw.js.br
+26/12/2026  02:25                60 UECommandLine.txt
+26/12/2026  02:35            14,473 wasm-cache.json
+17/12/2026  01:29           117,278 wasm-compat.js
+26/12/2026  02:25            32,300 wasm-compat.js.br
+17/12/2026  01:29             2,969 wasm-debug.js
+26/12/2026  02:25             1,268 wasm-debug.js.br
+17/12/2026  01:29             6,780 wasm-gate.js
+26/12/2026  02:25             2,159 wasm-gate.js.br
+17/12/2026  01:29             7,321 wasm-harness.js
+26/12/2026  02:25             2,539 wasm-harness.js.br
+17/12/2026  01:29            84,805 wasm-loader.js
+26/12/2026  02:25            23,517 wasm-loader.js.br
+26/12/2026  02:25            19,204 wasm-manifest.json
+26/12/2026  02:25             2,832 wasm-manifest.json.br
+17/12/2026  01:29            11,034 wasm-memory.js
+26/12/2026  02:25             3,696 wasm-memory.js.br
+17/12/2026  01:29           171,557 wasm-play.js
+26/12/2026  02:25            47,597 wasm-play.js.br
+17/12/2026  01:29            55,703 wasm-prewarm.js
+26/12/2026  02:25            14,746 wasm-prewarm.js.br
+17/12/2026  01:29            15,375 wasm-profile.js
+26/12/2026  02:25             4,923 wasm-profile.js.br
+17/12/2026  01:29             1,298 wasm-strings.js
+26/12/2026  02:25               581 wasm-strings.js.br
+26/12/2026  02:25             5,205 wasm-texture-sets.json
+26/12/2026  02:25               378 wasm-texture-sets.json.br
+26/12/2026  02:25               211 wasm-tiers.json
+17/12/2026  01:29               582 _headers
+              35 File(s)        963,491 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Bc\Wasm\Engine
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:35    <DIR>          ..
+26/12/2026  02:25    <DIR>          Config
+26/12/2026  02:25    <DIR>          Content
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Bc\Wasm\Engine\Config
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:25                 3 StagedBuild_LifeDemandDeath.ini
+               1 File(s)              3 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Bc\Wasm\Engine\Content
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:25    <DIR>          Renderer
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Bc\Wasm\Engine\Content\Renderer
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+16/12/2026  18:38           259,568 TessellationTable.bin
+26/12/2026  02:25           100,032 TessellationTable.bin.br
+               2 File(s)        359,600 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Bc\Wasm\LifeDemandDeath
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:35    <DIR>          ..
+26/12/2026  02:25    <DIR>          Binaries
+26/12/2026  02:25    <DIR>          Content
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Bc\Wasm\LifeDemandDeath\Binaries
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:35    <DIR>          Wasm
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Bc\Wasm\LifeDemandDeath\Binaries\Wasm
+
+26/12/2026  02:35    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+25/12/2026  17:35           278,597 LifeDemandDeath-Wasm-Shipping.js
+26/12/2026  02:25            55,464 LifeDemandDeath-Wasm-Shipping.js.br
+25/12/2026  17:35       136,123,700 LifeDemandDeath-Wasm-Shipping.wasm
+26/12/2026  02:35        25,047,022 LifeDemandDeath-Wasm-Shipping.wasm.br
+               4 File(s)    161,504,783 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Bc\Wasm\LifeDemandDeath\Content
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:26    <DIR>          Paks
+26/12/2026  02:25    <DIR>          TierPaks
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Bc\Wasm\LifeDemandDeath\Content\Paks
+
+26/12/2026  02:26    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:26    <DIR>          ASTC
+26/12/2026  02:25                16 global.ucas
+26/12/2026  02:25               206 global.utoc
+26/12/2026  02:25         4,603,327 pakchunk0-Wasm.pak
+26/12/2026  02:25           568,416 pakchunk0-Wasm.ucas
+26/12/2026  02:25             8,931 pakchunk0-Wasm.utoc
+26/12/2026  02:25             4,702 pakchunk0-Wasm.utoc.br
+26/12/2026  02:25         2,091,969 pakchunk0_s1-Wasm.pak
+26/12/2026  02:25           434,592 pakchunk0_s1-Wasm.ucas
+26/12/2026  02:25             4,182 pakchunk0_s1-Wasm.utoc
+26/12/2026  02:25             2,023 pakchunk0_s1-Wasm.utoc.br
+26/12/2026  02:25               339 pakchunk0_s2-Wasm.pak
+26/12/2026  02:25         4,438,048 pakchunk0_s2-Wasm.ucas
+26/12/2026  02:25             5,837 pakchunk0_s2-Wasm.utoc
+26/12/2026  02:25             2,993 pakchunk0_s2-Wasm.utoc.br
+26/12/2026  02:25               339 pakchunk0_s3-Wasm.pak
+26/12/2026  02:25         2,484,208 pakchunk0_s3-Wasm.ucas
+26/12/2026  02:25             8,368 pakchunk0_s3-Wasm.utoc
+26/12/2026  02:25             4,423 pakchunk0_s3-Wasm.utoc.br
+26/12/2026  02:25               339 pakchunk0_s4-Wasm.pak
+26/12/2026  02:25         3,306,096 pakchunk0_s4-Wasm.ucas
+26/12/2026  02:25             2,455 pakchunk0_s4-Wasm.utoc
+26/12/2026  02:25             1,198 pakchunk0_s4-Wasm.utoc.br
+26/12/2026  02:25               339 pakchunk0_s5-Wasm.pak
+26/12/2026  02:25         7,011,712 pakchunk0_s5-Wasm.ucas
+26/12/2026  02:25            10,886 pakchunk0_s5-Wasm.utoc
+26/12/2026  02:25             5,721 pakchunk0_s5-Wasm.utoc.br
+26/12/2026  02:25               339 pakchunk0_s6-Wasm.pak
+26/12/2026  02:25         3,240,752 pakchunk0_s6-Wasm.ucas
+26/12/2026  02:25            26,309 pakchunk0_s6-Wasm.utoc
+26/12/2026  02:25            13,446 pakchunk0_s6-Wasm.utoc.br
+26/12/2026  02:25               339 pakchunk0_s7-Wasm.pak
+26/12/2026  02:25         6,329,104 pakchunk0_s7-Wasm.ucas
+26/12/2026  02:25             6,612 pakchunk0_s7-Wasm.utoc
+26/12/2026  02:25             3,424 pakchunk0_s7-Wasm.utoc.br
+26/12/2026  02:25               339 pakchunk0_s8-Wasm.pak
+26/12/2026  02:25         5,163,504 pakchunk0_s8-Wasm.ucas
+26/12/2026  02:25             6,662 pakchunk0_s8-Wasm.utoc
+26/12/2026  02:25             3,562 pakchunk0_s8-Wasm.utoc.br
+26/12/2026  02:25               339 pakchunk0_s9-Wasm.pak
+26/12/2026  02:25         1,726,560 pakchunk0_s9-Wasm.ucas
+26/12/2026  02:25             4,848 pakchunk0_s9-Wasm.utoc
+26/12/2026  02:25             2,696 pakchunk0_s9-Wasm.utoc.br
+26/12/2026  02:25         2,335,595 pakchunk99-Wasm.pak
+26/12/2026  02:25                64 pakchunk99-Wasm.ucas
+26/12/2026  02:25               240 pakchunk99-Wasm.utoc
+26/12/2026  02:25             1,156 WasmPakLayout.json
+26/12/2026  02:25               265 WasmPakLayout.json.br
+              47 File(s)     43,867,820 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Bc\Wasm\LifeDemandDeath\Content\Paks\ASTC
+
+26/12/2026  02:26    <DIR>          .
+26/12/2026  02:26    <DIR>          ..
+26/12/2026  02:17         4,603,327 pakchunk0-Wasm_ASTC.pak
+26/12/2026  02:17           727,728 pakchunk0-Wasm_ASTC.ucas
+26/12/2026  02:17             9,303 pakchunk0-Wasm_ASTC.utoc
+26/12/2026  02:25             4,816 pakchunk0-Wasm_ASTC.utoc.br
+26/12/2026  02:17         2,091,969 pakchunk0_s1-Wasm_ASTC.pak
+26/12/2026  02:17           444,992 pakchunk0_s1-Wasm_ASTC.ucas
+26/12/2026  02:17             3,929 pakchunk0_s1-Wasm_ASTC.utoc
+26/12/2026  02:25             1,905 pakchunk0_s1-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s10-Wasm_ASTC.pak
+26/12/2026  02:17         1,838,048 pakchunk0_s10-Wasm_ASTC.ucas
+26/12/2026  02:17             5,222 pakchunk0_s10-Wasm_ASTC.utoc
+26/12/2026  02:25             2,877 pakchunk0_s10-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s2-Wasm_ASTC.pak
+26/12/2026  02:17         1,687,696 pakchunk0_s2-Wasm_ASTC.ucas
+26/12/2026  02:17             3,901 pakchunk0_s2-Wasm_ASTC.utoc
+26/12/2026  02:25             1,926 pakchunk0_s2-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s3-Wasm_ASTC.pak
+26/12/2026  02:17         4,291,632 pakchunk0_s3-Wasm_ASTC.ucas
+26/12/2026  02:17             9,122 pakchunk0_s3-Wasm_ASTC.utoc
+26/12/2026  02:25             4,822 pakchunk0_s3-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s4-Wasm_ASTC.pak
+26/12/2026  02:17         4,376,624 pakchunk0_s4-Wasm_ASTC.ucas
+26/12/2026  02:17             3,661 pakchunk0_s4-Wasm_ASTC.utoc
+26/12/2026  02:25             1,820 pakchunk0_s4-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s5-Wasm_ASTC.pak
+26/12/2026  02:17         6,987,488 pakchunk0_s5-Wasm_ASTC.ucas
+26/12/2026  02:17            10,862 pakchunk0_s5-Wasm_ASTC.utoc
+26/12/2026  02:25             5,731 pakchunk0_s5-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s6-Wasm_ASTC.pak
+26/12/2026  02:17         3,238,864 pakchunk0_s6-Wasm_ASTC.ucas
+26/12/2026  02:17            26,309 pakchunk0_s6-Wasm_ASTC.utoc
+26/12/2026  02:25            13,453 pakchunk0_s6-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s7-Wasm_ASTC.pak
+26/12/2026  02:17         8,001,232 pakchunk0_s7-Wasm_ASTC.ucas
+26/12/2026  02:17             4,384 pakchunk0_s7-Wasm_ASTC.utoc
+26/12/2026  02:25             2,274 pakchunk0_s7-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s8-Wasm_ASTC.pak
+26/12/2026  02:17         8,515,856 pakchunk0_s8-Wasm_ASTC.ucas
+26/12/2026  02:17             4,396 pakchunk0_s8-Wasm_ASTC.utoc
+26/12/2026  02:25             2,280 pakchunk0_s8-Wasm_ASTC.utoc.br
+26/12/2026  02:17               339 pakchunk0_s9-Wasm_ASTC.pak
+26/12/2026  02:17         6,812,288 pakchunk0_s9-Wasm_ASTC.ucas
+26/12/2026  02:17             6,420 pakchunk0_s9-Wasm_ASTC.utoc
+26/12/2026  02:25             3,472 pakchunk0_s9-Wasm_ASTC.utoc.br
+26/12/2026  02:17         2,335,595 pakchunk99-Wasm_ASTC.pak
+26/12/2026  02:17                64 pakchunk99-Wasm_ASTC.ucas
+26/12/2026  02:17               240 pakchunk99-Wasm_ASTC.utoc
+              47 File(s)     56,089,579 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Bc\Wasm\LifeDemandDeath\Content\TierPaks
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:25    <DIR>          deferred
+26/12/2026  02:25    <DIR>          forward
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Bc\Wasm\LifeDemandDeath\Content\TierPaks\deferred
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:25    <DIR>          Paks
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Bc\Wasm\LifeDemandDeath\Content\TierPaks\deferred\Paks
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:25    <DIR>          ASTC
+26/12/2026  02:25           131,518 pakchunk97-Wasm.pak
+26/12/2026  02:25         3,172,208 pakchunk97-Wasm.ucas
+26/12/2026  02:25            22,812 pakchunk97-Wasm.utoc
+26/12/2026  02:25            15,302 pakchunk97-Wasm.utoc.br
+               4 File(s)      3,341,840 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Bc\Wasm\LifeDemandDeath\Content\TierPaks\deferred\Paks\ASTC
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:17           131,518 pakchunk97-Wasm_ASTC.pak
+26/12/2026  02:17         3,172,208 pakchunk97-Wasm_ASTC.ucas
+26/12/2026  02:17            22,812 pakchunk97-Wasm_ASTC.utoc
+26/12/2026  02:25            15,258 pakchunk97-Wasm_ASTC.utoc.br
+               4 File(s)      3,341,796 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Bc\Wasm\LifeDemandDeath\Content\TierPaks\forward
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:25    <DIR>          Paks
+               0 File(s)              0 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Bc\Wasm\LifeDemandDeath\Content\TierPaks\forward\Paks
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:25    <DIR>          ASTC
+26/12/2026  02:25           129,317 pakchunk98-Wasm.pak
+26/12/2026  02:25         3,355,184 pakchunk98-Wasm.ucas
+26/12/2026  02:25            22,608 pakchunk98-Wasm.utoc
+26/12/2026  02:25            15,233 pakchunk98-Wasm.utoc.br
+               4 File(s)      3,522,342 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Bc\Wasm\LifeDemandDeath\Content\TierPaks\forward\Paks\ASTC
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:17           129,317 pakchunk98-Wasm_ASTC.pak
+26/12/2026  02:17         3,355,184 pakchunk98-Wasm_ASTC.ucas
+26/12/2026  02:17            22,608 pakchunk98-Wasm_ASTC.utoc
+26/12/2026  02:25            15,257 pakchunk98-Wasm_ASTC.utoc.br
+               4 File(s)      3,522,366 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Bc\Wasm-Debug
+
+26/12/2026  02:25    <DIR>          .
+26/12/2026  02:25    <DIR>          ..
+26/12/2026  02:25             1,609 Manifest_NonUFSFiles_Wasm.txt
+26/12/2026  02:25           208,499 Manifest_UFSFiles_Wasm.txt
+               2 File(s)        210,108 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_plan
+
+22/12/2026  02:41    <DIR>          .
+26/12/2026  16:58    <DIR>          ..
+19/12/2026  17:33             6,480 BLENDER_HANDOFF.md
+19/12/2026  17:34            47,212 build_hat_blender_scene.py
+27/12/2026  14:59            21,653 EHat_demo.html
+21/12/2026  21:57            88,029 EHat_m0a_kite_14kites.png
+21/12/2026  21:57            54,963 EHat_m0b_kite_raw_609012090.png
+21/12/2026  21:57             3,561 EHat_m1a_hat_8kites.png
+21/12/2026  21:57            50,519 EHat_m1b_hat_raw.png
+21/12/2026  21:57            78,731 EHat_m1z_hexagon_kite_map.png
+21/12/2026  21:57             1,167 EHat_m_id.c
+21/12/2026  21:57             2,119 EHat_m_id_kiteinhatandkite.c
+22/12/2026  01:26             5,945 EHat_m_LOD.md
+19/12/2026  13:27            14,630 generate_hat_shapes.py
+17/12/2026  14:07             2,128 global.css
+16/12/2026  23:40             1,145 hat-outline.svg
+19/12/2026  17:23           926,814 hat_alignment_topdown.png
+19/12/2026  10:41           129,767 hat_center_stack.blend
+19/12/2026  10:41         3,307,828 hat_center_stack.png
+19/12/2026  03:50           123,190 hat_hierarchy_review.blend
+19/12/2026  03:51         1,797,419 hat_hierarchy_review.png
+19/12/2026  17:34           950,431 hat_metatile_clear.png
+19/12/2026  17:34           926,930 hat_outline_over_H0.png
+19/12/2026  17:34           139,595 hat_variants_origin.blend
+19/12/2026  17:31           139,547 hat_variants_origin.blend1
+19/12/2026  17:34           926,565 hat_variants_origin.png
+19/12/2026  17:31             2,909 H_METATILE_ALIGNMENT_MATH.md
+17/12/2026  15:27             6,031 index.html
+17/12/2026  15:28    <DIR>          js
+16/12/2026  23:19            11,411 style.css
+19/12/2026  10:42           103,861 verified_hat_variants.blend
+19/12/2026  10:42         1,763,103 verified_hat_variants.png
+22/12/2026  02:41    <DIR>          _o
+19/12/2026  13:30    <DIR>          __pycache__
+              29 File(s)     11,633,683 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_plan\js
+
+17/12/2026  15:28    <DIR>          .
+22/12/2026  02:41    <DIR>          ..
+17/12/2026  01:07             2,385 adjacency.js
+17/12/2026  13:59             2,649 app.js
+17/12/2026  01:09             3,648 browser.js
+17/12/2026  01:11             4,039 character.js
+17/12/2026  01:07             2,548 coordinates.js
+17/12/2026  13:59             7,113 core.js
+17/12/2026  14:09             7,423 generation.js
+19/12/2026  14:11             5,617 geometry.js
+19/12/2026  17:30            11,612 hat-shape.js
+17/12/2026  14:00             6,645 hierarchy.js
+17/12/2026  01:07             3,054 navigation.js
+17/12/2026  01:09             3,794 placement.js
+17/12/2026  01:11             4,327 renderer.js
+17/12/2026  15:28             5,480 spectre.js
+17/12/2026  01:08             3,832 terrain.js
+              15 File(s)         74,166 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_plan\_o
+
+22/12/2026  02:41    <DIR>          .
+22/12/2026  02:41    <DIR>          ..
+22/12/2026  01:24           877,644 000pea.png
+22/12/2026  01:26         1,366,140 001coin.png
+22/12/2026  01:27           638,092 002Hand.png
+22/12/2026  01:32           569,736 003screen.png
+22/12/2026  01:32           349,640 004guitar.png
+22/12/2026  01:34           709,898 005minimorris.png
+22/12/2026  01:35         1,362,164 006parkingarea.png
+22/12/2026  01:37         1,075,304 007parkinghouseroof.png
+22/12/2026  01:38         1,093,994 008apartmentblock.png
+22/12/2026  01:39         1,311,328 009cityblock.png
+22/12/2026  01:42         1,404,834 010cityblock.png
+22/12/2026  01:43         1,097,260 011towncentre.png
+22/12/2026  01:43         1,118,534 012town.png
+22/12/2026  01:44         1,265,720 013smallisland.png
+22/12/2026  01:45         1,506,522 014coastline.png
+22/12/2026  01:45           912,780 015county.png
+22/12/2026  01:46         1,287,178 016province.png
+22/12/2026  01:47         1,132,802 017region.png
+22/12/2026  01:47         1,572,652 018subcontinent.png
+22/12/2026  01:48         1,268,300 019continent.png
+22/12/2026  01:49         1,361,380 020hemisphere.png
+22/12/2026  01:49         1,205,610 021globe.png
+22/12/2026  01:50         2,069,954 022stretched.png
+              23 File(s)     26,557,466 bytes
+
+ Directory of C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_plan\__pycache__
+
+19/12/2026  13:30    <DIR>          .
+22/12/2026  02:41    <DIR>          ..
+19/12/2026  13:30            60,587 build_hat_blender_scene.cpython-313.pyc
+19/12/2026  13:28            26,365 generate_hat_shapes.cpython-313.pyc
+               2 File(s)         86,952 bytes
+
+     Total Files Listed:
+             740 File(s)  1,022,877,726 bytes
+             269 Dir(s)  90,989,989,888 bytes free

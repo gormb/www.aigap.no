@@ -1,0 +1,17 @@
+project: LifeDemandedDeath WASM
+updated: 2026-12-28
+
+paths:
+  wasm: b/LifeDemandedDeath/Wasm
+  proto: b/LifeDemandedDeath/_m/proto
+  tiers:
+    - b/LifeDemandedDeath/_m/_dual/Astc
+    - b/LifeDemandedDeath/_m/_dual/Bc
+
+iframe:
+  bridge: b/LifeDemandedDeath/_m/proto/ldd-bridge.js
+  audio:
+    - music
+    - spoken_sound_book
+
+scenes: {}
