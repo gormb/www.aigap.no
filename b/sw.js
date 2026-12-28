@@ -10,7 +10,6 @@ self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 
 self.addEventListener('fetch', e => {
-    if (NO_CRED) return; // keep the reader un-isolated where COEP credentialless is unsupported
     const req = e.request;
     if (req.mode !== 'navigate') return;
     const url = new URL(req.url);
@@ -29,7 +28,7 @@ self.addEventListener('fetch', e => {
         if (r.type === 'opaqueredirect' || r.status === 0) return r;
         const h = new Headers(r.headers);
         h.set('Cross-Origin-Opener-Policy', 'same-origin');
-        h.set('Cross-Origin-Embedder-Policy', 'credentialless');
+        h.set('Cross-Origin-Embedder-Policy', NO_CRED ? 'require-corp' : 'credentialless'); // Safari/iOS/Firefox: require-corp
         h.set('Cross-Origin-Resource-Policy', 'same-origin');
         return new Response(r.body, { status: r.status, statusText: r.statusText, headers: h });
     })());

@@ -13,19 +13,16 @@
         <script>
             (()=>{ // cross-origin isolation for the Wasm experience iframe (COOP/COEP via sw.js; GitHub Pages sends no headers)
                 if(location.protocol==='file:')return;
-                const U=navigator.userAgent||'',NO_CRED=/iPhone|iPad|iPod|Firefox|FxiOS/.test(U)||(/Safari/i.test(U)&&!/Chrome|Chromium|CriOS|Edg|OPR|Android/i.test(U));
-                const drop=scopes=>{try{const sw=navigator.serviceWorker;if(sw&&sw.getRegistrations)sw.getRegistrations().then(rs=>rs.forEach(r=>{if(scopes.includes(new URL(r.scope).pathname))r.unregister();})).catch(()=>{});}catch(e){}};
-                if(NO_CRED){drop(['/b/','/b/_r/']);return;} // Safari/iOS/Firefox: no COEP credentialless -> keep the reader un-isolated
-                drop(['/b/_r/']); // an old reader-scoped worker must not shadow the /b/ one
+                try{const sw=navigator.serviceWorker;if(sw&&sw.getRegistrations)sw.getRegistrations().then(rs=>rs.forEach(r=>{if(new URL(r.scope).pathname==='/b/_r/')r.unregister();})).catch(()=>{});}catch(e){} // old reader-scoped worker must not shadow /b/
                 if(window.crossOriginIsolated||!('serviceWorker' in navigator))return;
                 const KEY='LdD.isolation.retry',DELAY=30000;let last=0;try{last=Number(sessionStorage.getItem(KEY))||0;}catch(e){return;}
                 if(Date.now()-last<DELAY)return; // at most one attempt every 30 s
                 (async()=>{
                     try{
                         try{sessionStorage.setItem(KEY,String(Date.now()));}catch(e){}
-                        const reg=await navigator.serviceWorker.register('/b/sw.js?isolate=1',{scope:'/b/'});
+                        const reg=await navigator.serviceWorker.register('/b/sw.js?isolate=2',{scope:'/b/'});
                         await new Promise(ok=>{
-                            const t=setInterval(()=>{if(reg.active&&reg.active.state==='activated'){clearInterval(t);ok();}},25);
+                            const t=setInterval(()=>{if(reg.active&&reg.active.state==='activated'&&/isolate=2/.test(reg.active.scriptURL)){clearInterval(t);ok();}},25);
                             setTimeout(()=>{clearInterval(t);ok();},5000);
                         });
                         location.reload();
@@ -33,7 +30,7 @@
                 })();
             })();
         </script>
-        <script type="module" src="index.js?v=96"></script>
+        <script type="module" src="index.js?v=97"></script>
         <link rel="stylesheet" href="index.css?v=49">
         <link rel="stylesheet" href="books.map.css?v=9">
         <script src="books.map.js?v=88"></script>

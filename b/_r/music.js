@@ -170,6 +170,8 @@ const music={
         f.style.setProperty('--fy',(parseFloat(el.dataset.top)||0)+'%');
     }
     ,Show:(el,kind,key,src,u,compact=false,audio=false,toc=false)=>{
+        const ext=!audio&&(()=>{try{return new URL(src,location.href).origin!==location.origin;}catch(e){return false;}})();
+        if(NO_CRED&&ext){const w=window.open(u||src,'_blank');if(w)w.opener=null;return null;} // Safari/Firefox: require-corp blocks third-party iframes
         const f=music.Frame(audio),box=document.getElementById('_dPlay');
         if(toc)f.className='spotify-inline';
         else{box.appendChild(f);f.className='spotify-inline onpage'+(kind==='video'?' video-file':compact?' audio-file':'');}
@@ -185,6 +187,10 @@ const music={
     }
     ,Tgl:async e=>{
         const u=e.dataset?.u||e.href||'',toc=!!e.closest('.toc-play'),f=document.getElementById('_spPlayer'),key=e.dataset?.mk||music.Key(u)||'';
+        if(NO_CRED){
+            const fast=music.Now(u);let cross=false;try{cross=new URL(fast,location.href).origin!==location.origin;}catch(err){}
+            if(cross){const w=window.open(fast,'_blank');if(w)w.opener=null;return;} // Safari/Firefox: third-party embeds cannot load under require-corp
+        }
         if(!toc&&f?.dataset.where==='parked'&&f.dataset.kind==='music'&&f.dataset.mk===key){music.Attach(e,f);music.Btn();return;}
         if(f&&f.dataset.kind==='music'&&f.dataset.mk===key&&((!toc&&f.dataset.where==='page')||(toc&&f.dataset.where==='toc'))){music.Stop();return;}
         const fast=music.Now(u),spotify=/^https:\/\/open\.spotify\.com\//i.test(fast);
@@ -221,11 +227,8 @@ const music={
         if(f.dataset.where==='page'&&f.style.display!=='none'&&f.dataset.kind==='video'&&f.dataset.mk===el.dataset.mk){music.Stop();return;}
         music.Stop();music.Show(el,'video',el.dataset.mk||'',music.EmbedVideo(v),'');
     }
-    ,Experience:el=>{ // experience: an independent 16:9 iframe (or a new tab where COEP credentialless is unavailable, e.g. Safari)
+    ,Experience:el=>{ // experience: an independent 16:9 iframe, toggled only by its own button
         const u=el&&el.dataset&&el.dataset.u;if(!u)return;
-        if(NO_CRED){ // Safari/iOS/Firefox: iframes cannot be cross-origin isolated; Wasm isolates itself top-level
-            const w=window.open(u,'_blank');if(w)w.opener=null;return;
-        }
         const box=document.getElementById('_dPlay'),mk=el.dataset.mk||'';
         let f=document.getElementById('_xpPlayer');
         const same=!!f&&f.dataset.u===u&&f.dataset.mk===mk;
@@ -538,6 +541,10 @@ for(const type of ['pointerdown','keydown','touchend'])window.addEventListener(t
 const ueMusicUrl=new URLSearchParams(location.search).get('music');
 if(ueMusicUrl)window.uePlay(ueMusicUrl);
 
+if(NO_CRED){ // require-corp blocks the static Spotify playlist iframe on Safari/Firefox: give a link instead
+    const f=document.querySelector('iframe[data-testid="embed-iframe"]');
+    if(f){const a=document.createElement('a');a.href='https://open.spotify.com/playlist/06f9iQGV6mSzWo4pz20hQB';a.target='_blank';a.rel='noopener';a.textContent='Open Spotify playlist ↗';f.replaceWith(a);}
+}
 window.music=music;
 export {music,sp,jz,fma};
 export default music;
