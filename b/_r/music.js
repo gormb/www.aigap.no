@@ -103,22 +103,6 @@ const music={
     }
     ,VideoKey:k=>/^m/i.test(k||'')?'v'+String(k).slice(1):'' // same short url with the initial m changed to v
     ,XKey:k=>/^m/i.test(k||'')?'x'+String(k).slice(1):'' // experience: same short url with the initial m changed to x
-    ,XDest:u=>{ // experience destination: follow a same-site short link in redir (e.g. /wasm?…) directly instead of relying on 404.html
-        try{
-            let out=u;
-            const b=new URL(u,location.href);
-            const slug=(b.pathname.match(/^\/([A-Za-z0-9]+)\/?$/)||[])[1];
-            const dest=slug&&music.Redir?.[slug.toLowerCase()];
-            if(dest){
-                out=dest;const q=b.search.slice(1);
-                if(q)out+=(dest.indexOf('?')<0?'?':'&')+q;
-                if(b.hash&&dest.indexOf('#')<0)out+=b.hash;
-            }
-            const o=new URL(out,location.href);
-            if(o.hostname==='aigap.no'||o.origin===location.origin)out=o.pathname+o.search+o.hash; // same-origin path works on any host (incl. local dev)
-            return out;
-        }catch(e){return u;}
-    }
     ,VideoExists:async(key,force=false)=>{
         if(!force&&Object.prototype.hasOwnProperty.call(music._videos,key))return music._videos[key];
         const url='https://aigap.no/i/'+key+'.m4a';
@@ -454,8 +438,8 @@ const music={
             return url?url:key?music.VideoExists(key):'';
         }));
         const experiences=await Promise.all(music._spots.list.map(s=>{
-            const key=music.XKey(s.key),raw=key?music.Redir?.[key.toLowerCase()]||'':'';
-            return raw?music.XDest(raw):'';
+            const key=music.XKey(s.key);
+            return key?music.Redir?.[key.toLowerCase()]||'':'';
         }));
         if(tok!==music._playTok)return;
         const right=!books.book.hAlign._; // the English copy is the right half
