@@ -460,7 +460,7 @@ Historiske røtter til nulloppsummerings død Drapet bla Ernst Hemmingway En gep
 #### p. 69
 ### Rydd!
 🎵 [Cleanin' Out My Closet; Eminem](https://aigap.no/mcomc)
-Alt skal ryddes etter deg. Enten av deg eller andre. Enten mens du lever eller etter du er død. Alt skal ryddes. Kan like godt gjøre det.
+Alt skal ryddes etter deg. Enten av deg eller andre. Enten mens du lever eller etter du er død. Alt skal ryddes. Kan like godt gjøre det. (ta opp lyd herfra)
 Rot går i arv. Hjemme er det rotete, hos en bror og to søstre er det rotete. Hos en søster er det ryddig, hun har brutt mønsteret.
 Hun har innført en ryddighet som kommer til å gå i arv.
 Ryddighet er dominant “nedarvet” egenskap på den måten at de ryddige formerer seg planlagt oftere enn de rotete. Tror jeg.
