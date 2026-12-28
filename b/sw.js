@@ -12,11 +12,18 @@ self.addEventListener('fetch', e => {
     if (req.mode !== 'navigate') return;
     const url = new URL(req.url);
     if (url.origin !== SCOPE.origin) return;
-    const inReader = url.pathname === READER.slice(0, -1) || url.pathname.startsWith(READER);
+    if (url.pathname === READER.slice(0, -1)) { // /b/_r without the trailing slash: fetch(navigate) returns an opaque redirect
+        url.pathname = READER;
+        e.respondWith(Response.redirect(url.href, 301));
+        return;
+    }
+    const inReader = url.pathname.startsWith(READER);
     const inWasm = url.pathname.startsWith(WASM) && /\.html$/i.test(url.pathname);
     if (!inReader && !inWasm) return;
     e.respondWith((async () => {
-        const r = await fetch(req);
+        const r = await fetch(req, { redirect: 'follow' });
+        if (r.redirected && r.url !== req.url) return Response.redirect(r.url, 301);
+        if (r.type === 'opaqueredirect' || r.status === 0) return r;
         const h = new Headers(r.headers);
         h.set('Cross-Origin-Opener-Policy', 'same-origin');
         h.set('Cross-Origin-Embedder-Policy', 'credentialless');
