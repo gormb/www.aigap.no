@@ -80,7 +80,8 @@ Både i TOC og som parameter kan man velkge bok
 - `music.js` (Spotify/Jamendo/FMA): `♪` per sanglinje i sidecaren plasseres på sida etter anslag av hvor sangen står, og `♫` i TOC.
 - Avspilling i innebygd Spotify-iframe inne i TOC, med 🎶-knapp for stopp (`#_spCollapse`).
 - `music.Play()` kalles etter hver sidelaging; `music.Page(key)` brukes av dyp-lenker med musiknøkkel (`m…`) og hopper til sida der sangen står.
-- Erfaring: musikknøkkel `m…` → `x…` (f.eks. `xod`) i redir gir `※` rett under musikknoten (en linje ned); klikk veksler en egen 16:9-iframe (48×27 mm, samme anker som video) uten å påvirke musikk/opptak.
+- Erfaring: musikknøkkel `m…` → `x…` (f.eks. `xod`) i redir gir `※` rett under musikknoten (en linje ned); klikk veksler en egen 16:9-iframe (57,6×32,4 mm, samme anker som video) uten å påvirke musikk/opptak. Video/soundbook-iframe er 18,225×32,4 mm.
+- `b/sw.js` (scope `/b/`) legger på COOP/COEP (`credentialless`) for leseren og Wasm-siden (GitHub Pages sender ingen headere); `music.XDest` slår opp x-destinasjonen direkte i redir (f.eks. `/wasm?…` → Wasm/index2.html), og `#_xpPlayer` har `allow="cross-origin-isolated"`. `index2.html` venter 30 s mellom isolasjonsforsøk og godtar `?playerpos=` som `ps`.
 - 🎵-knappen i menyen (`nMu`) er skjult for tiden (`uishow(nMu,0)`).
 ### Meny og UI-oppførsel
 - ⏷/⏶ (`nMt`) utvider/skjuler knapperaden; tilstanden huskes (`LdD.menu`).

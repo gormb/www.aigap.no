@@ -18,8 +18,14 @@
 <script>
 (() => {
   if (window.crossOriginIsolated || !('serviceWorker' in navigator)) return;
+  const KEY = 'ue.isolation.retry', DELAY = 30000;
+  let last = 0;
+  try { last = Number(sessionStorage.getItem(KEY)) || 0; } catch (e) { return; }
+  const wait = DELAY - (Date.now() - last);
+  if (last && wait > 0) { setTimeout(() => location.reload(), wait); return; } // retry at most every 30 s
   (async () => {
     try {
+      try { sessionStorage.setItem(KEY, String(Date.now())); } catch (e) {}
       const here = location.origin + new URL('./', location.href).pathname;
       for (const r of await navigator.serviceWorker.getRegistrations()) if (r.scope === here) await r.unregister();
       const reg = await navigator.serviceWorker.register('sw.js?isolate=1');
@@ -71,10 +77,10 @@ for (const type of ['gesturestart', 'gesturechange', 'gestureend']) document.add
 <script src="wasm-loader.js"></script>
 <script>
 (() => {
-  // ?id=od (the id of a subchapter's https://aigap.no/m<id> link) -> level LVL_ride and PlayerStart PS_od; ?level= and ?ps= override
+  // ?id=od (the id of a subchapter's https://aigap.no/m<id> link) -> level LVL_ride and PlayerStart PS_od; ?level= and ?ps=/?playerpos= override
   const id = query.get('id') || '';
   const level = query.get('level') || 'LVL_ride';
-  const ps = query.get('ps') || (id ? 'PS_' + id : '');
+  const ps = query.get('ps') || query.get('playerpos') || (id ? 'PS_' + id : '');
   const map = (level[0] === '/' ? level : '/Game/_LifeDemandsDeath/Maps/' + level) + (ps ? '#' + encodeURIComponent(ps) : '');
   window.ueId = id; window.ueLevel = level; window.uePlayerStart = ps;
   window.ueExtraArgs = [map, '-LddLevel=' + level].concat(ps ? ['-LddPlayerStart=' + ps] : []);
