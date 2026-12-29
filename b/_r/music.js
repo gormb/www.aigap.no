@@ -4,14 +4,9 @@ const req=async(u,o={})=>{
 const qs=(o={})=>Object.entries(o).filter(([,v])=>v!=null&&v!=='').map(([k,v])=>k+'='+encodeURIComponent(v)).join('&');
 const NO_CRED=(()=>{const u=navigator.userAgent||'';return /iPhone|iPad|iPod|Firefox|FxiOS/.test(u)||(/Safari/i.test(u)&&!/Chrome|Chromium|CriOS|Edg|OPR|Android/i.test(u));})(); // no COEP/iframe credentialless
 
-const sp={
-    tok:''
-    ,id:''
-    ,secret:''
-    ,url:'https://api.spotify.com/v1'
+const sp={tok:'',id:'',secret:'',url:'https://api.spotify.com/v1'
     ,Re:/^https:\/\/(?:gormb\.github\.io\/_\/?\?m|aigap\.no\/m)(?!.*qr$)\S*/i
-    ,Key:u=>{
-        if(!u)return '';
+    ,Key:u=>{if(!u)return '';
         try{
             const p=new URL(u);
             if(/^https:\/\/gormb\.github\.io\//.test(u))return p.search.slice(1);
@@ -30,9 +25,7 @@ const sp={
     ,Play:async u=>u
 };
 
-const jz={
-    id:''
-    ,url:'https://api.jamendo.com/v3.0'
+const jz={id:'',url:'https://api.jamendo.com/v3.0'
     ,Api:(p,o={})=>req(jz.url+p+(p.includes('?')?'&':'?')+'client_id='+encodeURIComponent(jz.id)+'&format=json'+(qs(o)?'&'+qs(o):''))
     ,Search:async(q,lim=10)=>jz.Api('/tracks/',{limit:lim,search:q,include:'musicinfo'})
     ,Track:async id=>jz.Api('/tracks/',{id})
@@ -43,9 +36,7 @@ const jz={
     ,Play:async u=>u
 };
 
-const fma={
-    key:''
-    ,url:'https://freemusicarchive.org/api'
+const fma={key:'',url:'https://freemusicarchive.org/api'
     ,Api:(p,o={})=>req(fma.url+p+(p.includes('?')?'&':'?')+'api_key='+encodeURIComponent(fma.key)+(qs(o)?'&'+qs(o):''))
     ,Search:async(q,lim=10)=>fma.Api('/get/tracks.json',{limit:lim,q})
     ,Track:async id=>fma.Api('/get/tracks.json',{track_id:id})
@@ -373,7 +364,7 @@ const music={
     ,Play:async function(){
         const b=window.cBook,box=document.getElementById('_dPlay');
         const clearNotes=()=>box.querySelectorAll('a.play,a.vplay,a.xplay,a.mlink').forEach(a=>a.remove());
-        const tok=music._playTok=(music._playTok||0)+1; // only the newest Play may draw
+        const tok=music._playTok=(music._playTok||0)+1; console.log('[Play] start',tok,'pn',b.pn,'spots',music._spots&&(music._spots.pn+':'+music._spots.list.length));
         const f=document.getElementById('_spPlayer');
         if(f&&f.dataset.where==='page'&&Number(f.dataset.pn)!==Number(b.pn))music.Park();
         const xp0=document.getElementById('_xpPlayer');
@@ -386,7 +377,7 @@ const music={
         const mapPromise=music.Load();
         if(!music._spots||music._spots.pn!==b.pn||music._spots.lg!==books.book.hAlign._){
             const md=await b.data.mdRaw(),list=[];                // the 🎵 lines come from the .md sidecar – never from the pdf
-            if(tok!==music._playTok)return;
+            console.log('[Play] after mdRaw',tok,'pn',b.pn); if(tok!==music._playTok){console.log('[Play] stale1');return;}
             if(md){
                 let page=1,at=0,total=0;
                 for(const raw of md.text.split(/\r?\n/)){
@@ -409,7 +400,7 @@ const music={
             let anns=[];
             try{
                 const raw=await b.page.getAnnotations();
-                if(tok!==music._playTok)return;
+                if(tok!==music._playTok){console.log('[Play] stale return',tok,music._playTok);return;}
                 anns=(raw||[]).filter(a=>a.subtype==='Link'&&(a.url||a.unsafeUrl)&&a.rect&&a.rect.length>=4).map(a=>{
                     const r=a.rect,[vx,vy]=b.view.convertToViewportPoint((r[0]+r[2])/2,(r[1]+r[3])/2),[vx0,vy0]=b.view.convertToViewportPoint(r[0],r[3]),[vx1,vy1]=b.view.convertToViewportPoint(r[2],r[1]);
                     return {key:kOf(a.url||a.unsafeUrl),x:vx,x0:vx0,x1:vx1,y0:vy0,y1:vy1,y:vy/b.view.height};
@@ -428,13 +419,13 @@ const music={
                     s.link={y0:pick.y0,h:pick.y1-pick.y0,w:(pick.x1-pick.x0)/half}; // the printed URL's clickable rectangle
                 }
             });
-            music._spots={pn:b.pn,lg:books.book.hAlign._,list};
+            console.log('[Play] assign',tok,'pn now',b.pn,'len',list.length,'playTok',music._playTok); music._spots={pn:b.pn,lg:books.book.hAlign._,list};
         }
-        if(tok!==music._playTok)return;
+        if(tok!==music._playTok){console.log('[Play] stale return',tok,music._playTok);return;}
         clearNotes();
         if(!music._spots.list.length)return;
         await mapPromise;
-        if(tok!==music._playTok)return;
+        if(tok!==music._playTok){console.log('[Play] stale return',tok,music._playTok);return;}
         music._spots.list.forEach(s=>s.url=music.Now(s.url));
         const videos=await Promise.all(music._spots.list.map(s=>{
             const key=music.VideoKey(s.key),url=key&&music.Redir&&music.Redir[key.toLowerCase()];
@@ -444,7 +435,7 @@ const music={
             const key=music.XKey(s.key);
             return key?music.Redir?.[key.toLowerCase()]||'':'';
         }));
-        if(tok!==music._playTok)return;
+        if(tok!==music._playTok){console.log('[Play] stale return',tok,music._playTok);return;}
         const right=!books.book.hAlign._; // the English copy is the right half
         const top0=_cBook.offsetTop,h=box.clientHeight||1; // % of the overlay – the same relative measure the reader uses elsewhere
         for(const s of music._spots.list){
@@ -466,7 +457,7 @@ const music={
             box.appendChild(a);
         }
         music.Load().then(map=>{
-            if(tok!==music._playTok)return;
+            if(tok!==music._playTok){console.log('[Play] stale return',tok,music._playTok);return;}
             const notes=[...box.querySelectorAll('a.play')];
             notes.forEach(a=>{a.dataset.u=music.Now(a.dataset.u||a.href);});
             for(let i=0;i<notes.length;i++){
