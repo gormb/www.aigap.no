@@ -723,7 +723,7 @@
                     // Note: book.prem.Load() deliberately removed from load sequence – never runs before first view (mode already set above)
                     const commands=(sp.get('c')||'').split(',').filter(Boolean);
                     // a music deep-link key is m + lowercase (never a UI button id) – music.Page is a cheap .md lookup
-                    const musicCommand=commands.find(c=>c!=='menu'&&/^m[a-z]/.test(c)&&!document.getElementById(c));
+                    const musicCommand=commands.find(c=>c!=='menu'&&/^m[a-z][a-z0-9]*$/.test(c)&&!document.getElementById(c));
                     if(musicCommand) {
                     scY=0; // music nav always scrolls to top
                         await window.music.Page(musicCommand);

@@ -101,7 +101,7 @@ async function loadBook(params={}){
 /* ---------------- the tests ---------------- */
 const BOOK='../LifeDemandedDeath/LifeDemandedDeath.pdf';   // pin the book so a stored 'book' key can't change what we test
 const KEY='mltf';                          // the real deep-link key (Learning to Fly)
-const CMD='w,1500,'+KEY;                   // wait 1500 ms for wiring, then click the 🎵 for this key
+const CMD='w,1500,'+KEY;                   // wait 1500 ms for wiring, then jump to the page with the 🎵 for this key
 
 // the page the .md sidecar gives for a song key (same line format the reader parses)
 function mdPage(md,Key,k){
