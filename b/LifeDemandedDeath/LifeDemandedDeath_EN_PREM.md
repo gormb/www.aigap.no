@@ -79,7 +79,7 @@ She used her blouse to slow the bleeding enough for the ambulance to get me to t
 But I have skipped some stories.
 #### p. 14
 ### Funny at the gas station
-🎵 [Harder Than You Think; Public Enemy](https://aigap.no/mhtyt)
+🎵 [Harder Than You Think, Public Enemy](https://aigap.no/mhtyt)
 It's raining a little; I stop to fill up with gas. There's a woman behind the counter smiling. I smile back. "Can you turn off this rain?" "Yes, I'll just turn it off here," she says kindly.
 "I can't turn it off, but I know when it's going to start raining; it gets humid in here before it rains," she continues warmly.
 I play along. "That's interesting; the humidity starts inside and then becomes rain; how strange," I reply with engagement. "But stopping it, that's not possible."
