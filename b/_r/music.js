@@ -385,14 +385,15 @@ const music={
         if(!b.page||!b.view||_cBook.style.display=='none'){clearNotes();return;}
         const mapPromise=music.Load();
         if(!music._spots||music._spots.pn!==b.pn||music._spots.lg!==books.book.hAlign._){
+            const pn=b.pn,lg=books.book.hAlign._;                 // the page + language this scan is for (a deep-link jump may change b.pn while we await)
             const md=await b.data.mdRaw(),list=[];                // the 🎵 lines come from the .md sidecar – never from the pdf
-            if(tok!==music._playTok)return;
+            if(tok!==music._playTok||b.pn!==pn||books.book.hAlign._!==lg)return; // stale scan – the new page's Play scans it instead
             if(md){
                 let page=1,at=0,total=0;
                 for(const raw of md.text.split(/\r?\n/)){
                     const l=raw.trim(); if(!l)continue; let m;
-                    if(m=/^####\s*p\.\s*(\d+)/.exec(l)){if(page===b.pn)total=at;page=+m[1];at=0;continue;}
-                    if(page!==b.pn||/^#\s/.test(l))continue;
+                    if(m=/^####\s*p\.\s*(\d+)/.exec(l)){if(page===pn)total=at;page=+m[1];at=0;continue;}
+                    if(page!==pn||/^#\s/.test(l))continue;
                     if(/^\u{1F3B5}/u.test(l)){
                         const u=(l.match(/\((\S+?)\)/)||[])[1];
                         if(u)list.push({url:u,key:music.Key(u),at});   // where the song stands among the page's lines
@@ -400,7 +401,7 @@ const music={
                     }
                     at++;
                 }
-                if(page===b.pn)total=at;
+                if(page===pn)total=at;
                 const n=total+list.length||1;                     // lines on this page + the song lines on it (not the last page's count)
                 list.forEach(s=>s.fr=Math.min(.92,Math.max(.08,0.08+0.84*((s.at+0.5)/n)))); // fallback estimate when the pdf has no link rectangle
             }
@@ -409,7 +410,7 @@ const music={
             let anns=[];
             try{
                 const raw=await b.page.getAnnotations();
-                if(tok!==music._playTok)return;
+                if(tok!==music._playTok||b.pn!==pn||books.book.hAlign._!==lg)return;
                 anns=(raw||[]).filter(a=>a.subtype==='Link'&&(a.url||a.unsafeUrl)&&a.rect&&a.rect.length>=4).map(a=>{
                     const r=a.rect,[vx,vy]=b.view.convertToViewportPoint((r[0]+r[2])/2,(r[1]+r[3])/2),[vx0,vy0]=b.view.convertToViewportPoint(r[0],r[3]),[vx1,vy1]=b.view.convertToViewportPoint(r[2],r[1]);
                     return {key:kOf(a.url||a.unsafeUrl),x:vx,x0:vx0,x1:vx1,y0:vy0,y1:vy1,y:vy/b.view.height};
@@ -428,7 +429,7 @@ const music={
                     s.link={y0:pick.y0,h:pick.y1-pick.y0,w:(pick.x1-pick.x0)/half}; // the printed URL's clickable rectangle
                 }
             });
-            music._spots={pn:b.pn,lg:books.book.hAlign._,list};
+            music._spots={pn,lg,list};
         }
         if(tok!==music._playTok)return;
         clearNotes();

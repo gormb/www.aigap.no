@@ -30,7 +30,7 @@
                 })();
             })();
         </script>
-        <script type="module" src="index.js?v=97"></script>
+        <script type="module" src="index.js?v=98"></script>
         <link rel="stylesheet" href="index.css?v=50">
         <link rel="stylesheet" href="books.map.css?v=9">
         <script src="books.map.js?v=88"></script>
@@ -676,12 +676,10 @@
                 }
                 ,btSimul:(a,i)=>{
                     if(i>=a.length) return;
-                    const c=a[i], b=document.getElementById(c);
-                    const side=c.startsWith('m')&&books.book.hAlign._?'_l':c.startsWith('m')?'_r':'';
-                    const target=b||document.getElementById(c+side);
+                    const c=a[i], target=document.getElementById(c);
                     if(target){
                         if(target.onmousedown)target.onmousedown();
-                        else target.dispatchEvent(new MouseEvent('mousedown',{bubbles:true,cancelable:true}));
+                        else target.click(); // media links/buttons (a.play, a.toc-play, a.vplay, a.xplay, a.mlink) listen for click – not mousedown
                     }
                     else if(c=="w") return setTimeout(() => nav.btSimul(a, i+2), a[i+1]??1000);
                     else if(c=="s")
@@ -723,14 +721,15 @@
                     uishow(_iBook, false); // bg image – hide once page painted (else covers book until Loaded ends)
                     await books.book.hAlign.Load();
                     // Note: book.prem.Load() deliberately removed from load sequence – never runs before first view (mode already set above)
-                    const commands=sp.get('c')?.split(',') || [];
+                    const commands=(sp.get('c')||'').split(',').filter(Boolean);
                     // a music deep-link key is m + lowercase (never a UI button id) – music.Page is a cheap .md lookup
                     const musicCommand=commands.find(c=>c!=='menu'&&/^m[a-z]/.test(c)&&!document.getElementById(c));
                     if(musicCommand) {
                     scY=0; // music nav always scrolls to top
                         await window.music.Page(musicCommand);
                     }
-                    nav.btSimul(commands, 0);
+                    // the bare music key only navigates; buttons are clicked by their real element id (e.g. mlw_l)
+                    nav.btSimul(musicCommand?commands.filter(c=>c!==musicCommand):commands, 0);
                     _dBook.scrollTop = scY;
                     nav.UpdButtons();
                     uishow(iLoading, false)
