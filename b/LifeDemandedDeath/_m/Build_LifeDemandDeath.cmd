@@ -8,11 +8,18 @@ cd /d "%~dp0" || exit /b 1
 set "DIR=%~dp0"
 if not defined LDD_UAT     set "LDD_UAT=C:\UE_5.9\Engine\Build\BatchFiles\RunUAT.bat"
 if not defined LDD_PROJECT set "LDD_PROJECT=C:\doc\LifeDemandDeath\LifeDemandDeath.uproject"
-if not defined LDD_MAP     set "LDD_MAP=/Game/FirstPerson/Lvl_FirstPerson"
+
+@REM Leave LDD_MAP undefined to cook all maps; set it to a map package path to cook only that map.
+set "MAP_ARG="
+set "COOK_ALL_ARG="
+if defined LDD_MAP (
+  set "MAP_ARG=-map=%LDD_MAP%"
+) else (
+  set "COOK_ALL_ARG=-cookall"
+)
 
 set "UAT=%LDD_UAT%"
 set "PROJECT=%LDD_PROJECT%"
-set "MAP=%LDD_MAP%"
 set "DUAL=%DIR%_dual"
 set "BC=%DUAL%\Bc"
 set "ASTC=%DUAL%\Astc"
@@ -32,7 +39,7 @@ if errorlevel 1 exit /b 1
 echo Build: [1/5] BC Shipping build + cook + stage + package
 call "%UAT%" BuildCookRun -project="%PROJECT%" -noP4 ^
  -platform=Wasm -clientconfig=Shipping -serverconfig=Shipping ^
- -build -cook -map=%MAP% -stage -pak -iostore -package -nodebuginfo ^
+ -build -cook %MAP_ARG% %COOK_ALL_ARG% -stage -pak -iostore -package -nodebuginfo ^
  -stagingdirectory="%BC%" -nocompileeditor -unattended -utf8output
 if errorlevel 1 exit /b 1
 if not exist "%BC%\Wasm\index.html" (
@@ -43,7 +50,7 @@ if not exist "%BC%\Wasm\index.html" (
 echo Build: [2/5] ASTC cook + stage + package from the same binaries
 call "%UAT%" BuildCookRun -project="%PROJECT%" -noP4 ^
  -platform=Wasm -clientconfig=Shipping -serverconfig=Shipping -cookflavor=ASTC ^
- -skipbuild -cook -map=%MAP% -stage -pak -iostore -package -nodebuginfo ^
+ -skipbuild -cook %MAP_ARG% %COOK_ALL_ARG% -stage -pak -iostore -package -nodebuginfo ^
  -stagingdirectory="%ASTC%" -unattended -utf8output
 if errorlevel 1 exit /b 1
 if not exist "%ASTC%\Wasm_ASTC\index.html" (
