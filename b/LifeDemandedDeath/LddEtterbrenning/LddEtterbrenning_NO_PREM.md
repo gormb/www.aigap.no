@@ -19,7 +19,7 @@ Første kapitler er lest høyt mange ganger, neste delt med andre, etterhvert er
 #### p. 5
 ### Vittig på bensinstasjonen
 🎵 [Sola Skinner; Jokke & Valentinerne](https://aigap.no/mss)
-Det regner litt, jeg stopper for å fylle bensin. Jeg gjengir smilet til dama bak disken. “Kan du skru av det regnet her?”. “Ja, jeg bare skrur av her", sier hun vennlig.
+Det regner litt, jeg stopper for å fylle bensin. “Kan du skru av det regnet her?” spør jeg dama bak disken og gjengir smilet hennes. “Ja, jeg bare skrur av her", sier hun vennlig.
 “Jeg kan ikke skru av, men vet når det skal begynne å regne, det blir nemli fuktig her inne før regn”, fortsetter hun varmt.
 Jeg blir med på leken. “Det var interessant, fuktigheten starter inne og så blir til regn, så rart”, svarer jeg engasjert. “Men stoppe det, det går ikke”.
 “Jeg hører alle de andre som har sånne fryseanlegg på taket har det sånn, da kommer fuktigheten inne først”.
@@ -404,7 +404,7 @@ Historiske røtter til nulloppsummerings død Drapet bla Ernst Hemmingway En gep
 #### p. 66
 ### Rydd!
 🎵 [Cleanin' Out My Closet; Eminem](https://aigap.no/mcomc)
-Alt skal ryddes etter deg. Enten av deg eller andre. Enten mens du lever eller etter du er død. Alt skal ryddes. Kan like godt gjøre det.
+Alt skal ryddes etter deg. Enten av deg eller andre. Enten mens du lever eller etter du er død. Alt skal ryddes. Kan like godt gjøre det. (ta opp lyd herfra)
 Rot går i arv. Hjemme er det rotete, hos en bror og to søstre er det rotete. Hos en søster er det ryddig, hun har brutt mønsteret.
 Hun har innført en ryddighet som kommer til å gå i arv.
 Ryddighet er dominant “nedarvet” egenskap på den måten at de ryddige formerer seg planlagt oftere enn de rotete. Tror jeg.
