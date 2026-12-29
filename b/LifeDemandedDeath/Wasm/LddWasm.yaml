@@ -3,6 +3,7 @@ updated: 2026-12-28
 
 paths:
   wasm: b/LifeDemandedDeath/Wasm
+  build> b\LifeDemandedDeath\_m\Build_LifeDemandDeath.cmd
   proto: b/LifeDemandedDeath/_m/proto
   tiers:
     - b/LifeDemandedDeath/_m/_dual/Astc

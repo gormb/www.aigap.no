@@ -1,14 +1,18 @@
 @echo off
-@REM Full rerunnable LifeDemandDeath Wasm build:
+@REM Rerunnable LifeDemandDeath Wasm build:
 @REM   compile Shipping -> cook BC stage -> cook ASTC stage -> patch ASTC meta -> merge dual texture set -> publish site -> release check
 setlocal EnableExtensions
 set "ERRORLEVEL="
 cd /d "%~dp0" || exit /b 1
 
 set "DIR=%~dp0"
-set "UAT=C:\UE_5.9\Engine\Build\BatchFiles\RunUAT.bat"
-set "PROJECT=C:\doc\LifeDemandDeath\LifeDemandDeath.uproject"
-set "MAP=/Game/FirstPerson/Lvl_FirstPerson"
+if not defined LDD_UAT     set "LDD_UAT=C:\UE_5.9\Engine\Build\BatchFiles\RunUAT.bat"
+if not defined LDD_PROJECT set "LDD_PROJECT=C:\doc\LifeDemandDeath\LifeDemandDeath.uproject"
+if not defined LDD_MAP     set "LDD_MAP=/Game/FirstPerson/Lvl_FirstPerson"
+
+set "UAT=%LDD_UAT%"
+set "PROJECT=%LDD_PROJECT%"
+set "MAP=%LDD_MAP%"
 set "DUAL=%DIR%_dual"
 set "BC=%DUAL%\Bc"
 set "ASTC=%DUAL%\Astc"
@@ -22,9 +26,6 @@ if not exist "%PROJECT%" (
   exit /b 1
 )
 
-@REM A rerunnable build never reuses a previous cook/merge output.
-if exist "%DUAL%" rd /s /q "%DUAL%"
-if errorlevel 1 exit /b 1
 if not exist "%DUAL%" mkdir "%DUAL%"
 if errorlevel 1 exit /b 1
 
