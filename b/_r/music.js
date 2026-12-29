@@ -490,7 +490,7 @@ const music={
                 const a=notes[i],mk=a.dataset.mk||'',xu=experiences[i];
                 if(!xu)continue;
                 const x=document.createElement('a');
-                x.className='xplay'+(right?' right':'');x.id=`${mk}_x_${right?'r':'l'}`;x.href='#';
+                x.className='xplay'+(!right?' right':'');x.id=`${mk}_x_${right?'r':'l'}`;x.href='#';
                 x.dataset.u=xu;x.dataset.mk=mk;x.dataset.xk=music.XKey(mk);x.dataset.x=a.dataset.x;x.dataset.top=a.dataset.top;
                 x.style.setProperty('--top',a.dataset.top+'%');
                 x.title='Experience';x.setAttribute('aria-label',x.title);x.textContent='\u203B';
