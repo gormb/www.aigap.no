@@ -264,19 +264,20 @@ Nedtellingen var endelig ferdig. Selvutslettelsen var ikke uønsket, men ikke uv
 Kveld. Jeg kjørte med djevelen i helene. Reflekterte ikke over støvet på veien til Oslo kommune. Rett før jeg spant ut av kontroll og fløy over styret reflekterte jeg over dagen.
 Morgenen hadde begynt akkurat her, full gass ut av Oslo og sørover. Så ringte telefonen.
 Jeg stoppet og kjørte opp på fortauet ved Sørenga. Ringte tilbake umiddelbart. “Jeg vil ikke gå alene” sa hun, “Dama mi svarer ikke”. Jeg trengte ikke tenke meg om “Når trenger du meg?”.
-M er søster fra en annen familie som ikke er en familie. Alt jeg ville gjøre for en biologisk søster, vil jeg gjøre for M. “Når?” hun trakk på det og snakket plutselig fort. “Nå, jeg skal møte i
+M er søster fra en annen familie som ikke er en familie. Alt jeg ville gjøre for en biologisk søster, vil jeg gjøre for henne. “Når?”
+hun trakk på det og snakket plutselig fort. “Nå, jeg skal møte i
 #### p. 40
 retten om ti minutter”. Jeg la på, svingte om og ga full gass.
 Lagmannsretten luktet av kaffen som får magen til å føles hul.
-M satt på en stol klar til å gå inn. Varm klem, så hverdagsfraser.
-Den tiltalte, Ms fetter passerte uten et ord. Så ut som om han var på vei til en rutinemessig dag på jobben.
+Hun satt på en stol klar til å gå inn. Varm klem, så hverdagsfraser. Den tiltalte, hennes fetter passerte uten et ord.
+Så ut som om han var på vei til en rutinemessig dag på jobben.
 Stillhet.
-“Hva gjelder saken?” lurte jeg på, litt nysgjerrig men uansett urokkelig støttende for M.
+“Hva gjelder saken?” lurte jeg på, litt nysgjerrig men uansett urokkelig støttende for henne.
 “Min fetter har voldtatt dama si” sa hun. Jeg anmeldte det.
 “Hva sa politiet?"
 "At det kommer an på bevis". Hun lo, kort. "Som om sovevoldtekt er lett å bevise". Hun visste da hun anmeldte sin egen fetter, at familien var tapt etter dette, men nok er nok.
 Sterk og svak.
-Jeg fulgte ikke med, hørte dommeren si "bevisets stilling" i en bisetning. M satt stille. Det verste som kunne skje. Offeret ble ikke trodd, M hadde forrådt egen familie uten synlig resultat.
+Jeg fulgte ikke med, hørte dommeren si "bevisets stilling" i en bisetning. Hun satt stille. Det verste som kunne skje. Offeret ble ikke trodd.
 Utilgivelig og uunngåelig. Tapre søster. Det verste som kunne skje. Det som skjer de som sier fra.
 Det er ingen konsekvens av å lene seg for langt ut. Før man faller.
 #### p. 41
@@ -284,11 +285,11 @@ Tiltalte smilte selvsikkert. Rutine. “Love is love”.
 Jeg har sett det før. Som meddommer. Norsk mann, femti, filippinske barn. “Lek sammen med hun på seksten år”. De pedofile legger på ti år når de snakker. Tolv år fengsel.
 "Rettspraksis”. “straffeutmåling”. En fagdommer nikker.
 “Høyesterett blir enig". Tolv år og to millioner for tolv liv, systemet virker unntaksvis.
-Jeg spurte M, “vil fetteren din gjøre det igjen?”. Hun nikket bekreftende. “Mot andre, sønnen eller barnebarnet hans også”.
+Jeg spurte henne, “vil fetteren din gjøre det igjen?”. Hun nikket bekreftende. “Mot andre, sønnen eller barnebarnet hans også”.
 Her skulle ikke systemet virke. “Bevisets stilling” sier dommeren, vi hadde alle forutsett det. “Ikke over en hver tvil”
 hadde forsvareren sagt, han fikk og hadde rett. Rettsvern for norske piker er svakt.
 Jeg tenker på vinduet jeg faller ut av.
-Whisky under plastpalmene. M snakker med dama om oppussing. Aksept for at verden er ødelagt, jeg tenker på de som skal misbruke i morgen.
+Whisky under plastpalmene. Hun snakker med dama om oppussing. Aksept for at verden er ødelagt, jeg tenker på de som skal misbruke i morgen.
 Akselererer mot natten.
 Jeg faller over sykkelen og skal inn i mørket. Bevisstheten og vettet kommer tilbake etter noen uker. Andre etasje på
 #### p. 42
@@ -944,7 +945,7 @@ Gamle veier dør eller vi dør med dem.
 Da jeg våknet, hadde jeg fått plass. Plass til å puste, plass til å se. Koma hadde ryddet vekk en del av det gamle livet, den tunge, selvødeleggende fortiden, og gitt rom for et helt nytt liv med helt nye muligheter. Forstanden døde, jeg hadde på en måte utryddet meg selv, men et tomrom var skapt for å bygge et helt nytt liv. Morfin og Delir.
 Jeg var hennes første pasient på det elitistiske rikshospitalet, der hun fortalte meg om turene hun ville ta i fjellet. Jeg fortalte om min planlagt til Pyreneene med Anna.
 Jeg overtalte henne til å dra på Ramsteinkonsert, derfor husket hun meg og det vi hadde delt godt, to år senere på kontroll.
-Året etter fikk jeg nummeret hennes, men ikke. Eventyret var ikke lenger hennes virkelighet. Det er greit.
+Året etter fikk jeg nummeret hennes, men ikke. Eventyret var ikke lenger hennes virkelighet. Jeg var frisk.
 #### p. 142
 ### Kapellanen
 🎵 [Personal Jesus; Depeche Mode](https://aigap.no/mpj)

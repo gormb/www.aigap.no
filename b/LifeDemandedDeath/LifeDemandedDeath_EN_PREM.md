@@ -238,24 +238,24 @@ The accused was acquitted. M had never admitted that murder would have been bett
 Evening. I drove with the devil at my heels. Didn't reflect on the dust on the road to Oslo municipality. Just before I spun out of control and flew over the handlebars, I reflected on the day.
 The morning had started right here, full throttle out of Oslo and south. Then the phone rang.
 I stopped and drove up onto the pavement at Sørenga. Called back immediately. "I don't want to go alone", she said. "My girlfriend isn't answering". I didn't need to think it over. "When do you need me?"
-M is a sister from another family that isn't a family. Everything I would do for a biological sister, I would do for M. "When?" She paused and then spoke quickly. "Now. I have to appear in
+M is a sister from another family that isn't a family. Everything I would do for a biological sister, I would do for her. "When?" She paused and then spoke quickly. "Now. I have to appear in
 #### p. 40
 the court in ten minutes". I hung up, turned around, and gave full throttle.
-The Court of Appeal smelled of the coﬀee that makes your stomach feel hollow. M sat on a chair ready to go in. Warm hug, then everyday phrases. The accused, M's cousin, passed by without a word. Looked like he was on his way to a routine day at work.
+The Court of Appeal smelled of the coﬀee that makes your stomach feel hollow. she sat on a chair ready to go in. Warm hug, then everyday phrases. The accused, M's cousin, passed by without a word. Looked like he was on his way to a routine day at work.
 Silence.
-"What's the case about?" I wondered, a little curious but unshakably supportive of M regardless. "My cousin has raped his girlfriend", she said. "I reported it". "What did the police say?"
+"What's the case about?" I wondered, a little curious but unshakably supportive of her regardless. "My cousin has raped his girlfriend", she said. "I reported it". "What did the police say?"
 "That it depends on the evidence". She laughed, brieﬂy. "As if sleep rape is easy to prove". She knew, when she reported her own cousin, that the family was lost after this, but enough is enough.
 Strong and weak.
-I didn't follow the proceedings; I heard the judge say "the burden of proof" in a subordinate clause. M sat still. The worst that could happen. The victim was not believed; M had betrayed her own family without visible result. Unforgivable and unavoidable.
-Brave sister. The worst that could happen. What happens to those who speak up.
+I didn't follow the proceedings; I heard the judge say "the burden of proof" in a subordinate clause. She sat still. The worst that could happen. The victim was not believed;.
+The worst that could happen. What happens to those who speak up.
 There is no consequence to leaning too far out. Until you fall.
 #### p. 41
 The accused smiled conﬁdently. Routine. "Love is love".
 I have seen it before. As a lay judge. A Norwegian man, ﬁfty, Filipino children. "Play with the sixteen-year-old". The pedophiles add ten years when they talk about age. Twelve years in prison.
 "Legal practice". "Sentencing". A professional judge nods. "The Supreme Court agrees". Twelve years and two million for twelve lives; the system works exceptionally.
-I asked M, "will your cousin do it again?" She nodded in conﬁrmation. "Against others, his son or grandson too". Here the system would not work. "The burden of proof", says the judge; we had all foreseen it. "Not beyond a reasonable doubt", the defense lawyer had said; he got it and was right. Legal protection for Norwegian girls is weak.
+I asked her, "will your cousin do it again?" She nodded in conﬁrmation. "Against others, his son or grandson too". Here the system would not work. "The burden of proof", says the judge; we had all foreseen it. "Not beyond a reasonable doubt", the defense lawyer had said; he got it and was right. Legal protection for Norwegian girls is weak.
 I think of the window I am falling out of.
-Whisky under the plastic palms. M talks with her girlfriend about renovations. Acceptance that the world is broken; I think of those who will abuse tomorrow.
+Whisky under the plastic palms. She talks with her girlfriend about renovations. Acceptance that the world is broken; I think of those who will abuse tomorrow.
 Accelerating into the night.
 I ﬂy over the bike and am heading into the darkness.
 Consciousness and sense return after a few weeks. Second ﬂoor at
@@ -888,7 +888,7 @@ Open your mind.
 When I woke up, I had room. Room to breathe, room to see. The coma had cleared away part of the old life, the heavy, self-destructive past, and made room for a completely new life with completely new possibilities.
 Sanity died; I had, in a way, annihilated myself, but a void was created to build a completely new life.
 I was her first patient at the elitist Rikshospitalet, and she told me about the trips she wanted to take in the mountains. I told her about mine I had planned in the Pyrenees with J. I convinced her to go to a Rammstein concert. She remembered me and our relationship well two years later when I came for a check-up; we had shared many conversations while I was in Delirium and using morphine.
-Three years after discharge, I tracked her down and sent a message. The adventure was no longer her reality. That's okay.
+Three years after discharge, I tracked her down and sent a message. The adventure was no longer her reality. I was healed.
 #### p. 142
 ### The Chaplain
 🎵 [Personal Jesus; Depeche Mode](https://aigap.no/mpj)
