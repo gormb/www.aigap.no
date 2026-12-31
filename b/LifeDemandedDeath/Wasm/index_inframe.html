@@ -137,13 +137,20 @@ for (const type of ['gesturestart', 'gesturechange', 'gestureend']) document.add
   // ?id=od (the id of a subchapter's https://aigap.no/m<id> link) -> level LVL_ride and PlayerStart PS_od; ?level= and ?ps=/?playerpos= override
   // no id and no ?ps=/?playerpos= -> the level's default PlayerStart PS_
   const id = query.get('id') || '';
-  const level = query.get('level') || 'LVL_ride';
-  const ps = query.get('ps') || query.get('playerpos') || 'PS_' + id;
+  const levelQ = query.get('level') || '';
+  const psQ = query.get('ps') || query.get('playerpos') || '';
+  const level = levelQ || 'LVL_ride';
+  const ps = psQ || 'PS_' + id;
   const map = (level[0] === '/' ? level : '/Game/_LifeDemandsDeath/Maps/' + level) + (ps ? '#' + encodeURIComponent(ps) : '');
-  // -LddId=<id>: supabase.cpp reads public.redir for the id (od -> row xod, its url field) to get level and player start
+  // -LddId=<id>: supabase.cpp reads public.redir for the id (od -> row xod, its url field) to get level and player start;
+  // the id is also the one a player start named PS_<id> carries (PS_od -> od)
   const redirId = id || (/^PS_./i.test(ps) ? ps.slice(3) : '');
   window.ueId = id; window.ueLevel = level; window.uePlayerStart = ps;
-  window.ueExtraArgs = [map, '-LddLevel=' + level].concat(ps ? ['-LddPlayerStart=' + ps] : []).concat(redirId ? ['-LddId=' + redirId] : []);
+  // -LddLevelGiven / -LddPlayerStartGiven: ?level= / ?ps=/?playerpos= were given explicitly and win over the redir row
+  window.ueExtraArgs = [map, '-LddLevel=' + level, '-LddPlayerStart=' + ps]
+    .concat(redirId ? ['-LddId=' + redirId] : [])
+    .concat(levelQ ? ['-LddLevelGiven'] : [])
+    .concat(psQ ? ['-LddPlayerStartGiven'] : []);
 
   const canvas = $('canvas');
   const lock = () => {

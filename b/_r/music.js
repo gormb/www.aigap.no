@@ -3,6 +3,9 @@ const req=async(u,o={})=>{
 };
 const qs=(o={})=>Object.entries(o).filter(([,v])=>v!=null&&v!=='').map(([k,v])=>k+'='+encodeURIComponent(v)).join('&');
 const NO_CRED=(()=>{const u=navigator.userAgent||'';return /iPhone|iPad|iPod|Firefox|FxiOS/.test(u)||(/Safari/i.test(u)&&!/Chrome|Chromium|CriOS|Edg|OPR|Android/i.test(u));})(); // no COEP/iframe credentialless
+// Links to the public site's own files (aigap.no/i/..., aigap.no/b/...) are loaded from this origin instead,
+// so they also work when the reader is opened on a LAN host such as https://192.168.0.7 under COEP: require-corp.
+const ownUrl=u=>{ try{ const x=new URL(u,location.href); if(/^(?:www\.)?aigap\.no$/i.test(x.hostname)) return x.pathname+x.search+x.hash; }catch(e){} return u; };
 
 const sp={
     tok:''
@@ -74,17 +77,17 @@ const music={
                 const{data,error}=await createClient(cfg.url,cfg.publishableKey).from('redir').select('id,url,"group"');
                 if(error)throw error;
                 const all={};
-                (data||[]).forEach(r=>{if(r.id)all[String(r.id).toLowerCase()]=(r.url||'').trim();});
+                (data||[]).forEach(r=>{if(r.id)all[String(r.id).toLowerCase()]=ownUrl((r.url||'').trim());});
                 music.Redir=all;music._redirLoaded=true;
                 const mus=(data||[]).filter(r=>/music|playlist/i.test(String(r.group||'').trim())&&r.id);
-                mus.forEach(r=>{m[r.id]=r.url;}); // exact ids first – a short id like mg must not be shadowed by another row's m-alias (mmg)
+                mus.forEach(r=>{m[r.id]=ownUrl((r.url||'').trim());}); // exact ids first – a short id like mg must not be shadowed by another row's m-alias (mmg)
                 mus.forEach(r=>{
                     const alias=[];
                     if(r.id[0]==='m')alias.push(r.id.slice(1));
                     else alias.push('m'+r.id);
                     if(r.id.endsWith('qr'))alias.push(r.id.slice(0,-2));
                     if(r.id.endsWith('qra'))alias.push(r.id.slice(0,-3));
-                    alias.forEach(k=>{if(k&&!(k in m))m[k]=r.url;});
+                    alias.forEach(k=>{if(k&&!(k in m))m[k]=ownUrl((r.url||'').trim());});
                 });
             }catch(e){console.error('[music] supabase',e);}
         }
@@ -105,7 +108,7 @@ const music={
     ,XKey:k=>/^m/i.test(k||'')?'x'+String(k).slice(1):'' // experience: same short url with the initial m changed to x
     ,VideoExists:async(key,force=false)=>{
         if(!force&&Object.prototype.hasOwnProperty.call(music._videos,key))return music._videos[key];
-        const url='https://aigap.no/i/'+key+'.m4a';
+        const url='/i/'+key+'.m4a';
         try{
             const r=await fetch(url+'?t='+Date.now(),{method:'HEAD',cache:'no-store'});
             return music._videos[key]=r.ok?url:r.status===404?'':null;
