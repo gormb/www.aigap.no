@@ -1,11 +1,18 @@
 @echo off
-@REM Clean generated LifeDemandDeath Wasm outputs only. Scripts, docs, Content, Configs, proto and plans are left alone.
-@REM The published site folder ..\Wasm is source-controlled and must never be deleted here; publish_wasm.ps1 updates it.
+@REM Clean generated LifeDemandDeath Wasm outputs: the generated files in the hosted site folder ..\Wasm (authored files
+@REM there are kept by reset_site.ps1), the transient ASTC stage _m\tmp and UAT cook caches. Scripts, docs, Content,
+@REM Configs, proto and plans are left alone. The build itself never cleans; run this only for a full rebuild / clean tree.
 setlocal EnableExtensions
 cd /d "%~dp0" || exit /b 1
 set "PROJECT_SAVED=C:\doc\LifeDemandDeath\Saved"
 
+powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0reset_site.ps1"
+if errorlevel 1 exit /b 1
+
+@REM transient ASTC stage, UAT cook caches, and folders of the old layout (if still present)
 for %%D in (
+  "%~dp0..\Wasm-Debug"
+  "%~dp0tmp"
   "%~dp0Wasm"
   "%~dp0Wasm_ASTC"
   "%~dp0Wasm_ASTC-Debug"
@@ -27,6 +34,7 @@ for %%D in (
 )
 
 for %%F in (
+  "%~dp0..\Wasm.lock"
   "%~dp0_build_run.log"
   "%PROJECT_SAVED%\StagedBuilds\Wasm.lock"
   "%PROJECT_SAVED%\StagedBuilds\Wasm_ASTC.lock"

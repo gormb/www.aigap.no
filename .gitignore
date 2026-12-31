@@ -41,7 +41,9 @@ __pycache__/
 
 *.wasm
 
-# LifeDemandDeath local Wasm build outputs (the publish site folder b/LifeDemandedDeath/Wasm is tracked)
+# LifeDemandDeath Wasm build outputs: the hosted site folder b/LifeDemandedDeath/Wasm is tracked.
+# _m/tmp holds only the transient ASTC stage during a build; _m/Wasm and _m/_dual are the old layout.
+/b/LifeDemandedDeath/_m/tmp/
 /b/LifeDemandedDeath/_m/Wasm/
 /b/LifeDemandedDeath/_m/_archive/
 /b/LifeDemandedDeath/_m/_dual/
