@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang=en>
+<head>
+<meta charset=utf-8>
+<meta name=viewport content="width=device-width,initial-scale=1">
+<title>HTTPS on DEVGPU - Mac setup</title>
+<link rel=stylesheet href=/h.css>
+<style>
+body.doc{max-width:720px;padding-top:clamp(18px,3.5vw,36px)}
+.lead{margin-bottom:.9rem}
+.tag{display:inline-block;font:700 .72rem/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--bronze);margin:0 0 .4rem}
+h2{margin-bottom:.75rem}
+h3{font-size:1.12rem;margin:1.2rem 0 .35rem}
+.cmd{position:relative;margin:.65rem 0 1rem}
+.cmd pre{margin:0;padding:1.05rem 7.2rem 1.05rem 1.05rem;background:#17140e;color:#f5f1e9;font:13.5px/1.7 var(--mono);border-radius:var(--r-sm);overflow-x:auto;-webkit-overflow-scrolling:touch;white-space:pre}
+.cmd code{background:none;padding:0;color:inherit;font-weight:500;word-break:normal}
+.copy{position:absolute;top:.55rem;right:.55rem;font:700 .8rem/1 var(--sans);letter-spacing:.02em;color:#17140e;background:#f5f1e9;border:0;border-radius:999px;padding:.75em 1.05em;cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,.35);-webkit-tap-highlight-color:transparent;min-width:6.3em;text-align:center}
+.copy:hover{background:#fff}
+.copy:active{transform:translateY(1px)}
+.copy.ok{background:#b5902f;color:#fff}
+ol.steps li{padding-bottom:1rem}
+ol.steps li:last-child{padding-bottom:0}
+ol.steps li b{font-family:var(--serif)}
+.open{display:flex;flex-wrap:wrap;gap:.6rem;margin:.3rem 0 .4rem}
+.small{font-size:.9rem;color:var(--ink-3)}
+@media(max-width:560px){.cmd pre{font-size:12px;padding-right:6.8rem}.copy{padding:.65em .8em;min-width:5.8em}}
+</style>
+</head>
+<body class=doc>
+
+<header class=top>
+<div class=bar>
+<a class=brand href="../h.html"><b>Gorm Braarvig</b><span>Aigap</span></a>
+</div>
+</header>
+
+<section class=masthead>
+<h1>HTTPS on DEVGPU</h1>
+<p class=lead>Mac: paste the three commands into Terminal. One-time setup &mdash; no need to open this page first.</p>
+</section>
+
+<section class=sec id=mac>
+<p class=tag>Mac &mdash; Terminal</p>
+<h2>Mac</h2>
+<div class=cmd><pre><code id=c1>curl -k -O https://192.168.0.7/h/AigapLocalRootCA.crt
+sudo security add-trusted-cert -d -r trustRoot -k /Library/Keychains/System.keychain AigapLocalRootCA.crt
+echo "192.168.0.7 DEVGPU devgpu.local" | sudo tee -a /etc/hosts</code></pre><button class=copy type=button data-copy=c1 aria-label="Copy the three Mac Terminal commands">Copy all 3</button></div>
+<ol class=steps>
+<li><b>Click <em>Copy all 3</em>, paste into Terminal, press Enter.</b> Type your Mac password if asked.</li>
+<li><b>Open the site:</b>
+<div class=open><a class="btn btn-p" href="https://DEVGPU/">https://DEVGPU/</a><a class="btn btn-s" href="https://DEVGPU/b/_r/">https://DEVGPU/b/_r/</a><a class="btn btn-s" href="https://192.168.0.7/b/_r/">https://192.168.0.7/b/_r/</a></div>
+</li>
+</ol>
+<p class=small>The commands (1) download the public root certificate, (2) mark it trusted, and (3) make <code>DEVGPU</code> resolve to this computer. <code>-k</code> only skips verification for that first download.</p>
+</section>
+
+<section class=sec id=iphone>
+<p class=tag>iPhone / iPad</p>
+<h2>iPhone</h2>
+<ol class=steps>
+<li><b>Open</b> <code>https://192.168.0.7/h/devgpu.html</code> in Safari. If Safari warns, tap <b>Show Details</b> &rarr; <b>visit this website</b>.</li>
+<li><b>Tap the certificate</b> &rarr; <a href="/h/AigapLocalRootCA.crt">AigapLocalRootCA.crt</a> &rarr; tap <b>Save</b> (older iOS versions say <b>Allow</b>). If iOS puts it in Files instead, tap the downloaded <b>AigapLocalRootCA.crt</b> there to open it.</li>
+<li><b>Install it:</b> <b>Settings</b> &rarr; <b>General</b> &rarr; <b>VPN &amp; Device Management</b> &rarr; <b>Aigap Local Root CA</b> &rarr; <b>Install</b> &rarr; enter passcode &rarr; <b>Install</b> &rarr; <b>Done</b>. (Or tap <b>Profile Downloaded</b> at the top of Settings.)</li>
+<li><b>Trust it:</b> <b>Settings</b> &rarr; <b>General</b> &rarr; <b>About</b> &rarr; <b>Certificate Trust Settings</b> &rarr; switch on <b>Aigap Local Root CA</b>.</li>
+<li><b>Open the site:</b>
+<div class=open><a class="btn btn-p" href="https://192.168.0.7/">https://192.168.0.7/</a><a class="btn btn-s" href="https://192.168.0.7/b/_r/">https://192.168.0.7/b/_r/</a></div>
+<p class=small style="margin-top:.6rem">To use <code>https://DEVGPU/</code> on iPhone: <b>Settings</b> &rarr; <b>Wi&#8209;Fi</b> &rarr; <b>i</b> &rarr; <b>Configure DNS</b> &rarr; <b>Manual</b> &rarr; add <code>192.168.0.1</code>.</p>
+</li>
+</ol>
+</section>
+
+<footer class=sec style="padding-bottom:0">
+<p class=small><b>Aigap Local Root CA</b> &middot; covers DEVGPU, devgpu.local, 192.168.0.7 and aigap.no &middot; <a href="../h.html">aigap.no</a></p>
+</footer>
+
+<script>
+(function(){
+  function legacyCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;
+    ta.setAttribute('readonly','');
+    ta.style.position='fixed'; ta.style.top='0'; ta.style.left='0';
+    ta.style.width='2em'; ta.style.height='2em';
+    ta.style.padding='0'; ta.style.border='none'; ta.style.outline='none';
+    ta.style.boxShadow='none'; ta.style.background='transparent'; ta.style.opacity='0.01';
+    document.body.appendChild(ta);
+    var ok=false;
+    try{ ta.focus(); ta.select(); if(ta.setSelectionRange){ta.setSelectionRange(0, text.length);} ok=document.execCommand('copy'); }catch(e){ ok=false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function selectCode(el){
+    try{
+      var r=document.createRange(); r.selectNodeContents(el);
+      var s=window.getSelection(); s.removeAllRanges(); s.addRange(r);
+    }catch(e){}
+  }
+  function copyText(text, codeEl, done){
+    var ok=false;
+    try{ ok=legacyCopy(text); }catch(e){ ok=false; }
+    if(ok){ done(true); return; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ done(true); }, function(){ selectCode(codeEl); done(false); });
+    } else { selectCode(codeEl); done(false); }
+  }
+  var btns=document.querySelectorAll('button.copy');
+  for(var i=0;i<btns.length;i++){
+    btns[i].addEventListener('click', function(ev){
+      if(ev && ev.preventDefault){ ev.preventDefault(); }
+      var btn=this, code=document.getElementById(btn.getAttribute('data-copy'));
+      if(!code){ return; }
+      var text=code.textContent.replace(/\r/g,'').replace(/\n+$/,'');
+      copyText(text, code, function(ok){
+        if(ok){
+          btn.textContent='Copied!';
+          btn.classList.add('ok');
+          setTimeout(function(){ btn.textContent='Copy all 3'; btn.classList.remove('ok'); }, 2000);
+        } else {
+          btn.textContent='Press \u2318C';
+          btn.classList.add('ok');
+          setTimeout(function(){ btn.textContent='Copy all 3'; btn.classList.remove('ok'); }, 3500);
+        }
+      });
+    });
+  }
+})();
+</script>
+
+</body>
+</html>
