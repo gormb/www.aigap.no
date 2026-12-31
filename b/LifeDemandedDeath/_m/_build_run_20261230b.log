@@ -1,0 +1,751 @@
+Build: [1/5] BC Shipping build + cook + stage + package
+Running AutomationTool...
+Using bundled DotNet SDK version: 10.0 win-x64
+Starting AutomationTool...
+Parsing command line: BuildCookRun -project=C:\doc\LifeDemandDeath\LifeDemandDeath.uproject -noP4 -platform=Wasm -clientconfig=Shipping -serverconfig=Shipping -build -cook -cookall -stage -pak -iostore -package -nodebuginfo -stagingdirectory=C:\doc\www.aigap.no\b\LifeDemandedDeath\_m\_dual\Bc -nocompileeditor -unattended -utf8output
+Initializing script modules...
+Total script module initialization time: 41.77 s.
+Using d:\p\Microsoft SQL Server Management Studio 22\Release\MSBuild\Current\Bin\MSBuild.exe
+Executing commands...
+Setting up ProjectParams for C:\doc\LifeDemandDeath\LifeDemandDeath.uproject
+********** BUILD COMMAND STARTED **********
+Running: C:\UE_5.9\Engine\Binaries\ThirdParty\DotNet\10.0\win-x64\dotnet.exe "C:\UE_5.9\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" LifeDemandDeath Wasm Shipping -Project=C:\doc\LifeDemandDeath\LifeDemandDeath.uproject  -remoteini="C:\doc\LifeDemandDeath"  -skipdeploy  -log="C:\Users\gbr\AppData\Roaming\Unreal Engine\AutomationTool\Logs\C+UE_5.9\UBA-LifeDemandDeath-Wasm-Shipping.txt"
+Log file: C:\Users\gbr\AppData\Roaming\Unreal Engine\AutomationTool\Logs\C+UE_5.9\UBA-LifeDemandDeath-Wasm-Shipping.txt
+Deprecated setting found in "C:\Users\gbr\AppData\Roaming\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml":
+The setting "bAllowHybridExecutor" is deprecated. Support for this setting will be removed in a future version of Unreal Engine.
+Deprecated setting found in "C:\Users\gbr\AppData\Roaming\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml":
+The setting "bAllowHybridExecutor" is deprecated. Support for this setting will be removed in a future version of Unreal Engine.
+Executing up to 2 actions based on MaxProcessorCount override
+Using 'git status' to determine working set for adaptive non-unity build (C:\doc\LifeDemandDeath).
+UbaServer - Listening on 0.0.0.0:1345
+Target is up to date
+Using Unreal Build Accelerator local executor to run 0 action(s)
+Total time in Unreal Build Accelerator local executor: 0.29 seconds
+Output binary: C:\doc\LifeDemandDeath\Binaries\Wasm\LifeDemandDeath-Wasm-Shipping.js
+
+Result: Succeeded
+Trace written to file C:\Users\gbr\AppData\Local\UnrealBuildTool\Trace.uba with size 16.4kb
+Took 110.44s to run dotnet.exe, ExitCode=0
+No build products were made
+Build command time: 110.50 s
+********** BUILD COMMAND COMPLETED **********
+********** COOK COMMAND STARTED **********
+Running UnrealEditor Cook for project C:\doc\LifeDemandDeath\LifeDemandDeath.uproject
+Commandlet log file is C:\UE_5.9\Engine\Programs\AutomationTool\Saved\Cook-2026.12.30-20.16.14.txt
+Running: C:\UE_5.9\Engine\Binaries\Win64\UnrealEditor-Cmd.exe "C:\doc\LifeDemandDeath\LifeDemandDeath.uproject" -run=Cook  -TargetPlatform=Wasm  -unversioned -fileopenlog -cookall -abslog="C:\UE_5.9\Engine\Programs\AutomationTool\Saved\Cook-2026.12.30-20.16.14.txt" -stdout -CrashForUAT -unattended -NoLogTimes
+LogInit: Display: Running engine for game: LifeDemandDeath
+LogCore: Display: Requested channels: 'cpu,gpu,frame,log,bookmark,screenshot,region'
+LogTrace: Display: Control listening on port 34766
+LogCsvProfiler: Display: Metadata set : platform="Windows"
+LogCsvProfiler: Display: Metadata set : config="Development"
+LogCsvProfiler: Display: Metadata set : buildversion="++UE5+Release-5.9-CL-61469031"
+LogCsvProfiler: Display: Metadata set : engineversion="5.9.0-61469031+++UE5+Release-5.9"
+LogCsvProfiler: Display: Metadata set : enginereleaseversion="5.9.0"
+LogCsvProfiler: Display: Metadata set : os="Windows 11 (26H2) [10.0.26300.10251] "
+LogCsvProfiler: Display: Metadata set : cpu="AuthenticAMD|AMD Ryzen 5 4600H with Radeon Graphics"
+LogCsvProfiler: Display: Metadata set : pgoenabled="0"
+LogCsvProfiler: Display: Metadata set : pgoprofilingenabled="0"
+LogCsvProfiler: Display: Metadata set : ltoenabled="0"
+LogCsvProfiler: Display: Metadata set : asan="0"
+LogCsvProfiler: Display: Metadata set : mergedmodules="0"
+LogCsvProfiler: Display: Metadata set : compacttset="0"
+LogCsvProfiler: Display: Metadata set : commandline="" C:\doc\LifeDemandDeath\LifeDemandDeath.uproject -run=Cook -TargetPlatform=Wasm -unversioned -fileopenlog -cookall -abslog=C:\UE_5.9\Engine\Programs\AutomationTool\Saved\Cook-2026.12.30-20.16.14.txt -stdout -CrashForUAT -unattended -NoLogTimes""
+LogCsvProfiler: Display: Metadata set : loginid="f0c233a440a0d077c7f0ad9f1048960d"
+LogCsvProfiler: Display: Metadata set : llm="0"
+LogCsvProfiler: Display: Metadata set : zenstreaming="0"
+LogCsvProfiler: Display: Metadata set : systemresolution.resx="1280"
+LogCsvProfiler: Display: Metadata set : systemresolution.resy="720"
+LogAudio: Display: Audio Device Manager not initializing due to all audio being disabled. If this is not intentional, please check command line arguments for "-nosound".
+LogAssetRegistry: Display: FindShardedCacheFiles: 1 via .ref, 0 via migration fallback, 1 total
+LogAssetRegistry: Display: CleanupOrphanedCacheFiles (PreLoad): 1 .ref files found, 1 referenced binaries
+LogAssetRegistry: Display: CleanupOrphanedCacheFiles: 1 total binaries, 1 referenced (kept), 0 old-style pre-migration (kept), 0 orphans deleted, 0 orphans locked (kept)
+LogAssetRegistry: Display: LoadCacheFiles: loading 1 cache files, memory-mapping=enabled
+LogAssetRegistry: Display: PlatformFileJournal journal has wrapped for volume 'C:'. AssetRegistry discovery of files on this volume will be uncached. Notes on wrapping:
+
+NTFS Journal has wrapped for volume 'C:'; the number of files written to this volume exceeded the buffer size of the journal and some entries were dropped.
+
+If this happens frequently increase the buffer size of the journal:
+
+Launch cmd.exe as admin and run command `fsutil usn createJournal C: m=<SizeInBytes>`
+
+<SizeInBytes> defaults to 33554432 (32MB), Recommended <SizeInBytes> is 0x40000000 (1GB). You can see the current value via `fsutil usn queryJournal C:`, 'Maximum Size' field.
+Running UnrealBuildTool: dotnet "..\..\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" -Mode=ValidatePlatforms -OutputSDKs  -AllPlatforms  -project="C:/doc/LifeDemandDeath/LifeDemandDeath.uproject" -log="C:/doc/LifeDemandDeath/Saved/Logs/AutoSDKInfo.txt" -verbose -timestamps
+LogConfig: Display: Loading Mac ini files took 0.24 seconds
+LogConfig: Display: Loading Android ini files took 0.25 seconds
+LogConfig: Display: Loading IOS ini files took 0.28 seconds
+LogConfig: Display: Loading Unix ini files took 0.31 seconds
+LogConfig: Display: Loading VulkanPC ini files took 0.38 seconds
+LogConfig: Display: Loading TVOS ini files took 0.45 seconds
+LogConfig: Display: Loading Windows ini files took 0.49 seconds
+LogConfig: Display: Loading Linux ini files took 0.49 seconds
+LogAssetRegistry: Display: Asset registry cache read as 106.9 MiB from ../../../../doc/LifeDemandDeath/Intermediate/CachedAssetRegistry/CachedAssetRegistry_0_8F1E361F40C377AE2B9118955A6C3F5F.bin (memory-mapped=yes)
+LogConfig: Display: Loading Wasm ini files took 0.25 seconds
+LogConfig: Display: Loading VisionOS ini files took 0.27 seconds
+RenderDocPlugin: Display: RenderDoc plugin will not be loaded. Use '-AttachRenderDoc' on the cmd line or enable 'renderdoc.AutoAttach' in the plugin settings.
+Log file: C:\doc\LifeDemandDeath\Saved\Logs\AutoSDKInfo.txt
+LogAsyncCompilation: Display: MemorySharingInfo: UsedMemory=412MiB, MaxMemoryAvailable=43437MiB
+LogAnalytics: Display: Provider StudioTelemetry.Provider.Log is disabled for this application
+LogAnalytics: Display: Provider StudioTelemetry.Provider.CSV is disabled for this application
+LogAnalytics: Display: Provider StudioTelemetry.Provider.Horde is disabled for this application
+LogAnalytics: Display: Provider StudioTelemetry.Provider.Log is disabled for this application
+LogAnalytics: Display: Provider StudioTelemetry.Provider.CSV is disabled for this application
+LogAnalytics: Display: Provider StudioTelemetry.Provider.Horde is disabled for this application
+LogStreaming: Display: AsyncLoading2 - Created: Async Loading Thread: false, Async Post Load: false, Multithreaded: false
+LogHAL: Display: Platform has ~ 24 GB [25146634240 / 34359738368 / 24], which maps to Larger [LargestMinGB=32, LargerMinGB=12, DefaultMinGB=8, SmallerMinGB=6, SmallestMinGB=0)
+LogCsvProfiler: Display: Metadata set : extradevelopmentmemorymb="0"
+LogObj: Display: Attempting to load config data for Default__DownlinkBandwidthManagerConfig before the Class has been constructed/registered/linked (likely during module loading or early startup). This will result in the load silently failing and should be fixed.
+##PlatformValidate: Win64 VALID 10.0.26100.0
+##PlatformValidate: Mac INVALID 26.1.1
+##PlatformValidate: IOS INVALID 26.1.1
+##PlatformValidate: Android INVALID r27c
+##PlatformValidate: Linux INVALID v26_clang-20.1.8-rockylinux8
+##PlatformValidate: LinuxArm64 INVALID <UNKNOWN>
+##PlatformValidate: TVOS INVALID 26.1.1
+##PlatformValidate: VisionOS INVALID <UNKNOWN>
+##PlatformValidate: Wasm VALID 6.0.10
+Unable to find required SDK version 'MainVersion' for platform LinuxArm64. Check your SDK.json files
+Unable to find required SDK version 'MainVersion' for platform VisionOS. Check your SDK.json files
+Trace written to file C:\Users\gbr\AppData\Local\UnrealBuildTool\Trace.uba with size 1.2kb
+LogTextureFormatASTC: Display: ASTCEnc version 5.0.1 library loaded
+LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatASTC
+LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatDXT
+LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatETC2
+LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatIntelISPCTexComp
+LogTextureFormatOodle: Display: Oodle Texture TFO init; latest sdk version = 2.9.16
+LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.16.dll
+LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatOodle
+LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatUncompressed
+LogTargetPlatformManager: Display: Failed to SetupSDK for platform 'Android'
+LogTargetPlatformManager: Display: Failed to SetupSDK for platform 'IOS'
+LogTargetPlatformManager: Display: Failed to SetupSDK for platform 'Linux'
+LogTargetPlatformManager: Display: Failed to SetupSDK for platform 'Mac'
+LogTargetPlatformManager: Display: Failed to SetupSDK for platform 'TVOS'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Windows'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsEditor'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsServer'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsClient'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Wasm'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Wasm_ASTC'
+LogTargetPlatformManager: Display: Building Assets For Wasm
+LogAudioDebug: Display: Lib vorbis DLL was dynamically loaded.
+LogObj: Display: Attempting to load config data for Default__SlateThemeManager before the Class has been constructed/registered/linked (likely during module loading or early startup). This will result in the load silently failing and should be fixed.
+LogCsvProfiler: Display: Metadata set : verbatimrhiname="Null"
+LogCsvProfiler: Display: Metadata set : rhiname="Null"
+LogCsvProfiler: Display: Metadata set : rhifeaturelevel="SM6"
+LogCsvProfiler: Display: Metadata set : shaderplatform="PCD3D_SM6"
+LogCsvProfiler: Display: Metadata set : gpu=""
+LogCsvProfiler: Display: Metadata set : gpudriver=""
+LogDerivedDataCache: Display: ../../../Engine/DerivedDataCache/Compressed.ddp: Opened pak cache for reading. (1743 MiB)
+LogZenServiceInstance: Display: Launching zen utility 'C:/UE_5.9/Engine/Binaries/Win64/zen.exe service status'.
+LogZenServiceInstance: Display: Writing plugin version info to 'C:/Users/gbr/AppData/Local/UnrealEngine/Common/Zen/Install/zen_plugin_versions.json'
+LogZenServiceInstance: Display: Read zen version cache file from 'C:/Users/gbr/AppData/Local/UnrealEngine/5.9/Saved/Zen/zen.version', version: '5.8.16-202606120834-windows-x64-release-bfcab991'
+LogZenServiceInstance: Display: Read zen version cache file from 'C:/Users/gbr/AppData/Local/UnrealEngine/Common/Zen/Install/zen.version', version: '5.8.16-202606120834-windows-x64-release-bfcab991'
+LogZenServiceInstance: Display: Installed service at 'C:/Users/gbr/AppData/Local/UnrealEngine/Common/Zen/Install/zenserver.exe' is up to date
+LogZenServiceInstance: Display: Unreal Zen Storage Server HTTP service at http://[::1]:8558 status: OK!.
+LogDerivedDataCache: Display: ZenLocal: Using ZenServer HTTP service at [::1] with namespace ue.ddc. Status: OK!.
+LogUbaHorde: Display: UBA/Horde Configuration [Uba.Provider.Horde]: Not Enabled
+LogShaderCompilers: Display: No distributed shader compiler controller found
+LogShaderCompilers: Display: Using 9 local workers for shader compilation
+LogShaderCompilers: Display: Compiling shader autogen file: ../../../../doc/LifeDemandDeath/Intermediate/ShaderAutogen/PCD3D_SM6/AutogenShaderHeaders.ush
+LogShaderCompilers: Display: Autogen file is unchanged, skipping write.
+LogEditorDomain: Display: EditorDomain is Disabled
+LogAssetRegistry: Display: AssetDataGatherer spent 0.001s loading caches from ../../../../doc/LifeDemandDeath/Intermediate/CachedAssetRegistry.
+LogDeviceProfileManager: Display: Deviceprofile LinuxArm64Editor not found.
+LogDeviceProfileManager: Display: Deviceprofile LinuxArm64 not found.
+LogCsvProfiler: Display: Metadata set : deviceprofile="WindowsEditor"
+LogStreaming: Display: FlushAsyncLoading(1): 1 QueuedPackages, 0 AsyncPackages
+LogTextureEncodingSettings: Display: Texture Encode Speed: Final (cook).
+LogTextureEncodingSettings: Display: Oodle Texture Encode Speed settings: Fast: RDO Off Lambda=0, Effort=Normal Final: RDO Off Lambda=0, Effort=Normal
+LogTextureEncodingSettings: Display: Shared linear texture encoding: Disabled
+LogMeshReduction: Display: Using QuadricMeshReduction for automatic static mesh reduction
+LogMeshReduction: Display: Using SkeletalMeshReduction for automatic skeletal mesh reduction
+LogMeshReduction: Display: Using ProxyLODMeshReduction for automatic mesh merging
+LogMeshReduction: Display: No distributed automatic mesh merging module available
+LogVirtualization: Display: VirtualizationSystem name found in ini file: None
+LogVirtualization: Display: FNullVirtualizationSystem mounted, virtualization will be disabled
+LogWorldPartition: Display: FWorldPartitionClassDescRegistry::Initialize started...
+LogWorldPartition: Display: FWorldPartitionClassDescRegistry::Initialize took 10.812 ms
+LogMetaSound: Display: MetaSound Page Target Initialized to 'Default'
+LogAudio: Display: Registering Engine Module Parameter Interfaces...
+LogLore: Display: Successfully initialized Lore SDK (0.12.1-nightly+2160_3929)
+LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+LogToolsetRegistry: Display: Registering Toolset SequencerAnimTools.SequencerAnimToolsEditorLibrary
+LogToolsetRegistry: Display: Registering Toolset EaseCurveTool.EaseCurveToolSubsystem
+LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneTimeWarpExtensions
+LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneDoubleVectorTrackExtensions
+LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneFloatVectorTrackExtensions
+LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneBindingExtensions
+LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneSequenceExtensions
+LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneSectionEasingExtensions
+LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneSectionExtensions
+LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneBindingTagExtensions
+LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieScenePropertyTrackExtensions
+LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneTrackExtensions
+LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneFolderExtensions
+LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneEventTrackExtensions
+LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneConditionExtensions
+LogToolsetRegistry: Display: Registering Toolset SequencerScriptingEditor.SequencerToolsFunctionLibrary
+LogToolsetRegistry: Display: Registering Toolset PCGEditor.PCGEditorSubsystem
+LogToolsetRegistry: Display: Registering Toolset Engine.WorldPartitionBlueprintLibrary
+LogToolsetRegistry: Display: Registering Toolset UMGEditor.UMGDebuggerSubsystem
+LogToolsetRegistry: Display: Registering Toolset UMGEditor.WidgetBlueprintEditorSubsystem
+LogToolsetRegistry: Display: Registering Toolset UnrealEd.EditorActorSubsystem
+LogToolsetRegistry: Display: Registering Toolset FabToolset.FabToolset
+LogToolsetRegistry: Display: Registering Toolset Engine.ConsoleSubsystem
+LogToolsetRegistry: Display: Registering Toolset Engine.LogSubsystem
+LogToolsetRegistry: Display: Registering Toolset SkeletalMeshEditor.SkeletalMeshEditorSubsystem
+LogToolsetRegistry: Display: Registering Toolset SkeletalMeshModelingTools.SkeletalMeshConversionSubsystem
+LogToolsetRegistry: Display: Registering Toolset DataflowEditor.DataflowScriptingSubsystem
+LogToolsetRegistry: Display: Registering Toolset ToolsetRegistry.AgentSkillToolset
+LogToolsetRegistry: Display: Registering Toolset AIAssistantEditor.AIAssistantToolset
+LogCsvProfiler: Display: Metadata set : largeworldcoordinates="1"
+LogToolsetRegistry: Display: Registering Toolset SourceControl.SourceControlHelpers
+LogCsvProfiler: Display: Metadata set : raytracing="0"
+LogToolsetRegistry: Display: Registering Toolset LevelSequenceEditor.LevelSequenceEditorBlueprintLibrary
+LogToolsetRegistry: Display: Registering Toolset LevelSequenceEditor.LevelSequenceEditorSubsystem
+LogToolsetRegistry: Display: Registering Toolset SequenceValidator.SequenceValidatorSubsystem
+LogToolsetRegistry: Display: Registering Toolset TemplateSequenceEditor.TemplateSequenceEditorSubsystem
+LogToolsetRegistry: Display: Registering Toolset ControlRigEditor.ControlRigSequencerEditorLibrary
+LogToolsetRegistry: Display: Registering Toolset OptimusScripting.DeformerGraphScriptingSubsystem
+LogToolsetRegistry: Display: Registering Toolset IKRigEditor.IKRigToolset
+LogToolsetRegistry: Display: Registering Toolset IKRigEditor.IKRigSolverToolset
+LogToolsetRegistry: Display: Registering Toolset IKRigEditor.IKRetargeterToolset
+LogToolsetRegistry: Display: Registering Toolset IKRigEditor.IKRetargetOpToolset
+LogToolsetRegistry: Display: Registering Toolset IKRigEditor.IKRetargetEvaluationToolset
+LogToolsetRegistry: Display: Registering Toolset SlateDebugger.SlateDebuggerSubsystem
+LogCook: Display: CookProcessCount=1. CookMultiprocess is disabled and the cooker is running as a single process.
+LogCook: Display: CookSettings for Memory:
+	MemoryMaxUsedVirtual 0MiB
+	MemoryMaxUsedPhysical 0MiB
+	MemoryMinFreeVirtual 2048MiB
+	MemoryMinFreePhysical 2048MiB
+	MemoryTriggerGCAtPressureLevel None
+	SoftGCMemoryUseTrigger disabled
+	SoftGCTimeBudgetTrigger enabled (0.05 budget, 30s min period)
+LogCook: Display: SkipOnlyEditorOnly is enabled, unsolicited packages will not be cooked unless they are referenced from the cooked version of the instigator package.
+LogCook: Display: ---- Pre Content Initialisation: End ----
+LogCook: Display: ---- Post Content Initialisation: Start ----
+LogEditorDomain: Display: Cycle detected in parents of class /Script/RigVMDeveloper.RigVMUnitNode. Allow flags for editordomain and incremental cooking will be invalid.
+LogZenStore: Display: Establishing oplog 'LifeDemandDeath.51f6e307/EditorDomain'
+LogZenStore: Display: Zen project 'LifeDemandDeath.51f6e307' already exists
+LogZenStore: Display: Zen oplog 'LifeDemandDeath.51f6e307/EditorDomain' already exists
+LogCook: Display: Waiting for Asset Registry
+LogAssetRegistry: Display: OnInitialSearchCompleted: requesting cache save: 5 package(s) were parsed from disk since the last save (NumCachedAssetFiles=8780, NumUncachedAssetFiles=5, LastCacheSaveNumUncachedAssetFiles=0) -- the on-disk cache is stale and needs rewriting.
+LogAssetRegistry: Display: Asset registry cache written as 106.9 MiB to ../../../../doc/LifeDemandDeath/Intermediate/CachedAssetRegistry/CachedAssetRegistry_*.ref (1 shards for 8786 assets with 56310194 tag characters, heaviest shard 56310194)
+LogAssetRegistry: Display: CleanupOrphanedCacheFiles (PostWrite): 1 .ref files found, 1 referenced binaries
+LogAssetRegistry: Display:   CachedAssetRegistry_0_8F1E361F40C377AE2B9118955A6C3F5F.bin: deleted (orphaned, unreferenced by any .ref)
+LogAssetRegistry: Display: CleanupOrphanedCacheFiles: 2 total binaries, 1 referenced (kept), 0 old-style pre-migration (kept), 1 orphans deleted, 0 orphans locked (kept)
+LogAssetRegistry: Display: CleanupOrphanedCacheFiles (PostWrite): 1 .ref files found, 1 referenced binaries
+LogAssetRegistry: Display: CleanupOrphanedCacheFiles: 1 total binaries, 1 referenced (kept), 0 old-style pre-migration (kept), 0 orphans deleted, 0 orphans locked (kept)
+LogCook: Display: INCREMENTAL COOK DEPENDENCIES: Disabled. Incremental Cook Dependencies are disabled because the cooker is not using ZenStore, and we do not yet support storage of Incremental Cook dependency data with loose cooked packages. Falling back to legacy iterative cook mode.
+LogCook: Display: CalculateGlobalDependenciesHash(Wasm):
+LogCook: Display: 	FGuid CookIncrementalVersion = 2a76bc74-3fbc-4203-bddc-20ffa01de846
+LogCook: Display: 	[Editor]:CookSettings.ProjectCookIncrementalVersion = 00000000-0000-0000-0000-000000000000
+LogCook: Display: 	[Engine]:Core.System.CanStripEditorOnlyExportsAndImports = True
+LogCook: Display: 	[Engine]:Core.System.CanSkipEditorReferencedPackagesWhenCooking = False
+LogCook: Display: 	CanUseUnversionedPropertySerialization = True
+LogCook: Display: 	[Editor]:CookSettings.AutomaticOptionalInclusionAssetType = /Script/Niagara.NiagaraScript, /Script/Niagara.NiagaraEmitter, /Script/Niagara.NiagaraSystem, /Script/NiagaraEditor.NiagaraParameterDefinitions, /Script/Niagara.NiagaraEffectType, /Script/Niagara.NiagaraValidationRuleSet, /Script/OptimusCore.OptimusDeformer
+LogCook: Display: 	IsCookFlagSet(ECookInitializationFlags::Unversioned) = True
+LogCook: Display: 	FCoreRedirects::AppendHashOfGlobalRedirects = 244f525b3edaeafb3a31cd9a74446f266c955a243d527358e0e8ca4786e151e3
+LogCook: Display: 	GlobalDependenciesHash(Wasm) = daa612c5bbcfc1f638dc36d86b9ecf2b2eff3522eb560879491b31810440487b
+LogCook: Display: FULL COOK: Incremental Cook Dependencies are disabled, and -legacyiterative was not specified. Deleting previously cooked packages for platform Wasm and recooking all packages discovered in the current cook.
+LogCook: Display: Sandbox cleanup took 0.538 seconds for platforms Wasm
+LogCook: Display: Compiling global changed shaders for platform 'Wasm'
+LogShaderLibrary: Display:
+LogShaderLibrary: Display: Shader Library 'Global' (SF_WEBGPU_ES3_1-SP_WEBGPU_ES3_1) Stats:
+LogShaderLibrary: Display: =================
+LogShaderLibrary: Display: Assets: 1, Unique Shadermaps: 201 (20100.00%)
+LogShaderLibrary: Display: Total Shaders: 1771, Unique Shaders: 1766 (99.72%)
+LogShaderLibrary: Display: Total Shader Size: 4.79mb, Unique Shaders Size: 4.79mb (99.95%)
+LogShaderLibrary: Display: === Extended info:
+LogShaderLibrary: Display: Minimum number of shaders in shadermap: 1
+LogShaderLibrary: Display: Median number of shaders in shadermap: 2
+LogShaderLibrary: Display: Maximum number of shaders in shadermap: 205
+LogShaderLibrary: Display: Number of shadermaps referencing top 10 most shared shaders:
+LogShaderLibrary: Display:     2, 2, 2, 2, 2, 1, 1, 1, 1, 1
+LogShaderLibrary: Display: Unique shaders itemization (sorted by compressed size):
+LogShaderLibrary: Display: SF_Compute: 878 shaders (49.72%), compressed size: 3.00 MB (3.50 KB avg per shader), uncompressed size: 13.00 MB (15.16 KB avg per shader)
+LogShaderLibrary: Display: SF_Pixel: 808 shaders (45.75%), compressed size: 1.72 MB (2.18 KB avg per shader), uncompressed size: 4.46 MB (5.65 KB avg per shader)
+LogShaderLibrary: Display: SF_Vertex: 80 shaders (4.53%), compressed size: 0.07 MB (0.86 KB avg per shader), uncompressed size: 0.13 MB (1.71 KB avg per shader)
+LogShaderLibrary: Display: Textual dump saved to '../../../../doc/LifeDemandDeath/Saved/Shaders/SF_WEBGPU_ES3_1-SP_WEBGPU_ES3_1/ShaderDebug-Global-SF_WEBGPU_ES3_1-SP_WEBGPU_ES3_1/Dump.txt'
+LogShaderLibrary: Display: =================
+LogShaderLibrary: Display:
+LogShaderLibrary: Display: Shader Library 'Global' (SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED) Stats:
+LogShaderLibrary: Display: =================
+LogShaderLibrary: Display: Assets: 1, Unique Shadermaps: 202 (20200.00%)
+LogShaderLibrary: Display: Total Shaders: 1861, Unique Shaders: 1857 (99.79%)
+LogShaderLibrary: Display: Total Shader Size: 5.25mb, Unique Shaders Size: 5.25mb (99.96%)
+LogShaderLibrary: Display: === Extended info:
+LogShaderLibrary: Display: Minimum number of shaders in shadermap: 1
+LogShaderLibrary: Display: Median number of shaders in shadermap: 2
+LogShaderLibrary: Display: Maximum number of shaders in shadermap: 205
+LogShaderLibrary: Display: Number of shadermaps referencing top 10 most shared shaders:
+LogShaderLibrary: Display:     2, 2, 2, 2, 1, 1, 1, 1, 1, 1
+LogShaderLibrary: Display: Unique shaders itemization (sorted by compressed size):
+LogShaderLibrary: Display: SF_Compute: 878 shaders (47.28%), compressed size: 3.01 MB (3.51 KB avg per shader), uncompressed size: 13.01 MB (15.17 KB avg per shader)
+LogShaderLibrary: Display: SF_Pixel: 898 shaders (48.36%), compressed size: 2.17 MB (2.48 KB avg per shader), uncompressed size: 5.89 MB (6.72 KB avg per shader)
+LogShaderLibrary: Display: SF_Vertex: 81 shaders (4.36%), compressed size: 0.07 MB (0.86 KB avg per shader), uncompressed size: 0.14 MB (1.71 KB avg per shader)
+LogShaderLibrary: Display: Textual dump saved to '../../../../doc/LifeDemandDeath/Saved/Shaders/SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED/ShaderDebug-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED/Dump.txt'
+LogShaderLibrary: Display: =================
+LogCook: Display: Discovering localized assets for cultures: en
+LogCook: Display: Found 0 localized assets
+LogCook: Display: ---- Post Content Initialisation: End ----
+LogCook: Display: Cooked packages 0 Packages Remain 1032 Total 1032
+LogCook: Display: Cook Diagnostics: OpenFileHandles=239, VirtualMemory=1527MiB, VirtualMemoryAvailable=12585MiB
+LogCook: Display: Package /Game/LevelPrototyping/Interactable/Target/BP_WobbleTarget has a dependency on package /Game/DemoTemplate/_Core/MI_Intro_Colorway which does not exist.
+LogCook: Display: Garbage collection triggered (Soft). Triggered by conditions:
+  CookSettings.SoftGCTimeTrigger: Periodic triggering of SoftGC: No duration data.
+LogCookCommandlet: Display: GarbageCollection... (Periodic GC)
+LogAsyncCompilation: Display: BEWARE: AssetCompile memory estimate is greater than available, but we're running it [SkinnedAsset] anyway! RequiredMemory = 0.000 MiB + 4608.000 MiB, MemoryLimit = 3057.851562 MiB
+LogAsyncCompilation: Display: BEWARE: AssetCompile memory estimate is greater than available, but we're running it [SkinnedAsset] anyway! RequiredMemory = 0.000 MiB + 4608.000 MiB, MemoryLimit = 3057.851562 MiB
+LogCook: Display: Cooked packages 2 Packages Remain 774 Total 776
+LogWorldPartition: Display: [Cook] Gathering packages to cook from generators for owner object World /Game/_LifeDemandsDeath/Maps/LVL_ride.LVL_ride.
+LogWorldPartition: Display: WorldPartition initialize started...
+LogWorldPartition: Display: WorldPartition initialize took 5.898 ms
+LogWorldPartition: Display: GenerateStreaming for 'LVL_ride' started...
+LogWorldPartition: Display: GenerateStreaming for 'LVL_ride' took 9.793 ms
+LogWorldPartition: Display: [Cook] Gathered 0 packages to generate from 1 Generators.
+LogWorldPartition: Display: [Cook] Sending 0 packages to be generated.
+LogWorldPartition: Display: [Cook] Debug(GetGenerateList) : OwnerWorld=World /Game/_LifeDemandsDeath/Maps/LVL_ride.LVL_ride
+LogCook: Display: Splitting Package /Game/_LifeDemandsDeath/Maps/LVL_ride with splitter FWorldCookPackageSplitter acting on object World /Game/_LifeDemandsDeath/Maps/LVL_ride.LVL_ride.
+LogWorldPartition: Display: [Cook] Gathering packages to cook from generators for owner object World /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson.
+LogWorldPartition: Display: WorldPartition initialize started...
+LogWorldPartition: Display: WorldPartition initialize took 8.036 ms (total: 13.935 ms)
+LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' started...
+LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' took 10.658 ms (total: 20.451 ms)
+LogWorldPartition: Display: [Cook] Gathered 0 packages to generate from 1 Generators.
+LogWorldPartition: Display: [Cook] Sending 0 packages to be generated.
+LogWorldPartition: Display: [Cook] Debug(GetGenerateList) : OwnerWorld=World /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson
+LogCook: Display: Splitting Package /Game/FirstPerson/Lvl_FirstPerson with splitter FWorldCookPackageSplitter acting on object World /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson.
+LogCook: Display: Cooked packages 25 Packages Remain 751 Total 776
+LogWorldPartition: Display: [Cook][PopulateGeneratorPackage] Processing 0 packages
+LogWorldPartition: Display: [Cook][PopulateGeneratorPackage] Gathered 92 modified packages
+LogWorldPartition: Display: [Cook][PopulateGeneratorPackage] Processing 0 packages
+LogWorldPartition: Display: [Cook][PopulateGeneratorPackage] Gathered 174 modified packages
+LogWorldPartition: Display: [Cook] Debug(TearDown): OwnerWorld=World /Game/_LifeDemandsDeath/Maps/LVL_ride.LVL_ride
+LogCook: Display: Cooked packages 41 Packages Remain 735 Total 776
+LogWorldPartition: Display: [Cook] Debug(TearDown): OwnerWorld=World /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson
+LogCook: Display: Cooked packages 57 Packages Remain 739 Total 796
+LogCook: Display: Cooked packages 105 Packages Remain 691 Total 796
+LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.12.dll
+LogCook: Display: Cooked packages 121 Packages Remain 675 Total 796
+LogAsyncCompilation: Display: BEWARE: AssetCompile memory estimate is greater than available, but we're running it [SkinnedAsset] anyway! RequiredMemory = 0.000 MiB + 4608.000 MiB, MemoryLimit = 2805.214844 MiB
+LogAsyncCompilation: Display: BEWARE: AssetCompile memory estimate is greater than available, but we're running it [SkinnedAsset] anyway! RequiredMemory = 0.000 MiB + 4608.000 MiB, MemoryLimit = 2805.214844 MiB
+LogCook: Display: Cooked packages 169 Packages Remain 627 Total 796
+LogStaticMesh: Display: Waiting for static meshes to be ready 7/20 (/ControlRig/Controls/ControlRig_Sphere_3mm) ...
+LogStaticMesh: Display: Waiting for static meshes to be ready 9/20 (/ControlRig/Controls/ControlRig_RoundedTriangle_solid) ...
+LogStaticMesh: Display: Waiting for static meshes to be ready 10/20 (/ControlRig/Controls/ControlRig_RoundedTriangle_3mm) ...
+LogStaticMesh: Display: Waiting for static meshes to be ready 13/20 (/ControlRig/Controls/ControlRig_RoundedSquare_3mm) ...
+LogStaticMesh: Display: Waiting for static meshes to be ready 17/20 (/ControlRig/Controls/ControlRig_Star4_1mm) ...
+LogStaticMesh: Display: Waiting for static meshes to be ready 19/20 (/ControlRig/Controls/ControlRig_Triangle_1mm) ...
+LogCook: Display: Cooked packages 316 Packages Remain 480 Total 796
+LogCook: Display: Cooked packages 376 Packages Remain 420 Total 796
+LogTexture: Warning: Texture /InterchangeAssets/Utilities/New_LUT.New_LUT exceeds maximum size of surface or package: 1906 x 596 x 1 x PF_FloatRGBA = {9087808,12114448 bytes} exceeds limit {10485760,10485760 bytes} shrinking...
+LogTexture: Warning: Texture /InterchangeAssets/Utilities/New_LUT.New_LUT exceeds maximum size of surface or package: 1906 x 596 x 1 x PF_FloatRGBA = {9087808,12114448 bytes} exceeds limit {10485760,10485760 bytes} shrinking...
+LogTexture: Warning: Texture /InterchangeAssets/Utilities/New_LUT.New_LUT exceeds maximum size of surface or package: 1906 x 596 x 1 x PF_FloatRGBA = {9087808,12114448 bytes} exceeds limit {10485760,10485760 bytes} shrinking...
+LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.13.dll
+LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.5.dll
+LogTexture: Warning: Texture /InterchangeAssets/Utilities/New_LUT.New_LUT exceeds maximum size of surface or package: 1906 x 596 x 1 x PF_FloatRGBA = {9087808,12114448 bytes} exceeds limit {10485760,10485760 bytes} shrinking...
+LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.14.dll
+LogCook: Display: Cooked packages 443 Packages Remain 353 Total 796
+LogTexture: Warning: Texture /InterchangeAssets/Utilities/New_LUT.New_LUT exceeds maximum size of surface or package: 1906 x 596 x 1 x PF_FloatRGBA = {9087808,12114448 bytes} exceeds limit {10485760,10485760 bytes} shrinking...
+LogTexture: Warning: Texture /InterchangeAssets/Utilities/New_LUT.New_LUT exceeds maximum size of surface or package: 1906 x 596 x 1 x PF_FloatRGBA = {9087808,12114448 bytes} exceeds limit {10485760,10485760 bytes} shrinking...
+LogTexture: Warning: Texture /InterchangeAssets/Utilities/New_LUT.New_LUT exceeds maximum size of surface or package: 1906 x 596 x 1 x PF_FloatRGBA = {9087808,12114448 bytes} exceeds limit {10485760,10485760 bytes} shrinking...
+LogTexture: Warning: Texture /InterchangeAssets/Utilities/New_LUT.New_LUT exceeds maximum size of surface or package: 1906 x 596 x 1 x PF_FloatRGBA = {9087808,12114448 bytes} exceeds limit {10485760,10485760 bytes} shrinking...
+LogTexture: Display: Building texture TwoD: /Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_3.iz_49_clean_lowpoly_texture_3 (TFO_AutoDXT, 4096x4096 x1x1x1) (Required Memory Estimate: 1120.999983 MB), EncodeSpeed: Final
+LogTexture: Display: Building texture TwoD: /Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_5.iz_49_clean_lowpoly_texture_5 (TFO_BC5, 4096x4096 x1x1x1) (Required Memory Estimate: 1152.999984 MB), EncodeSpeed: Final
+LogTexture: Display: Building texture TwoD: /Game/Fab/Kawasaki_ZX10-R/bikeredone_ambient_occlusion.bikeredone_ambient_occlusion (TFO_AutoDXT, 4096x4096 x1x1x1) (Required Memory Estimate: 1120.999983 MB), EncodeSpeed: Final
+LogTexture: Display: Building texture TwoD: /Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_2.iz_49_clean_lowpoly_texture_2 (TFO_BC5, 4096x4096 x1x1x1) (Required Memory Estimate: 1152.999984 MB), EncodeSpeed: Final
+LogTexture: Display: Building texture TwoD: /Game/Fab/Kawasaki_ZX10-R/bikeredone_bikeredone_Normal.bikeredone_bikeredone_Normal (TFO_BC5, 4096x4096 x1x1x1) (Required Memory Estimate: 1216.999984 MB), EncodeSpeed: Final
+LogCook: Display: Garbage collection triggered (Full). Triggered by conditions:
+  CookSettings.MemoryMinFreePhysical: Available physical memory 1689MiB is less than 2048MiB.
+LogCook: Display: Cooked packages 470 Packages Remain 326 Total 796
+LogCookCommandlet: Display: GarbageCollection... (Exceeded Max Memory)
+LogCook: Display: GarbageCollection Results:
+	Type: Full
+	Duration: 0.492s
+	NumObjects:
+		Capacity:           25231360
+		Before GC:             80096
+		After GC:              56819
+		Freed by GC:            29.1%
+	NumPackages:
+		Before GC:              1832
+		After GC:                856
+		Freed by GC:            53.3%
+	Virtual Memory:
+		Before GC:              3522 MB
+		After GC:               3073 MB
+		Freed by GC:            12.7%
+LogTexture: Display: Building texture TwoD: /Game/Fab/Kawasaki_ZX10-R/bikeredone_u1_v1_result.bikeredone_u1_v1_result (TFO_AutoDXT, 4096x4096 x1x1x1) (Required Memory Estimate: 1152.999984 MB), EncodeSpeed: Final
+LogTexture: Display: Building texture TwoD: /Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_0.iz_49_clean_lowpoly_texture_0 (TFO_AutoDXT, 4096x4096 x1x1x1) (Required Memory Estimate: 1120.999983 MB), EncodeSpeed: Final
+LogCook: Display: Cooked packages 512 Packages Remain 284 Total 796
+LogCook: Display: Cook Diagnostics: OpenFileHandles=1387, VirtualMemory=2279MiB, VirtualMemoryAvailable=11816MiB
+LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.11.dll
+LogCook: Display: Cooked packages 594 Packages Remain 202 Total 796
+LogCook: Display: Cooked packages 594 Packages Remain 202 Total 796
+LogCook: Display: Cooked packages 594 Packages Remain 202 Total 796
+LogTexture: Warning: Texture /Engine/EngineMaterials/DefaultCalibrationGrayscale.DefaultCalibrationGrayscale exceeds maximum size of surface or package: 1920 x 1080 x 1 x PF_B8G8R8A8 = {8294400,11058620 bytes} exceeds limit {10485760,10485760 bytes} shrinking...
+LogTexture: Warning: Texture /Engine/EngineMaterials/DefaultCalibrationGrayscale.DefaultCalibrationGrayscale exceeds maximum size of surface or package: 1920 x 1080 x 1 x PF_B8G8R8A8 = {8294400,11058620 bytes} exceeds limit {10485760,10485760 bytes} shrinking...
+LogTexture: Warning: Texture /Engine/EngineMaterials/DefaultCalibrationGrayscale.DefaultCalibrationGrayscale exceeds maximum size of surface or package: 1920 x 1080 x 1 x PF_B8G8R8A8 = {8294400,11058620 bytes} exceeds limit {10485760,10485760 bytes} shrinking...
+LogCook: Display: Cooking /NNEDenoiser/NNEDIM_ColorAlbedoNormal_Default -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDIM_ColorAlbedoNormal_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooked packages 598 Packages Remain 198 Total 796
+LogTexture: Warning: Texture /Engine/EngineMaterials/DefaultCalibrationGrayscale.DefaultCalibrationGrayscale exceeds maximum size of surface or package: 1920 x 1080 x 1 x PF_B8G8R8A8 = {8294400,11058620 bytes} exceeds limit {10485760,10485760 bytes} shrinking...
+LogCook: Display: Cooking /NNEDenoiser/NNEDIM_HighQuality_Default -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDIM_HighQuality_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNED_Oidn2-3_Balanced_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNED_Oidn2-3_Balanced -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooked packages 646 Packages Remain 150 Total 796
+LogTexture: Warning: Texture /Engine/EngineMaterials/DefaultCalibrationGrayscale.DefaultCalibrationGrayscale exceeds maximum size of surface or package: 1920 x 1080 x 1 x PF_B8G8R8A8 = {8294400,11058620 bytes} exceeds limit {10485760,10485760 bytes} shrinking...
+LogTexture: Warning: Texture /Engine/EngineMaterials/DefaultCalibrationGrayscale.DefaultCalibrationGrayscale exceeds maximum size of surface or package: 1920 x 1080 x 1 x PF_B8G8R8A8 = {8294400,11058620 bytes} exceeds limit {10485760,10485760 bytes} shrinking...
+LogTexture: Warning: Texture /Engine/EngineMaterials/DefaultCalibrationGrayscale.DefaultCalibrationGrayscale exceeds maximum size of surface or package: 1920 x 1080 x 1 x PF_B8G8R8A8 = {8294400,11058620 bytes} exceeds limit {10485760,10485760 bytes} shrinking...
+LogMovieScene: Warning: Folder (Actors) in Sequence (/Game/_LifeDemandsDeath/LS_J_Narrative.LS_J_Narrative:MovieScene_0) contained a reference to an Object Binding (5B5D89EE4E8685D2B7BEC390CE901B55) that no longer exists in the sequence, removing.
+LogCook: Display: Cooking /NNEDenoiser/NNEDT_Oidn2-3_Balanced_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDT_Oidn2-3_Balanced -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDTOM_Output_Default -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDTOM_Output_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDTIM_ColorAlbedoNormal_Default -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDTIM_ColorAlbedoNormal_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDOM_Output_Default -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDOM_Output_Alpha -> Rejected PlatformSpecificNeverCook
+LogTexture: Display: Building texture TwoD: /Game/Fab/Kawasaki_ZX10-R/internal_ground_ao_texture.internal_ground_ao_texture (TFO_AutoDXT, 512x512 x1x1x1) (Required Memory Estimate: 9.208304 MB), EncodeSpeed: Final
+LogTexture: Display: Building texture TwoD: /Game/Fab/Kawasaki_ZX10-R/bikeredone_bikeredone_Specular.bikeredone_bikeredone_Specular (TFO_AutoDXT, 4096x4096 x1x1x1) (Required Memory Estimate: 449.000 MB), EncodeSpeed: Final
+LogTexture: Display: Building texture TwoD: /Game/Fab/Kawasaki_ZX10-R/bikeredone_bikeredone_Glossiness.bikeredone_bikeredone_Glossiness (TFO_AutoDXT, 4096x4096 x1x1x1) (Required Memory Estimate: 353.000 MB), EncodeSpeed: Final
+LogCook: Display: Splitting Package /ToolsetRegistry/ToolsetManifestSeed with splitter FToolsetManifestCookPackageSplitter acting on object ToolsetManifestSeed /ToolsetRegistry/ToolsetManifestSeed.ToolsetManifestSeed.
+LogCook: Display: Cooking /NNEDenoiser/NNE_oidn2-3-0_rt_hdr_calb_cnrm_large__dyn__fp16_opset11_ForwardAlpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNE_oidn2-3-0_rt_hdr_calb_cnrm_large__dyn__fp16_opset11_DenoiseAlpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNE_oidn2-3-0_rt_hdr_alb_nrm__dyn__fp16_opset11_ForwardAlpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNE_oidn2-3-0_rt_hdr_alb_nrm__dyn__fp16_opset11_DenoiseAlpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNE_oidn2-3-0_rt_hdr_alb_nrm_small__dyn__fp16_opset11_ForwardAlpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNE_oidn2-3-0_rt_hdr_alb_nrm_small__dyn__fp16_opset11_DenoiseAlpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNED_Oidn2-3_HighQuality_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNED_Oidn2-3_HighQuality -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNED_Oidn2-3_Fast_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNED_Oidn2-3_Fast -> Rejected PlatformSpecificNeverCook
+LogTexture: Display: Building texture TwoD: /Game/Fab/Kawasaki_ZX10-R/bikeredone_bikeredone_Emissive.bikeredone_bikeredone_Emissive (TFO_AutoDXT, 4096x4096 x1x1x1) (Required Memory Estimate: 449.000 MB), EncodeSpeed: Final
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultFBXOBJSceneAssetsPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultGLTFSceneAssetsPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultSceneLevelPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultSceneAssetsPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultAudioPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultTexturePipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultMaterialPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultFBXOBJAssetsPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultGLTFPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultGLTFAssetsPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultMaterialXPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultAssetsPipeline -> Rejected PlatformSpecificNeverCook
+LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.15.dll
+LogCook: Display: Cooked packages 783 Packages Remain 15 Total 798
+LogCook: Display: Cooked packages 798 Packages Remain 0 Total 798
+LogCook: Display: Cook Diagnostics: OpenFileHandles=5139, VirtualMemory=2024MiB, VirtualMemoryAvailable=12154MiB
+LogCook: Display: ---- Finalisation: Start ----
+LogShaderLibrary: Display:
+LogShaderLibrary: Display: Shader Library 'LifeDemandDeath_Chunk0' (SF_WEBGPU_ES3_1-SP_WEBGPU_ES3_1) Stats:
+LogShaderLibrary: Display: =================
+LogShaderLibrary: Display: Assets: 156, Unique Shadermaps: 123 (78.85%)
+LogShaderLibrary: Display: Total Shaders: 987, Unique Shaders: 684 (69.30%)
+LogShaderLibrary: Display: Total Shader Size: 3.48mb, Unique Shaders Size: 2.67mb (76.74%)
+LogShaderLibrary: Display: === Extended info:
+LogShaderLibrary: Display: Minimum number of shaders in shadermap: 1
+LogShaderLibrary: Display: Median number of shaders in shadermap: 5
+LogShaderLibrary: Display: Maximum number of shaders in shadermap: 164
+LogShaderLibrary: Display: Number of shadermaps referencing top 10 most shared shaders:
+LogShaderLibrary: Display:     26, 22, 17, 16, 16, 12, 12, 10, 9, 9
+LogShaderLibrary: Display: Unique shaders itemization (sorted by compressed size):
+LogShaderLibrary: Display: SF_Pixel: 450 shaders (65.79%), compressed size: 1.88 MB (4.29 KB avg per shader), uncompressed size: 6.12 MB (13.93 KB avg per shader)
+LogShaderLibrary: Display: SF_Vertex: 233 shaders (34.06%), compressed size: 0.78 MB (3.43 KB avg per shader), uncompressed size: 2.41 MB (10.57 KB avg per shader)
+LogShaderLibrary: Display: SF_Compute: 1 shaders (0.15%), compressed size: 0.00 MB (3.92 KB avg per shader), uncompressed size: 0.01 MB (11.27 KB avg per shader)
+LogShaderLibrary: Display: Textual dump saved to '../../../../doc/LifeDemandDeath/Saved/Shaders/SF_WEBGPU_ES3_1-SP_WEBGPU_ES3_1/ShaderDebug-LifeDemandDeath_Chunk0-SF_WEBGPU_ES3_1-SP_WEBGPU_ES3_1/Dump.txt'
+LogShaderLibrary: Display: =================
+LogShaderLibrary: Display:
+LogShaderLibrary: Display: Shader Library 'LifeDemandDeath_Chunk0' (SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED) Stats:
+LogShaderLibrary: Display: =================
+LogShaderLibrary: Display: Assets: 156, Unique Shadermaps: 123 (78.85%)
+LogShaderLibrary: Display: Total Shaders: 871, Unique Shaders: 570 (65.44%)
+LogShaderLibrary: Display: Total Shader Size: 2.62mb, Unique Shaders Size: 1.82mb (69.67%)
+LogShaderLibrary: Display: === Extended info:
+LogShaderLibrary: Display: Minimum number of shaders in shadermap: 1
+LogShaderLibrary: Display: Median number of shaders in shadermap: 4
+LogShaderLibrary: Display: Maximum number of shaders in shadermap: 140
+LogShaderLibrary: Display: Number of shadermaps referencing top 10 most shared shaders:
+LogShaderLibrary: Display:     26, 22, 17, 16, 16, 12, 12, 10, 9, 9
+LogShaderLibrary: Display: Unique shaders itemization (sorted by compressed size):
+LogShaderLibrary: Display: SF_Pixel: 336 shaders (58.95%), compressed size: 1.04 MB (3.16 KB avg per shader), uncompressed size: 3.17 MB (9.66 KB avg per shader)
+LogShaderLibrary: Display: SF_Vertex: 233 shaders (40.88%), compressed size: 0.78 MB (3.43 KB avg per shader), uncompressed size: 2.41 MB (10.57 KB avg per shader)
+LogShaderLibrary: Display: SF_Compute: 1 shaders (0.18%), compressed size: 0.00 MB (3.92 KB avg per shader), uncompressed size: 0.01 MB (11.27 KB avg per shader)
+LogShaderLibrary: Display: Textual dump saved to '../../../../doc/LifeDemandDeath/Saved/Shaders/SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED/ShaderDebug-LifeDemandDeath_Chunk0-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED/Dump.txt'
+LogShaderLibrary: Display: =================
+LogAssetRegistryGenerator: Error: Failed to add file C:/doc/LifeDemandDeath/Saved/Cooked/Wasm/LifeDemandDeath/Content/Fab/Kawasaki_ZX10-R/Bike556k to paklist 'C:/doc/LifeDemandDeath/Saved/Cooked/Wasm/LifeDemandDeath/Metadata/ChunkManifest/pakchunk0_s13.txt'. The maximum size for a Pakfile is 10MB, but the file to add is 48MB.
+LogCook: Warning: Failed to save chunk manifest
+LogAssetRegistryGenerator: Display: Saving asset registry v24.
+LogAssetRegistryGenerator: Display: Generated development asset registry C:/doc/LifeDemandDeath/Saved/Cooked/Wasm/LifeDemandDeath/Metadata/DevelopmentAssetRegistry.bin num assets 818, size is 669.47kb, XxHash64[LE] = 0x96F658F02FDB0602, waited on hash 0.00 seconds
+LogAssetRegistryGenerator: Display: Generated asset registry num assets 774, size is 274.61kb
+LogCook: Display: Dependent plugin "UAF" referenced by "IK Rig" wasn't found in enabled plugins list when creating cook metadata file... skipping
+LogCook: Display: Dependent plugin "UAFAnimGraph" referenced by "IK Rig" wasn't found in enabled plugins list when creating cook metadata file... skipping
+LogCook: Display: Dependent plugin "UAFAnimNode" referenced by "IK Rig" wasn't found in enabled plugins list when creating cook metadata file... skipping
+LogCook: Display: Dependent plugin "SteamShared" referenced by "EOS Shared" wasn't found in enabled plugins list when creating cook metadata file... skipping
+LogCook: Display: Finalize package store(s)...
+LogCook: Display: Cook by the book total time in tick 52.340038s total time 80.453690
+LogCook: Display: Peak Used virtual 3857 MiB Peak Used physical 3825 MiB
+LogCook: Display: Packages Cooked: 754, Packages Incrementally Skipped: 0, Packages Skipped by Platform: 44, Total Packages: 798
+LogCookStats: Display: Hierarchy Timer Information:
+LogCookStats: Display:   Root: 0.000s (0)
+LogCookStats: Display:     CleanSandbox: 0.538s (1)
+LogCookStats: Display:     CollectFilesToCook: 1.327s (1)
+LogCookStats: Display:       CookModificationDelegate: 0.001s (1)
+LogCookStats: Display:     GenerateLongPackageName: 0.003s (1)
+LogCookStats: Display:     TickMainCookLoop: 52.381s (Workers: 289.954s) (43838)
+LogCookStats: Display:       PumpPollables: 0.006s (Workers: 0.002s) (100)
+LogCookStats: Display:       PumpRequests: 0.041s (27)
+LogCookStats: Display:       LoadPackageForCooking: 12.347s (Workers: 9.923s) (31270)
+LogCookStats: Display:       ValidateSourcePackage: 0.000s (823)
+LogCookStats: Display:       SavingPackages: 26.539s (Workers: 97.547s) (14463)
+LogCookStats: Display:         PollPendingCookedPlatformDatas: 1.587s (Workers: 0.003s) (90970)
+LogCookStats: Display:         PrepareSave: 3.372s (Workers: 82.276s) (96370)
+LogCookStats: Display:         PrecachePlatformDataForNextPackage: 16.883s (Workers: 3.472s) (5204)
+LogCookStats: Display:           PrepareSave: 16.882s (Workers: 3.471s) (5499)
+LogCookStats: Display:         SaveCookedPackage: 3.906s (Workers: 11.786s) (2288)
+LogCookStats: Display:           GEditorSavePackage: 3.715s (Workers: 0.004s) (1467)
+LogCookStats: Display:             VerifyCanCookPackage: 0.009s (754)
+LogCookStats: Display:         ClearAllCachedCookedPlatformData: 0.679s (Workers: 0.005s) (954)
+LogCookStats: Display:       PostLoadPackageFixup: 0.000s (4)
+LogCookStats: Display:       WaitForAsync: 12.592s (242950)
+LogCookStats: Display:     CookByTheBookFinished: 0.456s (Workers: 0.040s) (119)
+LogCookStats: Display:       SavingCurrentIniSettings: 0.060s (1)
+LogCookStats: Display:         ProcessingAccessedStrings: 0.004s (1)
+LogCookStats: Display:       ChunkGeneration: 0.016s (1)
+LogCookStats: Display:       FinishPopulateShaderLibrary: 0.002s (1)
+LogCookStats: Display:       CalculateReferencedSet: 0.000s (1)
+LogCookStats: Display:       CookArtifacts.UpdateOplogPackages: 0.010s (Workers: 0.003s) (20)
+LogCookStats: Display:       GeneratorPreSave: 0.000s (1)
+LogCookStats: Display:       BuildChunkManifest: 0.021s (1)
+LogCookStats: Display:         FixupPackageDependenciesForChunks: 0.008s (1)
+LogCookStats: Display:       SaveManifests: 0.128s (1)
+LogCookStats: Display:       SaveAssetRegistry: 0.097s (Workers: 0.036s) (100)
+LogCookStats: Display:       WriteCookerOpenOrder: 0.048s (1)
+LogCookStats: Display:       WriteCookMetadata: 0.002s (1)
+LogCookStats: Display:       WriteReferencedSet: 0.001s (1)
+LogCookStats: Display:       FinalizePackageStore: 0.004s (1)
+LogCookStats: Display: Misc Cook Stats
+LogCookStats: Display: ===============
+LogCookStats: Display: Validation
+LogCookStats: Display:     Stats=[]
+LogCookStats: Display: Niagara
+LogCookStats: Display:     NiagaraScriptTranslationCount=0
+LogCookStats: Display:     NiagaraCpuScriptCompileCount=0
+LogCookStats: Display:     NiagaraCpuScriptDdcCacheHitCount=9
+LogCookStats: Display:     NiagaraCpuScriptDdcCacheMissCount=0
+LogCookStats: Display:     NiagaraGpuScriptCompileCount=0
+LogCookStats: Display:     NiagaraGpuScriptDdcCacheHitCount=2
+LogCookStats: Display:     NiagaraGpuScriptDdcCacheMissCount=0
+LogCookStats: Display:     NiagaraSystemWaitForCompilationCompleteTime=0.000077
+LogCookStats: Display: ComputeKernelShader.Misc
+LogCookStats: Display:     ShadersCompiled=0
+LogCookStats: Display: NiagaraShader.Misc
+LogCookStats: Display:     ShadersCompiled=0
+LogCookStats: Display: ShaderCompiler
+LogCookStats: Display:     BlockingTimeSec=0.000505
+LogCookStats: Display:     AsyncCompileTimeSec=0.000000
+LogCookStats: Display:     GlobalBeginCompileShaderTimeSec=0.000000
+LogCookStats: Display:     GlobalBeginCompileShaderCalls=0
+LogCookStats: Display:     ProcessAsyncResultsTimeSec=0.000616
+LogCookStats: Display: GlobalShader.Misc
+LogCookStats: Display:     ShadersCompiled=0
+LogCookStats: Display: Material
+LogCookStats: Display:     FinishCacheShadersSec=1.562462
+LogCookStats: Display: Cook.Profile.Params
+LogCookStats: Display:     CookProject=LifeDemandDeath
+LogCookStats: Display:     CookCultures=
+LogCookStats: Display:     CookLabel=
+LogCookStats: Display:     TargetPlatforms=Wasm
+LogCookStats: Display:     IsCookAll=true
+LogCookStats: Display:     IsCookOnTheFly=false
+LogCookStats: Display:     IsIncrementalCook=false
+LogCookStats: Display:     IsIterativeCook=false
+LogCookStats: Display:     IsFastCook=false
+LogCookStats: Display:     IsUnversioned=true
+LogCookStats: Display: CookOnTheFlyServer.Package.Load
+LogCookStats: Display:     NumRequestedLoads=3454
+LogCookStats: Display:     NumPackagesLoaded=4285
+LogCookStats: Display:     NumInlineLoads=831
+LogCookStats: Display: CookOnTheFlyServer.Package.Save
+LogCookStats: Display:     NumPackagesIncrementallySkipped=0
+LogCookStats: Display: CookOnTheFlyServer.QueueSize
+LogCookStats: Display:     PeakRequest=776
+LogCookStats: Display:     PeakLoad=191
+LogCookStats: Display:     PeakSave=99
+LogCookStats: Display: Package.Load
+LogCookStats: Display:     LoadPackageTimeSec=13.609852
+LogCookStats: Display: Package.Save
+LogCookStats: Display:     NumPackagesSaved=762
+LogCookStats: Display:     SavePackageTimeSec=3.666769
+LogCookStats: Display:     TagPackageExportsPresaveTimeSec=0.000000
+LogCookStats: Display:     TagPackageExportsTimeSec=0.000000
+LogCookStats: Display:     FullyLoadLoadersTimeSec=0.000000
+LogCookStats: Display:     ResetLoadersTimeSec=0.000000
+LogCookStats: Display:     TagPackageExportsGetObjectsWithOuter=0.000000
+LogCookStats: Display:     TagPackageExportsGetObjectsWithMarks=0.000000
+LogCookStats: Display:     SerializeImportsTimeSec=0.000000
+LogCookStats: Display:     SortExportsSeekfreeInnerTimeSec=0.000000
+LogCookStats: Display:     SerializeExportsTimeSec=0.000000
+LogCookStats: Display:     SerializeBulkDataTimeSec=0.013587
+LogCookStats: Display:     AsyncWriteTimeSec=0.000000
+LogCookStats: Display:     MBWritten=0.000000
+LogCookStats: Display: Package.DifferentPackagesSizeMBPerAsset
+LogCookStats: Display: Package.NumberOfDifferencesInPackagesPerAsset
+LogCookStats: Display: Package.PackageDifferencesSizeMBPerAsset
+LogCookStats: Display: Package.DiffTotal
+LogCookStats: Display:     NumberOfDifferentPackages=0
+LogCookStats: Display:     DifferentPackagesSizeMB=0.000000
+LogCookStats: Display:     NumberOfDifferencesInPackages=0
+LogCookStats: Display:     PackageDifferencesSizeMB=0.000000
+LogCookStats: Display: UnversionedProperties
+LogCookStats: Display:     SavedStructs=0
+LogCookStats: Display:     SavedMB=0
+LogCookStats: Display:     EquivalentTaggedMB=0
+LogCookStats: Display:     CompressionRatio=-nan(ind)
+LogCookStats: Display:     BitfieldWasteKB=0
+LogCookStats: Display:
+LogCookStats: Display: Cook Profile
+LogCookStats: Display: ============
+LogCookStats: Display:  0.CookWallTimeSec=153.170184
+LogCookStats: Display:  0. 0.StartupWallTimeSec=70.953895
+LogCookStats: Display:  0. 1.CookProcessingTime=82.216289
+LogCookStats: Display:  0. 1. 1.StartCookByTheBookTimeSec=28.872937
+LogCookStats: Display:  0. 1. 1. 0.BlockOnAssetRegistryTimeSec=7.970624
+LogCookStats: Display:  0. 1. 1. 1.GameCookModificationDelegateTimeSec=0.000711
+LogCookStats: Display:  0. 1. 2.TickCookOnTheSideTimeSec=28.222000
+LogCookStats: Display:  0. 1. 2. 0.TickCookOnTheSideLoadPackagesTimeSec=12.317473
+LogCookStats: Display:  0. 1. 2. 1.TickCookOnTheSideSaveCookedPackageTimeSec=15.694180
+LogCookStats: Display:  0. 1. 2. 1. 0.TickCookOnTheSideResolveRedirectorsTimeSec=0.000000
+LogCookStats: Display:  0. 1. 2. 2.TickCookOnTheSidePrepareSaveTimeSec=20.274514
+LogCookStats: Display:  0. 1. 3.TickLoopGCTimeSec=0.526736
+LogCookStats: Display:  0. 1. 4.TickLoopRecompileShaderRequestsTimeSec=0.000000
+LogCookStats: Display:  0. 1. 5.TickLoopShaderProcessAsyncResultsTimeSec=0.000026
+LogCookStats: Display:  0. 1. 6.TickLoopProcessDeferredCommandsTimeSec=0.000012
+LogCookStats: Display:  0. 1. 7.TickLoopTickCommandletStatsTimeSec=0.000004
+LogCookStats: Display:  0. 1. 8.TickLoopFlushRenderingCommandsTimeSec=0.005445
+LogCookStats: Display:  0. 1. 9.ShaderFlushTimeSec=0.000000
+LogCookStats: Display:  0. 1. 10.ValidationTimeSec=0.001000
+LogCookStats: Display:
+LogCookStats: Display: DDC Summary Stats
+LogCookStats: Display: =================
+LogCookStats: Display: BackEnd         = Installed
+LogCookStats: Display: HasLocalCache   =      true
+LogCookStats: Display: HasSharedCache  =     false
+LogCookStats: Display: HasCloudCache   =     false
+LogCookStats: Display: HasZenCache     =      true
+LogCookStats: Display: TotalGetHits    =      4950
+LogCookStats: Display: TotalGetMisses  =        22
+LogCookStats: Display: TotalGets       =      4972
+LogCookStats: Display: TotalGetHitPct  =  0.995575
+LogCookStats: Display: GetMissPct      =  0.004425
+LogCookStats: Display: TotalPutHits    =        66
+LogCookStats: Display: TotalPutMisses  =         0
+LogCookStats: Display: TotalPuts       =        66
+LogCookStats: Display: TotalPutHitPct  =  1.000000
+LogCookStats: Display: PutMissPct      =  0.000000
+LogCookStats: Display: LocalGetHits    =      4208
+LogCookStats: Display: LocalGetMisses  =        22
+LogCookStats: Display: LocalGetTotal   =      4230
+LogCookStats: Display: LocalGetHitPct  =  0.994799
+LogCookStats: Display: SharedGetHits   =         0
+LogCookStats: Display: SharedGetTotal  =         0
+LogCookStats: Display: SharedGetHitPct =  0.000000
+LogCookStats: Display: ZenLocalGetHits =      4208
+LogCookStats: Display: ZenLocalGetTotal=      4230
+LogCookStats: Display: ZenLocalGetHitPct=  0.994799
+LogCookStats: Display: ZenRemoteGetHits=         0
+LogCookStats: Display: ZenRemoteGetTotal=         0
+LogCookStats: Display: ZenRemoteGetHitPct=  0.000000
+LogCookStats: Display: ZenRemoteReadSpeed=  0.000000
+LogCookStats: Display: ZenRemoteWriteSpeed=  0.000000
+LogCookStats: Display: ZenRemoteLatency=  0.000000
+LogCookStats: Display: CloudGetHits    =         0
+LogCookStats: Display: CloudGetTotal   =         0
+LogCookStats: Display: CloudGetHitPct  =  0.000000
+LogCookStats: Display: LocalLatency    =  3.136318
+LogCookStats: Display: LocalReadSpeed  =  3.423369
+LogCookStats: Display: LocalWriteSpeed =  3.820957
+LogCookStats: Display: SharedLatency   =  0.000000
+LogCookStats: Display: SharedReadSpeed =  0.000000
+LogCookStats: Display: SharedWriteSpeed=  0.000000
+LogCookStats: Display: CloudLatency    =  0.000000
+LogCookStats: Display: CloudReadSpeed  =  0.000000
+LogCookStats: Display: CloudWriteSpeed =  0.000000
+LogCookStats: Display:
+LogCookStats: Display: DDC Resource Stats
+LogCookStats: Display: =======================================================================================================
+LogCookStats: Display: Asset Type                          Total Time (Sec)  GameThread Time (Sec)  Assets Built  MB Processed
+LogCookStats: Display: ----------------------------------  ----------------  ---------------------  ------------  ------------
+LogCookStats: Display: Texture                                         5.94                   0.00            61         36.06
+LogCookStats: Display: StaticMesh                                      2.69                   0.00             0         27.38
+LogCookStats: Display: DistanceField                                   1.93                   0.00             0          1.32
+LogCookStats: Display: BulkDataList                                    1.56                   0.00             4          0.58
+LogCookStats: Display: NavCollision                                    1.27                   0.00             1          0.05
+LogCookStats: Display: CardRepresentation                              1.21                   0.00             0          0.03
+LogCookStats: Display: MaterialShader                                  0.88                   0.35             0          8.39
+LogCookStats: Display: AnimationSequence                               0.26                   0.00             0          2.33
+LogCookStats: Display: SkeletalMesh                                    0.18                   0.00             0         23.89
+LogCookStats: Display: BodySetup                                       0.04                   0.00             0         11.19
+LogCookStats: Display: GlobalShader                                    0.01                   0.04             0         10.93
+LogCookStats: Display: STREAMEDAUDIO                                   0.00                   0.00             0          0.05
+LogCookStats: Display: Audio                                           0.00                   0.00             0          0.04
+LogCookStats: Display: NiagaraScript                                   0.00                   0.00             0          0.07
+LogCookStats: Display: ComputeKernel                                   0.00                   0.00             0          0.00
+LogCookStats: Display:
+LogCookStats: Display: Accumulated DDC Resource Stats Per Asset Type
+LogCookStats: Display: =======================================================================================================
+LogCookStats: Display: AnimationSequence                               0.26                   0.00             0          2.33
+LogCookStats: Display: Audio                                           0.00                   0.00             0          0.04
+LogCookStats: Display: CardRepresentation                              1.21                   0.00             0          0.03
+LogCookStats: Display: DistanceField                                   1.93                   0.00             0          1.32
+LogCookStats: Display: MaterialShader                                  0.88                   0.35             0          8.39
+LogCookStats: Display: MaterialTranslation                             0.00                   0.00             0          0.00
+LogCookStats: Display: NiagaraScript                                   0.00                   0.00             0          0.07
+LogCookStats: Display: SkeletalMesh                                    0.18                   0.00             0         23.89
+LogCookStats: Display: StaticMesh                                      2.69                   0.00             0         27.38
+LogCookStats: Display: Texture                                         5.94                   0.00            61         36.06
+LogCookStats: Display: Other                                           2.88                   0.04             5         22.80
+LogPackageBuildDependencyTracker: Display: Package Accesses (124 referencing packages with a total of 645 unique accesses)
+LogConfigBuildDependencyTracker: Display: Config Accesses (201 referencing packages with a total of 748 unique accesses). 2200 unique accesses that were not associated with a package.
+LogCook: Display: ---- Finalisation: End ----
+LogCook: Display: Done!
+LogSavePackage: Display: Took 0.001421s to verify the EDL loading graph.
+LogInit: Display:
+LogInit: Display: Warning/Error Summary (Unique only)
+LogInit: Display: -----------------------------------
+LogInit: Display: LogAssetRegistryGenerator: Error: Failed to add file C:/doc/LifeDemandDeath/Saved/Cooked/Wasm/LifeDemandDeath/Content/Fab/Kawasaki_ZX10-R/Bike556k to paklist 'C:/doc/LifeDemandDeath/Saved/Cooked/Wasm/LifeDemandDeath/Metadata/ChunkManifest/pakchunk0_s13.txt'. The maximum size for a Pakfile is 10MB, but the file to add is 48MB.
+LogInit: Display: LogTexture: Warning: Texture /InterchangeAssets/Utilities/New_LUT.New_LUT exceeds maximum size of surface or package: 1906 x 596 x 1 x PF_FloatRGBA = {9087808,12114448 bytes} exceeds limit {10485760,10485760 bytes} shrinking...
+LogInit: Display: LogTexture: Warning: Texture /Engine/EngineMaterials/DefaultCalibrationGrayscale.DefaultCalibrationGrayscale exceeds maximum size of surface or package: 1920 x 1080 x 1 x PF_B8G8R8A8 = {8294400,11058620 bytes} exceeds limit {10485760,10485760 bytes} shrinking...
+LogInit: Display: LogMovieScene: Warning: Folder (Actors) in Sequence (/Game/_LifeDemandsDeath/LS_J_Narrative.LS_J_Narrative:MovieScene_0) contained a reference to an Object Binding (5B5D89EE4E8685D2B7BEC390CE901B55) that no longer exists in the sequence, removing.
+LogInit: Display: LogCook: Warning: Failed to save chunk manifest
+LogInit: Display:
+LogInit: Display: Failure - 1 error(s), 17 warning(s)
+LogInit: Display:
+
+Execution of commandlet took:  1m 22s (82.30 seconds), PeakPhysMemoryMB=3825 MB, PeakVirtMemoryMB=3857 MB
+LogToolsetRegistry: Display: Unregistering Toolset SkeletalMeshEditor.SkeletalMeshEditorSubsystem
+LogToolsetRegistry: Display: Unregistering Toolset SkeletalMeshModelingTools.SkeletalMeshConversionSubsystem
+LogToolsetRegistry: Display: Unregistering Toolset DataflowEditor.DataflowScriptingSubsystem
+LogToolsetRegistry: Display: Unregistering Toolset ToolsetRegistry.AgentSkillToolset
+LogToolsetRegistry: Display: Unregistering Toolset AIAssistantEditor.AIAssistantToolset
+LogToolsetRegistry: Display: Unregistering Toolset OptimusScripting.DeformerGraphScriptingSubsystem
+LogToolsetRegistry: Display: Unregistering Toolset Engine.ConsoleSubsystem
+LogToolsetRegistry: Display: Unregistering Toolset Engine.LogSubsystem
+LogToolsetRegistry: Display: Unregistering Toolset PCGEditor.PCGEditorSubsystem
+LogAssetRegistry: Display: CleanupOrphanedCacheFiles (PostWrite): 1 .ref files found, 1 referenced binaries
+LogAssetRegistry: Display: CleanupOrphanedCacheFiles: 1 total binaries, 1 referenced (kept), 0 old-style pre-migration (kept), 0 orphans deleted, 0 orphans locked (kept)
+LogStreaming: Display: ============ Loader Stats ============
+LogStreaming: Display: Unique Partial Flushes: 0
+LogStreaming: Display: ============ Loader Stats End ============
+LogShaderCompilers: Display: Exiting ShaderCompilingThread
+Took 172.38s to run UnrealEditor-Cmd.exe, ExitCode=1
+Cook failed.
+(see C:\Users\gbr\AppData\Roaming\Unreal Engine\AutomationTool\Logs\C+UE_5.9\Log.txt for full exception trace)
+AutomationTool executed for 0h 5m 35s
+AutomationTool exiting with ExitCode=25 (Error_UnknownCookFailure)
+BUILD FAILED

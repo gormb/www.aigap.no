@@ -1,0 +1,98 @@
+AUDIT2: TEXREF iz_49_clean_lowpoly_texture_0 -> ['/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Materials/Standardmaterial']
+AUDIT2: TEXREF iz_49_clean_lowpoly_texture_1 -> ['/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Materials/Standardmaterial']
+AUDIT2: TEXREF iz_49_clean_lowpoly_texture_10 -> ['/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Materials/Standardmaterial_2']
+AUDIT2: TEXREF iz_49_clean_lowpoly_texture_11 -> ['/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Materials/Standardmaterial_3']
+AUDIT2: TEXREF iz_49_clean_lowpoly_texture_12 -> ['/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Materials/Standardmaterial_3']
+AUDIT2: TEXREF iz_49_clean_lowpoly_texture_13 -> ['/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Materials/Standardmaterial_3']
+AUDIT2: TEXREF iz_49_clean_lowpoly_texture_14 -> ['/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Materials/Standardmaterial_4']
+AUDIT2: TEXREF iz_49_clean_lowpoly_texture_15 -> ['/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Materials/Standardmaterial_4']
+AUDIT2: TEXREF iz_49_clean_lowpoly_texture_16 -> ['/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Materials/Standardmaterial_4']
+AUDIT2: TEXREF iz_49_clean_lowpoly_texture_2 -> ['/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Materials/Standardmaterial']
+AUDIT2: TEXREF iz_49_clean_lowpoly_texture_3 -> ['/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Materials/Standardmaterial_0']
+AUDIT2: TEXREF iz_49_clean_lowpoly_texture_4 -> ['/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Materials/Standardmaterial_0']
+AUDIT2: TEXREF iz_49_clean_lowpoly_texture_5 -> ['/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Materials/Standardmaterial_0']
+AUDIT2: TEXREF iz_49_clean_lowpoly_texture_6 -> ['/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Materials/Standardmaterial_1']
+AUDIT2: TEXREF iz_49_clean_lowpoly_texture_7 -> ['/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Materials/Standardmaterial_1']
+AUDIT2: TEXREF iz_49_clean_lowpoly_texture_8 -> ['/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Materials/Standardmaterial_1']
+AUDIT2: TEXREF iz_49_clean_lowpoly_texture_9 -> ['/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Materials/Standardmaterial_2']
+AUDIT2: MI LP_Pvd__0
+AUDIT2: MI LP_Pvd__0 get_used_textures=ERR(MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetUsedTextures' on 'Default__M)
+AUDIT2: MI LP_Pvd__0 has get_texture_parameter_names=True
+AUDIT2: MI LP_Pvd__0 has get_material_instance_texture_parameter_value=True
+AUDIT2: MI LP_Pvd__0 has get_vector_parameter_names=True
+AUDIT2: MI LP_Pvd__0 has get_scalar_parameter_names=True
+AUDIT2: MI LP_Pvd__0 texture_parameter_values=[]
+AUDIT2: MI LP_Pvd__0 parent=/InterchangeAssets/gltf/MaterialInstances/MI_Default_Opaque_DS.MI_Default_Opaque_DS
+AUDIT2: MI Standardmaterial
+AUDIT2: MI Standardmaterial get_used_textures=ERR(MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetUsedTextures' on 'Default__M)
+AUDIT2: MI Standardmaterial has get_texture_parameter_names=True
+AUDIT2: MI Standardmaterial has get_material_instance_texture_parameter_value=True
+AUDIT2: MI Standardmaterial has get_vector_parameter_names=True
+AUDIT2: MI Standardmaterial has get_scalar_parameter_names=True
+AUDIT2: MI Standardmaterial texture_parameter_values=[{parameter_info: {name: "NormalTexture", association: GlobalParameter, index: -1}, parameter_value: "/Script/Engine.Texture2D'/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_2.iz_49_clean_lowpoly_texture_2'"}, {parameter_info: {name: "OcclusionTexture", association: GlobalParameter, index: -1}, parameter_value: "/Script/Engine.Texture2D'/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_1.iz_49_clean_lowpoly_texture_1'"}, {parameter_info: {name: "BaseColorTexture", association: GlobalParameter, index: -1}, parameter_value: "/Script/Engine.Texture2D'/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_0.iz_49_clean_lowpoly_texture_0'"}, {parameter_info: {name: "MetallicRoughnessTexture", association: GlobalParameter, index: -1}, parameter_value: "/Script/Engine.Texture2D'/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_1.iz_49_clean_lowpoly_texture_1'"}]
+AUDIT2: MI Standardmaterial parent=/InterchangeAssets/gltf/MaterialInstances/MI_Default_Opaque_DS.MI_Default_Opaque_DS
+AUDIT2: MI Standardmaterial_0
+AUDIT2: MI Standardmaterial_0 get_used_textures=ERR(MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetUsedTextures' on 'Default__M)
+AUDIT2: MI Standardmaterial_0 has get_texture_parameter_names=True
+AUDIT2: MI Standardmaterial_0 has get_material_instance_texture_parameter_value=True
+AUDIT2: MI Standardmaterial_0 has get_vector_parameter_names=True
+AUDIT2: MI Standardmaterial_0 has get_scalar_parameter_names=True
+AUDIT2: MI Standardmaterial_0 texture_parameter_values=[{parameter_info: {name: "NormalTexture", association: GlobalParameter, index: -1}, parameter_value: "/Script/Engine.Texture2D'/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_5.iz_49_clean_lowpoly_texture_5'"}, {parameter_info: {name: "OcclusionTexture", association: GlobalParameter, index: -1}, parameter_value: "/Script/Engine.Texture2D'/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_4.iz_49_clean_lowpoly_texture_4'"}, {parameter_info: {name: "BaseColorTexture", association: GlobalParameter, index: -1}, parameter_value: "/Script/Engine.Texture2D'/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_3.iz_49_clean_lowpoly_texture_3'"}, {parameter_info: {name: "MetallicRoughnessTexture", association: GlobalParameter, index: -1}, parameter_value: "/Script/Engine.Texture2D'/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_4.iz_49_clean_lowpoly_texture_4'"}]
+AUDIT2: MI Standardmaterial_0 parent=/InterchangeAssets/gltf/MaterialInstances/MI_Default_Opaque_DS.MI_Default_Opaque_DS
+AUDIT2: MI Standardmaterial_1
+AUDIT2: MI Standardmaterial_1 get_used_textures=ERR(MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetUsedTextures' on 'Default__M)
+AUDIT2: MI Standardmaterial_1 has get_texture_parameter_names=True
+AUDIT2: MI Standardmaterial_1 has get_material_instance_texture_parameter_value=True
+AUDIT2: MI Standardmaterial_1 has get_vector_parameter_names=True
+AUDIT2: MI Standardmaterial_1 has get_scalar_parameter_names=True
+AUDIT2: MI Standardmaterial_1 texture_parameter_values=[{parameter_info: {name: "NormalTexture", association: GlobalParameter, index: -1}, parameter_value: "/Script/Engine.Texture2D'/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_8.iz_49_clean_lowpoly_texture_8'"}, {parameter_info: {name: "OcclusionTexture", association: GlobalParameter, index: -1}, parameter_value: "/Script/Engine.Texture2D'/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_7.iz_49_clean_lowpoly_texture_7'"}, {parameter_info: {name: "BaseColorTexture", association: GlobalParameter, index: -1}, parameter_value: "/Script/Engine.Texture2D'/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_6.iz_49_clean_lowpoly_texture_6'"}, {parameter_info: {name: "MetallicRoughnessTexture", association: GlobalParameter, index: -1}, parameter_value: "/Script/Engine.Texture2D'/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_7.iz_49_clean_lowpoly_texture_7'"}]
+AUDIT2: MI Standardmaterial_1 parent=/InterchangeAssets/gltf/MaterialInstances/MI_Default_Opaque_DS.MI_Default_Opaque_DS
+AUDIT2: MI Standardmaterial_2
+AUDIT2: MI Standardmaterial_2 get_used_textures=ERR(MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetUsedTextures' on 'Default__M)
+AUDIT2: MI Standardmaterial_2 has get_texture_parameter_names=True
+AUDIT2: MI Standardmaterial_2 has get_material_instance_texture_parameter_value=True
+AUDIT2: MI Standardmaterial_2 has get_vector_parameter_names=True
+AUDIT2: MI Standardmaterial_2 has get_scalar_parameter_names=True
+AUDIT2: MI Standardmaterial_2 texture_parameter_values=[{parameter_info: {name: "NormalTexture", association: GlobalParameter, index: -1}, parameter_value: "/Script/Engine.Texture2D'/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_10.iz_49_clean_lowpoly_texture_10'"}, {parameter_info: {name: "OcclusionTexture", association: GlobalParameter, index: -1}, parameter_value: "/Script/Engine.Texture2D'/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_9.iz_49_clean_lowpoly_texture_9'"}, {parameter_info: {name: "MetallicRoughnessTexture", association: GlobalParameter, index: -1}, parameter_value: "/Script/Engine.Texture2D'/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_9.iz_49_clean_lowpoly_texture_9'"}]
+AUDIT2: MI Standardmaterial_2 parent=/InterchangeAssets/gltf/MaterialInstances/MI_Default_Blend_DS.MI_Default_Blend_DS
+AUDIT2: MI Standardmaterial_3
+AUDIT2: MI Standardmaterial_3 get_used_textures=ERR(MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetUsedTextures' on 'Default__M)
+AUDIT2: MI Standardmaterial_3 has get_texture_parameter_names=True
+AUDIT2: MI Standardmaterial_3 has get_material_instance_texture_parameter_value=True
+AUDIT2: MI Standardmaterial_3 has get_vector_parameter_names=True
+AUDIT2: MI Standardmaterial_3 has get_scalar_parameter_names=True
+AUDIT2: MI Standardmaterial_3 texture_parameter_values=[{parameter_info: {name: "NormalTexture", association: GlobalParameter, index: -1}, parameter_value: "/Script/Engine.Texture2D'/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_13.iz_49_clean_lowpoly_texture_13'"}, {parameter_info: {name: "OcclusionTexture", association: GlobalParameter, index: -1}, parameter_value: "/Script/Engine.Texture2D'/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_12.iz_49_clean_lowpoly_texture_12'"}, {parameter_info: {name: "BaseColorTexture", association: GlobalParameter, index: -1}, parameter_value: "/Script/Engine.Texture2D'/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_11.iz_49_clean_lowpoly_texture_11'"}, {parameter_info: {name: "MetallicRoughnessTexture", association: GlobalParameter, index: -1}, parameter_value: "/Script/Engine.Texture2D'/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_12.iz_49_clean_lowpoly_texture_12'"}]
+AUDIT2: MI Standardmaterial_3 parent=/InterchangeAssets/gltf/MaterialInstances/MI_Default_Opaque_DS.MI_Default_Opaque_DS
+AUDIT2: MI Standardmaterial_4
+AUDIT2: MI Standardmaterial_4 get_used_textures=ERR(MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetUsedTextures' on 'Default__M)
+AUDIT2: MI Standardmaterial_4 has get_texture_parameter_names=True
+AUDIT2: MI Standardmaterial_4 has get_material_instance_texture_parameter_value=True
+AUDIT2: MI Standardmaterial_4 has get_vector_parameter_names=True
+AUDIT2: MI Standardmaterial_4 has get_scalar_parameter_names=True
+AUDIT2: MI Standardmaterial_4 texture_parameter_values=[{parameter_info: {name: "NormalTexture", association: GlobalParameter, index: -1}, parameter_value: "/Script/Engine.Texture2D'/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_16.iz_49_clean_lowpoly_texture_16'"}, {parameter_info: {name: "OcclusionTexture", association: GlobalParameter, index: -1}, parameter_value: "/Script/Engine.Texture2D'/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_15.iz_49_clean_lowpoly_texture_15'"}, {parameter_info: {name: "BaseColorTexture", association: GlobalParameter, index: -1}, parameter_value: "/Script/Engine.Texture2D'/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_14.iz_49_clean_lowpoly_texture_14'"}, {parameter_info: {name: "MetallicRoughnessTexture", association: GlobalParameter, index: -1}, parameter_value: "/Script/Engine.Texture2D'/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_15.iz_49_clean_lowpoly_texture_15'"}]
+AUDIT2: MI Standardmaterial_4 parent=/InterchangeAssets/gltf/MaterialInstances/MI_Default_Opaque_DS.MI_Default_Opaque_DS
+AUDIT2: MI Swheel
+AUDIT2: MI Swheel get_used_textures=ERR(MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetUsedTextures' on 'Default__M)
+AUDIT2: MI Swheel has get_texture_parameter_names=True
+AUDIT2: MI Swheel has get_material_instance_texture_parameter_value=True
+AUDIT2: MI Swheel has get_vector_parameter_names=True
+AUDIT2: MI Swheel has get_scalar_parameter_names=True
+AUDIT2: MI Swheel texture_parameter_values=[]
+AUDIT2: MI Swheel parent=/InterchangeAssets/gltf/MaterialInstances/MI_Default_Blend_DS.MI_Default_Blend_DS
+AUDIT2: MESH attr hits: add_material, get_bounds, get_material, get_material_index, get_min_lod_for_quality_levels, get_minimum_lod_for_platform, get_minimum_lod_for_platforms, get_minimum_lod_for_quality_level, get_minimum_lod_for_quality_levels, get_num_lods, get_num_nanite_triangles, get_num_sections, get_num_triangles, is_lod_screen_size_auto_computed, lod_for_collision, set_material, set_min_lod_for_quality_levels, set_minimum_lod_for_platform, set_minimum_lod_for_platforms, static_materials
+AUDIT2: MESH get_num_sections(0)=8
+AUDIT2: MESH get_num_uv_channels -> 'StaticMesh' object has no attribute 'get_num_uv_channels'
+AUDIT2: MESH get_lod_screen_size -> 'StaticMesh' object has no attribute 'get_lod_screen_size'
+AUDIT2: MESH get_bounds=<Struct 'BoxSphereBounds' (0x000002962C4943C0) {origin: {x: -42.162575, y: 33.676613, z: 61.161036}, box_extent: {x: 88.714561, y: 123.087334, z: 60.912191}, sphere_radius: 132.478196}>
+AUDIT2: MESH has_vertex_colors=False
+AUDIT2: MESH num_uv_channels lib=0
+AUDIT2: MESH lod_material_slot[0]=None
+AUDIT2: MESH lod_material_slot[1]=None
+AUDIT2: MESH lod_material_slot[2]=None
+AUDIT2: MESH lod_material_slot[3]=None
+AUDIT2: MESH lod_material_slot[4]=None
+AUDIT2: MESH lod_material_slot[5]=None
+AUDIT2: MESH lod_material_slot[6]=None
+AUDIT2: MESH lod_material_slot[7]=None
+AUDIT2: MESH collision_complexity=None
+AUDIT2: AUDIT2 DONE

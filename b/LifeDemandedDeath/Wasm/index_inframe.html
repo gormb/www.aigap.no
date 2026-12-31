@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LDD</title>
+<script>
+// Hosted in an iframe (index_useframe.html): forward this page's console lines and errors to the host's log window
+if (window.parent !== window) (() => {
+  const send = (level, args) => {
+    let text;
+    try {
+      text = args.map((a) => typeof a === 'string' ? a : a instanceof Error ? (a.stack || a.message) : (() => { try { return JSON.stringify(a); } catch (e) { return String(a); } })()).join(' ');
+    } catch (e) { text = String(args); }
+    try { parent.postMessage({ lddLog: 1, level, text: text.slice(0, 4000) }, '*'); } catch (e) {}
+  };
+  for (const k of ['log', 'info', 'warn', 'error', 'debug']) {
+    const orig = console[k].bind(console);
+    console[k] = (...args) => { send(k, args); orig(...args); };
+  }
+  addEventListener('error', (e) => send('error', ['window error: ' + (e.message || e.type) + (e.filename ? ' (' + e.filename + ':' + e.lineno + ')' : '')]));
+  addEventListener('unhandledrejection', (e) => send('error', ['unhandled rejection: ' + ((e.reason && (e.reason.message || e.reason)) || e.reason)]));
+})();
+</script>
+<script>
+// Cross-origin isolation (sw.js?isolate=1 adds the COOP/COEP headers): at most 3 reload retries, each after a 30 s countdown
+// that the player can cancel (the countdown UI is the script at the end of the body); a load that is isolated clears the count
+(() => {
+  window.ueInframeRetry = null;
+  if (window.crossOriginIsolated) { try { sessionStorage.removeItem('ue.inframe.retries'); } catch (e) {} return; }
+  if (!('serviceWorker' in navigator) || location.protocol === 'file:') return;
+  const MAX = 3, DELAY = 30000, KEY = 'ue.inframe.retries';
+  let retries = 0;
+  try { retries = Number(sessionStorage.getItem(KEY)) || 0; } catch (e) { return; }
+  // wasm-loader.js's own one-shot isolation reload stays off: this script owns the retries and their countdown
+  try { sessionStorage.setItem('ue.isolation.reload', '1'); } catch (e) {}
+  if (retries >= MAX) { console.log('PAGE ISOLATION retries exhausted (' + retries + '/' + MAX + ')'); return; }
+  const state = window.ueInframeRetry = { retries, max: MAX, delay: DELAY, worker: false, registered: false, active: true };
+  (async () => {
+    try {
+      const here = location.origin + new URL('./', location.href).pathname;
+      for (const r of await navigator.serviceWorker.getRegistrations()) if (r.scope === here) await r.unregister();
+      const reg = await navigator.serviceWorker.register('sw.js?isolate=1');
+      await new Promise((ok) => {
+        const isolating = () => !!reg.active && reg.active.state === 'activated' && /isolate=1/.test(reg.active.scriptURL);
+        if (isolating()) { ok(); return; }
+        const t = setInterval(() => { if (isolating()) { clearInterval(t); ok(); } }, 50);
+        setTimeout(() => { clearInterval(t); ok(); }, 10000);
+      });
+      state.worker = !!(reg.active && reg.active.state === 'activated' && /isolate=1/.test(reg.active.scriptURL));
+    } catch (e) { state.worker = false; }
+    state.registered = true;
+    console.log('PAGE ISOLATION worker ' + (state.worker ? 'ready' : 'not active') + ', retry ' + (retries + 1) + '/' + MAX);
+  })();
+})();
+</script>
+<meta name="ue-project" content="LifeDemandDeath">
+<meta name="ue-threads-android" content="single">
+<meta name="ue-threads-desktop" content="single">
+<meta name="ue-min-cpus" content="0">
+<meta name="ue-min-memory-gb" content="0">
+<meta name="ue-mobile" content="allow">
+<meta name="ue-sw-isolation" content="1">
+<meta name="ue-texture-sets" content="bc=texture-compression-bc;astc=texture-compression-astc">
+<meta name="ue-audio-thread" content="1">
+<meta name="ue-audio-thread-ios26" content="0">
+<meta name="ue-memory64" content="lowered">
+<style>
+html,body{margin:0;height:100%;background:transparent;overflow:hidden}
+#canvas{display:block;width:100%;height:100%;outline:none;touch-action:none}
+#cover{position:absolute;inset:0;background:transparent;color:#222;font:600 13px system-ui,sans-serif}
+#loader{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:72%}
+#progressbar{position:relative;height:24px;border:1px solid #bbb;border-radius:99px;background:#f3f3f3;overflow:hidden}
+#bar{position:absolute;left:0;top:0;bottom:0;width:0;background:#a8d5ff}
+#progress-text{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:0 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* the error card is one ⚠ symbol (its <details> summary); click it to open the message and the buttons (details open on click) */
+#error{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);max-width:calc(100% - 16px);max-height:calc(100% - 16px);overflow:auto;text-align:center;color:#222;font:500 14px system-ui,sans-serif}
+#error summary{list-style:none;cursor:pointer;display:inline-block;padding:2px 6px;border-radius:8px;font-size:28px;line-height:1;-webkit-user-select:none;user-select:none}
+#error summary::-webkit-details-marker{display:none}
+#error summary:hover{background:#00000014}
+#error summary:focus-visible{outline:2px solid #06c;outline-offset:2px}
+#error-body{margin-top:6px;padding:8px 12px;background:#ffffffe0;border:1px solid #bbb;border-radius:8px;max-width:520px;text-align:center}
+#error-title{display:block;font-size:15px;line-height:1.35}
+#error-text{white-space:pre-wrap;word-break:break-word;text-align:left;font:12px/1.45 ui-monospace,monospace;color:#555;margin:.6em 0;max-height:30vh;overflow:auto}
+#error-text:empty{display:none}
+#error button{font:inherit;padding:6px 14px;margin:3px;border:1px solid #bbb;border-radius:6px;background:#f5f5f5;color:#222;cursor:pointer}
+#error a{display:inline-block;padding:6px 14px;margin:3px;color:#06c}
+/* while the error card is up (and no retry countdown runs) the loader is gone: the ⚠ stands alone */
+body.failed:not(.retrying) #loader{display:none}
+#retry{position:absolute;left:50%;top:calc(50% + 28px);transform:translateX(-50%);display:flex;align-items:center;gap:10px;color:#222;font:600 13px system-ui,sans-serif;white-space:nowrap}
+#retry[hidden]{display:none}
+#retry button{font:inherit;padding:3px 12px;border:1px solid #bbb;border-radius:6px;background:#f5f5f5;color:#222;cursor:pointer}
+/* while a retry countdown runs, the engine's "can't run on this site" card stays out of the way (it shows if the retry is cancelled) */
+body.retrying #error{display:none!important}
+</style>
+</head>
+<body>
+<canvas id="canvas" tabindex="0"></canvas>
+<div id="cover">
+<div id="loader">
+<div id="progressbar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Loading"><div id="bar"></div><div id="progress-text" role="status" aria-live="polite">0%</div></div>
+</div>
+<div id="retry" hidden><span id="retry-text"></span><button id="retry-cancel" type="button">Cancel</button></div>
+<div id="error" role="alert" hidden>
+<details id="error-details">
+<summary><span id="error-symbol" role="img" aria-label="Error">⚠</span></summary>
+<div id="error-body">
+<strong id="error-title"></strong>
+<pre id="error-text"></pre>
+<div><button id="reload" type="button">↻</button><button id="log" type="button" hidden>⬇</button><button id="report" type="button" hidden>✉</button></div>
+<div id="error-fix" hidden><button id="error-copy" type="button">🔗</button><a id="error-get" href="https://www.google.com/chrome/" target="_blank" rel="noopener">🌐</a></div>
+</div>
+</details>
+</div>
+</div>
+<div hidden><ol id="steps"></ol><div id="art"></div><span id="hint"><span id="hint-keys"></span><span id="hint-sound"></span></span><div id="ended"></div><div id="status"></div><div id="notice"></div><div id="again"></div><div id="compat-json"></div><button id="compat-copy" type="button"></button></div>
+<script>
+const $ = (id) => document.getElementById(id);
+const T = (text) => text;
+const query = new URLSearchParams(location.search);
+const pageMeta = (name, fallback = '') => { const m = document.querySelector('meta[name="' + name + '"]'); return m ? m.content : fallback; };
+const ueDiagnostics = pageMeta('ue-query-args', 'safe') === 'all' || window.__ueHarnessRun === true;
+const ueHarnessRun = query.get('harness') === '1' && ueDiagnostics;
+const megabytes = (n) => (n / 1e6).toFixed(1);
+for (const type of ['gesturestart', 'gesturechange', 'gestureend']) document.addEventListener(type, (e) => e.preventDefault(), { passive: false });
+</script>
+<script src="wasm-profile.js"></script>
+<script src="wasm-harness.js"></script>
+<script src="wasm-gate.js"></script>
+<script src="wasm-compat.js"></script>
+<script src="wasm-prewarm.js"></script>
+<script src="wasm-play.js"></script>
+<script src="wasm-gzshim.js"></script>
+<script src="wasm-loader.js"></script>
+<script>
+(() => {
+  // ?id=od (the id of a subchapter's https://aigap.no/m<id> link) -> level LVL_ride and PlayerStart PS_od; ?level= and ?ps=/?playerpos= override
+  // no id and no ?ps=/?playerpos= -> the level's default PlayerStart PS_
+  const id = query.get('id') || '';
+  const level = query.get('level') || 'LVL_ride';
+  const ps = query.get('ps') || query.get('playerpos') || 'PS_' + id;
+  const map = (level[0] === '/' ? level : '/Game/_LifeDemandsDeath/Maps/' + level) + (ps ? '#' + encodeURIComponent(ps) : '');
+  window.ueId = id; window.ueLevel = level; window.uePlayerStart = ps;
+  window.ueExtraArgs = [map, '-LddLevel=' + level].concat(ps ? ['-LddPlayerStart=' + ps] : []);
+
+  const canvas = $('canvas');
+  const lock = () => {
+    if (!(window.Module && Module.ueWebPage && Module.ueWebPage.wanted) || document.pointerLockElement || !canvas.requestPointerLock) return;
+    try { const p = canvas.requestPointerLock({ unadjustedMovement: true }); if (p && p.catch) p.catch(() => { try { const q = canvas.requestPointerLock(); if (q && q.catch) q.catch(() => {}); } catch (e) {} }); } catch (e) {}
+  };
+  const install = () => { if (window.Module && !Module.ueWebPage) Module.ueWebPage = { lock, wanted: !!Module.ueWebPageWanted }; };
+  document.addEventListener('click', install, true);
+  canvas.addEventListener('mousedown', () => { install(); if ($('cover').hidden) window.Module && Module.ueWebPage && Module.ueWebPage.lock(); });
+
+  // drawing buffer sized from the CSS box (whatever its aspect) until the engine takes over (it resizes the canvas itself from then on)
+  let timer;
+  const dpr = () => {
+    const dev = window.devicePixelRatio || 1, scene = Math.min(dev, Number(pageMeta('ue-max-dpr')) || 1);
+    const t = Number(pageMeta('ue-touch-dpr')) || 2;
+    return navigator.maxTouchPoints > 0 && matchMedia('(pointer: coarse)').matches && t > 1 ? Math.min(dev, Math.max(scene, t)) : scene;
+  };
+  const size = () => {
+    if (window.Module) return;
+    const r = canvas.getBoundingClientRect(), s = dpr();
+    const w = Math.max(1, Math.round(r.width * s)), h = Math.max(1, Math.round(r.height * s));
+    if (canvas.width !== w) canvas.width = w;
+    if (canvas.height !== h) canvas.height = h;
+  };
+  size();
+  addEventListener('resize', () => { clearTimeout(timer); timer = setTimeout(size, 150); });
+
+  // symbols instead of words: the bar shows the percentage; the error card is one ⚠ symbol whose details open on click
+  // (the engine writes the headline into #error-title and the reason into #error-text, both inside the closed details)
+  const pt = $('progress-text'), bar = $('bar');
+  const pct = () => { const s = Math.round(parseFloat(bar.style.width) || 0) + '%'; if (pt.textContent !== s) pt.textContent = s; };
+  new MutationObserver(() => { if (!/^\d+%$/.test(pt.textContent)) pct(); }).observe(pt, { childList: true, characterData: true, subtree: true });
+  new MutationObserver(pct).observe(bar, { attributes: true, attributeFilter: ['style'] });
+  pct();
+  // the engine shows the error card by setting #error's inline display to block: the loader goes away then (the ⚠ stands alone)
+  const err = $('error');
+  const syncFailed = () => document.body.classList.toggle('failed', err.style.display === 'block');
+  new MutationObserver(syncFailed).observe(err, { attributes: true, attributeFilter: ['style'] });
+  syncFailed();
+})();
+</script>
+<script>
+// The isolation retry countdown (window.ueInframeRetry, set by the head script): the bar drains as the 30 s run out; the
+// retry reloads once they do, unless Cancel was clicked or the isolating worker never became active
+(() => {
+  const s = window.ueInframeRetry;
+  if (!s || !s.active) return;
+  const box = $('retry'), txt = $('retry-text'), cancelBtn = $('retry-cancel'), bar = $('bar');
+  let timer = 0;
+  const stop = () => { clearInterval(timer); box.hidden = true; document.body.classList.remove('retrying'); };
+  const start = Date.now();
+  const tick = () => {
+    const left = s.delay - (Date.now() - start);
+    if (left <= 0) {
+      if (!s.registered || !s.worker) { stop(); console.log('PAGE ISOLATION no retry: isolating worker not active'); return; }
+      clearInterval(timer);
+      try { sessionStorage.setItem('ue.inframe.retries', String(s.retries + 1)); } catch (e) {}
+      console.log('PAGE ISOLATION reload, retry ' + (s.retries + 1) + '/' + s.max);
+      location.reload();
+      return;
+    }
+    txt.textContent = 'Retry ' + (s.retries + 1) + '/' + s.max + ' in ' + Math.ceil(left / 1000) + ' s';
+    bar.style.width = (left / s.delay * 100).toFixed(1) + '%';
+  };
+  cancelBtn.addEventListener('click', () => { stop(); console.log('PAGE ISOLATION retry cancelled'); });
+  document.body.classList.add('retrying');
+  box.hidden = false;
+  tick();
+  timer = setInterval(tick, 100);
+})();
+</script>
+</body>
+</html>

@@ -78,9 +78,10 @@ for (const type of ['gesturestart', 'gesturechange', 'gestureend']) document.add
 <script>
 (() => {
   // ?id=od (the id of a subchapter's https://aigap.no/m<id> link) -> level LVL_ride and PlayerStart PS_od; ?level= and ?ps=/?playerpos= override
+  // no id and no ?ps=/?playerpos= -> the level's default PlayerStart PS_
   const id = query.get('id') || '';
   const level = query.get('level') || 'LVL_ride';
-  const ps = query.get('ps') || query.get('playerpos') || (id ? 'PS_' + id : '');
+  const ps = query.get('ps') || query.get('playerpos') || 'PS_' + id;
   const map = (level[0] === '/' ? level : '/Game/_LifeDemandsDeath/Maps/' + level) + (ps ? '#' + encodeURIComponent(ps) : '');
   window.ueId = id; window.ueLevel = level; window.uePlayerStart = ps;
   window.ueExtraArgs = [map, '-LddLevel=' + level].concat(ps ? ['-LddPlayerStart=' + ps] : []);

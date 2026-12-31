@@ -1,0 +1,25 @@
+﻿ GeometryScript symbols: 281
+ SYM GeometryScriptClusterSimplifyEdgeConstraintOptions
+ SYM GeometryScriptClusterSimplifyMeshOptions
+ SYM GeometryScriptCopyMeshFromAssetOptions
+ SYM GeometryScriptCopyMeshFromComponentOptions
+ SYM GeometryScriptCopyMeshToAssetOptions
+ SYM GeometryScriptCreateNewStaticMeshAssetOptions
+ SYM GeometryScriptPlanarSimplifyOptions
+ SYM GeometryScriptPolygroupSimplifyOptions
+ SYM GeometryScriptSetStaticMeshCollisionOptions
+ SYM GeometryScriptSimplifyMeshOptions
+ MISSING GeometryScriptLibrary_MeshSimplifyFunctions
+ MISSING GeometryScriptLibrary_StaticMeshFunctions
+ MISSING GeometryScriptLibrary_CreateNewAssetFunctions
+ === OPTIONS GeometryScriptSimplifyMeshOptions ===
+   allow_seam_collapse, allow_seam_smoothing, allow_seam_splits, assign, auto_compact, color_attribute_weight, copy, edge_length_weight_map, export_text, geometric_tolerance_weight_map, import_text, method, normal_attribute_weight, preserve_vertex_positions, quadric_error_weight_map, quadric_variant, regularize_weight, retain_quadric_memory, scale_correction, set_editor_properties, static_struct, tangent_attribute_weight, tex_coord_attribute_weight, to_dict, to_tuple
+ === OPTIONS GeometryScriptCopyMeshFromAssetOptions ===
+   apply_build_settings, assign, copy, export_text, ignore_remove_degenerates, import_text, request_tangents, set_editor_properties, static_struct, to_dict, to_tuple, use_build_scale
+ === OPTIONS GeometryScriptCopyMeshToAssetOptions ===
+   apply_nanite_settings, assign, bone_hierarchy_mismatch_handling, clean_assigned_materials, copy, defer_mesh_post_edit_change, emit_transaction, enable_recompute_normals, enable_recompute_tangents, enable_remove_degenerates, export_text, generate_lightmap_u_vs, import_text, nanite_settings, new_material_slot_names, new_material_usage, new_materials, new_nanite_settings, remap_bone_indices_to_match_asset, replace_materials, set_editor_properties, static_struct, to_dict, to_tuple, use_build_scale, use_original_vertex_order
+ === OPTIONS GeometryScriptMeshWriteLOD ===
+   assign, copy, export_text, import_text, lod_index, set_editor_properties, static_struct, to_dict, to_tuple, write_hi_res_source
+ === OPTIONS GeometryScriptMeshReadLOD ===
+   assign, copy, export_text, import_text, lod_index, lod_type, set_editor_properties, static_struct, to_dict, to_tuple
+ INTROSPECT2 DONE
