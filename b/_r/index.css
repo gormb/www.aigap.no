@@ -34,9 +34,9 @@ button { font-size:var(--fsMenu); padding:var(--padMenu);}
 #_dPlay{position:absolute;inset:0;z-index:3;pointer-events:none;
     a.play,a.vplay,a.xplay{position:absolute;top:var(--top,0%);pointer-events:auto;display:block;
         line-height:1;text-decoration:none;filter:grayscale(1);cursor:pointer;transform:translateY(-50%)}
-    a.play,a.xplay{left:5.8vw;font-size:2.6vw;color:#555;
+    a.play,a.xplay{left:5.8vw;font-size:4vw;color:#555;font-weight:bold;
         &.right{left:auto;right:5.8vw}}
-    a.vplay{left:calc(var(--vx,45%) + .15em);top:calc(var(--top,0%) + .06em);font-size:5.4vw;z-index:1}
+    a.vplay{left:calc(var(--vx,45%) + .15em);top:calc(var(--top,0%) + .06em);font-size:7.8vw;z-index:1}
     a.xplay{z-index:1}
     a.vplay.recordable{color:#d00;filter:none}
     a.vplay.recording{animation:recblink .8s steps(2,end) infinite}
