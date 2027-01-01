@@ -266,7 +266,11 @@ const music={
             return;
         }
         let stream;
+        const session=navigator.audioSession, prevSession=session?session.type:null; // iOS WebKit: a playback audio session blocks mic capture
+        const restoreSession=()=>{ try{ if(session&&prevSession!==null) session.type=prevSession; }catch(e){} };
         try{
+            try{ music.Stop(); }catch(e){} // release any playing audio before opening the microphone
+            try{ if(session) session.type='play-and-record'; }catch(e){}
             stream=await navigator.mediaDevices.getUserMedia({audio:true});
             const chunks=[],recorder=new MediaRecorder(stream,{mimeType:'audio/mp4'});
             music._rec={key,recorder};
@@ -275,6 +279,7 @@ const music={
             recorder.onerror=e=>{console.error('[music] recording',e.error||e);if(recorder.state!=='inactive')recorder.stop();};
             recorder.onstop=()=>{
                 stream.getTracks().forEach(t=>t.stop());
+                restoreSession();
                 document.querySelectorAll('.vplay.recording').forEach(b=>b.classList.remove('recording'));
                 music._rec=null;
                 const blob=new Blob(chunks,{type:'audio/mp4'});
@@ -294,6 +299,7 @@ const music={
             recorder.start();
         }catch(e){
             stream?.getTracks().forEach(t=>t.stop());
+            restoreSession();
             music._rec=null;
             console.error('[music] recording',e);
             const policy=document.permissionsPolicy||document.featurePolicy;
@@ -304,7 +310,8 @@ const music={
                 :denied
                     ?'Tillat mikrofontilgang for aigap.no i nettleserens nettstedinnstillinger. Hvis leseren er innebygd, åpne den direkte i nettleseren og prøv igjen.'
                     :'Kontroller at en mikrofon er tilkoblet og tilgjengelig.';
-            alert('Kunne ikke starte opptak: '+(e.message||e.name)+'\n\n'+help);
+            const audioHint=/AudioSession|audio capture/i.test(e.message||'')?'\n\nStop other audio/video that is playing (also in other tabs or apps), then try again.': '';
+            alert('Kunne ikke starte opptak: '+(e.message||e.name)+'\n\n'+help+audioHint);
         }
     }
     ,SaveAudio:async(key,blob)=>{
