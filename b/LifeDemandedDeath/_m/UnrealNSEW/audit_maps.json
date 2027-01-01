@@ -1,0 +1,5936 @@
+{
+ "LVL_ride": {
+  "map": "/Game/_LifeDemandsDeath/Maps/LVL_ride.LVL_ride",
+  "actors": [
+   {
+    "name": "WorldDataLayers",
+    "label": "WorldDataLayers",
+    "class": "WorldDataLayers",
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "bounds_origin": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "bounds_extent": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_44",
+    "label": "SM_Cube19",
+    "class": "StaticMeshActor",
+    "loc": [
+     -1800.0,
+     2000.0,
+     200.0
+    ],
+    "bounds_origin": [
+     -1000.0,
+     1950.0,
+     300.0
+    ],
+    "bounds_extent": [
+     800.0,
+     50.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F45FBD02_1695043867",
+    "label": "SM_Cube26",
+    "class": "StaticMeshActor",
+    "loc": [
+     -1802.5,
+     -1677.5,
+     200.0
+    ],
+    "bounds_origin": [
+     -1752.5,
+     -877.5,
+     300.0
+    ],
+    "bounds_extent": [
+     50.0,
+     800.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F45FBD02_1695042866",
+    "label": "SM_Cube25",
+    "class": "StaticMeshActor",
+    "loc": [
+     -1812.5,
+     402.5,
+     200.0
+    ],
+    "bounds_origin": [
+     -1762.5,
+     1202.5,
+     300.0
+    ],
+    "bounds_extent": [
+     50.0,
+     800.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "SkyLight_0",
+    "label": "SkyLight",
+    "class": "SkyLight",
+    "loc": [
+     0.0,
+     0.0,
+     600.0
+    ],
+    "bounds_origin": [
+     0.0,
+     0.0,
+     427.5
+    ],
+    "bounds_extent": [
+     256.0,
+     256.0,
+     428.5
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46ABD02_1770185862",
+    "label": "SM_Cube60",
+    "class": "StaticMeshActor",
+    "loc": [
+     -1805.0,
+     -1690.0,
+     0.0
+    ],
+    "bounds_origin": [
+     -2592.5,
+     -1590.0,
+     100.0
+    ],
+    "bounds_extent": [
+     787.5,
+     100.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "GroupActor_UAID_581122E617F46ABD02_1770162849",
+    "label": "GroupActor_UAID_581122E617F45FBD02_1585871855",
+    "class": "GroupActor",
+    "loc": [
+     -3667.5,
+     1885.0,
+     200.0
+    ],
+    "bounds_origin": [
+     -3657.5,
+     1895.0,
+     200.0
+    ],
+    "bounds_extent": [
+     1842.5,
+     105.0,
+     200.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46ABD02_1770160848",
+    "label": "SM_Cube49",
+    "class": "StaticMeshActor",
+    "loc": [
+     -3390.0,
+     2000.0,
+     0.0
+    ],
+    "bounds_origin": [
+     -2602.5,
+     1900.0,
+     100.0
+    ],
+    "bounds_extent": [
+     787.5,
+     100.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46ABD02_1770163850",
+    "label": "SM_Cube50",
+    "class": "StaticMeshActor",
+    "loc": [
+     -3420.0,
+     2000.0,
+     200.0
+    ],
+    "bounds_origin": [
+     -2620.0,
+     1950.0,
+     300.0
+    ],
+    "bounds_extent": [
+     800.0,
+     50.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46ABD02_1770164851",
+    "label": "SM_Cube51",
+    "class": "StaticMeshActor",
+    "loc": [
+     -5500.0,
+     1990.0,
+     200.0
+    ],
+    "bounds_origin": [
+     -4700.0,
+     1940.0,
+     300.0
+    ],
+    "bounds_extent": [
+     800.0,
+     50.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46ABD02_1770167852",
+    "label": "SM_Cube52",
+    "class": "StaticMeshActor",
+    "loc": [
+     -5500.0,
+     1990.0,
+     0.0
+    ],
+    "bounds_origin": [
+     -4712.5,
+     1890.0,
+     100.0
+    ],
+    "bounds_extent": [
+     787.5,
+     100.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46ABD02_1770171855",
+    "label": "SM_Cube54",
+    "class": "StaticMeshActor",
+    "loc": [
+     -5512.5,
+     392.5,
+     200.0
+    ],
+    "bounds_origin": [
+     -5462.5,
+     1192.5,
+     300.0
+    ],
+    "bounds_extent": [
+     50.0,
+     800.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "PlayerStart_UAID_581122E617F4CF2303_1111999223",
+    "label": "PS_wdoa",
+    "class": "PlayerStart",
+    "loc": [
+     2542.97,
+     -219.92,
+     273.8
+    ],
+    "bounds_origin": [
+     2542.97,
+     -275.92,
+     273.8
+    ],
+    "bounds_extent": [
+     128.0,
+     184.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Floor_UAID_581122E617F4BC2103_1399078770",
+    "label": "wod_1_Floor",
+    "class": "StaticMeshActor",
+    "loc": [
+     4740.0,
+     0.0,
+     80.0
+    ],
+    "bounds_origin": [
+     4740.0,
+     -0.0,
+     83.13
+    ],
+    "bounds_extent": [
+     2812.5,
+     2250.0,
+     3.13
+    ],
+    "tags": [],
+    "mesh": "/Engine/MapTemplates/SM_Template_Map_Floor.SM_Template_Map_Floor",
+    "mobility": "<ComponentMobility.MOVABLE: 2>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": [
+     "/Game/_LifeDemandsDeath/Materials/M_Grass005.M_Grass005"
+    ]
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46ABD02_1770175856",
+    "label": "SM_Cube55",
+    "class": "StaticMeshActor",
+    "loc": [
+     -5502.5,
+     -1687.5,
+     200.0
+    ],
+    "bounds_origin": [
+     -5452.5,
+     -887.5,
+     300.0
+    ],
+    "bounds_extent": [
+     50.0,
+     800.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46CBD02_1081455219",
+    "label": "SM_Cube64",
+    "class": "StaticMeshActor",
+    "loc": [
+     1887.5,
+     5657.5,
+     0.0
+    ],
+    "bounds_origin": [
+     1787.5,
+     4870.0,
+     100.0
+    ],
+    "bounds_extent": [
+     100.0,
+     787.5,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46ABD02_1770181860",
+    "label": "SM_Cube58",
+    "class": "StaticMeshActor",
+    "loc": [
+     -3885.0,
+     -1700.0,
+     200.0
+    ],
+    "bounds_origin": [
+     -4685.0,
+     -1650.0,
+     300.0
+    ],
+    "bounds_extent": [
+     800.0,
+     50.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "GroupActor_UAID_581122E617F46ABD02_1539645844",
+    "label": "GroupActor_UAID_581122E617F45FBD02_1595266856",
+    "class": "GroupActor",
+    "loc": [
+     -1687.5,
+     -3505.0,
+     200.0
+    ],
+    "bounds_origin": [
+     -1697.5,
+     -3515.0,
+     200.0
+    ],
+    "bounds_extent": [
+     105.0,
+     1842.5,
+     200.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46ABD02_1539642843",
+    "label": "SM_Cube45",
+    "class": "StaticMeshActor",
+    "loc": [
+     -1802.5,
+     -3247.5,
+     0.0
+    ],
+    "bounds_origin": [
+     -1702.5,
+     -2460.0,
+     100.0
+    ],
+    "bounds_extent": [
+     100.0,
+     787.5,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46ABD02_1539647845",
+    "label": "SM_Cube46",
+    "class": "StaticMeshActor",
+    "loc": [
+     -1802.5,
+     -3277.5,
+     200.0
+    ],
+    "bounds_origin": [
+     -1752.5,
+     -2477.5,
+     300.0
+    ],
+    "bounds_extent": [
+     50.0,
+     800.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46ABD02_1539650846",
+    "label": "SM_Cube47",
+    "class": "StaticMeshActor",
+    "loc": [
+     -1792.5,
+     -5357.5,
+     200.0
+    ],
+    "bounds_origin": [
+     -1742.5,
+     -4557.5,
+     300.0
+    ],
+    "bounds_extent": [
+     50.0,
+     800.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46ABD02_1539653847",
+    "label": "SM_Cube48",
+    "class": "StaticMeshActor",
+    "loc": [
+     -1792.5,
+     -5357.5,
+     0.0
+    ],
+    "bounds_origin": [
+     -1692.5,
+     -4570.0,
+     100.0
+    ],
+    "bounds_extent": [
+     100.0,
+     787.5,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F4BA2103_1630348417",
+    "label": "Debug_Plane",
+    "class": "StaticMeshActor",
+    "loc": [
+     400.0,
+     930.0,
+     350.0
+    ],
+    "bounds_origin": [
+     400.0,
+     930.0,
+     350.0
+    ],
+    "bounds_extent": [
+     205.68,
+     118.75,
+     196.88
+    ],
+    "tags": [
+     "LddDebug.Panel"
+    ],
+    "mesh": "/Engine/BasicShapes/Plane.Plane",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": [
+     "/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+    ]
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46ABD02_1539628836",
+    "label": "SM_Cube39",
+    "class": "StaticMeshActor",
+    "loc": [
+     1907.5,
+     -1672.5,
+     200.0
+    ],
+    "bounds_origin": [
+     1857.5,
+     -2472.5,
+     300.0
+    ],
+    "bounds_extent": [
+     50.0,
+     800.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "ExponentialHeightFog_0",
+    "label": "ExponentialHeightFog",
+    "class": "ExponentialHeightFog",
+    "loc": [
+     -5600.0,
+     -50.0,
+     -6850.0
+    ],
+    "bounds_origin": [
+     -5600.0,
+     -50.0,
+     -6850.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46ABD02_1770176857",
+    "label": "SM_Cube56",
+    "class": "StaticMeshActor",
+    "loc": [
+     -5502.5,
+     -1687.5,
+     0.0
+    ],
+    "bounds_origin": [
+     -5402.5,
+     -900.0,
+     100.0
+    ],
+    "bounds_extent": [
+     100.0,
+     787.5,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "TextRenderActor_UAID_581122E617F473BD02_1553172474",
+    "label": "TextRenderActor5",
+    "class": "TextRenderActor",
+    "loc": [
+     -70.0,
+     -4860.0,
+     90.0
+    ],
+    "bounds_origin": [
+     273.0,
+     -4860.0,
+     299.0
+    ],
+    "bounds_extent": [
+     471.0,
+     128.0,
+     337.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "GroupActor_UAID_581122E617F46ABD02_1770170854",
+    "label": "GroupActor_UAID_581122E617F45FBD02_1695039865",
+    "class": "GroupActor",
+    "loc": [
+     -5417.5,
+     145.0,
+     200.0
+    ],
+    "bounds_origin": [
+     -5407.5,
+     155.0,
+     200.0
+    ],
+    "bounds_extent": [
+     105.0,
+     1842.5,
+     200.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46ABD02_1770169853",
+    "label": "SM_Cube53",
+    "class": "StaticMeshActor",
+    "loc": [
+     -5512.5,
+     422.5,
+     0.0
+    ],
+    "bounds_origin": [
+     -5412.5,
+     1210.0,
+     100.0
+    ],
+    "bounds_extent": [
+     100.0,
+     787.5,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F45FBD02_1695045868",
+    "label": "SM_Cube12",
+    "class": "StaticMeshActor",
+    "loc": [
+     -1802.5,
+     -1677.5,
+     0.0
+    ],
+    "bounds_origin": [
+     -1702.5,
+     -890.0,
+     100.0
+    ],
+    "bounds_extent": [
+     100.0,
+     787.5,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_0",
+    "label": "SM_SkySphere",
+    "class": "StaticMeshActor",
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "bounds_origin": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "bounds_extent": [
+     1638400.0,
+     1638400.0,
+     1638400.0
+    ],
+    "tags": [],
+    "mesh": "/Engine/EngineSky/SM_SkySphere.SM_SkySphere",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": [
+     "/Engine/EngineSky/M_SimpleSkyDome.M_SimpleSkyDome"
+    ]
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F45FBD02_1695037864",
+    "label": "SM_Cube11",
+    "class": "StaticMeshActor",
+    "loc": [
+     -1812.5,
+     432.5,
+     0.0
+    ],
+    "bounds_origin": [
+     -1712.5,
+     1220.0,
+     100.0
+    ],
+    "bounds_extent": [
+     100.0,
+     787.5,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46ABD02_1539622833",
+    "label": "SM_Cube37",
+    "class": "StaticMeshActor",
+    "loc": [
+     1917.5,
+     -3782.5,
+     0.0
+    ],
+    "bounds_origin": [
+     1817.5,
+     -4570.0,
+     100.0
+    ],
+    "bounds_extent": [
+     100.0,
+     787.5,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "DirectionalLight_0",
+    "label": "DirectionalLight",
+    "class": "DirectionalLight",
+    "loc": [
+     -60.0,
+     -400.0,
+     240.0
+    ],
+    "bounds_origin": [
+     -12.18,
+     -458.46,
+     228.78
+    ],
+    "bounds_extent": [
+     175.82,
+     186.46,
+     139.22
+    ],
+    "tags": []
+   },
+   {
+    "name": "TextRenderActor_UAID_581122E617F46DBD02_1801469411",
+    "label": "wod_1_TextRenderActor",
+    "class": "TextRenderActor",
+    "loc": [
+     4300.0,
+     220.0,
+     40.0
+    ],
+    "bounds_origin": [
+     4300.0,
+     1678.5,
+     1419.0
+    ],
+    "bounds_extent": [
+     128.0,
+     1586.5,
+     1507.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "GroupActor_UAID_581122E617F46CBD02_1659441232",
+    "label": "GroupActor",
+    "class": "GroupActor",
+    "loc": [
+     2907.66,
+     746.32,
+     892.25
+    ],
+    "bounds_origin": [
+     1241.12,
+     736.27,
+     143.07
+    ],
+    "bounds_extent": [
+     128.0,
+     334.0,
+     181.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "TextRenderActor_UAID_581122E617F46CBD02_1435302231",
+    "label": "TextRenderActor",
+    "class": "TextRenderActor",
+    "loc": [
+     1241.12,
+     530.27,
+     90.07
+    ],
+    "bounds_origin": [
+     1241.12,
+     736.27,
+     143.07
+    ],
+    "bounds_extent": [
+     128.0,
+     334.0,
+     181.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "PlayerStart_UAID_581122E617F4022303_1721492145",
+    "label": "PS_lw",
+    "class": "PlayerStart",
+    "loc": [
+     0.0,
+     2450.0,
+     142.0
+    ],
+    "bounds_origin": [
+     0.0,
+     2511.12,
+     142.0
+    ],
+    "bounds_extent": [
+     128.0,
+     189.12,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Floor_0",
+    "label": "Floor",
+    "class": "StaticMeshActor",
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "bounds_origin": [
+     -0.0,
+     0.0,
+     -25.0
+    ],
+    "bounds_extent": [
+     7500.0,
+     6000.0,
+     25.0
+    ],
+    "tags": [],
+    "mesh": "/Engine/MapTemplates/SM_Template_Map_Floor.SM_Template_Map_Floor",
+    "mobility": "<ComponentMobility.MOVABLE: 2>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": [
+     "/Game/LevelPrototyping/Materials/MI_PrototypeGrid_Gray.MI_PrototypeGrid_Gray"
+    ]
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46CBD02_1081473227",
+    "label": "SM_Cube70",
+    "class": "StaticMeshActor",
+    "loc": [
+     280.0,
+     5670.0,
+     200.0
+    ],
+    "bounds_origin": [
+     1080.0,
+     5620.0,
+     300.0
+    ],
+    "bounds_extent": [
+     800.0,
+     50.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46CBD02_1081452217",
+    "label": "SM_Cube62",
+    "class": "StaticMeshActor",
+    "loc": [
+     1897.5,
+     3577.5,
+     200.0
+    ],
+    "bounds_origin": [
+     1847.5,
+     2777.5,
+     300.0
+    ],
+    "bounds_extent": [
+     50.0,
+     800.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "Kawasaki_ZX10R_UAID_581122E617F4942303_1921565839",
+    "label": "Kawasaki_ZX10R",
+    "class": "StaticMeshActor",
+    "loc": [
+     2381.09,
+     -489.43,
+     96.74
+    ],
+    "bounds_origin": [
+     2380.38,
+     -509.77,
+     168.0
+    ],
+    "bounds_extent": [
+     130.8,
+     108.48,
+     99.03
+    ],
+    "tags": [],
+    "mesh": "/Game/Fab/Kawasaki_ZX10-R/Bike556k.Bike556k",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": [
+     "/Game/_LifeDemandsDeath/Materials/M_Kawasaki_ZX10R_PBR.M_Kawasaki_ZX10R_PBR"
+    ]
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F45FBD02_1301580851",
+    "label": "SM_Cube21",
+    "class": "StaticMeshActor",
+    "loc": [
+     280.0,
+     2010.0,
+     200.0
+    ],
+    "bounds_origin": [
+     1080.0,
+     1960.0,
+     300.0
+    ],
+    "bounds_extent": [
+     800.0,
+     50.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46CBD02_1081448215",
+    "label": "SM_Cube61",
+    "class": "StaticMeshActor",
+    "loc": [
+     1897.5,
+     3547.5,
+     0.0
+    ],
+    "bounds_origin": [
+     1797.5,
+     2760.0,
+     100.0
+    ],
+    "bounds_extent": [
+     100.0,
+     787.5,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F45FBD02_1595264854",
+    "label": "SM_Cube7",
+    "class": "StaticMeshActor",
+    "loc": [
+     1897.5,
+     -112.5,
+     0.0
+    ],
+    "bounds_origin": [
+     1797.5,
+     -900.0,
+     100.0
+    ],
+    "bounds_extent": [
+     100.0,
+     787.5,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46ABD02_1539626835",
+    "label": "SM_Cube38",
+    "class": "StaticMeshActor",
+    "loc": [
+     1917.5,
+     -3752.5,
+     200.0
+    ],
+    "bounds_origin": [
+     1867.5,
+     -4552.5,
+     300.0
+    ],
+    "bounds_extent": [
+     50.0,
+     800.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46CBD02_1081454218",
+    "label": "SM_Cube63",
+    "class": "StaticMeshActor",
+    "loc": [
+     1887.5,
+     5657.5,
+     200.0
+    ],
+    "bounds_origin": [
+     1837.5,
+     4857.5,
+     300.0
+    ],
+    "bounds_extent": [
+     50.0,
+     800.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F45FBD02_1355934852",
+    "label": "SM_Cube6",
+    "class": "StaticMeshActor",
+    "loc": [
+     310.0,
+     2010.0,
+     0.0
+    ],
+    "bounds_origin": [
+     1097.5,
+     1910.0,
+     100.0
+    ],
+    "bounds_extent": [
+     787.5,
+     100.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "GroupActor_UAID_581122E617F45FBD02_1643916860",
+    "label": "GroupActor_UAID_581122E617F45FBD02_1595266855",
+    "class": "GroupActor",
+    "loc": [
+     42.5,
+     -1575.0,
+     200.0
+    ],
+    "bounds_origin": [
+     52.5,
+     -1585.0,
+     200.0
+    ],
+    "bounds_extent": [
+     1842.5,
+     105.0,
+     200.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F45FBD02_1643913859",
+    "label": "SM_Cube9",
+    "class": "StaticMeshActor",
+    "loc": [
+     -215.0,
+     -1690.0,
+     0.0
+    ],
+    "bounds_origin": [
+     -1002.5,
+     -1590.0,
+     100.0
+    ],
+    "bounds_extent": [
+     787.5,
+     100.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F45FBD02_1643917861",
+    "label": "SM_Cube23",
+    "class": "StaticMeshActor",
+    "loc": [
+     -185.0,
+     -1690.0,
+     200.0
+    ],
+    "bounds_origin": [
+     -985.0,
+     -1640.0,
+     300.0
+    ],
+    "bounds_extent": [
+     800.0,
+     50.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F45FBD02_1643919862",
+    "label": "SM_Cube24",
+    "class": "StaticMeshActor",
+    "loc": [
+     1895.0,
+     -1680.0,
+     200.0
+    ],
+    "bounds_origin": [
+     1095.0,
+     -1630.0,
+     300.0
+    ],
+    "bounds_extent": [
+     800.0,
+     50.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F45FBD02_1643920863",
+    "label": "SM_Cube10",
+    "class": "StaticMeshActor",
+    "loc": [
+     1895.0,
+     -1680.0,
+     0.0
+    ],
+    "bounds_origin": [
+     1107.5,
+     -1580.0,
+     100.0
+    ],
+    "bounds_extent": [
+     787.5,
+     100.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46CBD02_1081462222",
+    "label": "SM_Cube66",
+    "class": "StaticMeshActor",
+    "loc": [
+     -1812.5,
+     4062.5,
+     200.0
+    ],
+    "bounds_origin": [
+     -1762.5,
+     4862.5,
+     300.0
+    ],
+    "bounds_extent": [
+     50.0,
+     800.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "WorldPartitionMiniMap_0",
+    "label": "WorldPartitionMiniMap0",
+    "class": "WorldPartitionMiniMap",
+    "loc": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "bounds_origin": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "bounds_extent": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "GroupActor_UAID_581122E617F46CBD02_1081459221",
+    "label": "GroupActor_UAID_581122E617F45FBD02_1695039866",
+    "class": "GroupActor",
+    "loc": [
+     -1717.5,
+     3815.0,
+     200.0
+    ],
+    "bounds_origin": [
+     -1707.5,
+     3825.0,
+     200.0
+    ],
+    "bounds_extent": [
+     105.0,
+     1842.5,
+     200.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46CBD02_1081457220",
+    "label": "SM_Cube65",
+    "class": "StaticMeshActor",
+    "loc": [
+     -1812.5,
+     4092.5,
+     0.0
+    ],
+    "bounds_origin": [
+     -1712.5,
+     4880.0,
+     100.0
+    ],
+    "bounds_extent": [
+     100.0,
+     787.5,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46CBD02_1081464223",
+    "label": "SM_Cube67",
+    "class": "StaticMeshActor",
+    "loc": [
+     -1802.5,
+     1982.5,
+     200.0
+    ],
+    "bounds_origin": [
+     -1752.5,
+     2782.5,
+     300.0
+    ],
+    "bounds_extent": [
+     50.0,
+     800.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46CBD02_1081466224",
+    "label": "SM_Cube68",
+    "class": "StaticMeshActor",
+    "loc": [
+     -1802.5,
+     1982.5,
+     0.0
+    ],
+    "bounds_origin": [
+     -1702.5,
+     2770.0,
+     100.0
+    ],
+    "bounds_extent": [
+     100.0,
+     787.5,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F473BD02_1313862472",
+    "label": "Plane33",
+    "class": "StaticMeshActor",
+    "loc": [
+     -4930.0,
+     160.0,
+     360.0
+    ],
+    "bounds_origin": [
+     -4930.0,
+     160.0,
+     360.0
+    ],
+    "bounds_extent": [
+     0.0,
+     475.0,
+     375.0
+    ],
+    "tags": [],
+    "mesh": "/Engine/BasicShapes/Plane.Plane",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": [
+     "/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+    ]
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F4D12303_1315571576",
+    "label": "NW_RiderHelmet",
+    "class": "StaticMeshActor",
+    "loc": [
+     460.0,
+     810.0,
+     0.0
+    ],
+    "bounds_origin": [
+     460.0,
+     810.0,
+     17.86
+    ],
+    "bounds_extent": [
+     25.93,
+     25.39,
+     17.86
+    ],
+    "tags": [],
+    "mesh": "/Game/_LifeDemandsDeath/Props/BlankAndRide/SM_RiderHelmet.SM_RiderHelmet",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "GroupActor_UAID_581122E617F45FBD02_1695039865",
+    "label": "GroupActor_UAID_581122E617F45FBD02_1643916860",
+    "class": "GroupActor",
+    "loc": [
+     -1717.5,
+     175.0,
+     200.0
+    ],
+    "bounds_origin": [
+     -1707.5,
+     165.0,
+     200.0
+    ],
+    "bounds_extent": [
+     105.0,
+     1842.5,
+     200.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "SkyAtmosphere_0",
+    "label": "SkyAtmosphere",
+    "class": "SkyAtmosphere",
+    "loc": [
+     0.0,
+     0.0,
+     500.0
+    ],
+    "bounds_origin": [
+     56.0,
+     0.0,
+     500.0
+    ],
+    "bounds_extent": [
+     184.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "TextRenderActor_UAID_581122E617F473BD02_1313858471",
+    "label": "TextRenderActor4",
+    "class": "TextRenderActor",
+    "loc": [
+     -4870.0,
+     470.0,
+     90.0
+    ],
+    "bounds_origin": [
+     -4870.0,
+     199.5,
+     312.0
+    ],
+    "bounds_extent": [
+     128.0,
+     398.5,
+     350.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F473BD02_1091621469",
+    "label": "Plane32",
+    "class": "StaticMeshActor",
+    "loc": [
+     260.0,
+     4800.0,
+     270.0
+    ],
+    "bounds_origin": [
+     260.0,
+     4800.0,
+     270.0
+    ],
+    "bounds_extent": [
+     612.5,
+     0.0,
+     425.0
+    ],
+    "tags": [],
+    "mesh": "/Engine/BasicShapes/Plane.Plane",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": [
+     "/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+    ]
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F4D12303_1908324576",
+    "label": "SM_RiderHelmet",
+    "class": "StaticMeshActor",
+    "loc": [
+     2172.65,
+     -149.18,
+     86.6
+    ],
+    "bounds_origin": [
+     2172.65,
+     -149.18,
+     104.46
+    ],
+    "bounds_extent": [
+     16.2,
+     20.26,
+     17.86
+    ],
+    "tags": [],
+    "mesh": "/Game/_LifeDemandsDeath/Props/BlankAndRide/SM_RiderHelmet.SM_RiderHelmet",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "GroupActor_UAID_581122E617F46ABD02_1539624834",
+    "label": "GroupActor_UAID_581122E617F46ABD02_1393657825",
+    "class": "GroupActor",
+    "loc": [
+     1802.5,
+     -3525.0,
+     200.0
+    ],
+    "bounds_origin": [
+     1812.5,
+     -3515.0,
+     200.0
+    ],
+    "bounds_extent": [
+     105.0,
+     1842.5,
+     200.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46ABD02_1539629837",
+    "label": "SM_Cube40",
+    "class": "StaticMeshActor",
+    "loc": [
+     1907.5,
+     -1672.5,
+     0.0
+    ],
+    "bounds_origin": [
+     1807.5,
+     -2460.0,
+     100.0
+    ],
+    "bounds_extent": [
+     100.0,
+     787.5,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46DBD02_1801472412",
+    "label": "wod_1_txtbg_Plane",
+    "class": "StaticMeshActor",
+    "loc": [
+     4360.0,
+     710.0,
+     80.0
+    ],
+    "bounds_origin": [
+     4360.0,
+     710.0,
+     80.0
+    ],
+    "bounds_extent": [
+     0.0,
+     612.5,
+     487.5
+    ],
+    "tags": [],
+    "mesh": "/Engine/BasicShapes/Plane.Plane",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": [
+     "/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+    ]
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46CBD02_1876313233",
+    "label": "Plane30",
+    "class": "StaticMeshActor",
+    "loc": [
+     1320.0,
+     930.0,
+     180.0
+    ],
+    "bounds_origin": [
+     1320.0,
+     930.0,
+     180.0
+    ],
+    "bounds_extent": [
+     0.0,
+     475.0,
+     262.5
+    ],
+    "tags": [],
+    "mesh": "/Engine/BasicShapes/Plane.Plane",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": [
+     "/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+    ]
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F4962303_1682944193",
+    "label": "wod_1_Road_Asphalt",
+    "class": "StaticMeshActor",
+    "loc": [
+     4740.0,
+     -300.0,
+     86.6
+    ],
+    "bounds_origin": [
+     4740.0,
+     -300.0,
+     86.6
+    ],
+    "bounds_extent": [
+     2812.5,
+     375.0,
+     0.0
+    ],
+    "tags": [],
+    "mesh": "/Engine/BasicShapes/Plane.Plane",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": [
+     "/Game/_LifeDemandsDeath/Materials/M_Road007_Asphalt.M_Road007_Asphalt"
+    ]
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46ABD02_1539640842",
+    "label": "SM_Cube44",
+    "class": "StaticMeshActor",
+    "loc": [
+     1915.0,
+     -5410.0,
+     0.0
+    ],
+    "bounds_origin": [
+     1127.5,
+     -5310.0,
+     100.0
+    ],
+    "bounds_extent": [
+     787.5,
+     100.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46CBD02_1081468225",
+    "label": "SM_Cube69",
+    "class": "StaticMeshActor",
+    "loc": [
+     310.0,
+     5670.0,
+     0.0
+    ],
+    "bounds_origin": [
+     1097.5,
+     5570.0,
+     100.0
+    ],
+    "bounds_extent": [
+     787.5,
+     100.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "TextRenderActor_UAID_581122E617F473BD02_1112845470",
+    "label": "TextRenderActor3",
+    "class": "TextRenderActor",
+    "loc": [
+     670.0,
+     4740.0,
+     60.0
+    ],
+    "bounds_origin": [
+     355.5,
+     4740.0,
+     282.0
+    ],
+    "bounds_extent": [
+     442.5,
+     128.0,
+     350.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46ABD02_1770178858",
+    "label": "SM_Cube57",
+    "class": "StaticMeshActor",
+    "loc": [
+     -3915.0,
+     -1700.0,
+     0.0
+    ],
+    "bounds_origin": [
+     -4702.5,
+     -1600.0,
+     100.0
+    ],
+    "bounds_extent": [
+     787.5,
+     100.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F45FBD02_1595268856",
+    "label": "SM_Cube22",
+    "class": "StaticMeshActor",
+    "loc": [
+     1897.5,
+     -82.5,
+     200.0
+    ],
+    "bounds_origin": [
+     1847.5,
+     -882.5,
+     300.0
+    ],
+    "bounds_extent": [
+     50.0,
+     800.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46ABD02_1770183861",
+    "label": "SM_Cube59",
+    "class": "StaticMeshActor",
+    "loc": [
+     -1805.0,
+     -1690.0,
+     200.0
+    ],
+    "bounds_origin": [
+     -2605.0,
+     -1640.0,
+     300.0
+    ],
+    "bounds_extent": [
+     800.0,
+     50.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F45FBD02_1595270857",
+    "label": "SM_Cube20",
+    "class": "StaticMeshActor",
+    "loc": [
+     1887.5,
+     1997.5,
+     200.0
+    ],
+    "bounds_origin": [
+     1837.5,
+     1197.5,
+     300.0
+    ],
+    "bounds_extent": [
+     50.0,
+     800.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "GroupActor_UAID_581122E617F45FBD02_1585871853",
+    "label": "GroupActor",
+    "class": "GroupActor",
+    "loc": [
+     42.5,
+     1905.0,
+     200.0
+    ],
+    "bounds_origin": [
+     42.5,
+     1905.0,
+     200.0
+    ],
+    "bounds_extent": [
+     1842.5,
+     105.0,
+     200.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_11",
+    "label": "SM_Cube5",
+    "class": "StaticMeshActor",
+    "loc": [
+     -1800.0,
+     2000.0,
+     0.0
+    ],
+    "bounds_origin": [
+     -1012.5,
+     1900.0,
+     100.0
+    ],
+    "bounds_extent": [
+     787.5,
+     100.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F473BD02_1553175475",
+    "label": "Plane34",
+    "class": "StaticMeshActor",
+    "loc": [
+     270.0,
+     -4920.0,
+     280.0
+    ],
+    "bounds_origin": [
+     270.0,
+     -4920.0,
+     280.0
+    ],
+    "bounds_extent": [
+     537.5,
+     0.0,
+     425.0
+    ],
+    "tags": [],
+    "mesh": "/Engine/BasicShapes/Plane.Plane",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": [
+     "/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+    ]
+   },
+   {
+    "name": "GroupActor_UAID_581122E617F46CBD02_1081451216",
+    "label": "GroupActor_UAID_581122E617F45FBD02_1595266857",
+    "class": "GroupActor",
+    "loc": [
+     1782.5,
+     3805.0,
+     200.0
+    ],
+    "bounds_origin": [
+     1792.5,
+     3815.0,
+     200.0
+    ],
+    "bounds_extent": [
+     105.0,
+     1842.5,
+     200.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46CBD02_1081478229",
+    "label": "SM_Cube72",
+    "class": "StaticMeshActor",
+    "loc": [
+     -1800.0,
+     5660.0,
+     0.0
+    ],
+    "bounds_origin": [
+     -1012.5,
+     5560.0,
+     100.0
+    ],
+    "bounds_extent": [
+     787.5,
+     100.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46ABD02_1539635840",
+    "label": "SM_Cube42",
+    "class": "StaticMeshActor",
+    "loc": [
+     -165.0,
+     -5420.0,
+     200.0
+    ],
+    "bounds_origin": [
+     -965.0,
+     -5370.0,
+     300.0
+    ],
+    "bounds_extent": [
+     800.0,
+     50.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F4482303_1808255468",
+    "label": "SM_Moto_Simple2",
+    "class": "StaticMeshActor",
+    "loc": [
+     -10.0,
+     2950.0,
+     5.0
+    ],
+    "bounds_origin": [
+     -21.24,
+     2944.45,
+     68.48
+    ],
+    "bounds_extent": [
+     121.15,
+     150.61,
+     74.33
+    ],
+    "tags": [],
+    "mesh": "/Game/Characters/Moto/SM_Moto_Simple.SM_Moto_Simple",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F4102303_2032029611",
+    "label": "SM_Moto_Simple",
+    "class": "StaticMeshActor",
+    "loc": [
+     740.0,
+     665.0,
+     0.0
+    ],
+    "bounds_origin": [
+     740.0,
+     665.0,
+     86.27
+    ],
+    "bounds_extent": [
+     159.17,
+     211.51,
+     86.27
+    ],
+    "tags": [],
+    "mesh": "/Game/Characters/Moto/SM_Moto_Simple.SM_Moto_Simple",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46ABD02_1539631838",
+    "label": "SM_Cube41",
+    "class": "StaticMeshActor",
+    "loc": [
+     -195.0,
+     -5420.0,
+     0.0
+    ],
+    "bounds_origin": [
+     -982.5,
+     -5320.0,
+     100.0
+    ],
+    "bounds_extent": [
+     787.5,
+     100.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F4D12303_1889484575",
+    "label": "SM_NowhereSignpost",
+    "class": "StaticMeshActor",
+    "loc": [
+     2907.5,
+     -689.5,
+     86.6
+    ],
+    "bounds_origin": [
+     2910.34,
+     -689.5,
+     216.22
+    ],
+    "bounds_extent": [
+     74.29,
+     28.32,
+     129.62
+    ],
+    "tags": [],
+    "mesh": "/Game/_LifeDemandsDeath/Props/BlankAndRide/SM_NowhereSignpost.SM_NowhereSignpost",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "PlayerStart_UAID_581122E617F4BC2103_1740905771",
+    "label": "PS_",
+    "class": "PlayerStart",
+    "loc": [
+     0.0,
+     430.0,
+     142.0
+    ],
+    "bounds_origin": [
+     53.64,
+     473.78,
+     142.0
+    ],
+    "bounds_extent": [
+     181.64,
+     171.78,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F4092303_1595609378",
+    "label": "iz_49_clean_lowpoly",
+    "class": "StaticMeshActor",
+    "loc": [
+     2620.42,
+     -75.21,
+     85.0
+    ],
+    "bounds_origin": [
+     2650.29,
+     -30.26,
+     146.16
+    ],
+    "bounds_extent": [
+     130.35,
+     99.09,
+     60.91
+    ],
+    "tags": [],
+    "mesh": "/Game/Fab/IZ-49__clean____lowpoly/iz_49_clean_lowpoly/StaticMeshes/iz_49_clean_lowpoly.iz_49_clean_lowpoly",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F45FBD02_1595272858",
+    "label": "SM_Cube8",
+    "class": "StaticMeshActor",
+    "loc": [
+     1887.5,
+     1997.5,
+     0.0
+    ],
+    "bounds_origin": [
+     1787.5,
+     1210.0,
+     100.0
+    ],
+    "bounds_extent": [
+     100.0,
+     787.5,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "GroupActor_UAID_581122E617F46ABD02_1770180859",
+    "label": "GroupActor_UAID_581122E617F45FBD02_1643916861",
+    "class": "GroupActor",
+    "loc": [
+     -3657.5,
+     -1605.0,
+     200.0
+    ],
+    "bounds_origin": [
+     -3647.5,
+     -1595.0,
+     200.0
+    ],
+    "bounds_extent": [
+     1842.5,
+     105.0,
+     200.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46CBD02_1081475228",
+    "label": "SM_Cube71",
+    "class": "StaticMeshActor",
+    "loc": [
+     -1800.0,
+     5660.0,
+     200.0
+    ],
+    "bounds_origin": [
+     -1000.0,
+     5610.0,
+     300.0
+    ],
+    "bounds_extent": [
+     800.0,
+     50.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "VolumetricCloud_0",
+    "label": "VolumetricCloud",
+    "class": "VolumetricCloud",
+    "loc": [
+     0.0,
+     0.0,
+     700.0
+    ],
+    "bounds_origin": [
+     0.0,
+     0.0,
+     700.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_UAID_581122E617F46ABD02_1539638841",
+    "label": "SM_Cube43",
+    "class": "StaticMeshActor",
+    "loc": [
+     1915.0,
+     -5410.0,
+     200.0
+    ],
+    "bounds_origin": [
+     1115.0,
+     -5360.0,
+     300.0
+    ],
+    "bounds_extent": [
+     800.0,
+     50.0,
+     100.0
+    ],
+    "tags": [],
+    "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "GroupActor_UAID_581122E617F46ABD02_1539633839",
+    "label": "GroupActor_UAID_581122E617F46ABD02_1455462829",
+    "class": "GroupActor",
+    "loc": [
+     82.5,
+     -5305.0,
+     200.0
+    ],
+    "bounds_origin": [
+     72.5,
+     -5315.0,
+     200.0
+    ],
+    "bounds_extent": [
+     1842.5,
+     105.0,
+     200.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "PlayerStart_0",
+    "label": "PS_od",
+    "class": "PlayerStart",
+    "loc": [
+     2020.0,
+     -80.0,
+     382.01
+    ],
+    "bounds_origin": [
+     2086.17,
+     -80.0,
+     382.01
+    ],
+    "bounds_extent": [
+     194.17,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "GroupActor_UAID_581122E617F45FBD02_1595266855",
+    "label": "GroupActor_UAID_581122E617F45FBD02_1585871853",
+    "class": "GroupActor",
+    "loc": [
+     1782.5,
+     165.0,
+     200.0
+    ],
+    "bounds_origin": [
+     1792.5,
+     155.0,
+     200.0
+    ],
+    "bounds_extent": [
+     105.0,
+     1842.5,
+     200.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "GroupActor_UAID_581122E617F46CBD02_1081471226",
+    "label": "GroupActor_UAID_581122E617F45FBD02_1585871856",
+    "class": "GroupActor",
+    "loc": [
+     32.5,
+     5555.0,
+     200.0
+    ],
+    "bounds_origin": [
+     42.5,
+     5565.0,
+     200.0
+    ],
+    "bounds_extent": [
+     1842.5,
+     105.0,
+     200.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "TextRenderActor_UAID_581122E617F4BA2103_1629878415",
+    "label": "Debug_TextRenderActor_LVL",
+    "class": "TextRenderActor",
+    "loc": [
+     458.5,
+     844.61,
+     182.88
+    ],
+    "bounds_origin": [
+     458.5,
+     844.61,
+     182.88
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.LVL"
+    ]
+   },
+   {
+    "name": "TextRenderActor_UAID_581122E617F4012303_1818692967",
+    "label": "Debug_TextRenderActor_PS",
+    "class": "TextRenderActor",
+    "loc": [
+     466.91,
+     755.53,
+     220.38
+    ],
+    "bounds_origin": [
+     466.91,
+     755.53,
+     220.38
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.PS"
+    ]
+   },
+   {
+    "name": "TextRenderActor_UAID_581122E617F4012303_1896847968",
+    "label": "Debug_TextRenderActor_DB_DESC",
+    "class": "TextRenderActor",
+    "loc": [
+     475.33,
+     766.44,
+     280.38
+    ],
+    "bounds_origin": [
+     475.33,
+     766.44,
+     280.38
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.DB"
+    ]
+   }
+  ]
+ },
+ "LVL_barNight": {
+  "map": "/Game/_LifeDemandsDeath/Maps/LVL_barNight.LVL_barNight",
+  "actors": [
+   {
+    "name": "PS_",
+    "label": "PS_",
+    "class": "PlayerStart",
+    "loc": [
+     0.0,
+     124.93,
+     100.0
+    ],
+    "bounds_origin": [
+     56.0,
+     124.93,
+     100.0
+    ],
+    "bounds_extent": [
+     184.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Stage",
+    "label": "Stage",
+    "class": "StaticMeshActor",
+    "loc": [
+     330.0,
+     0.0,
+     -4.0
+    ],
+    "bounds_origin": [
+     330.0,
+     0.0,
+     -4.0
+    ],
+    "bounds_extent": [
+     600.0,
+     600.0,
+     4.0
+    ],
+    "tags": [],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": [
+     "/Game/_LifeDemandsDeath/Materials/M_LVL_blank_Stage.M_LVL_blank_Stage"
+    ]
+   },
+   {
+    "name": "Nowhere_Display",
+    "label": "Nowhere_Display",
+    "class": "TextRenderActor",
+    "loc": [
+     330.0,
+     0.0,
+     159.68
+    ],
+    "bounds_origin": [
+     330.0,
+     0.0,
+     159.68
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Key_RectLight",
+    "label": "Key_RectLight",
+    "class": "RectLight",
+    "loc": [
+     0.0,
+     -280.0,
+     300.0
+    ],
+    "bounds_origin": [
+     0.0,
+     -280.0,
+     300.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Fill_RectLight",
+    "label": "Fill_RectLight",
+    "class": "RectLight",
+    "loc": [
+     -40.0,
+     280.0,
+     190.0
+    ],
+    "bounds_origin": [
+     -40.0,
+     280.0,
+     190.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Rim_RectLight",
+    "label": "Rim_RectLight",
+    "class": "RectLight",
+    "loc": [
+     640.0,
+     80.0,
+     310.0
+    ],
+    "bounds_origin": [
+     640.0,
+     80.0,
+     310.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Top_RectLight",
+    "label": "Top_RectLight",
+    "class": "RectLight",
+    "loc": [
+     330.0,
+     0.0,
+     430.0
+    ],
+    "bounds_origin": [
+     330.0,
+     0.0,
+     430.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_0",
+    "label": "Debug_Plane",
+    "class": "StaticMeshActor",
+    "loc": [
+     1000.0,
+     -609.0,
+     217.0
+    ],
+    "bounds_origin": [
+     1000.0,
+     -609.0,
+     217.0
+    ],
+    "bounds_extent": [
+     123.53,
+     202.85,
+     196.88
+    ],
+    "tags": [
+     "LddDebug.Panel"
+    ],
+    "mesh": "/Engine/BasicShapes/Plane.Plane",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": [
+     "/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+    ]
+   },
+   {
+    "name": "RectLight_0",
+    "label": "Debug_PanelLight",
+    "class": "RectLight",
+    "loc": [
+     786.5,
+     -479.0,
+     217.0
+    ],
+    "bounds_origin": [
+     786.5,
+     -479.0,
+     217.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.PanelLight"
+    ]
+   },
+   {
+    "name": "PlayerStart_0",
+    "label": "PS_cb",
+    "class": "PlayerStart",
+    "loc": [
+     0.0,
+     -94.78,
+     100.0
+    ],
+    "bounds_origin": [
+     56.0,
+     -94.78,
+     100.0
+    ],
+    "bounds_extent": [
+     184.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_1",
+    "label": "BarStool",
+    "class": "StaticMeshActor",
+    "loc": [
+     330.0,
+     0.0,
+     0.0
+    ],
+    "bounds_origin": [
+     330.0,
+     -0.0,
+     60.02
+    ],
+    "bounds_extent": [
+     50.86,
+     50.86,
+     60.02
+    ],
+    "tags": [],
+    "mesh": "/Game/_LifeDemandsDeath/Props/BarStool/SM_BarStoolLopo.SM_BarStoolLopo",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_2",
+    "label": "NW_TungstenCoupe",
+    "class": "StaticMeshActor",
+    "loc": [
+     330.0,
+     -120.0,
+     0.0
+    ],
+    "bounds_origin": [
+     330.0,
+     -120.0,
+     39.95
+    ],
+    "bounds_extent": [
+     26.9,
+     26.9,
+     39.95
+    ],
+    "tags": [],
+    "mesh": "/Game/_LifeDemandsDeath/Props/NineWorlds/SM_TungstenCoupe.SM_TungstenCoupe",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "TextRenderActor_0",
+    "label": "Debug_TextRenderActor_LVL",
+    "class": "TextRenderActor",
+    "loc": [
+     913.27,
+     -665.49,
+     49.88
+    ],
+    "bounds_origin": [
+     913.27,
+     -665.49,
+     49.88
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.LVL"
+    ]
+   },
+   {
+    "name": "TextRenderActor_1",
+    "label": "Debug_TextRenderActor_PS",
+    "class": "TextRenderActor",
+    "loc": [
+     824.01,
+     -671.82,
+     87.38
+    ],
+    "bounds_origin": [
+     824.01,
+     -671.82,
+     87.38
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.PS"
+    ]
+   },
+   {
+    "name": "TextRenderActor_2",
+    "label": "Debug_TextRenderActor_DB_DESC",
+    "class": "TextRenderActor",
+    "loc": [
+     834.73,
+     -680.48,
+     147.38
+    ],
+    "bounds_origin": [
+     834.73,
+     -680.48,
+     147.38
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.DB"
+    ]
+   }
+  ]
+ },
+ "LVL_coastSun": {
+  "map": "/Game/_LifeDemandsDeath/Maps/LVL_coastSun.LVL_coastSun",
+  "actors": [
+   {
+    "name": "PS_",
+    "label": "PS_",
+    "class": "PlayerStart",
+    "loc": [
+     0.0,
+     221.24,
+     100.0
+    ],
+    "bounds_origin": [
+     56.0,
+     221.24,
+     100.0
+    ],
+    "bounds_extent": [
+     184.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Stage",
+    "label": "Stage",
+    "class": "StaticMeshActor",
+    "loc": [
+     330.0,
+     0.0,
+     -4.0
+    ],
+    "bounds_origin": [
+     330.0,
+     0.0,
+     -4.0
+    ],
+    "bounds_extent": [
+     600.0,
+     600.0,
+     4.0
+    ],
+    "tags": [],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": [
+     "/Game/_LifeDemandsDeath/Materials/M_LVL_blank_Stage.M_LVL_blank_Stage"
+    ]
+   },
+   {
+    "name": "Nowhere_Display",
+    "label": "Nowhere_Display",
+    "class": "TextRenderActor",
+    "loc": [
+     330.0,
+     0.0,
+     159.68
+    ],
+    "bounds_origin": [
+     330.0,
+     0.0,
+     159.68
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Key_RectLight",
+    "label": "Key_RectLight",
+    "class": "RectLight",
+    "loc": [
+     0.0,
+     -280.0,
+     300.0
+    ],
+    "bounds_origin": [
+     0.0,
+     -280.0,
+     300.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Fill_RectLight",
+    "label": "Fill_RectLight",
+    "class": "RectLight",
+    "loc": [
+     -40.0,
+     280.0,
+     190.0
+    ],
+    "bounds_origin": [
+     -40.0,
+     280.0,
+     190.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Rim_RectLight",
+    "label": "Rim_RectLight",
+    "class": "RectLight",
+    "loc": [
+     640.0,
+     80.0,
+     310.0
+    ],
+    "bounds_origin": [
+     640.0,
+     80.0,
+     310.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Top_RectLight",
+    "label": "Top_RectLight",
+    "class": "RectLight",
+    "loc": [
+     330.0,
+     0.0,
+     430.0
+    ],
+    "bounds_origin": [
+     330.0,
+     0.0,
+     430.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_0",
+    "label": "Debug_Plane",
+    "class": "StaticMeshActor",
+    "loc": [
+     1000.0,
+     -609.0,
+     217.0
+    ],
+    "bounds_origin": [
+     1000.0,
+     -609.0,
+     217.0
+    ],
+    "bounds_extent": [
+     123.53,
+     202.85,
+     196.88
+    ],
+    "tags": [
+     "LddDebug.Panel"
+    ],
+    "mesh": "/Engine/BasicShapes/Plane.Plane",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": [
+     "/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+    ]
+   },
+   {
+    "name": "RectLight_0",
+    "label": "Debug_PanelLight",
+    "class": "RectLight",
+    "loc": [
+     786.5,
+     -479.0,
+     217.0
+    ],
+    "bounds_origin": [
+     786.5,
+     -479.0,
+     217.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.PanelLight"
+    ]
+   },
+   {
+    "name": "PlayerStart_0",
+    "label": "PS_bd",
+    "class": "PlayerStart",
+    "loc": [
+     0.0,
+     0.0,
+     100.0
+    ],
+    "bounds_origin": [
+     56.0,
+     0.0,
+     100.0
+    ],
+    "bounds_extent": [
+     184.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_1",
+    "label": "Lighthouse",
+    "class": "StaticMeshActor",
+    "loc": [
+     330.0,
+     0.0,
+     0.0
+    ],
+    "bounds_origin": [
+     329.99,
+     0.0,
+     67.51
+    ],
+    "bounds_extent": [
+     30.04,
+     30.04,
+     67.51
+    ],
+    "tags": [],
+    "mesh": "/Game/_LifeDemandsDeath/Props/Lighthouse/SM_LighthouseLopo.SM_LighthouseLopo",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_2",
+    "label": "NW_SunlitSkerry",
+    "class": "StaticMeshActor",
+    "loc": [
+     330.0,
+     -130.0,
+     0.0
+    ],
+    "bounds_origin": [
+     330.0,
+     -130.0,
+     30.15
+    ],
+    "bounds_extent": [
+     58.69,
+     59.75,
+     30.15
+    ],
+    "tags": [],
+    "mesh": "/Game/_LifeDemandsDeath/Props/NineWorlds/SM_SunlitSkerry.SM_SunlitSkerry",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "TextRenderActor_0",
+    "label": "Debug_TextRenderActor_LVL",
+    "class": "TextRenderActor",
+    "loc": [
+     913.27,
+     -665.49,
+     49.88
+    ],
+    "bounds_origin": [
+     913.27,
+     -665.49,
+     49.88
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.LVL"
+    ]
+   },
+   {
+    "name": "TextRenderActor_1",
+    "label": "Debug_TextRenderActor_PS",
+    "class": "TextRenderActor",
+    "loc": [
+     824.01,
+     -671.82,
+     87.38
+    ],
+    "bounds_origin": [
+     824.01,
+     -671.82,
+     87.38
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.PS"
+    ]
+   },
+   {
+    "name": "TextRenderActor_2",
+    "label": "Debug_TextRenderActor_DB_DESC",
+    "class": "TextRenderActor",
+    "loc": [
+     834.73,
+     -680.48,
+     147.38
+    ],
+    "bounds_origin": [
+     834.73,
+     -680.48,
+     147.38
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.DB"
+    ]
+   }
+  ]
+ },
+ "LVL_court": {
+  "map": "/Game/_LifeDemandsDeath/Maps/LVL_court.LVL_court",
+  "actors": [
+   {
+    "name": "PS_",
+    "label": "PS_",
+    "class": "PlayerStart",
+    "loc": [
+     0.0,
+     275.83,
+     100.0
+    ],
+    "bounds_origin": [
+     56.0,
+     275.83,
+     100.0
+    ],
+    "bounds_extent": [
+     184.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Stage",
+    "label": "Stage",
+    "class": "StaticMeshActor",
+    "loc": [
+     330.0,
+     0.0,
+     -4.0
+    ],
+    "bounds_origin": [
+     330.0,
+     0.0,
+     -4.0
+    ],
+    "bounds_extent": [
+     600.0,
+     600.0,
+     4.0
+    ],
+    "tags": [],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": [
+     "/Game/_LifeDemandsDeath/Materials/M_LVL_blank_Stage.M_LVL_blank_Stage"
+    ]
+   },
+   {
+    "name": "Nowhere_Display",
+    "label": "Nowhere_Display",
+    "class": "TextRenderActor",
+    "loc": [
+     330.0,
+     0.0,
+     159.68
+    ],
+    "bounds_origin": [
+     330.0,
+     0.0,
+     159.68
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Key_RectLight",
+    "label": "Key_RectLight",
+    "class": "RectLight",
+    "loc": [
+     0.0,
+     -280.0,
+     300.0
+    ],
+    "bounds_origin": [
+     0.0,
+     -280.0,
+     300.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Fill_RectLight",
+    "label": "Fill_RectLight",
+    "class": "RectLight",
+    "loc": [
+     -40.0,
+     280.0,
+     190.0
+    ],
+    "bounds_origin": [
+     -40.0,
+     280.0,
+     190.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Rim_RectLight",
+    "label": "Rim_RectLight",
+    "class": "RectLight",
+    "loc": [
+     640.0,
+     80.0,
+     310.0
+    ],
+    "bounds_origin": [
+     640.0,
+     80.0,
+     310.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Top_RectLight",
+    "label": "Top_RectLight",
+    "class": "RectLight",
+    "loc": [
+     330.0,
+     0.0,
+     430.0
+    ],
+    "bounds_origin": [
+     330.0,
+     0.0,
+     430.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_0",
+    "label": "Debug_Plane",
+    "class": "StaticMeshActor",
+    "loc": [
+     1000.0,
+     -609.0,
+     217.0
+    ],
+    "bounds_origin": [
+     1000.0,
+     -609.0,
+     217.0
+    ],
+    "bounds_extent": [
+     123.53,
+     202.85,
+     196.88
+    ],
+    "tags": [
+     "LddDebug.Panel"
+    ],
+    "mesh": "/Engine/BasicShapes/Plane.Plane",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": [
+     "/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+    ]
+   },
+   {
+    "name": "RectLight_0",
+    "label": "Debug_PanelLight",
+    "class": "RectLight",
+    "loc": [
+     786.5,
+     -479.0,
+     217.0
+    ],
+    "bounds_origin": [
+     786.5,
+     -479.0,
+     217.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.PanelLight"
+    ]
+   },
+   {
+    "name": "PlayerStart_0",
+    "label": "PS_rm",
+    "class": "PlayerStart",
+    "loc": [
+     0.0,
+     0.0,
+     100.0
+    ],
+    "bounds_origin": [
+     56.0,
+     0.0,
+     100.0
+    ],
+    "bounds_extent": [
+     184.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_1",
+    "label": "Gavel",
+    "class": "StaticMeshActor",
+    "loc": [
+     330.0,
+     0.0,
+     0.0
+    ],
+    "bounds_origin": [
+     330.34,
+     0.11,
+     69.84
+    ],
+    "bounds_extent": [
+     34.18,
+     56.76,
+     69.85
+    ],
+    "tags": [],
+    "mesh": "/Game/_LifeDemandsDeath/Props/Gavel/SM_GavelLopo.SM_GavelLopo",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_2",
+    "label": "NW_BalanceScale",
+    "class": "StaticMeshActor",
+    "loc": [
+     330.0,
+     -175.0,
+     0.0
+    ],
+    "bounds_origin": [
+     330.0,
+     -175.0,
+     78.9
+    ],
+    "bounds_extent": [
+     27.0,
+     77.5,
+     78.9
+    ],
+    "tags": [],
+    "mesh": "/Game/_LifeDemandsDeath/Props/NineWorlds/SM_BalanceScale.SM_BalanceScale",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "TextRenderActor_0",
+    "label": "Debug_TextRenderActor_LVL",
+    "class": "TextRenderActor",
+    "loc": [
+     913.27,
+     -665.49,
+     49.88
+    ],
+    "bounds_origin": [
+     913.27,
+     -665.49,
+     49.88
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.LVL"
+    ]
+   },
+   {
+    "name": "TextRenderActor_1",
+    "label": "Debug_TextRenderActor_PS",
+    "class": "TextRenderActor",
+    "loc": [
+     824.01,
+     -671.82,
+     87.38
+    ],
+    "bounds_origin": [
+     824.01,
+     -671.82,
+     87.38
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.PS"
+    ]
+   },
+   {
+    "name": "TextRenderActor_2",
+    "label": "Debug_TextRenderActor_DB_DESC",
+    "class": "TextRenderActor",
+    "loc": [
+     834.73,
+     -680.48,
+     147.38
+    ],
+    "bounds_origin": [
+     834.73,
+     -680.48,
+     147.38
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.DB"
+    ]
+   }
+  ]
+ },
+ "LVL_forestRun": {
+  "map": "/Game/_LifeDemandsDeath/Maps/LVL_forestRun.LVL_forestRun",
+  "actors": [
+   {
+    "name": "PS_",
+    "label": "PS_",
+    "class": "PlayerStart",
+    "loc": [
+     0.0,
+     323.2,
+     100.0
+    ],
+    "bounds_origin": [
+     56.0,
+     323.2,
+     100.0
+    ],
+    "bounds_extent": [
+     184.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Stage",
+    "label": "Stage",
+    "class": "StaticMeshActor",
+    "loc": [
+     330.0,
+     0.0,
+     -4.0
+    ],
+    "bounds_origin": [
+     330.0,
+     0.0,
+     -4.0
+    ],
+    "bounds_extent": [
+     600.0,
+     600.0,
+     4.0
+    ],
+    "tags": [],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": [
+     "/Game/_LifeDemandsDeath/Materials/M_LVL_blank_Stage.M_LVL_blank_Stage"
+    ]
+   },
+   {
+    "name": "Nowhere_Display",
+    "label": "Nowhere_Display",
+    "class": "TextRenderActor",
+    "loc": [
+     330.0,
+     0.0,
+     159.68
+    ],
+    "bounds_origin": [
+     330.0,
+     0.0,
+     159.68
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Key_RectLight",
+    "label": "Key_RectLight",
+    "class": "RectLight",
+    "loc": [
+     0.0,
+     -280.0,
+     300.0
+    ],
+    "bounds_origin": [
+     0.0,
+     -280.0,
+     300.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Fill_RectLight",
+    "label": "Fill_RectLight",
+    "class": "RectLight",
+    "loc": [
+     -40.0,
+     280.0,
+     190.0
+    ],
+    "bounds_origin": [
+     -40.0,
+     280.0,
+     190.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Rim_RectLight",
+    "label": "Rim_RectLight",
+    "class": "RectLight",
+    "loc": [
+     640.0,
+     80.0,
+     310.0
+    ],
+    "bounds_origin": [
+     640.0,
+     80.0,
+     310.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Top_RectLight",
+    "label": "Top_RectLight",
+    "class": "RectLight",
+    "loc": [
+     330.0,
+     0.0,
+     430.0
+    ],
+    "bounds_origin": [
+     330.0,
+     0.0,
+     430.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_0",
+    "label": "Debug_Plane",
+    "class": "StaticMeshActor",
+    "loc": [
+     1000.0,
+     -609.0,
+     217.0
+    ],
+    "bounds_origin": [
+     1000.0,
+     -609.0,
+     217.0
+    ],
+    "bounds_extent": [
+     123.53,
+     202.85,
+     196.88
+    ],
+    "tags": [
+     "LddDebug.Panel"
+    ],
+    "mesh": "/Engine/BasicShapes/Plane.Plane",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": [
+     "/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+    ]
+   },
+   {
+    "name": "RectLight_0",
+    "label": "Debug_PanelLight",
+    "class": "RectLight",
+    "loc": [
+     786.5,
+     -479.0,
+     217.0
+    ],
+    "bounds_origin": [
+     786.5,
+     -479.0,
+     217.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.PanelLight"
+    ]
+   },
+   {
+    "name": "PlayerStart_0",
+    "label": "PS_fm",
+    "class": "PlayerStart",
+    "loc": [
+     0.0,
+     0.0,
+     100.0
+    ],
+    "bounds_origin": [
+     56.0,
+     0.0,
+     100.0
+    ],
+    "bounds_extent": [
+     184.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_1",
+    "label": "PineTree",
+    "class": "StaticMeshActor",
+    "loc": [
+     330.0,
+     0.0,
+     0.0
+    ],
+    "bounds_origin": [
+     330.0,
+     0.0,
+     70.31
+    ],
+    "bounds_extent": [
+     58.17,
+     58.28,
+     70.31
+    ],
+    "tags": [],
+    "mesh": "/Game/_LifeDemandsDeath/Props/PineTree/SM_PineTreeLopo.SM_PineTreeLopo",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_2",
+    "label": "NW_BentBirch",
+    "class": "StaticMeshActor",
+    "loc": [
+     330.0,
+     -145.0,
+     0.0
+    ],
+    "bounds_origin": [
+     330.0,
+     -145.0,
+     88.19
+    ],
+    "bounds_extent": [
+     21.52,
+     47.96,
+     88.19
+    ],
+    "tags": [],
+    "mesh": "/Game/_LifeDemandsDeath/Props/NineWorlds/SM_BentBirch.SM_BentBirch",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "TextRenderActor_0",
+    "label": "Debug_TextRenderActor_LVL",
+    "class": "TextRenderActor",
+    "loc": [
+     913.27,
+     -665.49,
+     49.88
+    ],
+    "bounds_origin": [
+     913.27,
+     -665.49,
+     49.88
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.LVL"
+    ]
+   },
+   {
+    "name": "TextRenderActor_1",
+    "label": "Debug_TextRenderActor_PS",
+    "class": "TextRenderActor",
+    "loc": [
+     824.01,
+     -671.82,
+     87.38
+    ],
+    "bounds_origin": [
+     824.01,
+     -671.82,
+     87.38
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.PS"
+    ]
+   },
+   {
+    "name": "TextRenderActor_2",
+    "label": "Debug_TextRenderActor_DB_DESC",
+    "class": "TextRenderActor",
+    "loc": [
+     834.73,
+     -680.48,
+     147.38
+    ],
+    "bounds_origin": [
+     834.73,
+     -680.48,
+     147.38
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.DB"
+    ]
+   }
+  ]
+ },
+ "LVL_gasRain": {
+  "map": "/Game/_LifeDemandsDeath/Maps/LVL_gasRain.LVL_gasRain",
+  "actors": [
+   {
+    "name": "PS_",
+    "label": "PS_",
+    "class": "PlayerStart",
+    "loc": [
+     0.0,
+     337.58,
+     100.0
+    ],
+    "bounds_origin": [
+     56.0,
+     337.58,
+     100.0
+    ],
+    "bounds_extent": [
+     184.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Stage",
+    "label": "Stage",
+    "class": "StaticMeshActor",
+    "loc": [
+     330.0,
+     0.0,
+     -4.0
+    ],
+    "bounds_origin": [
+     330.0,
+     0.0,
+     -4.0
+    ],
+    "bounds_extent": [
+     600.0,
+     600.0,
+     4.0
+    ],
+    "tags": [],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": [
+     "/Game/_LifeDemandsDeath/Materials/M_LVL_blank_Stage.M_LVL_blank_Stage"
+    ]
+   },
+   {
+    "name": "Nowhere_Display",
+    "label": "Nowhere_Display",
+    "class": "TextRenderActor",
+    "loc": [
+     330.0,
+     0.0,
+     159.68
+    ],
+    "bounds_origin": [
+     330.0,
+     0.0,
+     159.68
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Key_RectLight",
+    "label": "Key_RectLight",
+    "class": "RectLight",
+    "loc": [
+     0.0,
+     -280.0,
+     300.0
+    ],
+    "bounds_origin": [
+     0.0,
+     -280.0,
+     300.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Fill_RectLight",
+    "label": "Fill_RectLight",
+    "class": "RectLight",
+    "loc": [
+     -40.0,
+     280.0,
+     190.0
+    ],
+    "bounds_origin": [
+     -40.0,
+     280.0,
+     190.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Rim_RectLight",
+    "label": "Rim_RectLight",
+    "class": "RectLight",
+    "loc": [
+     640.0,
+     80.0,
+     310.0
+    ],
+    "bounds_origin": [
+     640.0,
+     80.0,
+     310.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Top_RectLight",
+    "label": "Top_RectLight",
+    "class": "RectLight",
+    "loc": [
+     330.0,
+     0.0,
+     430.0
+    ],
+    "bounds_origin": [
+     330.0,
+     0.0,
+     430.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_0",
+    "label": "Debug_Plane",
+    "class": "StaticMeshActor",
+    "loc": [
+     1000.0,
+     -609.0,
+     217.0
+    ],
+    "bounds_origin": [
+     1000.0,
+     -609.0,
+     217.0
+    ],
+    "bounds_extent": [
+     123.53,
+     202.85,
+     196.88
+    ],
+    "tags": [
+     "LddDebug.Panel"
+    ],
+    "mesh": "/Engine/BasicShapes/Plane.Plane",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": [
+     "/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+    ]
+   },
+   {
+    "name": "RectLight_0",
+    "label": "Debug_PanelLight",
+    "class": "RectLight",
+    "loc": [
+     786.5,
+     -479.0,
+     217.0
+    ],
+    "bounds_origin": [
+     786.5,
+     -479.0,
+     217.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.PanelLight"
+    ]
+   },
+   {
+    "name": "PlayerStart_0",
+    "label": "PS_ss",
+    "class": "PlayerStart",
+    "loc": [
+     0.0,
+     0.0,
+     100.0
+    ],
+    "bounds_origin": [
+     56.0,
+     0.0,
+     100.0
+    ],
+    "bounds_extent": [
+     184.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_1",
+    "label": "FuelPump",
+    "class": "StaticMeshActor",
+    "loc": [
+     330.0,
+     0.0,
+     0.0
+    ],
+    "bounds_origin": [
+     330.02,
+     0.05,
+     65.0
+    ],
+    "bounds_extent": [
+     58.75,
+     45.81,
+     65.0
+    ],
+    "tags": [],
+    "mesh": "/Game/_LifeDemandsDeath/Props/FuelPump/SM_FuelPumpLopo.SM_FuelPumpLopo",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_2",
+    "label": "NW_GasPump",
+    "class": "StaticMeshActor",
+    "loc": [
+     330.0,
+     -130.0,
+     0.0
+    ],
+    "bounds_origin": [
+     330.0,
+     -130.0,
+     83.25
+    ],
+    "bounds_extent": [
+     20.0,
+     44.25,
+     83.25
+    ],
+    "tags": [],
+    "mesh": "/Game/_LifeDemandsDeath/Props/NineWorlds/SM_GasPump.SM_GasPump",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "TextRenderActor_0",
+    "label": "Debug_TextRenderActor_LVL",
+    "class": "TextRenderActor",
+    "loc": [
+     913.27,
+     -665.49,
+     49.88
+    ],
+    "bounds_origin": [
+     913.27,
+     -665.49,
+     49.88
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.LVL"
+    ]
+   },
+   {
+    "name": "TextRenderActor_1",
+    "label": "Debug_TextRenderActor_PS",
+    "class": "TextRenderActor",
+    "loc": [
+     824.01,
+     -671.82,
+     87.38
+    ],
+    "bounds_origin": [
+     824.01,
+     -671.82,
+     87.38
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.PS"
+    ]
+   },
+   {
+    "name": "TextRenderActor_2",
+    "label": "Debug_TextRenderActor_DB_DESC",
+    "class": "TextRenderActor",
+    "loc": [
+     834.73,
+     -680.48,
+     147.38
+    ],
+    "bounds_origin": [
+     834.73,
+     -680.48,
+     147.38
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.DB"
+    ]
+   }
+  ]
+ },
+ "LVL_gym": {
+  "map": "/Game/_LifeDemandsDeath/Maps/LVL_gym.LVL_gym",
+  "actors": [
+   {
+    "name": "PS_",
+    "label": "PS_",
+    "class": "PlayerStart",
+    "loc": [
+     0.0,
+     291.61,
+     100.0
+    ],
+    "bounds_origin": [
+     56.0,
+     291.61,
+     100.0
+    ],
+    "bounds_extent": [
+     184.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Stage",
+    "label": "Stage",
+    "class": "StaticMeshActor",
+    "loc": [
+     330.0,
+     0.0,
+     -4.0
+    ],
+    "bounds_origin": [
+     330.0,
+     0.0,
+     -4.0
+    ],
+    "bounds_extent": [
+     600.0,
+     600.0,
+     4.0
+    ],
+    "tags": [],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": [
+     "/Game/_LifeDemandsDeath/Materials/M_LVL_blank_Stage.M_LVL_blank_Stage"
+    ]
+   },
+   {
+    "name": "Nowhere_Display",
+    "label": "Nowhere_Display",
+    "class": "TextRenderActor",
+    "loc": [
+     330.0,
+     0.0,
+     159.68
+    ],
+    "bounds_origin": [
+     330.0,
+     0.0,
+     159.68
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Key_RectLight",
+    "label": "Key_RectLight",
+    "class": "RectLight",
+    "loc": [
+     0.0,
+     -280.0,
+     300.0
+    ],
+    "bounds_origin": [
+     0.0,
+     -280.0,
+     300.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Fill_RectLight",
+    "label": "Fill_RectLight",
+    "class": "RectLight",
+    "loc": [
+     -40.0,
+     280.0,
+     190.0
+    ],
+    "bounds_origin": [
+     -40.0,
+     280.0,
+     190.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Rim_RectLight",
+    "label": "Rim_RectLight",
+    "class": "RectLight",
+    "loc": [
+     640.0,
+     80.0,
+     310.0
+    ],
+    "bounds_origin": [
+     640.0,
+     80.0,
+     310.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Top_RectLight",
+    "label": "Top_RectLight",
+    "class": "RectLight",
+    "loc": [
+     330.0,
+     0.0,
+     430.0
+    ],
+    "bounds_origin": [
+     330.0,
+     0.0,
+     430.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_0",
+    "label": "Debug_Plane",
+    "class": "StaticMeshActor",
+    "loc": [
+     1000.0,
+     -609.0,
+     217.0
+    ],
+    "bounds_origin": [
+     1000.0,
+     -609.0,
+     217.0
+    ],
+    "bounds_extent": [
+     123.53,
+     202.85,
+     196.88
+    ],
+    "tags": [
+     "LddDebug.Panel"
+    ],
+    "mesh": "/Engine/BasicShapes/Plane.Plane",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": [
+     "/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+    ]
+   },
+   {
+    "name": "RectLight_0",
+    "label": "Debug_PanelLight",
+    "class": "RectLight",
+    "loc": [
+     786.5,
+     -479.0,
+     217.0
+    ],
+    "bounds_origin": [
+     786.5,
+     -479.0,
+     217.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.PanelLight"
+    ]
+   },
+   {
+    "name": "PlayerStart_0",
+    "label": "PS_bt",
+    "class": "PlayerStart",
+    "loc": [
+     0.0,
+     0.0,
+     100.0
+    ],
+    "bounds_origin": [
+     56.0,
+     0.0,
+     100.0
+    ],
+    "bounds_extent": [
+     184.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_1",
+    "label": "KettleBell",
+    "class": "StaticMeshActor",
+    "loc": [
+     330.0,
+     0.0,
+     0.0
+    ],
+    "bounds_origin": [
+     330.0,
+     -0.0,
+     47.5
+    ],
+    "bounds_extent": [
+     43.7,
+     36.44,
+     47.5
+    ],
+    "tags": [],
+    "mesh": "/Game/_LifeDemandsDeath/Props/KettleBell/SM_KettleBellLopo.SM_KettleBellLopo",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_2",
+    "label": "NW_Dumbbell",
+    "class": "StaticMeshActor",
+    "loc": [
+     330.0,
+     -125.0,
+     0.0
+    ],
+    "bounds_origin": [
+     330.0,
+     -125.0,
+     20.92
+    ],
+    "bounds_extent": [
+     22.0,
+     50.1,
+     20.92
+    ],
+    "tags": [],
+    "mesh": "/Game/_LifeDemandsDeath/Props/NineWorlds/SM_Dumbbell.SM_Dumbbell",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "TextRenderActor_0",
+    "label": "Debug_TextRenderActor_LVL",
+    "class": "TextRenderActor",
+    "loc": [
+     913.27,
+     -665.49,
+     49.88
+    ],
+    "bounds_origin": [
+     913.27,
+     -665.49,
+     49.88
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.LVL"
+    ]
+   },
+   {
+    "name": "TextRenderActor_1",
+    "label": "Debug_TextRenderActor_PS",
+    "class": "TextRenderActor",
+    "loc": [
+     824.01,
+     -671.82,
+     87.38
+    ],
+    "bounds_origin": [
+     824.01,
+     -671.82,
+     87.38
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.PS"
+    ]
+   },
+   {
+    "name": "TextRenderActor_2",
+    "label": "Debug_TextRenderActor_DB_DESC",
+    "class": "TextRenderActor",
+    "loc": [
+     834.73,
+     -680.48,
+     147.38
+    ],
+    "bounds_origin": [
+     834.73,
+     -680.48,
+     147.38
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.DB"
+    ]
+   }
+  ]
+ },
+ "LVL_icu": {
+  "map": "/Game/_LifeDemandsDeath/Maps/LVL_icu.LVL_icu",
+  "actors": [
+   {
+    "name": "PS_",
+    "label": "PS_",
+    "class": "PlayerStart",
+    "loc": [
+     0.0,
+     187.94,
+     100.0
+    ],
+    "bounds_origin": [
+     56.0,
+     187.94,
+     100.0
+    ],
+    "bounds_extent": [
+     184.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Stage",
+    "label": "Stage",
+    "class": "StaticMeshActor",
+    "loc": [
+     330.0,
+     0.0,
+     -4.0
+    ],
+    "bounds_origin": [
+     330.0,
+     0.0,
+     -4.0
+    ],
+    "bounds_extent": [
+     600.0,
+     600.0,
+     4.0
+    ],
+    "tags": [],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": [
+     "/Game/_LifeDemandsDeath/Materials/M_LVL_blank_Stage.M_LVL_blank_Stage"
+    ]
+   },
+   {
+    "name": "Nowhere_Display",
+    "label": "Nowhere_Display",
+    "class": "TextRenderActor",
+    "loc": [
+     330.0,
+     0.0,
+     159.68
+    ],
+    "bounds_origin": [
+     330.0,
+     0.0,
+     159.68
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Key_RectLight",
+    "label": "Key_RectLight",
+    "class": "RectLight",
+    "loc": [
+     0.0,
+     -280.0,
+     300.0
+    ],
+    "bounds_origin": [
+     0.0,
+     -280.0,
+     300.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Fill_RectLight",
+    "label": "Fill_RectLight",
+    "class": "RectLight",
+    "loc": [
+     -40.0,
+     280.0,
+     190.0
+    ],
+    "bounds_origin": [
+     -40.0,
+     280.0,
+     190.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Rim_RectLight",
+    "label": "Rim_RectLight",
+    "class": "RectLight",
+    "loc": [
+     640.0,
+     80.0,
+     310.0
+    ],
+    "bounds_origin": [
+     640.0,
+     80.0,
+     310.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Top_RectLight",
+    "label": "Top_RectLight",
+    "class": "RectLight",
+    "loc": [
+     330.0,
+     0.0,
+     430.0
+    ],
+    "bounds_origin": [
+     330.0,
+     0.0,
+     430.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_0",
+    "label": "Debug_Plane",
+    "class": "StaticMeshActor",
+    "loc": [
+     1000.0,
+     -609.0,
+     217.0
+    ],
+    "bounds_origin": [
+     1000.0,
+     -609.0,
+     217.0
+    ],
+    "bounds_extent": [
+     123.53,
+     202.85,
+     196.88
+    ],
+    "tags": [
+     "LddDebug.Panel"
+    ],
+    "mesh": "/Engine/BasicShapes/Plane.Plane",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": [
+     "/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+    ]
+   },
+   {
+    "name": "RectLight_0",
+    "label": "Debug_PanelLight",
+    "class": "RectLight",
+    "loc": [
+     786.5,
+     -479.0,
+     217.0
+    ],
+    "bounds_origin": [
+     786.5,
+     -479.0,
+     217.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.PanelLight"
+    ]
+   },
+   {
+    "name": "PlayerStart_0",
+    "label": "PS_ma",
+    "class": "PlayerStart",
+    "loc": [
+     0.0,
+     0.0,
+     100.0
+    ],
+    "bounds_origin": [
+     56.0,
+     0.0,
+     100.0
+    ],
+    "bounds_extent": [
+     184.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_1",
+    "label": "HospitalBed",
+    "class": "StaticMeshActor",
+    "loc": [
+     330.0,
+     0.0,
+     0.0
+    ],
+    "bounds_origin": [
+     330.0,
+     -0.0,
+     45.1
+    ],
+    "bounds_extent": [
+     112.51,
+     84.65,
+     45.02
+    ],
+    "tags": [],
+    "mesh": "/Game/_LifeDemandsDeath/Props/HospitalBed/SM_HospitalBedLopo.SM_HospitalBedLopo",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_2",
+    "label": "NW_IVDripStand",
+    "class": "StaticMeshActor",
+    "loc": [
+     330.0,
+     -165.0,
+     0.0
+    ],
+    "bounds_origin": [
+     330.0,
+     -165.0,
+     81.5
+    ],
+    "bounds_extent": [
+     44.8,
+     42.61,
+     81.5
+    ],
+    "tags": [],
+    "mesh": "/Game/_LifeDemandsDeath/Props/NineWorlds/SM_IVDripStand.SM_IVDripStand",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "TextRenderActor_0",
+    "label": "Debug_TextRenderActor_LVL",
+    "class": "TextRenderActor",
+    "loc": [
+     913.27,
+     -665.49,
+     49.88
+    ],
+    "bounds_origin": [
+     913.27,
+     -665.49,
+     49.88
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.LVL"
+    ]
+   },
+   {
+    "name": "TextRenderActor_1",
+    "label": "Debug_TextRenderActor_PS",
+    "class": "TextRenderActor",
+    "loc": [
+     824.01,
+     -671.82,
+     87.38
+    ],
+    "bounds_origin": [
+     824.01,
+     -671.82,
+     87.38
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.PS"
+    ]
+   },
+   {
+    "name": "TextRenderActor_2",
+    "label": "Debug_TextRenderActor_DB_DESC",
+    "class": "TextRenderActor",
+    "loc": [
+     834.73,
+     -680.48,
+     147.38
+    ],
+    "bounds_origin": [
+     834.73,
+     -680.48,
+     147.38
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.DB"
+    ]
+   }
+  ]
+ },
+ "LVL_marina": {
+  "map": "/Game/_LifeDemandsDeath/Maps/LVL_marina.LVL_marina",
+  "actors": [
+   {
+    "name": "PS_",
+    "label": "PS_",
+    "class": "PlayerStart",
+    "loc": [
+     0.0,
+     265.67,
+     100.0
+    ],
+    "bounds_origin": [
+     56.0,
+     265.67,
+     100.0
+    ],
+    "bounds_extent": [
+     184.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Stage",
+    "label": "Stage",
+    "class": "StaticMeshActor",
+    "loc": [
+     330.0,
+     0.0,
+     -4.0
+    ],
+    "bounds_origin": [
+     330.0,
+     0.0,
+     -4.0
+    ],
+    "bounds_extent": [
+     600.0,
+     600.0,
+     4.0
+    ],
+    "tags": [],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": [
+     "/Game/_LifeDemandsDeath/Materials/M_LVL_blank_Stage.M_LVL_blank_Stage"
+    ]
+   },
+   {
+    "name": "Nowhere_Display",
+    "label": "Nowhere_Display",
+    "class": "TextRenderActor",
+    "loc": [
+     330.0,
+     0.0,
+     159.68
+    ],
+    "bounds_origin": [
+     330.0,
+     0.0,
+     159.68
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Key_RectLight",
+    "label": "Key_RectLight",
+    "class": "RectLight",
+    "loc": [
+     0.0,
+     -280.0,
+     300.0
+    ],
+    "bounds_origin": [
+     0.0,
+     -280.0,
+     300.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Fill_RectLight",
+    "label": "Fill_RectLight",
+    "class": "RectLight",
+    "loc": [
+     -40.0,
+     280.0,
+     190.0
+    ],
+    "bounds_origin": [
+     -40.0,
+     280.0,
+     190.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Rim_RectLight",
+    "label": "Rim_RectLight",
+    "class": "RectLight",
+    "loc": [
+     640.0,
+     80.0,
+     310.0
+    ],
+    "bounds_origin": [
+     640.0,
+     80.0,
+     310.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Top_RectLight",
+    "label": "Top_RectLight",
+    "class": "RectLight",
+    "loc": [
+     330.0,
+     0.0,
+     430.0
+    ],
+    "bounds_origin": [
+     330.0,
+     0.0,
+     430.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_0",
+    "label": "Debug_Plane",
+    "class": "StaticMeshActor",
+    "loc": [
+     1000.0,
+     -609.0,
+     217.0
+    ],
+    "bounds_origin": [
+     1000.0,
+     -609.0,
+     217.0
+    ],
+    "bounds_extent": [
+     123.53,
+     202.85,
+     196.88
+    ],
+    "tags": [
+     "LddDebug.Panel"
+    ],
+    "mesh": "/Engine/BasicShapes/Plane.Plane",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": [
+     "/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+    ]
+   },
+   {
+    "name": "RectLight_0",
+    "label": "Debug_PanelLight",
+    "class": "RectLight",
+    "loc": [
+     786.5,
+     -479.0,
+     217.0
+    ],
+    "bounds_origin": [
+     786.5,
+     -479.0,
+     217.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.PanelLight"
+    ]
+   },
+   {
+    "name": "PlayerStart_0",
+    "label": "PS_mg",
+    "class": "PlayerStart",
+    "loc": [
+     0.0,
+     0.0,
+     100.0
+    ],
+    "bounds_origin": [
+     56.0,
+     0.0,
+     100.0
+    ],
+    "bounds_extent": [
+     184.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_1",
+    "label": "Anchor",
+    "class": "StaticMeshActor",
+    "loc": [
+     330.0,
+     0.0,
+     0.0
+    ],
+    "bounds_origin": [
+     330.0,
+     0.01,
+     77.5
+    ],
+    "bounds_extent": [
+     33.22,
+     86.17,
+     77.51
+    ],
+    "tags": [],
+    "mesh": "/Game/_LifeDemandsDeath/Props/Anchor/SM_AnchorLopo.SM_AnchorLopo",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_2",
+    "label": "NW_Anchor",
+    "class": "StaticMeshActor",
+    "loc": [
+     330.0,
+     -175.0,
+     0.0
+    ],
+    "bounds_origin": [
+     330.0,
+     -175.0,
+     87.1
+    ],
+    "bounds_extent": [
+     10.5,
+     49.21,
+     87.1
+    ],
+    "tags": [],
+    "mesh": "/Game/_LifeDemandsDeath/Props/NineWorlds/SM_Anchor.SM_Anchor",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "TextRenderActor_0",
+    "label": "Debug_TextRenderActor_LVL",
+    "class": "TextRenderActor",
+    "loc": [
+     913.27,
+     -665.49,
+     49.88
+    ],
+    "bounds_origin": [
+     913.27,
+     -665.49,
+     49.88
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.LVL"
+    ]
+   },
+   {
+    "name": "TextRenderActor_1",
+    "label": "Debug_TextRenderActor_PS",
+    "class": "TextRenderActor",
+    "loc": [
+     824.01,
+     -671.82,
+     87.38
+    ],
+    "bounds_origin": [
+     824.01,
+     -671.82,
+     87.38
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.PS"
+    ]
+   },
+   {
+    "name": "TextRenderActor_2",
+    "label": "Debug_TextRenderActor_DB_DESC",
+    "class": "TextRenderActor",
+    "loc": [
+     834.73,
+     -680.48,
+     147.38
+    ],
+    "bounds_origin": [
+     834.73,
+     -680.48,
+     147.38
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.DB"
+    ]
+   }
+  ]
+ },
+ "LVL_shatter": {
+  "map": "/Game/_LifeDemandsDeath/Maps/LVL_shatter.LVL_shatter",
+  "actors": [
+   {
+    "name": "PS_",
+    "label": "PS_",
+    "class": "PlayerStart",
+    "loc": [
+     0.0,
+     358.45,
+     100.0
+    ],
+    "bounds_origin": [
+     56.0,
+     358.45,
+     100.0
+    ],
+    "bounds_extent": [
+     184.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Stage",
+    "label": "Stage",
+    "class": "StaticMeshActor",
+    "loc": [
+     330.0,
+     0.0,
+     -4.0
+    ],
+    "bounds_origin": [
+     330.0,
+     0.0,
+     -4.0
+    ],
+    "bounds_extent": [
+     600.0,
+     600.0,
+     4.0
+    ],
+    "tags": [],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": [
+     "/Game/_LifeDemandsDeath/Materials/M_LVL_blank_Stage.M_LVL_blank_Stage"
+    ]
+   },
+   {
+    "name": "Nowhere_Display",
+    "label": "Nowhere_Display",
+    "class": "TextRenderActor",
+    "loc": [
+     330.0,
+     0.0,
+     159.68
+    ],
+    "bounds_origin": [
+     330.0,
+     0.0,
+     159.68
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Key_RectLight",
+    "label": "Key_RectLight",
+    "class": "RectLight",
+    "loc": [
+     0.0,
+     -280.0,
+     300.0
+    ],
+    "bounds_origin": [
+     0.0,
+     -280.0,
+     300.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Fill_RectLight",
+    "label": "Fill_RectLight",
+    "class": "RectLight",
+    "loc": [
+     -40.0,
+     280.0,
+     190.0
+    ],
+    "bounds_origin": [
+     -40.0,
+     280.0,
+     190.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Rim_RectLight",
+    "label": "Rim_RectLight",
+    "class": "RectLight",
+    "loc": [
+     640.0,
+     80.0,
+     310.0
+    ],
+    "bounds_origin": [
+     640.0,
+     80.0,
+     310.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Top_RectLight",
+    "label": "Top_RectLight",
+    "class": "RectLight",
+    "loc": [
+     330.0,
+     0.0,
+     430.0
+    ],
+    "bounds_origin": [
+     330.0,
+     0.0,
+     430.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_0",
+    "label": "Debug_Plane",
+    "class": "StaticMeshActor",
+    "loc": [
+     1000.0,
+     -609.0,
+     217.0
+    ],
+    "bounds_origin": [
+     1000.0,
+     -609.0,
+     217.0
+    ],
+    "bounds_extent": [
+     123.53,
+     202.85,
+     196.88
+    ],
+    "tags": [
+     "LddDebug.Panel"
+    ],
+    "mesh": "/Engine/BasicShapes/Plane.Plane",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": [
+     "/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+    ]
+   },
+   {
+    "name": "RectLight_0",
+    "label": "Debug_PanelLight",
+    "class": "RectLight",
+    "loc": [
+     786.5,
+     -479.0,
+     217.0
+    ],
+    "bounds_origin": [
+     786.5,
+     -479.0,
+     217.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.PanelLight"
+    ]
+   },
+   {
+    "name": "PlayerStart_0",
+    "label": "PS_dic",
+    "class": "PlayerStart",
+    "loc": [
+     0.0,
+     0.0,
+     100.0
+    ],
+    "bounds_origin": [
+     56.0,
+     0.0,
+     100.0
+    ],
+    "bounds_extent": [
+     184.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_1",
+    "label": "BrokenMirror",
+    "class": "StaticMeshActor",
+    "loc": [
+     330.0,
+     0.0,
+     0.0
+    ],
+    "bounds_origin": [
+     330.0,
+     -0.0,
+     75.0
+    ],
+    "bounds_extent": [
+     34.28,
+     103.33,
+     75.0
+    ],
+    "tags": [],
+    "mesh": "/Game/_LifeDemandsDeath/Props/Mirror/SM_MirrorLopo.SM_MirrorLopo",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "StaticMeshActor_2",
+    "label": "NW_GlassShards",
+    "class": "StaticMeshActor",
+    "loc": [
+     330.0,
+     -195.0,
+     0.0
+    ],
+    "bounds_origin": [
+     330.0,
+     -195.0,
+     55.37
+    ],
+    "bounds_extent": [
+     31.81,
+     54.44,
+     55.37
+    ],
+    "tags": [],
+    "mesh": "/Game/_LifeDemandsDeath/Props/NineWorlds/SM_GlassShards.SM_GlassShards",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "TextRenderActor_0",
+    "label": "Debug_TextRenderActor_LVL",
+    "class": "TextRenderActor",
+    "loc": [
+     913.27,
+     -665.49,
+     49.88
+    ],
+    "bounds_origin": [
+     913.27,
+     -665.49,
+     49.88
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.LVL"
+    ]
+   },
+   {
+    "name": "TextRenderActor_1",
+    "label": "Debug_TextRenderActor_PS",
+    "class": "TextRenderActor",
+    "loc": [
+     824.01,
+     -671.82,
+     87.38
+    ],
+    "bounds_origin": [
+     824.01,
+     -671.82,
+     87.38
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.PS"
+    ]
+   },
+   {
+    "name": "TextRenderActor_2",
+    "label": "Debug_TextRenderActor_DB_DESC",
+    "class": "TextRenderActor",
+    "loc": [
+     834.73,
+     -680.48,
+     147.38
+    ],
+    "bounds_origin": [
+     834.73,
+     -680.48,
+     147.38
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.DB"
+    ]
+   }
+  ]
+ },
+ "LVL_blank": {
+  "map": "/Game/_LifeDemandsDeath/Maps/LVL_blank.LVL_blank",
+  "actors": [
+   {
+    "name": "PS_",
+    "label": "PS_",
+    "class": "PlayerStart",
+    "loc": [
+     0.0,
+     0.0,
+     100.0
+    ],
+    "bounds_origin": [
+     56.0,
+     0.0,
+     100.0
+    ],
+    "bounds_extent": [
+     184.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Kawasaki_ZX10R",
+    "label": "Kawasaki_ZX10R",
+    "class": "StaticMeshActor",
+    "loc": [
+     321.09,
+     -3.81,
+     -4.25
+    ],
+    "bounds_origin": [
+     330.04,
+     0.07,
+     56.73
+    ],
+    "bounds_extent": [
+     41.14,
+     101.02,
+     56.92
+    ],
+    "tags": [],
+    "mesh": "/Game/Fab/Kawasaki_ZX10-R/Bike556k.Bike556k",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": [
+     "/Game/_LifeDemandsDeath/Materials/M_Kawasaki_ZX10R_PBR.M_Kawasaki_ZX10R_PBR"
+    ]
+   },
+   {
+    "name": "Stage",
+    "label": "Stage",
+    "class": "StaticMeshActor",
+    "loc": [
+     330.0,
+     0.0,
+     -4.0
+    ],
+    "bounds_origin": [
+     330.0,
+     0.0,
+     -4.0
+    ],
+    "bounds_extent": [
+     600.0,
+     600.0,
+     4.0
+    ],
+    "tags": [],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": [
+     "/Game/_LifeDemandsDeath/Materials/M_LVL_blank_Stage.M_LVL_blank_Stage"
+    ]
+   },
+   {
+    "name": "Nowhere_Display",
+    "label": "Nowhere_Display",
+    "class": "TextRenderActor",
+    "loc": [
+     330.0,
+     0.0,
+     159.68
+    ],
+    "bounds_origin": [
+     330.0,
+     0.0,
+     159.68
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Key_RectLight",
+    "label": "Key_RectLight",
+    "class": "RectLight",
+    "loc": [
+     0.0,
+     -280.0,
+     300.0
+    ],
+    "bounds_origin": [
+     0.0,
+     -280.0,
+     300.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Fill_RectLight",
+    "label": "Fill_RectLight",
+    "class": "RectLight",
+    "loc": [
+     -40.0,
+     280.0,
+     190.0
+    ],
+    "bounds_origin": [
+     -40.0,
+     280.0,
+     190.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Rim_RectLight",
+    "label": "Rim_RectLight",
+    "class": "RectLight",
+    "loc": [
+     640.0,
+     80.0,
+     310.0
+    ],
+    "bounds_origin": [
+     640.0,
+     80.0,
+     310.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "Top_RectLight",
+    "label": "Top_RectLight",
+    "class": "RectLight",
+    "loc": [
+     330.0,
+     0.0,
+     430.0
+    ],
+    "bounds_origin": [
+     330.0,
+     0.0,
+     430.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": []
+   },
+   {
+    "name": "StaticMeshActor_0",
+    "label": "Debug_Plane",
+    "class": "StaticMeshActor",
+    "loc": [
+     1000.0,
+     -609.0,
+     217.0
+    ],
+    "bounds_origin": [
+     1000.0,
+     -609.0,
+     217.0
+    ],
+    "bounds_extent": [
+     123.53,
+     202.85,
+     196.88
+    ],
+    "tags": [
+     "LddDebug.Panel"
+    ],
+    "mesh": "/Engine/BasicShapes/Plane.Plane",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": [
+     "/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+    ]
+   },
+   {
+    "name": "RectLight_0",
+    "label": "Debug_PanelLight",
+    "class": "RectLight",
+    "loc": [
+     786.5,
+     -479.0,
+     217.0
+    ],
+    "bounds_origin": [
+     786.5,
+     -479.0,
+     217.0
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.PanelLight"
+    ]
+   },
+   {
+    "name": "StaticMeshActor_1",
+    "label": "NW_NowhereSignpost",
+    "class": "StaticMeshActor",
+    "loc": [
+     330.0,
+     -185.0,
+     0.0
+    ],
+    "bounds_origin": [
+     330.0,
+     -183.11,
+     86.41
+    ],
+    "bounds_extent": [
+     18.88,
+     49.53,
+     86.41
+    ],
+    "tags": [],
+    "mesh": "/Game/_LifeDemandsDeath/Props/BlankAndRide/SM_NowhereSignpost.SM_NowhereSignpost",
+    "mobility": "<ComponentMobility.STATIC: 0>",
+    "component_name": "StaticMeshComponent0",
+    "override_materials": []
+   },
+   {
+    "name": "TextRenderActor_0",
+    "label": "Debug_TextRenderActor_LVL",
+    "class": "TextRenderActor",
+    "loc": [
+     913.27,
+     -665.49,
+     49.88
+    ],
+    "bounds_origin": [
+     913.27,
+     -665.49,
+     49.88
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.LVL"
+    ]
+   },
+   {
+    "name": "TextRenderActor_1",
+    "label": "Debug_TextRenderActor_PS",
+    "class": "TextRenderActor",
+    "loc": [
+     824.01,
+     -671.82,
+     87.38
+    ],
+    "bounds_origin": [
+     824.01,
+     -671.82,
+     87.38
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.PS"
+    ]
+   },
+   {
+    "name": "TextRenderActor_2",
+    "label": "Debug_TextRenderActor_DB_DESC",
+    "class": "TextRenderActor",
+    "loc": [
+     834.73,
+     -680.48,
+     147.38
+    ],
+    "bounds_origin": [
+     834.73,
+     -680.48,
+     147.38
+    ],
+    "bounds_extent": [
+     128.0,
+     128.0,
+     128.0
+    ],
+    "tags": [
+     "LddDebug.DB"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,222 @@
+{
+  "SM_Ride_N_midr": {
+    "exists": true,
+    "tris": 1380,
+    "slots": 10
+  },
+  "SM_Ride_S_midr": {
+    "exists": true,
+    "tris": 1084,
+    "slots": 16
+  },
+  "SM_Ride_E_midr": {
+    "exists": true,
+    "tris": 2196,
+    "slots": 18
+  },
+  "SM_Ride_W_midr": {
+    "exists": true,
+    "tris": 1176,
+    "slots": 11
+  },
+  "SM_BarNight_N_midr": {
+    "exists": true,
+    "tris": 1828,
+    "slots": 18
+  },
+  "SM_BarNight_S_midr": {
+    "exists": true,
+    "tris": 1524,
+    "slots": 15
+  },
+  "SM_BarNight_E_midr": {
+    "exists": true,
+    "tris": 1230,
+    "slots": 20
+  },
+  "SM_BarNight_W_midr": {
+    "exists": true,
+    "tris": 2458,
+    "slots": 15
+  },
+  "SM_CoastSun_N_midr": {
+    "exists": true,
+    "tris": 1544,
+    "slots": 19
+  },
+  "SM_CoastSun_S_midr": {
+    "exists": true,
+    "tris": 1400,
+    "slots": 20
+  },
+  "SM_CoastSun_E_midr": {
+    "exists": true,
+    "tris": 1902,
+    "slots": 18
+  },
+  "SM_CoastSun_W_midr": {
+    "exists": true,
+    "tris": 1892,
+    "slots": 15
+  },
+  "SM_Court_N_midr": {
+    "exists": true,
+    "tris": 2466,
+    "slots": 10
+  },
+  "SM_Court_S_midr": {
+    "exists": true,
+    "tris": 2158,
+    "slots": 11
+  },
+  "SM_Court_E_midr": {
+    "exists": true,
+    "tris": 2526,
+    "slots": 10
+  },
+  "SM_Court_W_midr": {
+    "exists": true,
+    "tris": 2538,
+    "slots": 16
+  },
+  "SM_ForestRun_N_midr": {
+    "exists": true,
+    "tris": 1962,
+    "slots": 16
+  },
+  "SM_ForestRun_S_midr": {
+    "exists": true,
+    "tris": 2434,
+    "slots": 12
+  },
+  "SM_ForestRun_E_midr": {
+    "exists": true,
+    "tris": 2622,
+    "slots": 11
+  },
+  "SM_ForestRun_W_midr": {
+    "exists": true,
+    "tris": 2274,
+    "slots": 11
+  },
+  "SM_GasRain_N_midr": {
+    "exists": true,
+    "tris": 2278,
+    "slots": 16
+  },
+  "SM_GasRain_S_midr": {
+    "exists": true,
+    "tris": 1728,
+    "slots": 16
+  },
+  "SM_GasRain_E_midr": {
+    "exists": true,
+    "tris": 2218,
+    "slots": 11
+  },
+  "SM_GasRain_W_midr": {
+    "exists": true,
+    "tris": 1756,
+    "slots": 15
+  },
+  "SM_Gym_N_midr": {
+    "exists": true,
+    "tris": 3254,
+    "slots": 13
+  },
+  "SM_Gym_S_midr": {
+    "exists": true,
+    "tris": 3102,
+    "slots": 13
+  },
+  "SM_Gym_E_midr": {
+    "exists": true,
+    "tris": 2298,
+    "slots": 12
+  },
+  "SM_Gym_W_midr": {
+    "exists": true,
+    "tris": 3618,
+    "slots": 12
+  },
+  "SM_Icu_N_midr": {
+    "exists": true,
+    "tris": 2058,
+    "slots": 15
+  },
+  "SM_Icu_S_midr": {
+    "exists": true,
+    "tris": 2886,
+    "slots": 13
+  },
+  "SM_Icu_E_midr": {
+    "exists": true,
+    "tris": 3094,
+    "slots": 14
+  },
+  "SM_Icu_W_midr": {
+    "exists": true,
+    "tris": 3020,
+    "slots": 16
+  },
+  "SM_Marina_N_midr": {
+    "exists": true,
+    "tris": 1778,
+    "slots": 23
+  },
+  "SM_Marina_S_midr": {
+    "exists": true,
+    "tris": 2278,
+    "slots": 23
+  },
+  "SM_Marina_E_midr": {
+    "exists": true,
+    "tris": 3642,
+    "slots": 20
+  },
+  "SM_Marina_W_midr": {
+    "exists": true,
+    "tris": 1824,
+    "slots": 23
+  },
+  "SM_Shatter_N_midr": {
+    "exists": true,
+    "tris": 948,
+    "slots": 7
+  },
+  "SM_Shatter_S_midr": {
+    "exists": true,
+    "tris": 1984,
+    "slots": 6
+  },
+  "SM_Shatter_E_midr": {
+    "exists": true,
+    "tris": 1548,
+    "slots": 12
+  },
+  "SM_Shatter_W_midr": {
+    "exists": true,
+    "tris": 1584,
+    "slots": 7
+  },
+  "SM_Blank_N_midr": {
+    "exists": true,
+    "tris": 1650,
+    "slots": 5
+  },
+  "SM_Blank_S_midr": {
+    "exists": true,
+    "tris": 954,
+    "slots": 5
+  },
+  "SM_Blank_E_midr": {
+    "exists": true,
+    "tris": 2546,
+    "slots": 7
+  },
+  "SM_Blank_W_midr": {
+    "exists": true,
+    "tris": 2014,
+    "slots": 9
+  }
+}

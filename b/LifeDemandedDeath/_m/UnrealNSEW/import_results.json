@@ -1,0 +1,142 @@
+{
+  "SM_CoastSun_S": {
+    "exists": true,
+    "tris": 204
+  },
+  "SM_CoastSun_E": {
+    "exists": true,
+    "tris": 380
+  },
+  "SM_CoastSun_W": {
+    "exists": true,
+    "tris": 176
+  },
+  "SM_Court_N": {
+    "exists": true,
+    "tris": 324
+  },
+  "SM_Court_S": {
+    "exists": true,
+    "tris": 576
+  },
+  "SM_Court_E": {
+    "exists": true,
+    "tris": 480
+  },
+  "SM_Court_W": {
+    "exists": true,
+    "tris": 168
+  },
+  "SM_ForestRun_N": {
+    "exists": true,
+    "tris": 396
+  },
+  "SM_ForestRun_S": {
+    "exists": true,
+    "tris": 368
+  },
+  "SM_ForestRun_E": {
+    "exists": true,
+    "tris": 348
+  },
+  "SM_ForestRun_W": {
+    "exists": true,
+    "tris": 476
+  },
+  "SM_GasRain_N": {
+    "exists": true,
+    "tris": 424
+  },
+  "SM_GasRain_S": {
+    "exists": true,
+    "tris": 240
+  },
+  "SM_GasRain_E": {
+    "exists": true,
+    "tris": 356
+  },
+  "SM_GasRain_W": {
+    "exists": true,
+    "tris": 248
+  },
+  "SM_Gym_N": {
+    "exists": true,
+    "tris": 560
+  },
+  "SM_Gym_S": {
+    "exists": true,
+    "tris": 256
+  },
+  "SM_Gym_E": {
+    "exists": true,
+    "tris": 512
+  },
+  "SM_Gym_W": {
+    "exists": true,
+    "tris": 460
+  },
+  "SM_Icu_N": {
+    "exists": true,
+    "tris": 596
+  },
+  "SM_Icu_S": {
+    "exists": true,
+    "tris": 304
+  },
+  "SM_Icu_E": {
+    "exists": true,
+    "tris": 448
+  },
+  "SM_Icu_W": {
+    "exists": true,
+    "tris": 416
+  },
+  "SM_Marina_N": {
+    "exists": true,
+    "tris": 584
+  },
+  "SM_Marina_S": {
+    "exists": true,
+    "tris": 448
+  },
+  "SM_Marina_E": {
+    "exists": true,
+    "tris": 528
+  },
+  "SM_Marina_W": {
+    "exists": true,
+    "tris": 260
+  },
+  "SM_Shatter_N": {
+    "exists": true,
+    "tris": 204
+  },
+  "SM_Shatter_S": {
+    "exists": true,
+    "tris": 220
+  },
+  "SM_Shatter_E": {
+    "exists": true,
+    "tris": 276
+  },
+  "SM_Shatter_W": {
+    "exists": true,
+    "tris": 140
+  },
+  "SM_Blank_N": {
+    "exists": true,
+    "tris": 164
+  },
+  "SM_Blank_S": {
+    "exists": true,
+    "tris": 144
+  },
+  "SM_Blank_E": {
+    "exists": true,
+    "tris": 192
+  },
+  "SM_Blank_W": {
+    "exists": true,
+    "tris": 112
+  }
+}

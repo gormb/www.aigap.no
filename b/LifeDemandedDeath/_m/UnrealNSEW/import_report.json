@@ -1,0 +1,275 @@
+[
+  {
+    "asset": "SM_Ride_N",
+    "level": "LVL_ride",
+    "source": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_Ride_N.fbx",
+    "asset_path": "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/SM_Ride_N",
+    "exists": true,
+    "class": "StaticMesh",
+    "triangles": 216,
+    "vertices": 498,
+    "bounds_extent": [
+      36.6,
+      30.0,
+      98.37
+    ],
+    "bounds_origin": [
+      0.0,
+      -0.0,
+      98.37
+    ],
+    "material_slots": 6,
+    "materials": [
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_stone_blue.NSEW_stone_blue",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_stone_cool.NSEW_stone_cool",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_cold_slate.NSEW_cold_slate",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_ice_pale.NSEW_ice_pale",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_steel.NSEW_steel",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_emit_ride_cyanish.NSEW_emit_ride_cyanish"
+    ]
+  },
+  {
+    "asset": "SM_Ride_S",
+    "level": "LVL_ride",
+    "source": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_Ride_S.fbx",
+    "asset_path": "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/SM_Ride_S",
+    "exists": true,
+    "class": "StaticMesh",
+    "triangles": 360,
+    "vertices": 624,
+    "bounds_extent": [
+      24.0,
+      18.98,
+      39.5
+    ],
+    "bounds_origin": [
+      0.0,
+      -0.0,
+      39.5
+    ],
+    "material_slots": 7,
+    "materials": [
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_asphalt.NSEW_asphalt",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_rubber.NSEW_rubber",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_charcoal.NSEW_charcoal",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_steel_light.NSEW_steel_light",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_hazard_yellow.NSEW_hazard_yellow",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_ivory.NSEW_ivory",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_emit_ride_amber.NSEW_emit_ride_amber"
+    ]
+  },
+  {
+    "asset": "SM_Ride_E",
+    "level": "LVL_ride",
+    "source": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_Ride_E.fbx",
+    "asset_path": "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/SM_Ride_E",
+    "exists": true,
+    "class": "StaticMesh",
+    "triangles": 232,
+    "vertices": 444,
+    "bounds_extent": [
+      20.0,
+      29.0,
+      86.25
+    ],
+    "bounds_origin": [
+      0.0,
+      0.0,
+      86.25
+    ],
+    "material_slots": 9,
+    "materials": [
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_concrete_dark.NSEW_concrete_dark",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_concrete.NSEW_concrete",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_steel.NSEW_steel",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_cold_slate.NSEW_cold_slate",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_ivory.NSEW_ivory",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_brass_aged.NSEW_brass_aged",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_dusk_plum.NSEW_dusk_plum",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_sunrise_sand.NSEW_sunrise_sand",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_emit_ride_sunrise.NSEW_emit_ride_sunrise"
+    ]
+  },
+  {
+    "asset": "SM_Ride_W",
+    "level": "LVL_ride",
+    "source": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_Ride_W.fbx",
+    "asset_path": "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/SM_Ride_W",
+    "exists": true,
+    "class": "StaticMesh",
+    "triangles": 172,
+    "vertices": 384,
+    "bounds_extent": [
+      15.0,
+      53.5,
+      54.3
+    ],
+    "bounds_origin": [
+      0.0,
+      0.0,
+      54.3
+    ],
+    "material_slots": 7,
+    "materials": [
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_iron.NSEW_iron",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_steel.NSEW_steel",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_concrete_dark.NSEW_concrete_dark",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_dusk_plum.NSEW_dusk_plum",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_dusk_mauve.NSEW_dusk_mauve",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_dusk_heather.NSEW_dusk_heather",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_dusk_lilac.NSEW_dusk_lilac"
+    ]
+  },
+  {
+    "asset": "SM_BarNight_N",
+    "level": "LVL_barNight",
+    "source": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_BarNight_N.fbx",
+    "asset_path": "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/SM_BarNight_N",
+    "exists": true,
+    "class": "StaticMesh",
+    "triangles": 364,
+    "vertices": 684,
+    "bounds_extent": [
+      24.5,
+      20.0,
+      91.95
+    ],
+    "bounds_origin": [
+      0.0,
+      -0.0,
+      91.95
+    ],
+    "material_slots": 7,
+    "materials": [
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_espresso.NSEW_espresso",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_walnut_dark.NSEW_walnut_dark",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_burgundy_dark.NSEW_burgundy_dark",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_brass.NSEW_brass",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_brass_aged.NSEW_brass_aged",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_amber_glass.NSEW_amber_glass",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_emit_bar_neon.NSEW_emit_bar_neon"
+    ]
+  },
+  {
+    "asset": "SM_BarNight_S",
+    "level": "LVL_barNight",
+    "source": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_BarNight_S.fbx",
+    "asset_path": "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/SM_BarNight_S",
+    "exists": true,
+    "class": "StaticMesh",
+    "triangles": 180,
+    "vertices": 360,
+    "bounds_extent": [
+      61.0,
+      21.75,
+      9.28
+    ],
+    "bounds_origin": [
+      0.0,
+      -0.0,
+      9.27
+    ],
+    "material_slots": 6,
+    "materials": [
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_espresso.NSEW_espresso",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_walnut_warm.NSEW_walnut_warm",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_burgundy.NSEW_burgundy",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_burgundy_dark.NSEW_burgundy_dark",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_brass.NSEW_brass",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_brass_aged.NSEW_brass_aged"
+    ]
+  },
+  {
+    "asset": "SM_BarNight_E",
+    "level": "LVL_barNight",
+    "source": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_BarNight_E.fbx",
+    "asset_path": "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/SM_BarNight_E",
+    "exists": true,
+    "class": "StaticMesh",
+    "triangles": 596,
+    "vertices": 1176,
+    "bounds_extent": [
+      24.5,
+      26.74,
+      55.6
+    ],
+    "bounds_origin": [
+      0.0,
+      -0.0,
+      55.6
+    ],
+    "material_slots": 7,
+    "materials": [
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_marble_dark.NSEW_marble_dark",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_brass.NSEW_brass",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_brass_aged.NSEW_brass_aged",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_steel_light.NSEW_steel_light",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_ivory.NSEW_ivory",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_burgundy.NSEW_burgundy",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_emit_bar_amber.NSEW_emit_bar_amber"
+    ]
+  },
+  {
+    "asset": "SM_BarNight_W",
+    "level": "LVL_barNight",
+    "source": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_BarNight_W.fbx",
+    "asset_path": "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/SM_BarNight_W",
+    "exists": true,
+    "class": "StaticMesh",
+    "triangles": 476,
+    "vertices": 1080,
+    "bounds_extent": [
+      26.8,
+      26.8,
+      60.4
+    ],
+    "bounds_origin": [
+      0.0,
+      -0.0,
+      60.4
+    ],
+    "material_slots": 8,
+    "materials": [
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_espresso.NSEW_espresso",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_walnut_dark.NSEW_walnut_dark",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_walnut_warm.NSEW_walnut_warm",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_burgundy.NSEW_burgundy",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_burgundy_dark.NSEW_burgundy_dark",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_brass.NSEW_brass",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_brass_aged.NSEW_brass_aged",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_emit_bar_amber.NSEW_emit_bar_amber"
+    ]
+  },
+  {
+    "asset": "SM_CoastSun_N",
+    "level": "LVL_coastSun",
+    "source": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_CoastSun_N.fbx",
+    "asset_path": "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/SM_CoastSun_N",
+    "exists": true,
+    "class": "StaticMesh",
+    "triangles": 496,
+    "vertices": 1032,
+    "bounds_extent": [
+      49.18,
+      40.5,
+      99.73
+    ],
+    "bounds_origin": [
+      0.0,
+      -0.0,
+      99.73
+    ],
+    "material_slots": 9,
+    "materials": [
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_wet_teal.NSEW_wet_teal",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_basalt_wet.NSEW_basalt_wet",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_stone_cool.NSEW_stone_cool",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_bleached_granite.NSEW_bleached_granite",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_offwhite.NSEW_offwhite",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_sea_teal.NSEW_sea_teal",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_iron.NSEW_iron",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_copper.NSEW_copper",
+      "/Game/_LifeDemandsDeath/Props/ElevenWorldsNSEW/NSEW_emit_coast_lantern.NSEW_emit_coast_lantern"
+    ]
+  }
+]

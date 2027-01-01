@@ -11,10 +11,8 @@ def write(message):
 
 try:
     write("runner started")
-    result = bpy.ops.preferences.addon_enable(module="blender_mcp")
-    write("enable: %r" % (result,))
-    result = bpy.ops.blendermcp.start_server()
-    write("start: %r" % (result,))
+    write("enable: %r" % (bpy.ops.preferences.addon_enable(module="blender_mcp"),))
+    write("start: %r" % (bpy.ops.blendermcp.start_server(),))
     server = getattr(bpy.types, "blendermcp_server", None)
     write("server=%r running=%r serving=%r" % (server, getattr(server, "running", None), server.is_serving() if server else None))
 

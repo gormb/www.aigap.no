@@ -1,0 +1,160 @@
+﻿===== LVL_barNight
+PlayerStart PS_  [0.0, 124.93, 100.0] ext [184.0, 128.0, 128.0] 
+StaticMeshActor Stage Cube.Cube [330.0, 0.0, -4.0] ext [600.0, 600.0, 4.0] <ComponentMobility.STATIC: 0>
+TextRenderActor Nowhere_Display  [330.0, 0.0, 159.68] ext [128.0, 128.0, 128.0] 
+RectLight Key_RectLight  [0.0, -280.0, 300.0] ext [128.0, 128.0, 128.0] 
+RectLight Fill_RectLight  [-40.0, 280.0, 190.0] ext [128.0, 128.0, 128.0] 
+RectLight Rim_RectLight  [640.0, 80.0, 310.0] ext [128.0, 128.0, 128.0] 
+RectLight Top_RectLight  [330.0, 0.0, 430.0] ext [128.0, 128.0, 128.0] 
+StaticMeshActor Debug_Plane Plane.Plane [1000.0, -609.0, 217.0] ext [123.53, 202.85, 196.88] <ComponentMobility.STATIC: 0>
+RectLight Debug_PanelLight  [786.5, -479.0, 217.0] ext [128.0, 128.0, 128.0] 
+PlayerStart PS_cb  [0.0, -94.78, 100.0] ext [184.0, 128.0, 128.0] 
+StaticMeshActor BarStool SM_BarStoolLopo.SM_BarStoolLopo [330.0, 0.0, 0.0] ext [50.86, 50.86, 60.02] <ComponentMobility.STATIC: 0>
+StaticMeshActor NW_TungstenCoupe SM_TungstenCoupe.SM_TungstenCoupe [330.0, -120.0, 0.0] ext [26.9, 26.9, 39.95] <ComponentMobility.STATIC: 0>
+TextRenderActor Debug_TextRenderActor_LVL  [913.27, -665.49, 49.88] ext [128.0, 128.0, 128.0] 
+TextRenderActor Debug_TextRenderActor_PS  [824.01, -671.82, 87.38] ext [128.0, 128.0, 128.0] 
+TextRenderActor Debug_TextRenderActor_DB_DESC  [834.73, -680.48, 147.38] ext [128.0, 128.0, 128.0] 
+===== LVL_coastSun
+PlayerStart PS_  [0.0, 221.24, 100.0] ext [184.0, 128.0, 128.0] 
+StaticMeshActor Stage Cube.Cube [330.0, 0.0, -4.0] ext [600.0, 600.0, 4.0] <ComponentMobility.STATIC: 0>
+TextRenderActor Nowhere_Display  [330.0, 0.0, 159.68] ext [128.0, 128.0, 128.0] 
+RectLight Key_RectLight  [0.0, -280.0, 300.0] ext [128.0, 128.0, 128.0] 
+RectLight Fill_RectLight  [-40.0, 280.0, 190.0] ext [128.0, 128.0, 128.0] 
+RectLight Rim_RectLight  [640.0, 80.0, 310.0] ext [128.0, 128.0, 128.0] 
+RectLight Top_RectLight  [330.0, 0.0, 430.0] ext [128.0, 128.0, 128.0] 
+StaticMeshActor Debug_Plane Plane.Plane [1000.0, -609.0, 217.0] ext [123.53, 202.85, 196.88] <ComponentMobility.STATIC: 0>
+RectLight Debug_PanelLight  [786.5, -479.0, 217.0] ext [128.0, 128.0, 128.0] 
+PlayerStart PS_bd  [0.0, 0.0, 100.0] ext [184.0, 128.0, 128.0] 
+StaticMeshActor Lighthouse SM_LighthouseLopo.SM_LighthouseLopo [330.0, 0.0, 0.0] ext [30.04, 30.04, 67.51] <ComponentMobility.STATIC: 0>
+StaticMeshActor NW_SunlitSkerry SM_SunlitSkerry.SM_SunlitSkerry [330.0, -130.0, 0.0] ext [58.69, 59.75, 30.15] <ComponentMobility.STATIC: 0>
+TextRenderActor Debug_TextRenderActor_LVL  [913.27, -665.49, 49.88] ext [128.0, 128.0, 128.0] 
+TextRenderActor Debug_TextRenderActor_PS  [824.01, -671.82, 87.38] ext [128.0, 128.0, 128.0] 
+TextRenderActor Debug_TextRenderActor_DB_DESC  [834.73, -680.48, 147.38] ext [128.0, 128.0, 128.0] 
+===== LVL_court
+PlayerStart PS_  [0.0, 275.83, 100.0] ext [184.0, 128.0, 128.0] 
+StaticMeshActor Stage Cube.Cube [330.0, 0.0, -4.0] ext [600.0, 600.0, 4.0] <ComponentMobility.STATIC: 0>
+TextRenderActor Nowhere_Display  [330.0, 0.0, 159.68] ext [128.0, 128.0, 128.0] 
+RectLight Key_RectLight  [0.0, -280.0, 300.0] ext [128.0, 128.0, 128.0] 
+RectLight Fill_RectLight  [-40.0, 280.0, 190.0] ext [128.0, 128.0, 128.0] 
+RectLight Rim_RectLight  [640.0, 80.0, 310.0] ext [128.0, 128.0, 128.0] 
+RectLight Top_RectLight  [330.0, 0.0, 430.0] ext [128.0, 128.0, 128.0] 
+StaticMeshActor Debug_Plane Plane.Plane [1000.0, -609.0, 217.0] ext [123.53, 202.85, 196.88] <ComponentMobility.STATIC: 0>
+RectLight Debug_PanelLight  [786.5, -479.0, 217.0] ext [128.0, 128.0, 128.0] 
+PlayerStart PS_rm  [0.0, 0.0, 100.0] ext [184.0, 128.0, 128.0] 
+StaticMeshActor Gavel SM_GavelLopo.SM_GavelLopo [330.0, 0.0, 0.0] ext [34.18, 56.76, 69.85] <ComponentMobility.STATIC: 0>
+StaticMeshActor NW_BalanceScale SM_BalanceScale.SM_BalanceScale [330.0, -175.0, 0.0] ext [27.0, 77.5, 78.9] <ComponentMobility.STATIC: 0>
+TextRenderActor Debug_TextRenderActor_LVL  [913.27, -665.49, 49.88] ext [128.0, 128.0, 128.0] 
+TextRenderActor Debug_TextRenderActor_PS  [824.01, -671.82, 87.38] ext [128.0, 128.0, 128.0] 
+TextRenderActor Debug_TextRenderActor_DB_DESC  [834.73, -680.48, 147.38] ext [128.0, 128.0, 128.0] 
+===== LVL_blank
+PlayerStart PS_  [0.0, 0.0, 100.0] ext [184.0, 128.0, 128.0] 
+StaticMeshActor Kawasaki_ZX10R Bike556k.Bike556k [321.09, -3.81, -4.25] ext [41.14, 101.02, 56.92] <ComponentMobility.STATIC: 0>
+StaticMeshActor Stage Cube.Cube [330.0, 0.0, -4.0] ext [600.0, 600.0, 4.0] <ComponentMobility.STATIC: 0>
+TextRenderActor Nowhere_Display  [330.0, 0.0, 159.68] ext [128.0, 128.0, 128.0] 
+RectLight Key_RectLight  [0.0, -280.0, 300.0] ext [128.0, 128.0, 128.0] 
+RectLight Fill_RectLight  [-40.0, 280.0, 190.0] ext [128.0, 128.0, 128.0] 
+RectLight Rim_RectLight  [640.0, 80.0, 310.0] ext [128.0, 128.0, 128.0] 
+RectLight Top_RectLight  [330.0, 0.0, 430.0] ext [128.0, 128.0, 128.0] 
+StaticMeshActor Debug_Plane Plane.Plane [1000.0, -609.0, 217.0] ext [123.53, 202.85, 196.88] <ComponentMobility.STATIC: 0>
+RectLight Debug_PanelLight  [786.5, -479.0, 217.0] ext [128.0, 128.0, 128.0] 
+StaticMeshActor NW_NowhereSignpost SM_NowhereSignpost.SM_NowhereSignpost [330.0, -185.0, 0.0] ext [18.88, 49.53, 86.41] <ComponentMobility.STATIC: 0>
+TextRenderActor Debug_TextRenderActor_LVL  [913.27, -665.49, 49.88] ext [128.0, 128.0, 128.0] 
+TextRenderActor Debug_TextRenderActor_PS  [824.01, -671.82, 87.38] ext [128.0, 128.0, 128.0] 
+TextRenderActor Debug_TextRenderActor_DB_DESC  [834.73, -680.48, 147.38] ext [128.0, 128.0, 128.0] 
+===== LVL_ride mesh counts
+52 SM_Cube.SM_Cube
+7 Plane.Plane
+2 SM_Template_Map_Floor.SM_Template_Map_Floor
+2 SM_RiderHelmet.SM_RiderHelmet
+2 SM_Moto_Simple.SM_Moto_Simple
+1 SM_SkySphere.SM_SkySphere
+1 Bike556k.Bike556k
+1 SM_NowhereSignpost.SM_NowhereSignpost
+1 iz_49_clean_lowpoly.iz_49_clean_lowpoly
+===== LVL_ride specials
+SkyLight SkyLight [0.0, 0.0, 600.0] ext [256.0, 256.0, 428.5]
+PlayerStart PS_wdoa [2542.97, -219.92, 273.8] ext [128.0, 184.0, 128.0]
+ExponentialHeightFog ExponentialHeightFog [-5600.0, -50.0, -6850.0] ext [128.0, 128.0, 128.0]
+TextRenderActor TextRenderActor5 [-70.0, -4860.0, 90.0] ext [471.0, 128.0, 337.0]
+DirectionalLight DirectionalLight [-60.0, -400.0, 240.0] ext [175.82, 186.46, 139.22]
+TextRenderActor wod_1_TextRenderActor [4300.0, 220.0, 40.0] ext [128.0, 1586.5, 1507.0]
+TextRenderActor TextRenderActor [1241.12, 530.27, 90.07] ext [128.0, 334.0, 181.0]
+PlayerStart PS_lw [0.0, 2450.0, 142.0] ext [128.0, 189.12, 128.0]
+TextRenderActor TextRenderActor4 [-4870.0, 470.0, 90.0] ext [128.0, 398.5, 350.0]
+TextRenderActor TextRenderActor3 [670.0, 4740.0, 60.0] ext [442.5, 128.0, 350.0]
+PlayerStart PS_ [0.0, 430.0, 142.0] ext [181.64, 171.78, 128.0]
+VolumetricCloud VolumetricCloud [0.0, 0.0, 700.0] ext [128.0, 128.0, 128.0]
+PlayerStart PS_od [2020.0, -80.0, 382.01] ext [194.17, 128.0, 128.0]
+TextRenderActor Debug_TextRenderActor_LVL [458.5, 844.61, 182.88] ext [128.0, 128.0, 128.0]
+TextRenderActor Debug_TextRenderActor_PS [466.91, 755.53, 220.38] ext [128.0, 128.0, 128.0]
+TextRenderActor Debug_TextRenderActor_DB_DESC [475.33, 766.44, 280.38] ext [128.0, 128.0, 128.0]
+===== LVL_ride static mesh actors
+SM_Cube19 SM_Cube.SM_Cube loc [-1800.0, 2000.0, 200.0] ext [800.0, 50.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube26 SM_Cube.SM_Cube loc [-1802.5, -1677.5, 200.0] ext [50.0, 800.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube25 SM_Cube.SM_Cube loc [-1812.5, 402.5, 200.0] ext [50.0, 800.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube60 SM_Cube.SM_Cube loc [-1805.0, -1690.0, 0.0] ext [787.5, 100.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube49 SM_Cube.SM_Cube loc [-3390.0, 2000.0, 0.0] ext [787.5, 100.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube50 SM_Cube.SM_Cube loc [-3420.0, 2000.0, 200.0] ext [800.0, 50.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube51 SM_Cube.SM_Cube loc [-5500.0, 1990.0, 200.0] ext [800.0, 50.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube52 SM_Cube.SM_Cube loc [-5500.0, 1990.0, 0.0] ext [787.5, 100.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube54 SM_Cube.SM_Cube loc [-5512.5, 392.5, 200.0] ext [50.0, 800.0, 100.0] <ComponentMobility.STATIC: 0>
+wod_1_Floor SM_Template_Map_Floor.SM_Template_Map_Floor loc [4740.0, 0.0, 80.0] ext [2812.5, 2250.0, 3.13] <ComponentMobility.MOVABLE: 2>
+SM_Cube55 SM_Cube.SM_Cube loc [-5502.5, -1687.5, 200.0] ext [50.0, 800.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube64 SM_Cube.SM_Cube loc [1887.5, 5657.5, 0.0] ext [100.0, 787.5, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube58 SM_Cube.SM_Cube loc [-3885.0, -1700.0, 200.0] ext [800.0, 50.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube45 SM_Cube.SM_Cube loc [-1802.5, -3247.5, 0.0] ext [100.0, 787.5, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube46 SM_Cube.SM_Cube loc [-1802.5, -3277.5, 200.0] ext [50.0, 800.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube47 SM_Cube.SM_Cube loc [-1792.5, -5357.5, 200.0] ext [50.0, 800.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube48 SM_Cube.SM_Cube loc [-1792.5, -5357.5, 0.0] ext [100.0, 787.5, 100.0] <ComponentMobility.STATIC: 0>
+Debug_Plane Plane.Plane loc [400.0, 930.0, 350.0] ext [205.68, 118.75, 196.88] <ComponentMobility.STATIC: 0>
+SM_Cube39 SM_Cube.SM_Cube loc [1907.5, -1672.5, 200.0] ext [50.0, 800.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube56 SM_Cube.SM_Cube loc [-5502.5, -1687.5, 0.0] ext [100.0, 787.5, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube53 SM_Cube.SM_Cube loc [-5512.5, 422.5, 0.0] ext [100.0, 787.5, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube12 SM_Cube.SM_Cube loc [-1802.5, -1677.5, 0.0] ext [100.0, 787.5, 100.0] <ComponentMobility.STATIC: 0>
+SM_SkySphere SM_SkySphere.SM_SkySphere loc [0.0, 0.0, 0.0] ext [1638400.0, 1638400.0, 1638400.0] <ComponentMobility.STATIC: 0>
+SM_Cube11 SM_Cube.SM_Cube loc [-1812.5, 432.5, 0.0] ext [100.0, 787.5, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube37 SM_Cube.SM_Cube loc [1917.5, -3782.5, 0.0] ext [100.0, 787.5, 100.0] <ComponentMobility.STATIC: 0>
+Floor SM_Template_Map_Floor.SM_Template_Map_Floor loc [0.0, 0.0, 0.0] ext [7500.0, 6000.0, 25.0] <ComponentMobility.MOVABLE: 2>
+SM_Cube70 SM_Cube.SM_Cube loc [280.0, 5670.0, 200.0] ext [800.0, 50.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube62 SM_Cube.SM_Cube loc [1897.5, 3577.5, 200.0] ext [50.0, 800.0, 100.0] <ComponentMobility.STATIC: 0>
+Kawasaki_ZX10R Bike556k.Bike556k loc [2381.09, -489.43, 96.74] ext [130.8, 108.48, 99.03] <ComponentMobility.STATIC: 0>
+SM_Cube21 SM_Cube.SM_Cube loc [280.0, 2010.0, 200.0] ext [800.0, 50.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube61 SM_Cube.SM_Cube loc [1897.5, 3547.5, 0.0] ext [100.0, 787.5, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube7 SM_Cube.SM_Cube loc [1897.5, -112.5, 0.0] ext [100.0, 787.5, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube38 SM_Cube.SM_Cube loc [1917.5, -3752.5, 200.0] ext [50.0, 800.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube63 SM_Cube.SM_Cube loc [1887.5, 5657.5, 200.0] ext [50.0, 800.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube6 SM_Cube.SM_Cube loc [310.0, 2010.0, 0.0] ext [787.5, 100.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube9 SM_Cube.SM_Cube loc [-215.0, -1690.0, 0.0] ext [787.5, 100.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube23 SM_Cube.SM_Cube loc [-185.0, -1690.0, 200.0] ext [800.0, 50.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube24 SM_Cube.SM_Cube loc [1895.0, -1680.0, 200.0] ext [800.0, 50.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube10 SM_Cube.SM_Cube loc [1895.0, -1680.0, 0.0] ext [787.5, 100.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube66 SM_Cube.SM_Cube loc [-1812.5, 4062.5, 200.0] ext [50.0, 800.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube65 SM_Cube.SM_Cube loc [-1812.5, 4092.5, 0.0] ext [100.0, 787.5, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube67 SM_Cube.SM_Cube loc [-1802.5, 1982.5, 200.0] ext [50.0, 800.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube68 SM_Cube.SM_Cube loc [-1802.5, 1982.5, 0.0] ext [100.0, 787.5, 100.0] <ComponentMobility.STATIC: 0>
+Plane33 Plane.Plane loc [-4930.0, 160.0, 360.0] ext [0.0, 475.0, 375.0] <ComponentMobility.STATIC: 0>
+NW_RiderHelmet SM_RiderHelmet.SM_RiderHelmet loc [460.0, 810.0, 0.0] ext [25.93, 25.39, 17.86] <ComponentMobility.STATIC: 0>
+Plane32 Plane.Plane loc [260.0, 4800.0, 270.0] ext [612.5, 0.0, 425.0] <ComponentMobility.STATIC: 0>
+SM_RiderHelmet SM_RiderHelmet.SM_RiderHelmet loc [2172.65, -149.18, 86.6] ext [16.2, 20.26, 17.86] <ComponentMobility.STATIC: 0>
+SM_Cube40 SM_Cube.SM_Cube loc [1907.5, -1672.5, 0.0] ext [100.0, 787.5, 100.0] <ComponentMobility.STATIC: 0>
+wod_1_txtbg_Plane Plane.Plane loc [4360.0, 710.0, 80.0] ext [0.0, 612.5, 487.5] <ComponentMobility.STATIC: 0>
+Plane30 Plane.Plane loc [1320.0, 930.0, 180.0] ext [0.0, 475.0, 262.5] <ComponentMobility.STATIC: 0>
+wod_1_Road_Asphalt Plane.Plane loc [4740.0, -300.0, 86.6] ext [2812.5, 375.0, 0.0] <ComponentMobility.STATIC: 0>
+SM_Cube44 SM_Cube.SM_Cube loc [1915.0, -5410.0, 0.0] ext [787.5, 100.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube69 SM_Cube.SM_Cube loc [310.0, 5670.0, 0.0] ext [787.5, 100.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube57 SM_Cube.SM_Cube loc [-3915.0, -1700.0, 0.0] ext [787.5, 100.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube22 SM_Cube.SM_Cube loc [1897.5, -82.5, 200.0] ext [50.0, 800.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube59 SM_Cube.SM_Cube loc [-1805.0, -1690.0, 200.0] ext [800.0, 50.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube20 SM_Cube.SM_Cube loc [1887.5, 1997.5, 200.0] ext [50.0, 800.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube5 SM_Cube.SM_Cube loc [-1800.0, 2000.0, 0.0] ext [787.5, 100.0, 100.0] <ComponentMobility.STATIC: 0>
+Plane34 Plane.Plane loc [270.0, -4920.0, 280.0] ext [537.5, 0.0, 425.0] <ComponentMobility.STATIC: 0>
+SM_Cube72 SM_Cube.SM_Cube loc [-1800.0, 5660.0, 0.0] ext [787.5, 100.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube42 SM_Cube.SM_Cube loc [-165.0, -5420.0, 200.0] ext [800.0, 50.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Moto_Simple2 SM_Moto_Simple.SM_Moto_Simple loc [-10.0, 2950.0, 5.0] ext [121.15, 150.61, 74.33] <ComponentMobility.STATIC: 0>
+SM_Moto_Simple SM_Moto_Simple.SM_Moto_Simple loc [740.0, 665.0, 0.0] ext [159.17, 211.51, 86.27] <ComponentMobility.STATIC: 0>
+SM_Cube41 SM_Cube.SM_Cube loc [-195.0, -5420.0, 0.0] ext [787.5, 100.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_NowhereSignpost SM_NowhereSignpost.SM_NowhereSignpost loc [2907.5, -689.5, 86.6] ext [74.29, 28.32, 129.62] <ComponentMobility.STATIC: 0>
+iz_49_clean_lowpoly iz_49_clean_lowpoly.iz_49_clean_lowpoly loc [2620.42, -75.21, 85.0] ext [130.35, 99.09, 60.91] <ComponentMobility.STATIC: 0>
+SM_Cube8 SM_Cube.SM_Cube loc [1887.5, 1997.5, 0.0] ext [100.0, 787.5, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube71 SM_Cube.SM_Cube loc [-1800.0, 5660.0, 200.0] ext [800.0, 50.0, 100.0] <ComponentMobility.STATIC: 0>
+SM_Cube43 SM_Cube.SM_Cube loc [1915.0, -5410.0, 200.0] ext [800.0, 50.0, 100.0] <ComponentMobility.STATIC: 0>
