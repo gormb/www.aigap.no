@@ -404,7 +404,7 @@ Historiske røtter til nulloppsummerings død Drapet bla Ernst Hemmingway En gep
 #### p. 66
 ### Rydd!
 🎵 [Cleanin' Out My Closet; Eminem](https://aigap.no/mcomc)
-Alt skal ryddes etter deg. Enten av deg eller andre. Enten mens du lever eller etter du er død. Alt skal ryddes. Kan like godt gjøre det. (ta opp lyd herfra)
+Alt skal ryddes etter deg. Enten av deg eller andre. Enten mens du lever eller etter du er død. Alt skal ryddes. Kan like godt gjøre det
 Rot går i arv. Hjemme er det rotete, hos en bror og to søstre er det rotete. Hos en søster er det ryddig, hun har brutt mønsteret.
 Hun har innført en ryddighet som kommer til å gå i arv.
 Ryddighet er dominant “nedarvet” egenskap på den måten at de ryddige formerer seg planlagt oftere enn de rotete. Tror jeg.
@@ -441,7 +441,7 @@ Akkurat som løping i under 20 km/t slipper sansene taket, og selv om et fall ik
 Da jeg våknet, hadde jeg fått plass. Plass til å puste, plass til å se. Koma hadde ryddet vekk en del av det gamle livet, den tunge, selvødeleggende fortiden, og gitt rom for et helt nytt liv med helt nye muligheter. Forstanden døde, jeg hadde på en måte utryddet meg selv, men et tomrom var skapt for å bygge et helt nytt liv. Morfin og Delir.
 Jeg var hennes første pasient på det elitistiske rikshospitalet, der hun fortalte meg om turene hun ville ta i fjellet. Jeg fortalte om min planlagt til Pyreneene med Anna.
 Jeg overtalte henne til å dra på Ramsteinkonsert, derfor husket hun meg og det vi hadde delt godt, to år senere på kontroll.
-Året etter fikk jeg nummeret hennes, men ikke. Eventyret var ikke lenger hennes virkelighet. Det er greit.
+Året etter fikk jeg nummeret hennes, men ikke. Eventyret var ikke lenger hennes virkelighet. Jeg var frisk.
 #### p. 72
 ### Takk for to normale år
 🎵 [Praise You; Fatboy Slim](https://aigap.no/mpy)

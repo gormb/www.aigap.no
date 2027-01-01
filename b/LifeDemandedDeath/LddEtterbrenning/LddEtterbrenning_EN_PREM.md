@@ -19,7 +19,7 @@ Whether people have believed they witnessed a fatal accident, or a triviality, i
 The first chapters have been read aloud many times, the next shared with others; eventually, the text is pure self-talk, unfiltered reflection.
 #### p. 5
 ### Funny at the gas station
-🎵 [Harder Than You Think; Public Enemy](https://aigap.no/mhtyt)
+🎵 [Harder Than You Think, Public Enemy](https://aigap.no/mhtyt)
 It's raining a little; I stop to fill up with gas. There's a woman behind the counter smiling. I smile back. "Can you turn off this rain?" "Yes, I'll just turn it off here," she says kindly.
 "I can't turn it off, but I know when it's going to start raining; it gets humid in here before it rains," she continues warmly.
 I play along. "That's interesting; the humidity starts inside and then becomes rain; how strange," I reply with engagement. "But stopping it, that's not possible."
@@ -408,7 +408,7 @@ Just like running at under 20 km/h, the senses let go, and even though a fall do
 When I woke up, I had room. Room to breathe, room to see. The coma had cleared away part of the old life, the heavy, self-destructive past, and made room for a completely new life with completely new possibilities.
 Sanity died; I had, in a way, annihilated myself, but a void was created to build a completely new life.
 I was her first patient at the elitist Rikshospitalet, and she told me about the trips she wanted to take in the mountains. I told her about mine I had planned in the Pyrenees with J. I convinced her to go to a Rammstein concert. She remembered me and our relationship well two years later when I came for a check-up; we had shared many conversations while I was in Delirium and using morphine.
-Three years after discharge, I tracked her down and sent a message. The adventure was no longer her reality. That's okay.
+Three years after discharge, I tracked her down and sent a message. The adventure was no longer her reality. I was healed.
 #### p. 72
 ### Thanks for two normal years
 🎵 [Praise You; Fatboy Slim](https://aigap.no/mpy)
