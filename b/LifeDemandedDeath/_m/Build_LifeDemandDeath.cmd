@@ -5,9 +5,26 @@
 @REM   [3] mark the ASTC stage as texture-compression-astc
 @REM   [4] merge the ASTC texture set into ..\Wasm
 @REM   [5] finalize ..\Wasm in place (prune stale paks, gzip .wasm, shim, index.html), release check
-setlocal EnableExtensions
+@REM
+@REM Usage: Build_LifeDemandDeath.cmd [steps]
+@REM   steps is a string of digits 1-5 naming the steps to run, in that order. Default (no argument): 12345.
+@REM   Examples: Build_LifeDemandDeath.cmd 4      only step 4
+@REM             Build_LifeDemandDeath.cmd 45     steps 4 then 5
+@REM             Build_LifeDemandDeath.cmd 1 2 4  steps 1, 2 and 4
+@REM   The step bodies live in Build_LifeDemandDeath1.cmd .. Build_LifeDemandDeath5.cmd and contain commands only;
+@REM   all comments and parameter handling are here. Override LDD_UAT, LDD_PROJECT or (lowercase) LDD_MAP in the environment.
+setlocal EnableExtensions EnableDelayedExpansion
 set "ERRORLEVEL="
 cd /d "%~dp0" || exit /b 1
+
+set "STEPS=%*"
+if not defined STEPS set "STEPS=12345"
+set "STEPS=!STEPS: =!"
+echo(!STEPS!| findstr /r /c:"^[1-5][1-5]*$" >nul
+if errorlevel 1 (
+  echo Build: steps must be digits 1-5, got: !STEPS!
+  exit /b 2
+)
 
 set "DIR=%~dp0"
 if not defined LDD_UAT     set "LDD_UAT=C:\UE_5.9\Engine\Build\BatchFiles\RunUAT.bat"
@@ -17,7 +34,7 @@ if not defined LDD_PROJECT set "LDD_PROJECT=C:\doc\LifeDemandDeath\LifeDemandDea
 set "MAP_ARG="
 set "COOK_ALL_ARG="
 if defined LDD_MAP (
-  set "MAP_ARG=-map=%LDD_MAP%"
+  set "MAP_ARG=-map=!LDD_MAP!"
 ) else (
   set "COOK_ALL_ARG=-cookall"
 )
@@ -42,57 +59,16 @@ if not exist "%PROJECT%" (
 if not exist "%SITE%" mkdir "%SITE%"
 if not exist "%LDD_TMP%" mkdir "%LDD_TMP%"
 
-@REM Clear the previous generated output in ..\Wasm (hand-authored files there are kept): UAT must not clean the folder
-@REM itself (-NoCleanStage would be too late: UAT would delete it entirely), and UnrealPak cannot overwrite existing paks.
-powershell -NoProfile -ExecutionPolicy Bypass -File "%DIR%reset_site.ps1"
+set "I=0"
+:next_step
+set "S=!STEPS:~%I%,1!"
+if not defined S goto done
+call "%DIR%Build_LifeDemandDeath!S!.cmd"
 if errorlevel 1 exit /b 1
+set /a I+=1
+goto next_step
 
-echo Build: [1/5] BC Shipping build + cook + stage + package into "%SITE%"
-call "%UAT%" BuildCookRun -project="%PROJECT%" -noP4 ^
- -platform=Wasm -clientconfig=Shipping -serverconfig=Shipping ^
- -build -cook %MAP_ARG% %COOK_ALL_ARG% -stage -pak -iostore -package -nodebuginfo ^
- -stagingdirectory="%SITE_ROOT%" -NoCleanStage -nocompileeditor -unattended -utf8output
-if errorlevel 1 exit /b 1
-if not exist "%SITE%\index.html" (
-  echo Build: stage missing: "%SITE%\index.html"
-  exit /b 1
-)
-
-echo Build: [2/5] ASTC cook + stage + package from the same binaries into "%ASTC%\Wasm_ASTC"
-call "%UAT%" BuildCookRun -project="%PROJECT%" -noP4 ^
- -platform=Wasm -clientconfig=Shipping -serverconfig=Shipping -cookflavor=ASTC ^
- -skipbuild -cook %MAP_ARG% %COOK_ALL_ARG% -stage -pak -iostore -package -nodebuginfo ^
- -stagingdirectory="%ASTC%" -unattended -utf8output
-if errorlevel 1 exit /b 1
-if not exist "%ASTC%\Wasm_ASTC\index.html" (
-  echo Build: ASTC stage missing: "%ASTC%\Wasm_ASTC\index.html"
-  exit /b 1
-)
-
-echo Build: [3/5] mark ASTC stage as texture-compression-astc
-powershell -NoProfile -ExecutionPolicy Bypass -File "%DIR%patch_astc_meta.ps1" -Index "%ASTC%\Wasm_ASTC\index.html"
-if errorlevel 1 exit /b 1
-
-echo Build: [4/5] merge ASTC texture set into "%SITE%"
-@REM fresh stage again: clear the BC stage's generated files so UAT repackages with the merged texture set (no pak conflicts)
-powershell -NoProfile -ExecutionPolicy Bypass -File "%DIR%reset_site.ps1"
-if errorlevel 1 exit /b 1
-call "%UAT%" BuildCookRun -project="%PROJECT%" -noP4 ^
- -platform=Wasm -clientconfig=Shipping -serverconfig=Shipping ^
- -skipbuild -skipcook -stage -pak -iostore -package -nodebuginfo ^
- -stagingdirectory="%SITE_ROOT%" -NoCleanStage -WasmAddTextureSet="%ASTC%\Wasm_ASTC" -unattended -utf8output
-if errorlevel 1 exit /b 1
-
-@REM UAT writes staging bookkeeping next to the stage folder ("<stagingdirectory>\Wasm.lock", "Wasm-Debug\"); not needed to host
-del /f /q "%SITE_ROOT%\Wasm.lock" 2>nul
-rd /s /q "%SITE_ROOT%\Wasm-Debug" 2>nul
-rd /s /q "%LDD_TMP%"
-
-echo Build: [5/5] finalize "%SITE%" in place and release check
-powershell -NoProfile -ExecutionPolicy Bypass -File "%DIR%finalize_wasm.ps1"
-if errorlevel 1 exit /b 1
-py -3 "%DIR%release_check.py"
-if errorlevel 1 exit /b 1
-
+:done
 echo Build: SUCCESS
 endlocal
+exit /b 0

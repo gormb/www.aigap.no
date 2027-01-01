@@ -1,0 +1,932 @@
+{
+  "root_palette": 133,
+  "textured_instances": [
+    "basalt_wet",
+    "bleached_granite",
+    "court_stone",
+    "dune_mauve",
+    "granite_warm",
+    "sand_dark",
+    "stone_blue",
+    "stone_cool",
+    "stone_warm",
+    "sunlit_rim",
+    "sunrise_sand",
+    "terracotta",
+    "void_graphite",
+    "void_slate",
+    "void_stone_dark",
+    "void_stone_mid"
+  ],
+  "meshes": {
+    "SM_BarNight_E_midr": {
+      "repaired_slots": 19,
+      "saved": true,
+      "assignments": [
+        {
+          "slot": 0,
+          "name": "marble_dark",
+          "assigned": "NSEW_marble_dark",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 2,
+          "name": "dusk_mauve",
+          "assigned": "NSEW_dusk_mauve",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 3,
+          "name": "glass_deep",
+          "assigned": "NSEW_glass_deep",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 4,
+          "name": "court_stone",
+          "assigned": "MI_Midr_Rock_court_stone",
+          "kind": "textured"
+        },
+        {
+          "slot": 5,
+          "name": "enamel_teal",
+          "assigned": "NSEW_enamel_teal",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 6,
+          "name": "amber_glass",
+          "assigned": "NSEW_amber_glass",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 7,
+          "name": "granite_warm",
+          "assigned": "MI_Midr_Rock_granite_warm",
+          "kind": "textured"
+        },
+        {
+          "slot": 8,
+          "name": "dusk_plum",
+          "assigned": "NSEW_dusk_plum",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 9,
+          "name": "terracotta",
+          "assigned": "MI_Midr_Rock_terracotta",
+          "kind": "textured"
+        },
+        {
+          "slot": 10,
+          "name": "brass_aged",
+          "assigned": "NSEW_brass_aged",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 11,
+          "name": "emit_bar_amber",
+          "assigned": "NSEW_emit_bar_amber",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 12,
+          "name": "brass",
+          "assigned": "NSEW_brass",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 13,
+          "name": "copper",
+          "assigned": "NSEW_copper",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 14,
+          "name": "walnut_dark",
+          "assigned": "NSEW_walnut_dark",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 15,
+          "name": "walnut_warm",
+          "assigned": "NSEW_walnut_warm",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 16,
+          "name": "parchment",
+          "assigned": "NSEW_parchment",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 17,
+          "name": "curtain_seafoam",
+          "assigned": "NSEW_curtain_seafoam",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 18,
+          "name": "burgundy",
+          "assigned": "NSEW_burgundy",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 19,
+          "name": "ivory",
+          "assigned": "NSEW_ivory",
+          "kind": "palette_root"
+        }
+      ]
+    },
+    "SM_BarNight_N_midr": {
+      "repaired_slots": 15,
+      "saved": true,
+      "assignments": [
+        {
+          "slot": 0,
+          "name": "dusk_plum",
+          "assigned": "NSEW_dusk_plum",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 1,
+          "name": "dusk_mauve",
+          "assigned": "NSEW_dusk_mauve",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 2,
+          "name": "wet_teal",
+          "assigned": "NSEW_wet_teal",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 3,
+          "name": "steel",
+          "assigned": "NSEW_steel",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 4,
+          "name": "stone_blue",
+          "assigned": "MI_Midr_Rock_stone_blue",
+          "kind": "textured"
+        },
+        {
+          "slot": 6,
+          "name": "emit_bar_amber",
+          "assigned": "NSEW_emit_bar_amber",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 7,
+          "name": "gym_slate",
+          "assigned": "NSEW_gym_slate",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 10,
+          "name": "court_stone",
+          "assigned": "MI_Midr_Rock_court_stone",
+          "kind": "textured"
+        },
+        {
+          "slot": 11,
+          "name": "dusk_heather",
+          "assigned": "NSEW_dusk_heather",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 12,
+          "name": "espresso",
+          "assigned": "NSEW_espresso",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 13,
+          "name": "dusk_lilac",
+          "assigned": "NSEW_dusk_lilac",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 14,
+          "name": "emit_bar_neon",
+          "assigned": "NSEW_emit_bar_neon",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 15,
+          "name": "amber_glass",
+          "assigned": "NSEW_amber_glass",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 16,
+          "name": "burgundy_dark",
+          "assigned": "NSEW_burgundy_dark",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 17,
+          "name": "walnut_dark",
+          "assigned": "NSEW_walnut_dark",
+          "kind": "palette_root"
+        }
+      ]
+    },
+    "SM_BarNight_S_midr": {
+      "repaired_slots": 13,
+      "saved": true,
+      "assignments": [
+        {
+          "slot": 0,
+          "name": "rootwood",
+          "assigned": "NSEW_rootwood",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 1,
+          "name": "marble_dark",
+          "assigned": "NSEW_marble_dark",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 2,
+          "name": "dusk_plum",
+          "assigned": "NSEW_dusk_plum",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 4,
+          "name": "terracotta",
+          "assigned": "MI_Midr_Rock_terracotta",
+          "kind": "textured"
+        },
+        {
+          "slot": 5,
+          "name": "rust",
+          "assigned": "NSEW_rust",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 6,
+          "name": "amber_glass",
+          "assigned": "NSEW_amber_glass",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 7,
+          "name": "court_stone",
+          "assigned": "MI_Midr_Rock_court_stone",
+          "kind": "textured"
+        },
+        {
+          "slot": 8,
+          "name": "dusk_mauve",
+          "assigned": "NSEW_dusk_mauve",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 9,
+          "name": "granite_warm",
+          "assigned": "MI_Midr_Rock_granite_warm",
+          "kind": "textured"
+        },
+        {
+          "slot": 10,
+          "name": "walnut_dark",
+          "assigned": "NSEW_walnut_dark",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 11,
+          "name": "walnut_warm",
+          "assigned": "NSEW_walnut_warm",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 12,
+          "name": "iron",
+          "assigned": "NSEW_iron",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 14,
+          "name": "brass",
+          "assigned": "NSEW_brass",
+          "kind": "palette_root"
+        }
+      ]
+    },
+    "SM_BarNight_W_midr": {
+      "repaired_slots": 15,
+      "saved": true,
+      "assignments": [
+        {
+          "slot": 0,
+          "name": "espresso",
+          "assigned": "NSEW_espresso",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 1,
+          "name": "walnut_dark",
+          "assigned": "NSEW_walnut_dark",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 2,
+          "name": "dusk_plum",
+          "assigned": "NSEW_dusk_plum",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 3,
+          "name": "glass_deep",
+          "assigned": "NSEW_glass_deep",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 4,
+          "name": "burgundy",
+          "assigned": "NSEW_burgundy",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 5,
+          "name": "burgundy_dark",
+          "assigned": "NSEW_burgundy_dark",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 6,
+          "name": "brass_aged",
+          "assigned": "NSEW_brass_aged",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 7,
+          "name": "emit_bar_amber",
+          "assigned": "NSEW_emit_bar_amber",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 8,
+          "name": "amber_glass",
+          "assigned": "NSEW_amber_glass",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 9,
+          "name": "walnut_warm",
+          "assigned": "NSEW_walnut_warm",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 10,
+          "name": "court_stone",
+          "assigned": "MI_Midr_Rock_court_stone",
+          "kind": "textured"
+        },
+        {
+          "slot": 11,
+          "name": "terracotta",
+          "assigned": "MI_Midr_Rock_terracotta",
+          "kind": "textured"
+        },
+        {
+          "slot": 12,
+          "name": "granite_warm",
+          "assigned": "MI_Midr_Rock_granite_warm",
+          "kind": "textured"
+        },
+        {
+          "slot": 13,
+          "name": "court_bronze",
+          "assigned": "NSEW_court_bronze",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 14,
+          "name": "brass",
+          "assigned": "NSEW_brass",
+          "kind": "palette_root"
+        }
+      ]
+    },
+    "SM_Ride_E_midr": {
+      "repaired_slots": 12,
+      "saved": true,
+      "assignments": [
+        {
+          "slot": 2,
+          "name": "moss_mid",
+          "assigned": "NSEW_moss_mid",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 4,
+          "name": "sunlit_rim",
+          "assigned": "MI_Midr_Rock_sunlit_rim",
+          "kind": "textured"
+        },
+        {
+          "slot": 5,
+          "name": "sun_coral",
+          "assigned": "NSEW_sun_coral",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 6,
+          "name": "sunrise_sand",
+          "assigned": "MI_Midr_Rock_sunrise_sand",
+          "kind": "textured"
+        },
+        {
+          "slot": 10,
+          "name": "dusk_plum",
+          "assigned": "NSEW_dusk_plum",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 11,
+          "name": "gym_slate",
+          "assigned": "NSEW_gym_slate",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 12,
+          "name": "amber_glass",
+          "assigned": "NSEW_amber_glass",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 13,
+          "name": "offwhite",
+          "assigned": "NSEW_offwhite",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 14,
+          "name": "court_stone",
+          "assigned": "MI_Midr_Rock_court_stone",
+          "kind": "textured"
+        },
+        {
+          "slot": 15,
+          "name": "enamel_teal",
+          "assigned": "NSEW_enamel_teal",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 16,
+          "name": "rootwood",
+          "assigned": "NSEW_rootwood",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 17,
+          "name": "moss_light",
+          "assigned": "NSEW_moss_light",
+          "kind": "palette_root"
+        }
+      ]
+    },
+    "SM_Ride_S_midr": {
+      "repaired_slots": 14,
+      "saved": true,
+      "assignments": [
+        {
+          "slot": 0,
+          "name": "stone_warm",
+          "assigned": "MI_Midr_Rock_stone_warm",
+          "kind": "textured"
+        },
+        {
+          "slot": 1,
+          "name": "terracotta",
+          "assigned": "MI_Midr_Rock_terracotta",
+          "kind": "textured"
+        },
+        {
+          "slot": 2,
+          "name": "sunlit_rim",
+          "assigned": "MI_Midr_Rock_sunlit_rim",
+          "kind": "textured"
+        },
+        {
+          "slot": 3,
+          "name": "dune_mauve",
+          "assigned": "MI_Midr_Rock_dune_mauve",
+          "kind": "textured"
+        },
+        {
+          "slot": 6,
+          "name": "asphalt",
+          "assigned": "NSEW_asphalt",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 7,
+          "name": "enamel_teal",
+          "assigned": "NSEW_enamel_teal",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 8,
+          "name": "dusk_plum",
+          "assigned": "NSEW_dusk_plum",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 9,
+          "name": "offwhite",
+          "assigned": "NSEW_offwhite",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 10,
+          "name": "rust",
+          "assigned": "NSEW_rust",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 11,
+          "name": "iron",
+          "assigned": "NSEW_iron",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 12,
+          "name": "amber_glass",
+          "assigned": "NSEW_amber_glass",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 13,
+          "name": "emit_ride_amber",
+          "assigned": "NSEW_emit_ride_amber",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 14,
+          "name": "sand_dark",
+          "assigned": "MI_Midr_Rock_sand_dark",
+          "kind": "textured"
+        },
+        {
+          "slot": 15,
+          "name": "moss_mid",
+          "assigned": "NSEW_moss_mid",
+          "kind": "palette_root"
+        }
+      ]
+    },
+    "SM_Ride_W_midr": {
+      "repaired_slots": 9,
+      "saved": true,
+      "assignments": [
+        {
+          "slot": 0,
+          "name": "dusk_plum",
+          "assigned": "NSEW_dusk_plum",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 1,
+          "name": "dusk_mauve",
+          "assigned": "NSEW_dusk_mauve",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 2,
+          "name": "wet_teal",
+          "assigned": "NSEW_wet_teal",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 3,
+          "name": "basalt_wet",
+          "assigned": "MI_Midr_Rock_basalt_wet",
+          "kind": "textured"
+        },
+        {
+          "slot": 4,
+          "name": "dusk_heather",
+          "assigned": "NSEW_dusk_heather",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 6,
+          "name": "stone_blue",
+          "assigned": "MI_Midr_Rock_stone_blue",
+          "kind": "textured"
+        },
+        {
+          "slot": 7,
+          "name": "offwhite",
+          "assigned": "NSEW_offwhite",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 9,
+          "name": "dusk_lilac",
+          "assigned": "NSEW_dusk_lilac",
+          "kind": "palette_root"
+        },
+        {
+          "slot": 10,
+          "name": "steel",
+          "assigned": "NSEW_steel",
+          "kind": "palette_root"
+        }
+      ]
+    }
+  },
+  "missing_slot_names": [
+    {
+      "mesh": "SM_BarNight_E_midr",
+      "slot": "NSEW_iron_blue"
+    },
+    {
+      "mesh": "SM_BarNight_N_midr",
+      "slot": "NSEW_iron_blue"
+    },
+    {
+      "mesh": "SM_BarNight_S_midr",
+      "slot": "NSEW_iron_blue"
+    },
+    {
+      "mesh": "SM_Ride_W_midr",
+      "slot": "NSEW_emit_ride_dusk"
+    }
+  ],
+  "errors": [],
+  "remaining_worldgrid": {},
+  "textured_slots_per_mesh": {
+    "SM_BarNight_E_midr": [
+      "court_stone",
+      "granite_warm",
+      "terracotta"
+    ],
+    "SM_BarNight_N_midr": [
+      "stone_blue",
+      "court_stone"
+    ],
+    "SM_BarNight_S_midr": [
+      "terracotta",
+      "court_stone",
+      "granite_warm"
+    ],
+    "SM_BarNight_W_midr": [
+      "court_stone",
+      "terracotta",
+      "granite_warm"
+    ],
+    "SM_Blank_E_midr": [
+      "void_stone_dark",
+      "void_graphite",
+      "void_slate"
+    ],
+    "SM_Blank_N_midr": [
+      "void_stone_dark",
+      "void_graphite",
+      "void_slate"
+    ],
+    "SM_Blank_S_midr": [
+      "void_stone_dark",
+      "void_graphite",
+      "void_slate",
+      "void_stone_mid"
+    ],
+    "SM_Blank_W_midr": [
+      "void_stone_dark",
+      "void_graphite",
+      "void_slate"
+    ],
+    "SM_CoastSun_E_midr": [
+      "sunrise_sand",
+      "terracotta",
+      "sunlit_rim"
+    ],
+    "SM_CoastSun_N_midr": [
+      "bleached_granite",
+      "stone_warm",
+      "granite_warm",
+      "stone_cool",
+      "terracotta"
+    ],
+    "SM_CoastSun_S_midr": [
+      "stone_warm",
+      "granite_warm",
+      "sunlit_rim",
+      "sand_dark",
+      "sunrise_sand",
+      "terracotta",
+      "bleached_granite"
+    ],
+    "SM_CoastSun_W_midr": [
+      "stone_warm",
+      "terracotta",
+      "sunlit_rim",
+      "dune_mauve",
+      "basalt_wet",
+      "sunrise_sand"
+    ],
+    "SM_Court_E_midr": [
+      "court_stone",
+      "stone_cool",
+      "granite_warm"
+    ],
+    "SM_Court_N_midr": [
+      "stone_cool",
+      "court_stone",
+      "granite_warm"
+    ],
+    "SM_Court_S_midr": [
+      "stone_cool",
+      "court_stone"
+    ],
+    "SM_Court_W_midr": [
+      "stone_cool",
+      "granite_warm",
+      "court_stone"
+    ],
+    "SM_ForestRun_E_midr": [],
+    "SM_ForestRun_N_midr": [
+      "stone_cool"
+    ],
+    "SM_ForestRun_S_midr": [
+      "stone_cool"
+    ],
+    "SM_ForestRun_W_midr": [],
+    "SM_GasRain_E_midr": [],
+    "SM_GasRain_N_midr": [
+      "court_stone"
+    ],
+    "SM_GasRain_S_midr": [],
+    "SM_GasRain_W_midr": [
+      "stone_blue"
+    ],
+    "SM_Gym_E_midr": [
+      "court_stone"
+    ],
+    "SM_Gym_N_midr": [
+      "court_stone"
+    ],
+    "SM_Gym_S_midr": [
+      "court_stone"
+    ],
+    "SM_Gym_W_midr": [
+      "court_stone"
+    ],
+    "SM_Icu_E_midr": [
+      "stone_cool"
+    ],
+    "SM_Icu_N_midr": [
+      "stone_cool"
+    ],
+    "SM_Icu_S_midr": [
+      "stone_cool"
+    ],
+    "SM_Icu_W_midr": [
+      "stone_cool"
+    ],
+    "SM_Marina_E_midr": [
+      "stone_blue",
+      "terracotta",
+      "stone_cool"
+    ],
+    "SM_Marina_N_midr": [
+      "stone_blue",
+      "stone_cool",
+      "basalt_wet",
+      "terracotta",
+      "granite_warm"
+    ],
+    "SM_Marina_S_midr": [
+      "stone_blue"
+    ],
+    "SM_Marina_W_midr": [
+      "stone_blue",
+      "stone_cool",
+      "bleached_granite",
+      "granite_warm",
+      "basalt_wet"
+    ],
+    "SM_Ride_E_midr": [
+      "stone_cool",
+      "sunlit_rim",
+      "sunrise_sand",
+      "court_stone"
+    ],
+    "SM_Ride_N_midr": [
+      "stone_cool"
+    ],
+    "SM_Ride_S_midr": [
+      "stone_warm",
+      "terracotta",
+      "sunlit_rim",
+      "dune_mauve",
+      "sand_dark"
+    ],
+    "SM_Ride_W_midr": [
+      "basalt_wet",
+      "stone_blue"
+    ],
+    "SM_Shatter_E_midr": [],
+    "SM_Shatter_N_midr": [],
+    "SM_Shatter_S_midr": [],
+    "SM_Shatter_W_midr": []
+  },
+  "summary": {
+    "meshes_repaired": 7,
+    "slots_repaired": 97,
+    "all_repairs_saved": true,
+    "worldgrid_remaining": 0,
+    "total_midr_meshes": 44,
+    "total_material_slots": 605,
+    "textured_slots": 94,
+    "meshes_with_texture": 36,
+    "meshes_without_texture": [
+      "SM_ForestRun_E_midr",
+      "SM_ForestRun_W_midr",
+      "SM_GasRain_E_midr",
+      "SM_GasRain_S_midr",
+      "SM_Shatter_E_midr",
+      "SM_Shatter_N_midr",
+      "SM_Shatter_S_midr",
+      "SM_Shatter_W_midr"
+    ],
+    "errors": [],
+    "missing_slot_names": [
+      {
+        "mesh": "SM_BarNight_E_midr",
+        "slot": "NSEW_iron_blue"
+      },
+      {
+        "mesh": "SM_BarNight_N_midr",
+        "slot": "NSEW_iron_blue"
+      },
+      {
+        "mesh": "SM_BarNight_S_midr",
+        "slot": "NSEW_iron_blue"
+      },
+      {
+        "mesh": "SM_Ride_W_midr",
+        "slot": "NSEW_emit_ride_dusk"
+      }
+    ],
+    "created_missing_materials": 2,
+    "final_slots_repaired": 4
+  },
+  "created_palette_materials": {
+    "NSEW_iron_blue": {
+      "saved": true,
+      "cls": "MaterialInstanceConstant",
+      "parent": "/InterchangeAssets/Materials/FBXLegacyPhongSurfaceMaterial.FBXLegacyPhongSurfaceMaterial",
+      "diffuse_linear": [
+        0.02956,
+        0.04971,
+        0.07036
+      ]
+    },
+    "NSEW_emit_ride_dusk": {
+      "saved": true,
+      "cls": "MaterialInstanceConstant",
+      "parent": "/InterchangeAssets/Materials/FBXLegacyPhongSurfaceMaterial.FBXLegacyPhongSurfaceMaterial",
+      "diffuse_linear": [
+        0.39157,
+        0.26225,
+        0.67244
+      ]
+    }
+  },
+  "final_worldgrid_assignments": {
+    "SM_BarNight_E_midr": {
+      "slots": [
+        "NSEW_iron_blue"
+      ],
+      "saved": true
+    },
+    "SM_BarNight_N_midr": {
+      "slots": [
+        "NSEW_iron_blue"
+      ],
+      "saved": true
+    },
+    "SM_BarNight_S_midr": {
+      "slots": [
+        "NSEW_iron_blue"
+      ],
+      "saved": true
+    },
+    "SM_Ride_W_midr": {
+      "slots": [
+        "NSEW_emit_ride_dusk"
+      ],
+      "saved": true
+    }
+  }
+}

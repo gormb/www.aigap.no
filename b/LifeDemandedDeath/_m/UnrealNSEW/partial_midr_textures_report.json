@@ -1,0 +1,817 @@
+{
+  "master": "/Game/_LifeDemandsDeath/Materials/NSEW_Midr/M_Midr_Rock_Triplanar",
+  "new_instances": {
+    "MI_Midr_Rock_moss_dark": {
+      "group": "organic",
+      "saved": true,
+      "tint": [
+        0.0395,
+        0.0887,
+        0.0578
+      ],
+      "roughness": 0.92,
+      "specular": 0.22,
+      "grain_gain": 3.4,
+      "tile_scale": 0.0016
+    },
+    "MI_Midr_Rock_moss_mid": {
+      "group": "organic",
+      "saved": true,
+      "tint": [
+        0.0976,
+        0.1878,
+        0.107
+      ],
+      "roughness": 0.9,
+      "specular": 0.24,
+      "grain_gain": 3.4,
+      "tile_scale": 0.0016
+    },
+    "MI_Midr_Rock_moss_light": {
+      "group": "organic",
+      "saved": true,
+      "tint": [
+        0.2462,
+        0.3564,
+        0.1714
+      ],
+      "roughness": 0.88,
+      "specular": 0.26,
+      "grain_gain": 3.4,
+      "tile_scale": 0.0016
+    },
+    "MI_Midr_Rock_root_bark": {
+      "group": "organic",
+      "saved": true,
+      "tint": [
+        0.1022,
+        0.0467,
+        0.0273
+      ],
+      "roughness": 0.82,
+      "specular": 0.28,
+      "grain_gain": 3.4,
+      "tile_scale": 0.0012
+    },
+    "MI_Midr_Rock_rootwood": {
+      "group": "organic",
+      "saved": true,
+      "tint": [
+        0.2582,
+        0.1413,
+        0.0704
+      ],
+      "roughness": 0.78,
+      "specular": 0.3,
+      "grain_gain": 3.4,
+      "tile_scale": 0.0013
+    },
+    "MI_Midr_Rock_needle_deep": {
+      "group": "organic",
+      "saved": true,
+      "tint": [
+        0.013,
+        0.0595,
+        0.0482
+      ],
+      "roughness": 0.86,
+      "specular": 0.24,
+      "grain_gain": 3.4,
+      "tile_scale": 0.002
+    },
+    "MI_Midr_Rock_needle_pine": {
+      "group": "organic",
+      "saved": true,
+      "tint": [
+        0.0273,
+        0.1022,
+        0.0685
+      ],
+      "roughness": 0.86,
+      "specular": 0.26,
+      "grain_gain": 3.4,
+      "tile_scale": 0.002
+    },
+    "MI_Midr_Rock_birch_pale": {
+      "group": "organic",
+      "saved": true,
+      "tint": [
+        0.6939,
+        0.6376,
+        0.4735
+      ],
+      "roughness": 0.74,
+      "specular": 0.32,
+      "grain_gain": 3.4,
+      "tile_scale": 0.0014
+    },
+    "MI_Midr_Rock_rain_teal_dark": {
+      "group": "industrial",
+      "saved": true,
+      "tint": [
+        0.0123,
+        0.0578,
+        0.0648
+      ],
+      "roughness": 0.38,
+      "specular": 0.46,
+      "grain_gain": 3.4,
+      "tile_scale": 0.0013
+    },
+    "MI_Midr_Rock_gym_slate": {
+      "group": "industrial",
+      "saved": true,
+      "tint": [
+        0.0343,
+        0.0561,
+        0.0742
+      ],
+      "roughness": 0.42,
+      "specular": 0.42,
+      "grain_gain": 3.4,
+      "tile_scale": 0.0013
+    },
+    "MI_Midr_Rock_enamel_teal": {
+      "group": "industrial",
+      "saved": true,
+      "tint": [
+        0.0203,
+        0.2159,
+        0.1981
+      ],
+      "roughness": 0.28,
+      "specular": 0.5,
+      "grain_gain": 3.4,
+      "tile_scale": 0.0015
+    },
+    "MI_Midr_Rock_enamel_cool": {
+      "group": "industrial",
+      "saved": true,
+      "tint": [
+        0.6584,
+        0.7305,
+        0.6939
+      ],
+      "roughness": 0.24,
+      "specular": 0.5,
+      "grain_gain": 3.4,
+      "tile_scale": 0.0015
+    },
+    "MI_Midr_Rock_concrete_wet": {
+      "group": "industrial",
+      "saved": true,
+      "tint": [
+        0.1095,
+        0.147,
+        0.1651
+      ],
+      "roughness": 0.48,
+      "specular": 0.48,
+      "grain_gain": 3.4,
+      "tile_scale": 0.0012
+    },
+    "MI_Midr_Rock_wet_concrete_blue": {
+      "group": "industrial",
+      "saved": true,
+      "tint": [
+        0.1413,
+        0.1981,
+        0.2232
+      ],
+      "roughness": 0.42,
+      "specular": 0.5,
+      "grain_gain": 3.4,
+      "tile_scale": 0.0012
+    },
+    "MI_Midr_Rock_safety_green": {
+      "group": "industrial",
+      "saved": true,
+      "tint": [
+        0.0284,
+        0.1912,
+        0.1384
+      ],
+      "roughness": 0.36,
+      "specular": 0.44,
+      "grain_gain": 3.4,
+      "tile_scale": 0.0014
+    },
+    "MI_Midr_Rock_concrete_dark": {
+      "group": "industrial",
+      "saved": true,
+      "tint": [
+        0.0595,
+        0.0782,
+        0.0887
+      ],
+      "roughness": 0.58,
+      "specular": 0.38,
+      "grain_gain": 3.4,
+      "tile_scale": 0.0013
+    },
+    "MI_Midr_Rock_steel": {
+      "group": "industrial",
+      "saved": true,
+      "tint": [
+        0.0561,
+        0.0844,
+        0.117
+      ],
+      "roughness": 0.32,
+      "specular": 0.52,
+      "grain_gain": 3.4,
+      "tile_scale": 0.0016
+    },
+    "MI_Midr_Rock_galvanized": {
+      "group": "industrial",
+      "saved": true,
+      "tint": [
+        0.2232,
+        0.3095,
+        0.3515
+      ],
+      "roughness": 0.38,
+      "specular": 0.5,
+      "grain_gain": 3.4,
+      "tile_scale": 0.0015
+    },
+    "MI_Midr_Rock_iron": {
+      "group": "industrial",
+      "saved": true,
+      "tint": [
+        0.0176,
+        0.0252,
+        0.0319
+      ],
+      "roughness": 0.46,
+      "specular": 0.42,
+      "grain_gain": 3.4,
+      "tile_scale": 0.0014
+    },
+    "MI_Midr_Rock_harbor_red": {
+      "group": "industrial",
+      "saved": true,
+      "tint": [
+        0.3968,
+        0.0762,
+        0.0612
+      ],
+      "roughness": 0.34,
+      "specular": 0.46,
+      "grain_gain": 3.4,
+      "tile_scale": 0.0014
+    },
+    "MI_Midr_Rock_gym_mustard": {
+      "group": "industrial",
+      "saved": true,
+      "tint": [
+        0.6445,
+        0.3231,
+        0.0467
+      ],
+      "roughness": 0.38,
+      "specular": 0.42,
+      "grain_gain": 3.4,
+      "tile_scale": 0.0014
+    },
+    "MI_Midr_Rock_rust": {
+      "group": "industrial",
+      "saved": true,
+      "tint": [
+        0.3231,
+        0.1119,
+        0.0497
+      ],
+      "roughness": 0.72,
+      "specular": 0.24,
+      "grain_gain": 3.4,
+      "tile_scale": 0.0012
+    },
+    "MI_Midr_Rock_harbor_green": {
+      "group": "industrial",
+      "saved": true,
+      "tint": [
+        0.0284,
+        0.2159,
+        0.1413
+      ],
+      "roughness": 0.34,
+      "specular": 0.44,
+      "grain_gain": 3.4,
+      "tile_scale": 0.0014
+    }
+  },
+  "meshes": {
+    "SM_ForestRun_E_midr": {
+      "slots_total": 11,
+      "slots_textured": 8,
+      "assignments": [
+        {
+          "slot": 0,
+          "name": "moss_dark",
+          "assigned": "MI_Midr_Rock_moss_dark"
+        },
+        {
+          "slot": 3,
+          "name": "moss_mid",
+          "assigned": "MI_Midr_Rock_moss_mid"
+        },
+        {
+          "slot": 5,
+          "name": "rootwood",
+          "assigned": "MI_Midr_Rock_rootwood"
+        },
+        {
+          "slot": 6,
+          "name": "root_bark",
+          "assigned": "MI_Midr_Rock_root_bark"
+        },
+        {
+          "slot": 7,
+          "name": "moss_light",
+          "assigned": "MI_Midr_Rock_moss_light"
+        },
+        {
+          "slot": 8,
+          "name": "needle_deep",
+          "assigned": "MI_Midr_Rock_needle_deep"
+        },
+        {
+          "slot": 9,
+          "name": "needle_pine",
+          "assigned": "MI_Midr_Rock_needle_pine"
+        },
+        {
+          "slot": 10,
+          "name": "birch_pale",
+          "assigned": "MI_Midr_Rock_birch_pale"
+        }
+      ],
+      "saved": true,
+      "kept_as_authored": [
+        "NSEW_mist_pale",
+        "NSEW_wet_teal",
+        "NSEW_emit_forest_mist"
+      ]
+    },
+    "SM_ForestRun_W_midr": {
+      "slots_total": 11,
+      "slots_textured": 8,
+      "assignments": [
+        {
+          "slot": 0,
+          "name": "moss_dark",
+          "assigned": "MI_Midr_Rock_moss_dark"
+        },
+        {
+          "slot": 1,
+          "name": "needle_pine",
+          "assigned": "MI_Midr_Rock_needle_pine"
+        },
+        {
+          "slot": 3,
+          "name": "moss_mid",
+          "assigned": "MI_Midr_Rock_moss_mid"
+        },
+        {
+          "slot": 4,
+          "name": "root_bark",
+          "assigned": "MI_Midr_Rock_root_bark"
+        },
+        {
+          "slot": 5,
+          "name": "birch_pale",
+          "assigned": "MI_Midr_Rock_birch_pale"
+        },
+        {
+          "slot": 6,
+          "name": "needle_deep",
+          "assigned": "MI_Midr_Rock_needle_deep"
+        },
+        {
+          "slot": 7,
+          "name": "moss_light",
+          "assigned": "MI_Midr_Rock_moss_light"
+        },
+        {
+          "slot": 8,
+          "name": "rootwood",
+          "assigned": "MI_Midr_Rock_rootwood"
+        }
+      ],
+      "saved": true,
+      "kept_as_authored": [
+        "NSEW_sea_teal",
+        "NSEW_amber_glass",
+        "NSEW_emit_forest_mist"
+      ]
+    },
+    "SM_GasRain_E_midr": {
+      "slots_total": 11,
+      "slots_textured": 8,
+      "assignments": [
+        {
+          "slot": 0,
+          "name": "rain_teal_dark",
+          "assigned": "MI_Midr_Rock_rain_teal_dark"
+        },
+        {
+          "slot": 1,
+          "name": "gym_slate",
+          "assigned": "MI_Midr_Rock_gym_slate"
+        },
+        {
+          "slot": 3,
+          "name": "enamel_teal",
+          "assigned": "MI_Midr_Rock_enamel_teal"
+        },
+        {
+          "slot": 5,
+          "name": "enamel_cool",
+          "assigned": "MI_Midr_Rock_enamel_cool"
+        },
+        {
+          "slot": 7,
+          "name": "concrete_wet",
+          "assigned": "MI_Midr_Rock_concrete_wet"
+        },
+        {
+          "slot": 8,
+          "name": "wet_concrete_blue",
+          "assigned": "MI_Midr_Rock_wet_concrete_blue"
+        },
+        {
+          "slot": 9,
+          "name": "safety_green",
+          "assigned": "MI_Midr_Rock_safety_green"
+        },
+        {
+          "slot": 10,
+          "name": "moss_dark",
+          "assigned": "MI_Midr_Rock_moss_dark"
+        }
+      ],
+      "saved": true,
+      "kept_as_authored": [
+        "NSEW_wet_teal",
+        "NSEW_emit_gas_cool",
+        "NSEW_hazard_yellow"
+      ]
+    },
+    "SM_GasRain_S_midr": {
+      "slots_total": 16,
+      "slots_textured": 13,
+      "assignments": [
+        {
+          "slot": 0,
+          "name": "concrete_wet",
+          "assigned": "MI_Midr_Rock_concrete_wet"
+        },
+        {
+          "slot": 1,
+          "name": "concrete_dark",
+          "assigned": "MI_Midr_Rock_concrete_dark"
+        },
+        {
+          "slot": 2,
+          "name": "steel",
+          "assigned": "MI_Midr_Rock_steel"
+        },
+        {
+          "slot": 4,
+          "name": "wet_concrete_blue",
+          "assigned": "MI_Midr_Rock_wet_concrete_blue"
+        },
+        {
+          "slot": 6,
+          "name": "galvanized",
+          "assigned": "MI_Midr_Rock_galvanized"
+        },
+        {
+          "slot": 7,
+          "name": "rain_teal_dark",
+          "assigned": "MI_Midr_Rock_rain_teal_dark"
+        },
+        {
+          "slot": 8,
+          "name": "iron",
+          "assigned": "MI_Midr_Rock_iron"
+        },
+        {
+          "slot": 9,
+          "name": "enamel_teal",
+          "assigned": "MI_Midr_Rock_enamel_teal"
+        },
+        {
+          "slot": 10,
+          "name": "harbor_red",
+          "assigned": "MI_Midr_Rock_harbor_red"
+        },
+        {
+          "slot": 11,
+          "name": "gym_mustard",
+          "assigned": "MI_Midr_Rock_gym_mustard"
+        },
+        {
+          "slot": 12,
+          "name": "rust",
+          "assigned": "MI_Midr_Rock_rust"
+        },
+        {
+          "slot": 13,
+          "name": "harbor_green",
+          "assigned": "MI_Midr_Rock_harbor_green"
+        },
+        {
+          "slot": 14,
+          "name": "enamel_cool",
+          "assigned": "MI_Midr_Rock_enamel_cool"
+        }
+      ],
+      "saved": true,
+      "kept_as_authored": [
+        "NSEW_wet_teal",
+        "NSEW_hazard_yellow",
+        "NSEW_amber_glass"
+      ]
+    }
+  },
+  "errors": [],
+  "skipped_by_design": {},
+  "remaining_untextured_meshes": {
+    "SM_Shatter_E_midr": [
+      "NSEW_obsidian",
+      "NSEW_glass_deep",
+      "NSEW_emit_prism_rose",
+      "NSEW_emit_prism_amber",
+      "NSEW_emit_prism_aqua",
+      "NSEW_emit_prism_violet",
+      "NSEW_glass_rose",
+      "NSEW_glass_aqua",
+      "NSEW_glass_violet",
+      "NSEW_glass_sky",
+      "NSEW_marble_dark",
+      "NSEW_crystal_pale"
+    ],
+    "SM_Shatter_N_midr": [
+      "NSEW_obsidian",
+      "NSEW_glass_deep",
+      "NSEW_crystal_pale",
+      "NSEW_glass_violet",
+      "NSEW_glass_sky",
+      "NSEW_glass_aqua",
+      "NSEW_glass_rose"
+    ],
+    "SM_Shatter_S_midr": [
+      "NSEW_obsidian",
+      "NSEW_glass_deep",
+      "NSEW_glass_violet",
+      "NSEW_glass_sky",
+      "NSEW_glass_rose",
+      "NSEW_glass_aqua"
+    ],
+    "SM_Shatter_W_midr": [
+      "NSEW_obsidian",
+      "NSEW_glass_violet",
+      "NSEW_glass_deep",
+      "NSEW_crystal_pale",
+      "NSEW_glass_rose",
+      "NSEW_glass_sky",
+      "NSEW_glass_aqua"
+    ]
+  },
+  "summary": {
+    "new_instances_created": 23,
+    "all_instances_saved": true,
+    "meshes_completed": 4,
+    "all_meshes_saved": true,
+    "slots_newly_textured": 37,
+    "total_midr_meshes": 44,
+    "total_material_slots": 605,
+    "textured_slots": 131,
+    "textured_meshes": 40,
+    "untextured_meshes": [
+      "SM_Shatter_E_midr",
+      "SM_Shatter_N_midr",
+      "SM_Shatter_S_midr",
+      "SM_Shatter_W_midr"
+    ],
+    "worldgrid_slots": 0,
+    "errors": [],
+    "stale_references_repaired": 4,
+    "all_repointed_assets_saved": true
+  },
+  "fixed_stale_references": [
+    {
+      "mesh": "SM_BarNight_E_midr",
+      "slot": 1,
+      "material": "NSEW_iron_blue",
+      "asset_path": "/Game/_LifeDemandsDeath/Materials/NSEW_Midr/NSEW_iron_blue",
+      "assigned": "NSEW_iron_blue",
+      "saved": true
+    },
+    {
+      "mesh": "SM_BarNight_N_midr",
+      "slot": 5,
+      "material": "NSEW_iron_blue",
+      "asset_path": "/Game/_LifeDemandsDeath/Materials/NSEW_Midr/NSEW_iron_blue",
+      "assigned": "NSEW_iron_blue",
+      "saved": true
+    },
+    {
+      "mesh": "SM_BarNight_S_midr",
+      "slot": 13,
+      "material": "NSEW_iron_blue",
+      "asset_path": "/Game/_LifeDemandsDeath/Materials/NSEW_Midr/NSEW_iron_blue",
+      "assigned": "NSEW_iron_blue",
+      "saved": true
+    },
+    {
+      "mesh": "SM_Ride_W_midr",
+      "slot": 8,
+      "material": "NSEW_emit_ride_dusk",
+      "asset_path": "/Game/_LifeDemandsDeath/Materials/NSEW_Midr/NSEW_emit_ride_dusk",
+      "assigned": "NSEW_emit_ride_dusk",
+      "saved": true
+    }
+  ],
+  "remaining_placeholder_or_null_slots": [],
+  "audit_per_mesh_after_repair": {
+    "SM_BarNight_E_midr": {
+      "slots_total": 20,
+      "slots_textured": 3
+    },
+    "SM_BarNight_N_midr": {
+      "slots_total": 18,
+      "slots_textured": 2
+    },
+    "SM_BarNight_S_midr": {
+      "slots_total": 15,
+      "slots_textured": 3
+    },
+    "SM_BarNight_W_midr": {
+      "slots_total": 15,
+      "slots_textured": 3
+    },
+    "SM_Blank_E_midr": {
+      "slots_total": 7,
+      "slots_textured": 3
+    },
+    "SM_Blank_N_midr": {
+      "slots_total": 5,
+      "slots_textured": 3
+    },
+    "SM_Blank_S_midr": {
+      "slots_total": 5,
+      "slots_textured": 4
+    },
+    "SM_Blank_W_midr": {
+      "slots_total": 9,
+      "slots_textured": 3
+    },
+    "SM_CoastSun_E_midr": {
+      "slots_total": 18,
+      "slots_textured": 3
+    },
+    "SM_CoastSun_N_midr": {
+      "slots_total": 19,
+      "slots_textured": 5
+    },
+    "SM_CoastSun_S_midr": {
+      "slots_total": 20,
+      "slots_textured": 7
+    },
+    "SM_CoastSun_W_midr": {
+      "slots_total": 15,
+      "slots_textured": 6
+    },
+    "SM_Court_E_midr": {
+      "slots_total": 10,
+      "slots_textured": 3
+    },
+    "SM_Court_N_midr": {
+      "slots_total": 10,
+      "slots_textured": 3
+    },
+    "SM_Court_S_midr": {
+      "slots_total": 11,
+      "slots_textured": 2
+    },
+    "SM_Court_W_midr": {
+      "slots_total": 16,
+      "slots_textured": 3
+    },
+    "SM_ForestRun_E_midr": {
+      "slots_total": 11,
+      "slots_textured": 8
+    },
+    "SM_ForestRun_N_midr": {
+      "slots_total": 16,
+      "slots_textured": 1
+    },
+    "SM_ForestRun_S_midr": {
+      "slots_total": 12,
+      "slots_textured": 1
+    },
+    "SM_ForestRun_W_midr": {
+      "slots_total": 11,
+      "slots_textured": 8
+    },
+    "SM_GasRain_E_midr": {
+      "slots_total": 11,
+      "slots_textured": 8
+    },
+    "SM_GasRain_N_midr": {
+      "slots_total": 16,
+      "slots_textured": 1
+    },
+    "SM_GasRain_S_midr": {
+      "slots_total": 16,
+      "slots_textured": 13
+    },
+    "SM_GasRain_W_midr": {
+      "slots_total": 15,
+      "slots_textured": 1
+    },
+    "SM_Gym_E_midr": {
+      "slots_total": 12,
+      "slots_textured": 1
+    },
+    "SM_Gym_N_midr": {
+      "slots_total": 13,
+      "slots_textured": 1
+    },
+    "SM_Gym_S_midr": {
+      "slots_total": 13,
+      "slots_textured": 1
+    },
+    "SM_Gym_W_midr": {
+      "slots_total": 12,
+      "slots_textured": 1
+    },
+    "SM_Icu_E_midr": {
+      "slots_total": 14,
+      "slots_textured": 1
+    },
+    "SM_Icu_N_midr": {
+      "slots_total": 15,
+      "slots_textured": 1
+    },
+    "SM_Icu_S_midr": {
+      "slots_total": 13,
+      "slots_textured": 1
+    },
+    "SM_Icu_W_midr": {
+      "slots_total": 16,
+      "slots_textured": 1
+    },
+    "SM_Marina_E_midr": {
+      "slots_total": 20,
+      "slots_textured": 3
+    },
+    "SM_Marina_N_midr": {
+      "slots_total": 23,
+      "slots_textured": 5
+    },
+    "SM_Marina_S_midr": {
+      "slots_total": 23,
+      "slots_textured": 1
+    },
+    "SM_Marina_W_midr": {
+      "slots_total": 23,
+      "slots_textured": 5
+    },
+    "SM_Ride_E_midr": {
+      "slots_total": 18,
+      "slots_textured": 4
+    },
+    "SM_Ride_N_midr": {
+      "slots_total": 10,
+      "slots_textured": 1
+    },
+    "SM_Ride_S_midr": {
+      "slots_total": 16,
+      "slots_textured": 5
+    },
+    "SM_Ride_W_midr": {
+      "slots_total": 11,
+      "slots_textured": 2
+    },
+    "SM_Shatter_E_midr": {
+      "slots_total": 12,
+      "slots_textured": 0
+    },
+    "SM_Shatter_N_midr": {
+      "slots_total": 7,
+      "slots_textured": 0
+    },
+    "SM_Shatter_S_midr": {
+      "slots_total": 6,
+      "slots_textured": 0
+    },
+    "SM_Shatter_W_midr": {
+      "slots_total": 7,
+      "slots_textured": 0
+    }
+  }
+}

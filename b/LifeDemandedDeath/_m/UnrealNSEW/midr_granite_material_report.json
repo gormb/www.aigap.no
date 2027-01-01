@@ -1,0 +1,451 @@
+{
+  "fab_listing": {
+    "title": "Granite 01",
+    "seller": "Yi-Art",
+    "fabUrl": "https://www.fab.com/listings/4438256b-11c1-48d4-893c-1fb5a340e09e",
+    "maps": [
+      "BaseColor",
+      "Normal",
+      "ORMH"
+    ]
+  },
+  "textures": {
+    "T_Granite_01_BaseColor": {
+      "max_texture_size_before": 0,
+      "max_texture_size": 256,
+      "source_ui_size": [
+        256,
+        256
+      ],
+      "saved": true
+    },
+    "T_Granite_01_Normal": {
+      "max_texture_size_before": 0,
+      "max_texture_size": 256,
+      "source_ui_size": [
+        256,
+        256
+      ],
+      "saved": true
+    },
+    "T_Granite_01_ORMH": {
+      "max_texture_size_before": 0,
+      "max_texture_size": 256,
+      "source_ui_size": [
+        256,
+        256
+      ],
+      "saved": true
+    }
+  },
+  "material": {
+    "path": "/Game/_LifeDemandsDeath/Materials/NSEW_Midr/M_Midr_Rock_Triplanar",
+    "saved": true,
+    "nodes": 31,
+    "projection": "world-space triplanar XY/XZ/YZ, normal-weighted",
+    "texture": "T_Granite_01_BaseColor",
+    "params": [
+      "TileScale",
+      "Tint",
+      "GrainGain",
+      "Roughness",
+      "Specular"
+    ]
+  },
+  "instances": {
+    "MI_Midr_Rock_granite_warm": {
+      "saved": true,
+      "source_linear_color": [
+        0.2664,
+        0.1981,
+        0.1413
+      ],
+      "roughness": 0.82,
+      "grain_gain": 3.4
+    },
+    "MI_Midr_Rock_bleached_granite": {
+      "saved": true,
+      "source_linear_color": [
+        0.5776,
+        0.5271,
+        0.4287
+      ],
+      "roughness": 0.8,
+      "grain_gain": 3.4
+    },
+    "MI_Midr_Rock_stone_warm": {
+      "saved": true,
+      "source_linear_color": [
+        0.3663,
+        0.2705,
+        0.1746
+      ],
+      "roughness": 0.84,
+      "grain_gain": 3.4
+    },
+    "MI_Midr_Rock_stone_cool": {
+      "saved": true,
+      "source_linear_color": [
+        0.1559,
+        0.2016,
+        0.2159
+      ],
+      "roughness": 0.82,
+      "grain_gain": 3.4
+    },
+    "MI_Midr_Rock_stone_blue": {
+      "saved": true,
+      "source_linear_color": [
+        0.0782,
+        0.1221,
+        0.1529
+      ],
+      "roughness": 0.78,
+      "grain_gain": 3.4
+    },
+    "MI_Midr_Rock_basalt_wet": {
+      "saved": true,
+      "source_linear_color": [
+        0.0273,
+        0.0452,
+        0.0595
+      ],
+      "roughness": 0.62,
+      "grain_gain": 3.4
+    },
+    "MI_Midr_Rock_terracotta": {
+      "saved": true,
+      "source_linear_color": [
+        0.4564,
+        0.1301,
+        0.0704
+      ],
+      "roughness": 0.84,
+      "grain_gain": 3.4
+    },
+    "MI_Midr_Rock_dune_mauve": {
+      "saved": true,
+      "source_linear_color": [
+        0.1845,
+        0.1022,
+        0.1529
+      ],
+      "roughness": 0.84,
+      "grain_gain": 3.4
+    },
+    "MI_Midr_Rock_sand_dark": {
+      "saved": true,
+      "source_linear_color": [
+        0.1559,
+        0.1119,
+        0.0802
+      ],
+      "roughness": 0.88,
+      "grain_gain": 3.4
+    },
+    "MI_Midr_Rock_sunlit_rim": {
+      "saved": true,
+      "source_linear_color": [
+        0.7913,
+        0.4735,
+        0.1779
+      ],
+      "roughness": 0.74,
+      "grain_gain": 3.4
+    },
+    "MI_Midr_Rock_sunrise_sand": {
+      "saved": true,
+      "source_linear_color": [
+        0.7605,
+        0.4564,
+        0.1946
+      ],
+      "roughness": 0.82,
+      "grain_gain": 3.4
+    },
+    "MI_Midr_Rock_void_stone_dark": {
+      "saved": true,
+      "source_linear_color": [
+        0.0931,
+        0.107,
+        0.1022
+      ],
+      "roughness": 0.84,
+      "grain_gain": 3.4
+    },
+    "MI_Midr_Rock_void_stone_mid": {
+      "saved": true,
+      "source_linear_color": [
+        0.227,
+        0.2423,
+        0.227
+      ],
+      "roughness": 0.84,
+      "grain_gain": 3.4
+    },
+    "MI_Midr_Rock_void_slate": {
+      "saved": true,
+      "source_linear_color": [
+        0.0467,
+        0.0648,
+        0.0762
+      ],
+      "roughness": 0.8,
+      "grain_gain": 3.4
+    },
+    "MI_Midr_Rock_void_graphite": {
+      "saved": true,
+      "source_linear_color": [
+        0.0232,
+        0.0296,
+        0.0356
+      ],
+      "roughness": 0.72,
+      "grain_gain": 3.4
+    },
+    "MI_Midr_Rock_court_stone": {
+      "saved": true,
+      "source_linear_color": [
+        0.3278,
+        0.3005,
+        0.2346
+      ],
+      "roughness": 0.8,
+      "grain_gain": 3.4
+    }
+  },
+  "mesh_slots": {
+    "SM_Blank_E_midr": {
+      "slots_changed": [
+        "void_stone_dark",
+        "void_graphite",
+        "void_slate"
+      ],
+      "saved": true
+    },
+    "SM_Blank_N_midr": {
+      "slots_changed": [
+        "void_stone_dark",
+        "void_graphite",
+        "void_slate"
+      ],
+      "saved": true
+    },
+    "SM_Blank_S_midr": {
+      "slots_changed": [
+        "void_stone_dark",
+        "void_graphite",
+        "void_slate",
+        "void_stone_mid"
+      ],
+      "saved": true
+    },
+    "SM_Blank_W_midr": {
+      "slots_changed": [
+        "void_stone_dark",
+        "void_graphite",
+        "void_slate"
+      ],
+      "saved": true
+    },
+    "SM_CoastSun_E_midr": {
+      "slots_changed": [
+        "sunrise_sand",
+        "terracotta",
+        "sunlit_rim"
+      ],
+      "saved": true
+    },
+    "SM_CoastSun_N_midr": {
+      "slots_changed": [
+        "bleached_granite",
+        "stone_warm",
+        "granite_warm",
+        "stone_cool",
+        "terracotta"
+      ],
+      "saved": true
+    },
+    "SM_CoastSun_S_midr": {
+      "slots_changed": [
+        "stone_warm",
+        "granite_warm",
+        "sunlit_rim",
+        "sand_dark",
+        "sunrise_sand",
+        "terracotta",
+        "bleached_granite"
+      ],
+      "saved": true
+    },
+    "SM_CoastSun_W_midr": {
+      "slots_changed": [
+        "stone_warm",
+        "terracotta",
+        "sunlit_rim",
+        "dune_mauve",
+        "basalt_wet",
+        "sunrise_sand"
+      ],
+      "saved": true
+    },
+    "SM_Court_E_midr": {
+      "slots_changed": [
+        "court_stone",
+        "stone_cool",
+        "granite_warm"
+      ],
+      "saved": true
+    },
+    "SM_Court_N_midr": {
+      "slots_changed": [
+        "stone_cool",
+        "court_stone",
+        "granite_warm"
+      ],
+      "saved": true
+    },
+    "SM_Court_S_midr": {
+      "slots_changed": [
+        "stone_cool",
+        "court_stone"
+      ],
+      "saved": true
+    },
+    "SM_Court_W_midr": {
+      "slots_changed": [
+        "stone_cool",
+        "granite_warm",
+        "court_stone"
+      ],
+      "saved": true
+    },
+    "SM_ForestRun_N_midr": {
+      "slots_changed": [
+        "stone_cool"
+      ],
+      "saved": true
+    },
+    "SM_ForestRun_S_midr": {
+      "slots_changed": [
+        "stone_cool"
+      ],
+      "saved": true
+    },
+    "SM_GasRain_N_midr": {
+      "slots_changed": [
+        "court_stone"
+      ],
+      "saved": true
+    },
+    "SM_GasRain_W_midr": {
+      "slots_changed": [
+        "stone_blue"
+      ],
+      "saved": true
+    },
+    "SM_Gym_E_midr": {
+      "slots_changed": [
+        "court_stone"
+      ],
+      "saved": true
+    },
+    "SM_Gym_N_midr": {
+      "slots_changed": [
+        "court_stone"
+      ],
+      "saved": true
+    },
+    "SM_Gym_S_midr": {
+      "slots_changed": [
+        "court_stone"
+      ],
+      "saved": true
+    },
+    "SM_Gym_W_midr": {
+      "slots_changed": [
+        "court_stone"
+      ],
+      "saved": true
+    },
+    "SM_Icu_E_midr": {
+      "slots_changed": [
+        "stone_cool"
+      ],
+      "saved": true
+    },
+    "SM_Icu_N_midr": {
+      "slots_changed": [
+        "stone_cool"
+      ],
+      "saved": true
+    },
+    "SM_Icu_S_midr": {
+      "slots_changed": [
+        "stone_cool"
+      ],
+      "saved": true
+    },
+    "SM_Icu_W_midr": {
+      "slots_changed": [
+        "stone_cool"
+      ],
+      "saved": true
+    },
+    "SM_Marina_E_midr": {
+      "slots_changed": [
+        "stone_blue",
+        "terracotta",
+        "stone_cool"
+      ],
+      "saved": true
+    },
+    "SM_Marina_N_midr": {
+      "slots_changed": [
+        "stone_blue",
+        "stone_cool",
+        "basalt_wet",
+        "terracotta",
+        "granite_warm"
+      ],
+      "saved": true
+    },
+    "SM_Marina_S_midr": {
+      "slots_changed": [
+        "stone_blue"
+      ],
+      "saved": true
+    },
+    "SM_Marina_W_midr": {
+      "slots_changed": [
+        "stone_blue",
+        "stone_cool",
+        "bleached_granite",
+        "granite_warm",
+        "basalt_wet"
+      ],
+      "saved": true
+    },
+    "SM_Ride_E_midr": {
+      "slots_changed": [
+        "stone_cool"
+      ],
+      "saved": true
+    },
+    "SM_Ride_N_midr": {
+      "slots_changed": [
+        "stone_cool"
+      ],
+      "saved": true
+    }
+  },
+  "errors": [],
+  "summary": {
+    "installed_textures_capped_256": 3,
+    "master_material_saved": true,
+    "rock_instances": 16,
+    "midr_meshes_updated": 30,
+    "slots_textured": 73,
+    "errors": []
+  }
+}

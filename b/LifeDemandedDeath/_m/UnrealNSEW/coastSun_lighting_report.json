@@ -1,0 +1,88 @@
+{
+  "map": "/Game/_LifeDemandsDeath/Maps/LVL_coastSun",
+  "mood": "Bright, airy recovery: pale-gold sunrise wash, clean teal sky bounce, soft marine haze",
+  "rect_lights": [
+    {
+      "actor": "Key_RectLight",
+      "role": "Pale-gold sun wash key",
+      "intensity": "138.0",
+      "light_color": "<Struct 'Color' (0x000002B3C048DE28) {b: 174, g: 226, r: 255, a: 255}>",
+      "source_width": "420.0",
+      "source_height": "250.0",
+      "attenuation_radius": "2200.0",
+      "specular_scale": "1.0",
+      "volumetric_scattering_intensity": "0.75"
+    },
+    {
+      "actor": "Fill_RectLight",
+      "role": "Clean teal open-sky fill",
+      "intensity": "68.0",
+      "light_color": "<Struct 'Color' (0x000002B3C048F7A8) {b: 219, g: 214, r: 136, a: 255}>",
+      "source_width": "360.0",
+      "source_height": "210.0",
+      "attenuation_radius": "2100.0",
+      "cast_shadows": "False",
+      "specular_scale": "0.6",
+      "volumetric_scattering_intensity": "0.25"
+    },
+    {
+      "actor": "Rim_RectLight",
+      "role": "Low golden horizon rim",
+      "intensity": "86.0",
+      "light_color": "<Struct 'Color' (0x000002B3C048FDE8) {b: 196, g: 237, r: 255, a: 255}>",
+      "source_width": "300.0",
+      "source_height": "190.0",
+      "attenuation_radius": "2000.0",
+      "specular_scale": "1.15",
+      "volumetric_scattering_intensity": "0.55"
+    },
+    {
+      "actor": "Top_RectLight",
+      "role": "Soft warm-white zenith bounce",
+      "intensity": "30.0",
+      "light_color": "<Struct 'Color' (0x000002B3C048FBE8) {b: 228, g: 235, r: 201, a: 255}>",
+      "source_width": "300.0",
+      "source_height": "280.0",
+      "attenuation_radius": "1700.0",
+      "cast_shadows": "False",
+      "specular_scale": "0.45",
+      "volumetric_scattering_intensity": "0.15"
+    }
+  ],
+  "added": [
+    {
+      "actor": "CoastSun_GoldSun_Directional",
+      "role": "Global pale-gold directional sun wash; soft shadows",
+      "light_color": "<Struct 'Color' (0x000002B3C048FFE8) {b: 173, g: 225, r: 255, a: 255}>",
+      "intensity": "3.6",
+      "light_source_angle": "1.6",
+      "cast_shadows": "True",
+      "dynamic_shadow_distance_movable_light": "18000.0",
+      "dynamic_shadow_cascades": "3",
+      "volumetric_scattering_intensity": "1.15",
+      "specular_scale": "1.1",
+      "indirect_lighting_intensity": "1.0",
+      "forward_shading_priority": 1,
+      "atmosphere_sun_light": false
+    },
+    {
+      "actor": "CoastSun_SeaHaze_HeightFog",
+      "role": "Soft atmospheric marine haze, near stage kept crisp",
+      "fog_density": "0.0028",
+      "fog_height_falloff": "0.12",
+      "fog_max_opacity": "0.38",
+      "start_distance": "11000.0",
+      "fog_cutoff_distance": "70000.0",
+      "ERR_volumetric_fog": "ExponentialHeightFogComponent: Failed to find property 'volumetric_fog' for attribute 'volumetric_fog' on 'ExponentialHeightFogComponent'",
+      "fog_inscattering_luminance": "<Struct 'LinearColor' (0x000002B3C0376818) {r: 0.340000, g: 0.430000, b: 0.400000, a: 1.000000}>",
+      "directional_inscattering_luminance": "<Struct 'LinearColor' (0x000002B3C0376818) {r: 0.480000, g: 0.340000, b: 0.180000, a: 1.000000}>",
+      "directional_inscattering_exponent": "3.0",
+      "directional_inscattering_start_distance": "5000.0"
+    }
+  ],
+  "saved": true,
+  "directionals_in_level": [
+    "CoastSun_GoldSun_Directional"
+  ],
+  "note": "WASM cleanup: single directional light. Teal fill remains only on Fill_RectLight near the stage plus fog scattering."
+}

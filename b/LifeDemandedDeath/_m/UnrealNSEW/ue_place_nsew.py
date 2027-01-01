@@ -65,7 +65,7 @@ def same(a, b, tol=0.02):
 
 
 report = {"schema": "ldd.unreal_nsew.placement.v1", "gap_from_floor_m": GAP / 100.0, "levels": [], "actors": []}
-for level in [rules["levels"][i]["level"] for i in range(len(rules["levels"]))]:
+for level in list(dict.fromkeys(m["ldd_level"] for m in manifest)):
     world = unreal.EditorLoadingAndSavingUtils.load_map(MAPS + level)
     if world is None:
         raise RuntimeError("Could not load " + level)
@@ -113,6 +113,8 @@ for level in [rules["levels"][i]["level"] for i in range(len(rules["levels"]))]:
         msx, msy, msz = midr_sizes[oname]
         mhx, mhy = msx * 50.0, msy * 50.0
         mz = z0 - 25.0 if not tiny else z0
+        if level == "LVL_coastSun":
+            mz -= 400.0  # sink the horizon ring below the extended Stage plane
         if card == "N":
             mx, my = cx, cy + hy + GAP + mhy
             nearest = mhy  # distance from pivot to the stage-facing edge
@@ -129,6 +131,17 @@ for level in [rules["levels"][i]["level"] for i in range(len(rules["levels"]))]:
         ma = spawn(MIDR_DIR + "/" + oname, "MIDR_" + oname, (mx, my, mz), mtags, "LDD_NSEW/Midr/" + level)
         mo, me = ma.get_actor_bounds(False)
         report["actors"].append({"level": level, "layer": "midr", "asset": oname, "label": str(ma.get_actor_label()), "location_cm": [round(mx, 2), round(my, 2), round(mz, 2)], "pivot_distance_from_floor_boundary_m": round((math.hypot(mx - cx, my - cy) - (hy if card in ("N", "S") else hx)) / 100.0, 2), "nearest_edge_from_floor_boundary_m": round((math.hypot(mx - cx, my - cy) - nearest - (hy if card in ("N", "S") else hx)) / 100.0, 2), "far_edge_from_floor_boundary_m": round((math.hypot(mx - cx, my - cy) + nearest - (hy if card in ("N", "S") else hx)) / 100.0, 2), "world_extent_cm": [round(me.x, 1), round(me.y, 1), round(me.z, 1)], "tags": mtags})
+    if level == "LVL_coastSun" and tiny:
+        # Ground cover pass: fill the exact central opening between the four _midr tiles.
+        # Tiles' inward faces: W x=-12770, E x=13430, S y=-13100, N y=13100 cm.
+        s = stage.get_actor_scale3d()
+        stage.set_actor_scale3d(unreal.Vector(624.0, 624.0, s.z))
+        stage.set_actor_location(unreal.Vector(330.0, 0.0, -9.333333333333334), False, False)
+        so, se = stage.get_actor_bounds(False)
+        level_rec["floor_half_xy"] = [se.x, se.y]
+        level_rec["stage_cover_half_m"] = se.x / 100.0
+        level_rec["stage_cover_world_xy_cm"] = [[so.x - se.x, so.y - se.y], [so.x + se.x, so.y + se.y]]
+        level_rec["stage_top_z"] = so.z + se.z
     ok = unreal.EditorLoadingAndSavingUtils.save_map(world, MAPS + level)
     level_rec["saved"] = bool(ok)
     report["levels"].append(level_rec)

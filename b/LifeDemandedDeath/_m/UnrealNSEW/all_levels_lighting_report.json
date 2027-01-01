@@ -1,0 +1,804 @@
+{
+  "schema": "ldd.lighting.multi.v1",
+  "levels": {
+    "LVL_barNight": {
+      "mood": "Close, smoky, after-hours; low-key complicity before the road takes over",
+      "rect_lights": {
+        "Key_RectLight": {
+          "role": "Tight warm tungsten pool",
+          "intensity": 150.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03CB1A8) {b: 106, g: 182, r: 255, a: 255}>",
+          "source_width": 240.0,
+          "source_height": 150.0,
+          "attenuation_radius": 1150.0,
+          "cast_shadows": true,
+          "specular_scale": 1.15,
+          "volumetric_scattering_intensity": 0.65,
+          "indirect_lighting_intensity": 1.0
+        },
+        "Fill_RectLight": {
+          "role": "Low warm amber booth bounce",
+          "intensity": 38.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03CBDA8) {b: 96, g: 154, r: 255, a: 255}>",
+          "source_width": 260.0,
+          "source_height": 160.0,
+          "attenuation_radius": 1350.0,
+          "cast_shadows": false,
+          "specular_scale": 0.55,
+          "volumetric_scattering_intensity": 0.35,
+          "indirect_lighting_intensity": 1.0
+        },
+        "Rim_RectLight": {
+          "role": "Low amber rim-bounce",
+          "intensity": 58.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03CB9E8) {b: 90, g: 168, r: 255, a: 255}>",
+          "source_width": 220.0,
+          "source_height": 150.0,
+          "attenuation_radius": 1400.0,
+          "cast_shadows": true,
+          "specular_scale": 1.2,
+          "volumetric_scattering_intensity": 0.55,
+          "indirect_lighting_intensity": 1.0
+        },
+        "Top_RectLight": {
+          "role": "Dim charred warm overhead",
+          "intensity": 12.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03CA768) {b: 78, g: 112, r: 170, a: 255}>",
+          "source_width": 220.0,
+          "source_height": 200.0,
+          "attenuation_radius": 1000.0,
+          "cast_shadows": false,
+          "specular_scale": 0.25,
+          "volumetric_scattering_intensity": 0.1,
+          "indirect_lighting_intensity": 0.8
+        }
+      },
+      "directionals": [
+        {
+          "label": "BarNight_NightSky_Directional",
+          "role": "Only directional: key / global sky wash",
+          "intensity": 0.28,
+          "light_color": "<Struct 'Color' (0x000002B3C03CA7A8) {b: 186, g: 136, r: 120, a: 255}>",
+          "cast_shadows": false,
+          "light_source_angle": 1.0,
+          "volumetric_scattering_intensity": 0.0,
+          "specular_scale": 0.15,
+          "indirect_lighting_intensity": 1.0,
+          "forward_shading_priority": 1,
+          "atmosphere_sun_light": false
+        }
+      ],
+      "fog": {
+        "role": "Mood-specific soft atmospheric haze",
+        "fog_density": 0.0045,
+        "fog_height_falloff": 0.18,
+        "fog_max_opacity": 0.38,
+        "start_distance": 1500.0,
+        "fog_cutoff_distance": 50000.0,
+        "enable_volumetric_fog": false,
+        "fog_inscattering_luminance": "<Struct 'LinearColor' (0x000002B3C03F9698) {r: 0.115000, g: 0.070000, b: 0.045000, a: 1.000000}>",
+        "directional_inscattering_luminance": "<Struct 'LinearColor' (0x000002B3C03F9698) {r: 0.220000, g: 0.120000, b: 0.055000, a: 1.000000}>",
+        "directional_inscattering_exponent": 4.0,
+        "directional_inscattering_start_distance": 2000.0
+      },
+      "directional_count": 1,
+      "saved": true
+    },
+    "LVL_court": {
+      "mood": "Cool, spare, ledger-like; sharp trade-offs and quiet verdict weight",
+      "rect_lights": {
+        "Key_RectLight": {
+          "role": "Cool-white high-contrast key",
+          "intensity": 150.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03CAF28) {b: 255, g: 236, r: 220, a: 255}>",
+          "source_width": 300.0,
+          "source_height": 190.0,
+          "attenuation_radius": 2000.0,
+          "cast_shadows": true,
+          "specular_scale": 1.35,
+          "volumetric_scattering_intensity": 0.45,
+          "indirect_lighting_intensity": 1.0
+        },
+        "Fill_RectLight": {
+          "role": "Cool slate fill",
+          "intensity": 52.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03C91A8) {b: 194, g: 158, r: 126, a: 255}>",
+          "source_width": 340.0,
+          "source_height": 210.0,
+          "attenuation_radius": 2200.0,
+          "cast_shadows": false,
+          "specular_scale": 0.45,
+          "volumetric_scattering_intensity": 0.2,
+          "indirect_lighting_intensity": 1.1
+        },
+        "Rim_RectLight": {
+          "role": "Crisp brass specular accent",
+          "intensity": 92.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03C8BA8) {b: 150, g: 214, r: 255, a: 255}>",
+          "source_width": 220.0,
+          "source_height": 150.0,
+          "attenuation_radius": 1900.0,
+          "cast_shadows": true,
+          "specular_scale": 1.65,
+          "volumetric_scattering_intensity": 0.4,
+          "indirect_lighting_intensity": 1.0
+        },
+        "Top_RectLight": {
+          "role": "Sparse cool zenith",
+          "intensity": 22.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03C91E8) {b: 230, g: 214, r: 194, a: 255}>",
+          "source_width": 260.0,
+          "source_height": 240.0,
+          "attenuation_radius": 1500.0,
+          "cast_shadows": false,
+          "specular_scale": 0.3,
+          "volumetric_scattering_intensity": 0.15,
+          "indirect_lighting_intensity": 0.9
+        }
+      },
+      "directionals": [
+        {
+          "label": "Court_VerdictKey_Directional",
+          "role": "Only directional: key / global sky wash",
+          "intensity": 4.2,
+          "light_color": "<Struct 'Color' (0x000002B3C03C8068) {b: 255, g: 240, r: 232, a: 255}>",
+          "cast_shadows": true,
+          "light_source_angle": 0.9,
+          "volumetric_scattering_intensity": 0.75,
+          "specular_scale": 1.25,
+          "indirect_lighting_intensity": 0.9,
+          "forward_shading_priority": 1,
+          "atmosphere_sun_light": false,
+          "dynamic_shadow_distance_movable_light": 18000.0,
+          "dynamic_shadow_cascades": 3
+        }
+      ],
+      "fog": {
+        "role": "Mood-specific soft atmospheric haze",
+        "fog_density": 0.0016,
+        "fog_height_falloff": 0.12,
+        "fog_max_opacity": 0.22,
+        "start_distance": 16000.0,
+        "fog_cutoff_distance": 70000.0,
+        "enable_volumetric_fog": false,
+        "fog_inscattering_luminance": "<Struct 'LinearColor' (0x000002B3C03F9698) {r: 0.200000, g: 0.250000, b: 0.310000, a: 1.000000}>",
+        "directional_inscattering_luminance": "<Struct 'LinearColor' (0x000002B3C03F9698) {r: 0.320000, g: 0.300000, b: 0.250000, a: 1.000000}>",
+        "directional_inscattering_exponent": 4.0,
+        "directional_inscattering_start_distance": 8000.0
+      },
+      "directional_count": 1,
+      "saved": true
+    },
+    "LVL_forestRun": {
+      "mood": "Paranoia, oxygen-starved, haunted; branches closing in around a pulse",
+      "rect_lights": {
+        "Key_RectLight": {
+          "role": "Low-angle moon shafts",
+          "intensity": 46.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03CA8E8) {b: 224, g: 186, r: 138, a: 255}>",
+          "source_width": 180.0,
+          "source_height": 130.0,
+          "attenuation_radius": 1700.0,
+          "cast_shadows": true,
+          "specular_scale": 0.85,
+          "volumetric_scattering_intensity": 0.85,
+          "indirect_lighting_intensity": 0.85
+        },
+        "Fill_RectLight": {
+          "role": "Muted moss bounce",
+          "intensity": 34.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03CA3A8) {b: 118, g: 164, r: 110, a: 255}>",
+          "source_width": 300.0,
+          "source_height": 180.0,
+          "attenuation_radius": 1800.0,
+          "cast_shadows": false,
+          "specular_scale": 0.35,
+          "volumetric_scattering_intensity": 0.3,
+          "indirect_lighting_intensity": 1.1
+        },
+        "Rim_RectLight": {
+          "role": "Uneven cold-teal silhouette rim",
+          "intensity": 50.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03C9328) {b: 190, g: 205, r: 122, a: 255}>",
+          "source_width": 240.0,
+          "source_height": 160.0,
+          "attenuation_radius": 1800.0,
+          "cast_shadows": true,
+          "specular_scale": 1.0,
+          "volumetric_scattering_intensity": 0.65,
+          "indirect_lighting_intensity": 1.0
+        },
+        "Top_RectLight": {
+          "role": "Dim canopy-filtered sky",
+          "intensity": 11.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03C89A8) {b: 146, g: 158, r: 126, a: 255}>",
+          "source_width": 260.0,
+          "source_height": 230.0,
+          "attenuation_radius": 1400.0,
+          "cast_shadows": false,
+          "specular_scale": 0.25,
+          "volumetric_scattering_intensity": 0.2,
+          "indirect_lighting_intensity": 0.9
+        }
+      },
+      "directionals": [
+        {
+          "label": "ForestRun_Moon_Directional",
+          "role": "Only directional: key / global sky wash",
+          "intensity": 1.25,
+          "light_color": "<Struct 'Color' (0x000002B3C03C9E68) {b: 234, g: 204, r: 154, a: 255}>",
+          "cast_shadows": true,
+          "light_source_angle": 1.2,
+          "volumetric_scattering_intensity": 0.9,
+          "specular_scale": 0.75,
+          "indirect_lighting_intensity": 0.95,
+          "forward_shading_priority": 1,
+          "atmosphere_sun_light": false,
+          "dynamic_shadow_distance_movable_light": 18000.0,
+          "dynamic_shadow_cascades": 3
+        }
+      ],
+      "fog": {
+        "role": "Mood-specific soft atmospheric haze",
+        "fog_density": 0.0065,
+        "fog_height_falloff": 0.17,
+        "fog_max_opacity": 0.44,
+        "start_distance": 2000.0,
+        "fog_cutoff_distance": 60000.0,
+        "enable_volumetric_fog": false,
+        "fog_inscattering_luminance": "<Struct 'LinearColor' (0x000002B3C0377AD8) {r: 0.075000, g: 0.125000, b: 0.115000, a: 1.000000}>",
+        "directional_inscattering_luminance": "<Struct 'LinearColor' (0x000002B3C0377AD8) {r: 0.160000, g: 0.240000, b: 0.260000, a: 1.000000}>",
+        "directional_inscattering_exponent": 3.0,
+        "directional_inscattering_start_distance": 1500.0
+      },
+      "directional_count": 1,
+      "saved": true
+    },
+    "LVL_gasRain": {
+      "mood": "Gritty, wet, relentless; cold pit-stops between winter kilometers",
+      "rect_lights": {
+        "Key_RectLight": {
+          "role": "Cold overcast wet-bounce key",
+          "intensity": 96.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03C87A8) {b: 214, g: 198, r: 168, a: 255}>",
+          "source_width": 360.0,
+          "source_height": 230.0,
+          "attenuation_radius": 2100.0,
+          "cast_shadows": true,
+          "specular_scale": 0.9,
+          "volumetric_scattering_intensity": 0.35,
+          "indirect_lighting_intensity": 1.05
+        },
+        "Fill_RectLight": {
+          "role": "Wet blue-grey fill",
+          "intensity": 54.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03CA468) {b: 184, g: 164, r: 114, a: 255}>",
+          "source_width": 320.0,
+          "source_height": 200.0,
+          "attenuation_radius": 2200.0,
+          "cast_shadows": false,
+          "specular_scale": 0.65,
+          "volumetric_scattering_intensity": 0.25,
+          "indirect_lighting_intensity": 1.05
+        },
+        "Rim_RectLight": {
+          "role": "Sodium pump-globe warmth",
+          "intensity": 118.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03C9D68) {b: 92, g: 178, r: 255, a: 255}>",
+          "source_width": 200.0,
+          "source_height": 150.0,
+          "attenuation_radius": 1500.0,
+          "cast_shadows": true,
+          "specular_scale": 1.45,
+          "volumetric_scattering_intensity": 0.7,
+          "indirect_lighting_intensity": 1.0
+        },
+        "Top_RectLight": {
+          "role": "Sodium-grey canopy bounce",
+          "intensity": 26.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03CA2A8) {b: 170, g: 202, r: 224, a: 255}>",
+          "source_width": 280.0,
+          "source_height": 240.0,
+          "attenuation_radius": 1400.0,
+          "cast_shadows": false,
+          "specular_scale": 0.4,
+          "volumetric_scattering_intensity": 0.2,
+          "indirect_lighting_intensity": 0.95
+        }
+      },
+      "directionals": [
+        {
+          "label": "GasRain_OvercastSky_Directional",
+          "role": "Only directional: key / global sky wash",
+          "intensity": 1.65,
+          "light_color": "<Struct 'Color' (0x000002B3C03C9868) {b: 224, g: 202, r: 176, a: 255}>",
+          "cast_shadows": false,
+          "light_source_angle": 3.0,
+          "volumetric_scattering_intensity": 0.25,
+          "specular_scale": 0.5,
+          "indirect_lighting_intensity": 1.05,
+          "forward_shading_priority": 1,
+          "atmosphere_sun_light": false
+        }
+      ],
+      "fog": {
+        "role": "Mood-specific soft atmospheric haze",
+        "fog_density": 0.0055,
+        "fog_height_falloff": 0.14,
+        "fog_max_opacity": 0.36,
+        "start_distance": 2000.0,
+        "fog_cutoff_distance": 65000.0,
+        "enable_volumetric_fog": false,
+        "fog_inscattering_luminance": "<Struct 'LinearColor' (0x000002B3C03F9698) {r: 0.160000, g: 0.205000, b: 0.235000, a: 1.000000}>",
+        "directional_inscattering_luminance": "<Struct 'LinearColor' (0x000002B3C03F9698) {r: 0.300000, g: 0.190000, b: 0.090000, a: 1.000000}>",
+        "directional_inscattering_exponent": 3.0,
+        "directional_inscattering_start_distance": 3000.0
+      },
+      "directional_count": 1,
+      "saved": true
+    },
+    "LVL_gym": {
+      "mood": "Disciplined, rhythmic, grounded; iron cadence and physical reset",
+      "rect_lights": {
+        "Key_RectLight": {
+          "role": "Industrial side work-light",
+          "intensity": 84.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03C92A8) {b: 238, g: 246, r: 240, a: 255}>",
+          "source_width": 330.0,
+          "source_height": 200.0,
+          "attenuation_radius": 2000.0,
+          "cast_shadows": true,
+          "specular_scale": 1.1,
+          "volumetric_scattering_intensity": 0.3,
+          "indirect_lighting_intensity": 1.0
+        },
+        "Fill_RectLight": {
+          "role": "Muted rubber-floor bounce",
+          "intensity": 36.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03C84A8) {b: 146, g: 160, r: 174, a: 255}>",
+          "source_width": 320.0,
+          "source_height": 190.0,
+          "attenuation_radius": 1800.0,
+          "cast_shadows": false,
+          "specular_scale": 0.3,
+          "volumetric_scattering_intensity": 0.15,
+          "indirect_lighting_intensity": 1.05
+        },
+        "Rim_RectLight": {
+          "role": "Chrome highlight kicker",
+          "intensity": 94.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03CA2A8) {b: 255, g: 236, r: 220, a: 255}>",
+          "source_width": 180.0,
+          "source_height": 130.0,
+          "attenuation_radius": 1700.0,
+          "cast_shadows": true,
+          "specular_scale": 1.75,
+          "volumetric_scattering_intensity": 0.35,
+          "indirect_lighting_intensity": 0.95
+        },
+        "Top_RectLight": {
+          "role": "Overhead fluorescent strip bank",
+          "intensity": 142.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03C8D68) {b: 240, g: 247, r: 238, a: 255}>",
+          "source_width": 340.0,
+          "source_height": 220.0,
+          "attenuation_radius": 1800.0,
+          "cast_shadows": true,
+          "specular_scale": 1.15,
+          "volumetric_scattering_intensity": 0.35,
+          "indirect_lighting_intensity": 1.0
+        }
+      },
+      "directionals": [
+        {
+          "label": "Gym_OverheadStrip_Directional",
+          "role": "Only directional: key / global sky wash",
+          "intensity": 2.8,
+          "light_color": "<Struct 'Color' (0x000002B3C03CA828) {b: 238, g: 244, r: 238, a: 255}>",
+          "cast_shadows": true,
+          "light_source_angle": 0.75,
+          "volumetric_scattering_intensity": 0.3,
+          "specular_scale": 1.05,
+          "indirect_lighting_intensity": 0.9,
+          "forward_shading_priority": 1,
+          "atmosphere_sun_light": false,
+          "dynamic_shadow_distance_movable_light": 18000.0,
+          "dynamic_shadow_cascades": 3
+        }
+      ],
+      "fog": {
+        "role": "Mood-specific soft atmospheric haze",
+        "fog_density": 0.0014,
+        "fog_height_falloff": 0.1,
+        "fog_max_opacity": 0.16,
+        "start_distance": 15000.0,
+        "fog_cutoff_distance": 65000.0,
+        "enable_volumetric_fog": false,
+        "fog_inscattering_luminance": "<Struct 'LinearColor' (0x000002B3C03F8248) {r: 0.183000, g: 0.200000, b: 0.195000, a: 1.000000}>",
+        "directional_inscattering_luminance": "<Struct 'LinearColor' (0x000002B3C03F8248) {r: 0.230000, g: 0.220000, b: 0.190000, a: 1.000000}>",
+        "directional_inscattering_exponent": 4.0,
+        "directional_inscattering_start_distance": 8000.0
+      },
+      "directional_count": 1,
+      "saved": true
+    },
+    "LVL_icu": {
+      "mood": "Clinical, suspended, detached; sterile monitors and morphine drift",
+      "rect_lights": {
+        "Key_RectLight": {
+          "role": "Flat cool-steel clinical key",
+          "intensity": 96.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03C9CE8) {b: 240, g: 234, r: 214, a: 255}>",
+          "source_width": 380.0,
+          "source_height": 240.0,
+          "attenuation_radius": 2200.0,
+          "cast_shadows": false,
+          "specular_scale": 0.8,
+          "volumetric_scattering_intensity": 0.2,
+          "indirect_lighting_intensity": 1.05
+        },
+        "Fill_RectLight": {
+          "role": "Soft aqua fluid-glow bounce",
+          "intensity": 44.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03CBC28) {b: 212, g: 222, r: 150, a: 255}>",
+          "source_width": 300.0,
+          "source_height": 190.0,
+          "attenuation_radius": 1800.0,
+          "cast_shadows": false,
+          "specular_scale": 0.4,
+          "volumetric_scattering_intensity": 0.35,
+          "indirect_lighting_intensity": 1.05
+        },
+        "Rim_RectLight": {
+          "role": "Faint aqua monitor rim",
+          "intensity": 54.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03CAC28) {b: 222, g: 236, r: 166, a: 255}>",
+          "source_width": 230.0,
+          "source_height": 160.0,
+          "attenuation_radius": 1600.0,
+          "cast_shadows": false,
+          "specular_scale": 0.95,
+          "volumetric_scattering_intensity": 0.4,
+          "indirect_lighting_intensity": 1.0
+        },
+        "Top_RectLight": {
+          "role": "Sterile overhead softbox",
+          "intensity": 112.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03C96E8) {b: 240, g: 238, r: 224, a: 255}>",
+          "source_width": 340.0,
+          "source_height": 300.0,
+          "attenuation_radius": 1900.0,
+          "cast_shadows": true,
+          "specular_scale": 0.75,
+          "volumetric_scattering_intensity": 0.3,
+          "indirect_lighting_intensity": 1.0
+        }
+      },
+      "directionals": [
+        {
+          "label": "Icu_OverheadCoolSteel_Directional",
+          "role": "Only directional: key / global sky wash",
+          "intensity": 1.9,
+          "light_color": "<Struct 'Color' (0x000002B3C03CBE68) {b: 240, g: 230, r: 214, a: 255}>",
+          "cast_shadows": false,
+          "light_source_angle": 3.5,
+          "volumetric_scattering_intensity": 0.15,
+          "specular_scale": 0.7,
+          "indirect_lighting_intensity": 1.05,
+          "forward_shading_priority": 1,
+          "atmosphere_sun_light": false
+        }
+      ],
+      "fog": {
+        "role": "Mood-specific soft atmospheric haze",
+        "fog_density": 0.002,
+        "fog_height_falloff": 0.08,
+        "fog_max_opacity": 0.2,
+        "start_distance": 12000.0,
+        "fog_cutoff_distance": 60000.0,
+        "enable_volumetric_fog": false,
+        "fog_inscattering_luminance": "<Struct 'LinearColor' (0x000002B3C03F8748) {r: 0.200000, g: 0.245000, b: 0.250000, a: 1.000000}>",
+        "directional_inscattering_luminance": "<Struct 'LinearColor' (0x000002B3C03F8748) {r: 0.240000, g: 0.300000, b: 0.300000, a: 1.000000}>",
+        "directional_inscattering_exponent": 2.5,
+        "directional_inscattering_start_distance": 5000.0
+      },
+      "directional_count": 1,
+      "saved": true
+    },
+    "LVL_marina": {
+      "mood": "Quietly moored, observant, slightly estranged from inherited ease",
+      "rect_lights": {
+        "Key_RectLight": {
+          "role": "Dockside warm lantern pool",
+          "intensity": 104.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03CA428) {b: 122, g: 188, r: 255, a: 255}>",
+          "source_width": 250.0,
+          "source_height": 160.0,
+          "attenuation_radius": 1400.0,
+          "cast_shadows": true,
+          "specular_scale": 1.05,
+          "volumetric_scattering_intensity": 0.55,
+          "indirect_lighting_intensity": 1.0
+        },
+        "Fill_RectLight": {
+          "role": "Cool water-reflection fill",
+          "intensity": 66.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03CBF28) {b: 212, g: 190, r: 116, a: 255}>",
+          "source_width": 360.0,
+          "source_height": 210.0,
+          "attenuation_radius": 2200.0,
+          "cast_shadows": false,
+          "specular_scale": 0.75,
+          "volumetric_scattering_intensity": 0.25,
+          "indirect_lighting_intensity": 1.05
+        },
+        "Rim_RectLight": {
+          "role": "Low golden horizon glint",
+          "intensity": 88.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03CA568) {b: 150, g: 210, r: 255, a: 255}>",
+          "source_width": 300.0,
+          "source_height": 180.0,
+          "attenuation_radius": 2200.0,
+          "cast_shadows": true,
+          "specular_scale": 1.3,
+          "volumetric_scattering_intensity": 0.7,
+          "indirect_lighting_intensity": 0.95
+        },
+        "Top_RectLight": {
+          "role": "Calm dusk-blue overhead",
+          "intensity": 24.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03CB768) {b: 208, g: 188, r: 148, a: 255}>",
+          "source_width": 280.0,
+          "source_height": 250.0,
+          "attenuation_radius": 1700.0,
+          "cast_shadows": false,
+          "specular_scale": 0.35,
+          "volumetric_scattering_intensity": 0.2,
+          "indirect_lighting_intensity": 1.0
+        }
+      },
+      "directionals": [
+        {
+          "label": "Marina_HorizonGlow_Directional",
+          "role": "Only directional: key / global sky wash",
+          "intensity": 2.5,
+          "light_color": "<Struct 'Color' (0x000002B3C03C9DA8) {b: 150, g: 204, r: 255, a: 255}>",
+          "cast_shadows": true,
+          "light_source_angle": 1.0,
+          "volumetric_scattering_intensity": 0.9,
+          "specular_scale": 1.1,
+          "indirect_lighting_intensity": 0.95,
+          "forward_shading_priority": 1,
+          "atmosphere_sun_light": false,
+          "dynamic_shadow_distance_movable_light": 18000.0,
+          "dynamic_shadow_cascades": 3
+        }
+      ],
+      "fog": {
+        "role": "Mood-specific soft atmospheric haze",
+        "fog_density": 0.0029,
+        "fog_height_falloff": 0.1,
+        "fog_max_opacity": 0.34,
+        "start_distance": 9000.0,
+        "fog_cutoff_distance": 70000.0,
+        "enable_volumetric_fog": false,
+        "fog_inscattering_luminance": "<Struct 'LinearColor' (0x000002B3C03F8748) {r: 0.190000, g: 0.270000, b: 0.320000, a: 1.000000}>",
+        "directional_inscattering_luminance": "<Struct 'LinearColor' (0x000002B3C03F8748) {r: 0.480000, g: 0.280000, b: 0.120000, a: 1.000000}>",
+        "directional_inscattering_exponent": 2.5,
+        "directional_inscattering_start_distance": 4000.0
+      },
+      "directional_count": 1,
+      "saved": true
+    },
+    "LVL_shatter": {
+      "mood": "Brittle, fractured, disorienting; impact echo and shattered glass",
+      "rect_lights": {
+        "Key_RectLight": {
+          "role": "Cold cyan ice-shaft key",
+          "intensity": 118.0,
+          "light_color": "<Struct 'Color' (0x000002B3C0382628) {b: 255, g: 230, r: 176, a: 255}>",
+          "source_width": 150.0,
+          "source_height": 90.0,
+          "attenuation_radius": 1900.0,
+          "cast_shadows": true,
+          "specular_scale": 1.65,
+          "volumetric_scattering_intensity": 1.15,
+          "indirect_lighting_intensity": 0.8
+        },
+        "Fill_RectLight": {
+          "role": "Low deep-blue fill",
+          "intensity": 24.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03818E8) {b: 190, g: 144, r: 84, a: 255}>",
+          "source_width": 300.0,
+          "source_height": 190.0,
+          "attenuation_radius": 1800.0,
+          "cast_shadows": false,
+          "specular_scale": 0.45,
+          "volumetric_scattering_intensity": 0.2,
+          "indirect_lighting_intensity": 0.8
+        },
+        "Rim_RectLight": {
+          "role": "Razor ice-edge rim",
+          "intensity": 98.0,
+          "light_color": "<Struct 'Color' (0x000002B3C0382368) {b: 255, g: 242, r: 160, a: 255}>",
+          "source_width": 160.0,
+          "source_height": 100.0,
+          "attenuation_radius": 1800.0,
+          "cast_shadows": true,
+          "specular_scale": 1.85,
+          "volumetric_scattering_intensity": 0.8,
+          "indirect_lighting_intensity": 0.85
+        },
+        "Top_RectLight": {
+          "role": "Sparse cold sky fill",
+          "intensity": 16.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03836A8) {b: 220, g: 196, r: 150, a: 255}>",
+          "source_width": 250.0,
+          "source_height": 220.0,
+          "attenuation_radius": 1500.0,
+          "cast_shadows": false,
+          "specular_scale": 0.55,
+          "volumetric_scattering_intensity": 0.2,
+          "indirect_lighting_intensity": 0.8
+        }
+      },
+      "directionals": [
+        {
+          "label": "Shatter_IceKey_Directional",
+          "role": "Only directional: key / global sky wash",
+          "intensity": 3.4,
+          "light_color": "<Struct 'Color' (0x000002B3C0383CE8) {b: 255, g: 222, r: 160, a: 255}>",
+          "cast_shadows": true,
+          "light_source_angle": 0.55,
+          "volumetric_scattering_intensity": 1.25,
+          "specular_scale": 1.65,
+          "indirect_lighting_intensity": 0.8,
+          "forward_shading_priority": 1,
+          "atmosphere_sun_light": false,
+          "dynamic_shadow_distance_movable_light": 18000.0,
+          "dynamic_shadow_cascades": 3
+        }
+      ],
+      "fog": {
+        "role": "Mood-specific soft atmospheric haze",
+        "fog_density": 0.0019,
+        "fog_height_falloff": 0.16,
+        "fog_max_opacity": 0.24,
+        "start_distance": 6000.0,
+        "fog_cutoff_distance": 60000.0,
+        "enable_volumetric_fog": false,
+        "fog_inscattering_luminance": "<Struct 'LinearColor' (0x000002B3C03F8748) {r: 0.070000, g: 0.115000, b: 0.155000, a: 1.000000}>",
+        "directional_inscattering_luminance": "<Struct 'LinearColor' (0x000002B3C03F8748) {r: 0.170000, g: 0.320000, b: 0.420000, a: 1.000000}>",
+        "directional_inscattering_exponent": 3.5,
+        "directional_inscattering_start_distance": 2500.0
+      },
+      "directional_count": 1,
+      "saved": true
+    },
+    "LVL_blank": {
+      "mood": "Hushed, empty, uncommitted; waiting room between states",
+      "rect_lights": {
+        "Key_RectLight": {
+          "role": "Faint slate wash key",
+          "intensity": 26.0,
+          "light_color": "<Struct 'Color' (0x000002B3C0382528) {b: 200, g: 188, r: 176, a: 255}>",
+          "source_width": 360.0,
+          "source_height": 230.0,
+          "attenuation_radius": 1900.0,
+          "cast_shadows": false,
+          "specular_scale": 0.4,
+          "volumetric_scattering_intensity": 0.15,
+          "indirect_lighting_intensity": 0.9
+        },
+        "Fill_RectLight": {
+          "role": "Near-zero ambient fill",
+          "intensity": 8.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03827E8) {b: 154, g: 138, r: 126, a: 255}>",
+          "source_width": 320.0,
+          "source_height": 210.0,
+          "attenuation_radius": 1500.0,
+          "cast_shadows": false,
+          "specular_scale": 0.2,
+          "volumetric_scattering_intensity": 0.08,
+          "indirect_lighting_intensity": 0.9
+        },
+        "Rim_RectLight": {
+          "role": "Slate datum rim",
+          "intensity": 42.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03836A8) {b: 212, g: 190, r: 182, a: 255}>",
+          "source_width": 220.0,
+          "source_height": 140.0,
+          "attenuation_radius": 1700.0,
+          "cast_shadows": false,
+          "specular_scale": 0.65,
+          "volumetric_scattering_intensity": 0.3,
+          "indirect_lighting_intensity": 0.85
+        },
+        "Top_RectLight": {
+          "role": "Uncommitted dim overhead wash",
+          "intensity": 6.0,
+          "light_color": "<Struct 'Color' (0x000002B3C03821A8) {b: 164, g: 148, r: 142, a: 255}>",
+          "source_width": 260.0,
+          "source_height": 230.0,
+          "attenuation_radius": 1200.0,
+          "cast_shadows": false,
+          "specular_scale": 0.2,
+          "volumetric_scattering_intensity": 0.05,
+          "indirect_lighting_intensity": 0.9
+        }
+      },
+      "directionals": [
+        {
+          "label": "Blank_DatumRim_Directional",
+          "role": "Only directional: key / global sky wash",
+          "intensity": 0.22,
+          "light_color": "<Struct 'Color' (0x000002B3C03825E8) {b: 222, g: 194, r: 180, a: 255}>",
+          "cast_shadows": false,
+          "light_source_angle": 1.0,
+          "volumetric_scattering_intensity": 0.08,
+          "specular_scale": 0.45,
+          "indirect_lighting_intensity": 0.9,
+          "forward_shading_priority": 1,
+          "atmosphere_sun_light": false
+        }
+      ],
+      "fog": {
+        "role": "Mood-specific soft atmospheric haze",
+        "fog_density": 0.0012,
+        "fog_height_falloff": 0.07,
+        "fog_max_opacity": 0.16,
+        "start_distance": 15000.0,
+        "fog_cutoff_distance": 70000.0,
+        "enable_volumetric_fog": false,
+        "fog_inscattering_luminance": "<Struct 'LinearColor' (0x000002B3C03FA818) {r: 0.085000, g: 0.090000, b: 0.110000, a: 1.000000}>",
+        "directional_inscattering_luminance": "<Struct 'LinearColor' (0x000002B3C03FA818) {r: 0.120000, g: 0.130000, b: 0.170000, a: 1.000000}>",
+        "directional_inscattering_exponent": 2.0,
+        "directional_inscattering_start_distance": 12000.0
+      },
+      "directional_count": 1,
+      "saved": true
+    }
+  },
+  "ride": {
+    "note": "Existing authored sky rig preserved: SkyAtmosphere + VolumetricCloud + real-time SkyLight + one sun + fog. Graded in place only; no second directional, no geometry changes.",
+    "mood": "Tunnel-visioned, hypoxic, fast; noise flattening into stillness",
+    "skylight": {
+      "actor": "SkyLight",
+      "intensity": 0.55,
+      "light_color": "<Struct 'Color' (0x000002B39DFD4568) {b: 220, g: 185, r: 160, a: 255}>",
+      "lower_hemisphere_is_black": true,
+      "real_time_capture": true
+    },
+    "fog": {
+      "actor": "ExponentialHeightFog",
+      "fog_density": 0.03,
+      "fog_height_falloff": 0.2,
+      "fog_max_opacity": 0.82,
+      "start_distance": 7500.0,
+      "fog_cutoff_distance": 0.0,
+      "fog_inscattering_luminance": "<Struct 'LinearColor' (0x000002B3C0377AD8) {r: 0.035000, g: 0.055000, b: 0.095000, a: 1.000000}>",
+      "directional_inscattering_luminance": "<Struct 'LinearColor' (0x000002B3C0377AD8) {r: 0.520000, g: 0.290000, b: 0.130000, a: 1.000000}>",
+      "directional_inscattering_exponent": 3.2,
+      "directional_inscattering_start_distance": 3000.0,
+      "enable_volumetric_fog": false
+    },
+    "directional": {
+      "actor": "DirectionalLight",
+      "before": {
+        "intensity": 6.0,
+        "temperature": 6500.0
+      },
+      "intensity": 5.2,
+      "use_temperature": false,
+      "light_color": "<Struct 'Color' (0x000002B3C03C97E8) {b: 206, g: 232, r: 255, a: 255}>",
+      "light_source_angle": 1.2,
+      "cast_shadows": true,
+      "forward_shading_priority": 1,
+      "atmosphere_sun_light": true,
+      "volumetric_scattering_intensity": 1.35,
+      "specular_scale": 1.15
+    },
+    "saved": true
+  },
+  "errors": []
+}

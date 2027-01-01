@@ -1,0 +1,1918 @@
+{
+  "LVL_ride": {
+    "light_classes": {
+      "WorldDataLayers": 1,
+      "StaticMeshActor": 81,
+      "SkyLight": 1,
+      "GroupActor": 14,
+      "PlayerStart": 5,
+      "ExponentialHeightFog": 1,
+      "TextRenderActor": 8,
+      "DirectionalLight": 1,
+      "WorldPartitionMiniMap": 1,
+      "SkyAtmosphere": 1,
+      "VolumetricCloud": 1
+    },
+    "lights": [
+      {
+        "label": "SkyLight",
+        "cls": "SkyLight",
+        "loc": [
+          0,
+          0,
+          600
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "DirectionalLight",
+        "cls": "DirectionalLight",
+        "loc": [
+          -60,
+          -400,
+          240
+        ],
+        "rot": [
+          -16,
+          -48,
+          175
+        ],
+        "intensity": 6.0,
+        "use_temperature": "True",
+        "temperature": 6500.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          255,
+          255
+        ]
+      }
+    ],
+    "fog": [
+      {
+        "label": "ExponentialHeightFog",
+        "loc": [
+          -5600,
+          -50,
+          -6850
+        ],
+        "fog_density": 0.0436,
+        "fog_height_falloff": 0.2,
+        "fog_max_opacity": 1.0,
+        "start_distance": 0.0,
+        "fog_cutoff_distance": 0.0,
+        "directional_inscattering_exponent": 4.0,
+        "enable_volumetric_fog": "False",
+        "fog_inscattering_luminance": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "directional_inscattering_luminance": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "stage": null,
+    "midr": {
+      "MIDR_SM_Ride_N_midr": [
+        0.0,
+        26000.0,
+        0.0
+      ],
+      "MIDR_SM_Ride_E_midr": [
+        27750.0,
+        0.0,
+        0.0
+      ],
+      "MIDR_SM_Ride_W_midr": [
+        -27700.0,
+        0.0,
+        0.0
+      ],
+      "MIDR_SM_Ride_S_midr": [
+        0.0,
+        -26000.0,
+        0.0
+      ]
+    }
+  },
+  "LVL_barNight": {
+    "light_classes": {
+      "PlayerStart": 3,
+      "StaticMeshActor": 16,
+      "TextRenderActor": 4,
+      "RectLight": 5
+    },
+    "lights": [
+      {
+        "label": "Key_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          0,
+          -280,
+          300
+        ],
+        "rot": [
+          -29,
+          40,
+          0
+        ],
+        "intensity": 78.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1600.0,
+        "source_width": 320.0,
+        "source_height": 200.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          188,
+          224,
+          255
+        ]
+      },
+      {
+        "label": "Fill_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          -40,
+          280,
+          190
+        ],
+        "rot": [
+          -15,
+          -37,
+          0
+        ],
+        "intensity": 24.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1500.0,
+        "source_width": 280.0,
+        "source_height": 170.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          190,
+          150
+        ]
+      },
+      {
+        "label": "Rim_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          640,
+          80,
+          310
+        ],
+        "rot": [
+          -38,
+          -166,
+          0
+        ],
+        "intensity": 62.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1500.0,
+        "source_width": 260.0,
+        "source_height": 180.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          220,
+          190
+        ]
+      },
+      {
+        "label": "Top_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          330,
+          0,
+          430
+        ],
+        "rot": [
+          -90,
+          0,
+          0
+        ],
+        "intensity": 16.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1200.0,
+        "source_width": 230.0,
+        "source_height": 220.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          235,
+          225
+        ]
+      },
+      {
+        "label": "Debug_PanelLight",
+        "cls": "RectLight",
+        "loc": [
+          786,
+          -479,
+          217
+        ],
+        "rot": [
+          0,
+          -31,
+          0
+        ],
+        "intensity": 20.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 650.0,
+        "source_width": 260.0,
+        "source_height": 260.0,
+        "cast_shadows": "False",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          255,
+          255
+        ]
+      }
+    ],
+    "fog": [],
+    "stage": {
+      "scale": [
+        22.0,
+        22.0,
+        0.146667
+      ],
+      "loc": [
+        330.0,
+        0.0,
+        -7.333
+      ],
+      "half": [
+        1100.0,
+        1100.0,
+        7.333
+      ],
+      "profile": "BlockAll"
+    },
+    "midr": {
+      "MIDR_SM_BarNight_N_midr": [
+        330.0,
+        21100.0,
+        0.0
+      ],
+      "MIDR_SM_BarNight_S_midr": [
+        330.0,
+        -21100.0,
+        0.0
+      ],
+      "MIDR_SM_BarNight_E_midr": [
+        22030.0,
+        0.0,
+        0.0
+      ],
+      "MIDR_SM_BarNight_W_midr": [
+        -20770.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "LVL_court": {
+    "light_classes": {
+      "PlayerStart": 2,
+      "StaticMeshActor": 16,
+      "TextRenderActor": 4,
+      "RectLight": 5
+    },
+    "lights": [
+      {
+        "label": "Key_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          0,
+          -280,
+          300
+        ],
+        "rot": [
+          -29,
+          40,
+          0
+        ],
+        "intensity": 78.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1600.0,
+        "source_width": 320.0,
+        "source_height": 200.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          188,
+          224,
+          255
+        ]
+      },
+      {
+        "label": "Fill_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          -40,
+          280,
+          190
+        ],
+        "rot": [
+          -15,
+          -37,
+          0
+        ],
+        "intensity": 24.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1500.0,
+        "source_width": 280.0,
+        "source_height": 170.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          190,
+          150
+        ]
+      },
+      {
+        "label": "Rim_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          640,
+          80,
+          310
+        ],
+        "rot": [
+          -38,
+          -166,
+          0
+        ],
+        "intensity": 62.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1500.0,
+        "source_width": 260.0,
+        "source_height": 180.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          220,
+          190
+        ]
+      },
+      {
+        "label": "Top_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          330,
+          0,
+          430
+        ],
+        "rot": [
+          -90,
+          0,
+          0
+        ],
+        "intensity": 16.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1200.0,
+        "source_width": 230.0,
+        "source_height": 220.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          235,
+          225
+        ]
+      },
+      {
+        "label": "Debug_PanelLight",
+        "cls": "RectLight",
+        "loc": [
+          786,
+          -479,
+          217
+        ],
+        "rot": [
+          0,
+          -31,
+          0
+        ],
+        "intensity": 20.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 650.0,
+        "source_width": 260.0,
+        "source_height": 260.0,
+        "cast_shadows": "False",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          255,
+          255
+        ]
+      }
+    ],
+    "fog": [],
+    "stage": {
+      "scale": [
+        22.0,
+        22.0,
+        0.146667
+      ],
+      "loc": [
+        330.0,
+        0.0,
+        -7.333
+      ],
+      "half": [
+        1100.0,
+        1100.0,
+        7.333
+      ],
+      "profile": "BlockAll"
+    },
+    "midr": {
+      "MIDR_SM_Court_N_midr": [
+        330.0,
+        21800.0,
+        0.0
+      ],
+      "MIDR_SM_Court_S_midr": [
+        330.0,
+        -21800.0,
+        0.0
+      ],
+      "MIDR_SM_Court_E_midr": [
+        22330.0,
+        0.0,
+        0.0
+      ],
+      "MIDR_SM_Court_W_midr": [
+        -21370.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "LVL_forestRun": {
+    "light_classes": {
+      "PlayerStart": 2,
+      "StaticMeshActor": 16,
+      "TextRenderActor": 4,
+      "RectLight": 5
+    },
+    "lights": [
+      {
+        "label": "Key_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          0,
+          -280,
+          300
+        ],
+        "rot": [
+          -29,
+          40,
+          0
+        ],
+        "intensity": 78.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1600.0,
+        "source_width": 320.0,
+        "source_height": 200.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          188,
+          224,
+          255
+        ]
+      },
+      {
+        "label": "Fill_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          -40,
+          280,
+          190
+        ],
+        "rot": [
+          -15,
+          -37,
+          0
+        ],
+        "intensity": 24.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1500.0,
+        "source_width": 280.0,
+        "source_height": 170.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          190,
+          150
+        ]
+      },
+      {
+        "label": "Rim_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          640,
+          80,
+          310
+        ],
+        "rot": [
+          -38,
+          -166,
+          0
+        ],
+        "intensity": 62.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1500.0,
+        "source_width": 260.0,
+        "source_height": 180.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          220,
+          190
+        ]
+      },
+      {
+        "label": "Top_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          330,
+          0,
+          430
+        ],
+        "rot": [
+          -90,
+          0,
+          0
+        ],
+        "intensity": 16.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1200.0,
+        "source_width": 230.0,
+        "source_height": 220.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          235,
+          225
+        ]
+      },
+      {
+        "label": "Debug_PanelLight",
+        "cls": "RectLight",
+        "loc": [
+          786,
+          -479,
+          217
+        ],
+        "rot": [
+          0,
+          -31,
+          0
+        ],
+        "intensity": 20.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 650.0,
+        "source_width": 260.0,
+        "source_height": 260.0,
+        "cast_shadows": "False",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          255,
+          255
+        ]
+      }
+    ],
+    "fog": [],
+    "stage": {
+      "scale": [
+        22.0,
+        22.0,
+        0.146667
+      ],
+      "loc": [
+        330.0,
+        0.0,
+        -7.333
+      ],
+      "half": [
+        1100.0,
+        1100.0,
+        7.333
+      ],
+      "profile": "BlockAll"
+    },
+    "midr": {
+      "MIDR_SM_ForestRun_N_midr": [
+        330.0,
+        21800.0,
+        0.0
+      ],
+      "MIDR_SM_ForestRun_S_midr": [
+        330.0,
+        -21800.0,
+        0.0
+      ],
+      "MIDR_SM_ForestRun_E_midr": [
+        22430.0,
+        0.0,
+        0.0
+      ],
+      "MIDR_SM_ForestRun_W_midr": [
+        -21470.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "LVL_gasRain": {
+    "light_classes": {
+      "PlayerStart": 2,
+      "StaticMeshActor": 16,
+      "TextRenderActor": 4,
+      "RectLight": 5
+    },
+    "lights": [
+      {
+        "label": "Key_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          0,
+          -280,
+          300
+        ],
+        "rot": [
+          -29,
+          40,
+          0
+        ],
+        "intensity": 78.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1600.0,
+        "source_width": 320.0,
+        "source_height": 200.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          188,
+          224,
+          255
+        ]
+      },
+      {
+        "label": "Fill_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          -40,
+          280,
+          190
+        ],
+        "rot": [
+          -15,
+          -37,
+          0
+        ],
+        "intensity": 24.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1500.0,
+        "source_width": 280.0,
+        "source_height": 170.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          190,
+          150
+        ]
+      },
+      {
+        "label": "Rim_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          640,
+          80,
+          310
+        ],
+        "rot": [
+          -38,
+          -166,
+          0
+        ],
+        "intensity": 62.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1500.0,
+        "source_width": 260.0,
+        "source_height": 180.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          220,
+          190
+        ]
+      },
+      {
+        "label": "Top_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          330,
+          0,
+          430
+        ],
+        "rot": [
+          -90,
+          0,
+          0
+        ],
+        "intensity": 16.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1200.0,
+        "source_width": 230.0,
+        "source_height": 220.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          235,
+          225
+        ]
+      },
+      {
+        "label": "Debug_PanelLight",
+        "cls": "RectLight",
+        "loc": [
+          786,
+          -479,
+          217
+        ],
+        "rot": [
+          0,
+          -31,
+          0
+        ],
+        "intensity": 20.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 650.0,
+        "source_width": 260.0,
+        "source_height": 260.0,
+        "cast_shadows": "False",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          255,
+          255
+        ]
+      }
+    ],
+    "fog": [],
+    "stage": {
+      "scale": [
+        22.0,
+        22.0,
+        0.146667
+      ],
+      "loc": [
+        330.0,
+        0.0,
+        -7.333
+      ],
+      "half": [
+        1100.0,
+        1100.0,
+        7.333
+      ],
+      "profile": "BlockAll"
+    },
+    "midr": {
+      "MIDR_SM_GasRain_N_midr": [
+        330.0,
+        21900.0,
+        0.0
+      ],
+      "MIDR_SM_GasRain_S_midr": [
+        330.0,
+        -21900.0,
+        0.0
+      ],
+      "MIDR_SM_GasRain_E_midr": [
+        22280.0,
+        0.0,
+        0.0
+      ],
+      "MIDR_SM_GasRain_W_midr": [
+        -21770.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "LVL_gym": {
+    "light_classes": {
+      "PlayerStart": 2,
+      "StaticMeshActor": 16,
+      "RectLight": 5,
+      "TextRenderActor": 3
+    },
+    "lights": [
+      {
+        "label": "Key_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          0,
+          -280,
+          300
+        ],
+        "rot": [
+          -29,
+          40,
+          0
+        ],
+        "intensity": 78.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1600.0,
+        "source_width": 320.0,
+        "source_height": 200.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          188,
+          224,
+          255
+        ]
+      },
+      {
+        "label": "Fill_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          -40,
+          280,
+          190
+        ],
+        "rot": [
+          -15,
+          -37,
+          0
+        ],
+        "intensity": 24.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1500.0,
+        "source_width": 280.0,
+        "source_height": 170.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          190,
+          150
+        ]
+      },
+      {
+        "label": "Rim_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          640,
+          80,
+          310
+        ],
+        "rot": [
+          -38,
+          -166,
+          0
+        ],
+        "intensity": 62.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1500.0,
+        "source_width": 260.0,
+        "source_height": 180.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          220,
+          190
+        ]
+      },
+      {
+        "label": "Top_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          330,
+          0,
+          430
+        ],
+        "rot": [
+          -90,
+          0,
+          0
+        ],
+        "intensity": 16.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1200.0,
+        "source_width": 230.0,
+        "source_height": 220.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          235,
+          225
+        ]
+      },
+      {
+        "label": "Debug_PanelLight",
+        "cls": "RectLight",
+        "loc": [
+          786,
+          -479,
+          217
+        ],
+        "rot": [
+          0,
+          -31,
+          0
+        ],
+        "intensity": 20.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 650.0,
+        "source_width": 260.0,
+        "source_height": 260.0,
+        "cast_shadows": "False",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          255,
+          255
+        ]
+      }
+    ],
+    "fog": [],
+    "stage": {
+      "scale": [
+        22.0,
+        22.0,
+        0.146667
+      ],
+      "loc": [
+        330.0,
+        0.0,
+        -7.333
+      ],
+      "half": [
+        1100.0,
+        1100.0,
+        7.333
+      ],
+      "profile": "BlockAll"
+    },
+    "midr": {
+      "MIDR_SM_Gym_N_midr": [
+        330.0,
+        21900.0,
+        0.0
+      ],
+      "MIDR_SM_Gym_S_midr": [
+        330.0,
+        -22050.0,
+        0.0
+      ],
+      "MIDR_SM_Gym_E_midr": [
+        22280.0,
+        0.0,
+        0.0
+      ],
+      "MIDR_SM_Gym_W_midr": [
+        -21670.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "LVL_icu": {
+    "light_classes": {
+      "PlayerStart": 3,
+      "StaticMeshActor": 16,
+      "RectLight": 5,
+      "TextRenderActor": 3
+    },
+    "lights": [
+      {
+        "label": "Key_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          0,
+          -280,
+          300
+        ],
+        "rot": [
+          -29,
+          40,
+          0
+        ],
+        "intensity": 78.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1600.0,
+        "source_width": 320.0,
+        "source_height": 200.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          188,
+          224,
+          255
+        ]
+      },
+      {
+        "label": "Fill_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          -40,
+          280,
+          190
+        ],
+        "rot": [
+          -15,
+          -37,
+          0
+        ],
+        "intensity": 24.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1500.0,
+        "source_width": 280.0,
+        "source_height": 170.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          190,
+          150
+        ]
+      },
+      {
+        "label": "Rim_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          640,
+          80,
+          310
+        ],
+        "rot": [
+          -38,
+          -166,
+          0
+        ],
+        "intensity": 62.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1500.0,
+        "source_width": 260.0,
+        "source_height": 180.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          220,
+          190
+        ]
+      },
+      {
+        "label": "Top_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          330,
+          0,
+          430
+        ],
+        "rot": [
+          -90,
+          0,
+          0
+        ],
+        "intensity": 16.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1200.0,
+        "source_width": 230.0,
+        "source_height": 220.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          235,
+          225
+        ]
+      },
+      {
+        "label": "Debug_PanelLight",
+        "cls": "RectLight",
+        "loc": [
+          786,
+          -479,
+          217
+        ],
+        "rot": [
+          0,
+          -31,
+          0
+        ],
+        "intensity": 20.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 650.0,
+        "source_width": 260.0,
+        "source_height": 260.0,
+        "cast_shadows": "False",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          255,
+          255
+        ]
+      }
+    ],
+    "fog": [],
+    "stage": {
+      "scale": [
+        22.0,
+        22.0,
+        0.146667
+      ],
+      "loc": [
+        330.0,
+        0.0,
+        -7.333
+      ],
+      "half": [
+        1100.0,
+        1100.0,
+        7.333
+      ],
+      "profile": "BlockAll"
+    },
+    "midr": {
+      "MIDR_SM_Icu_N_midr": [
+        330.0,
+        21900.0,
+        0.0
+      ],
+      "MIDR_SM_Icu_S_midr": [
+        330.0,
+        -21900.0,
+        0.0
+      ],
+      "MIDR_SM_Icu_E_midr": [
+        22330.0,
+        0.0,
+        0.0
+      ],
+      "MIDR_SM_Icu_W_midr": [
+        -22770.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "LVL_marina": {
+    "light_classes": {
+      "PlayerStart": 3,
+      "StaticMeshActor": 16,
+      "RectLight": 5,
+      "TextRenderActor": 3
+    },
+    "lights": [
+      {
+        "label": "Key_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          0,
+          -280,
+          300
+        ],
+        "rot": [
+          -29,
+          40,
+          0
+        ],
+        "intensity": 78.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1600.0,
+        "source_width": 320.0,
+        "source_height": 200.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          188,
+          224,
+          255
+        ]
+      },
+      {
+        "label": "Fill_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          -40,
+          280,
+          190
+        ],
+        "rot": [
+          -15,
+          -37,
+          0
+        ],
+        "intensity": 24.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1500.0,
+        "source_width": 280.0,
+        "source_height": 170.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          190,
+          150
+        ]
+      },
+      {
+        "label": "Rim_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          640,
+          80,
+          310
+        ],
+        "rot": [
+          -38,
+          -166,
+          0
+        ],
+        "intensity": 62.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1500.0,
+        "source_width": 260.0,
+        "source_height": 180.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          220,
+          190
+        ]
+      },
+      {
+        "label": "Top_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          330,
+          0,
+          430
+        ],
+        "rot": [
+          -90,
+          0,
+          0
+        ],
+        "intensity": 16.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1200.0,
+        "source_width": 230.0,
+        "source_height": 220.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          235,
+          225
+        ]
+      },
+      {
+        "label": "Debug_PanelLight",
+        "cls": "RectLight",
+        "loc": [
+          786,
+          -479,
+          217
+        ],
+        "rot": [
+          0,
+          -31,
+          0
+        ],
+        "intensity": 20.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 650.0,
+        "source_width": 260.0,
+        "source_height": 260.0,
+        "cast_shadows": "False",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          255,
+          255
+        ]
+      }
+    ],
+    "fog": [],
+    "stage": {
+      "scale": [
+        22.0,
+        22.0,
+        0.146667
+      ],
+      "loc": [
+        330.0,
+        0.0,
+        -7.333
+      ],
+      "half": [
+        1100.0,
+        1100.0,
+        7.333
+      ],
+      "profile": "BlockAll"
+    },
+    "midr": {
+      "MIDR_SM_Marina_N_midr": [
+        330.0,
+        22250.0,
+        0.0
+      ],
+      "MIDR_SM_Marina_S_midr": [
+        330.0,
+        -22100.0,
+        0.0
+      ],
+      "MIDR_SM_Marina_E_midr": [
+        22505.0,
+        0.0,
+        0.0
+      ],
+      "MIDR_SM_Marina_W_midr": [
+        -21945.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "LVL_shatter": {
+    "light_classes": {
+      "PlayerStart": 2,
+      "StaticMeshActor": 16,
+      "RectLight": 5,
+      "TextRenderActor": 3
+    },
+    "lights": [
+      {
+        "label": "Key_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          0,
+          -280,
+          300
+        ],
+        "rot": [
+          -29,
+          40,
+          0
+        ],
+        "intensity": 78.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1600.0,
+        "source_width": 320.0,
+        "source_height": 200.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          188,
+          224,
+          255
+        ]
+      },
+      {
+        "label": "Fill_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          -40,
+          280,
+          190
+        ],
+        "rot": [
+          -15,
+          -37,
+          0
+        ],
+        "intensity": 24.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1500.0,
+        "source_width": 280.0,
+        "source_height": 170.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          190,
+          150
+        ]
+      },
+      {
+        "label": "Rim_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          640,
+          80,
+          310
+        ],
+        "rot": [
+          -38,
+          -166,
+          0
+        ],
+        "intensity": 62.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1500.0,
+        "source_width": 260.0,
+        "source_height": 180.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          220,
+          190
+        ]
+      },
+      {
+        "label": "Top_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          330,
+          0,
+          430
+        ],
+        "rot": [
+          -90,
+          0,
+          0
+        ],
+        "intensity": 16.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1200.0,
+        "source_width": 230.0,
+        "source_height": 220.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          235,
+          225
+        ]
+      },
+      {
+        "label": "Debug_PanelLight",
+        "cls": "RectLight",
+        "loc": [
+          786,
+          -479,
+          217
+        ],
+        "rot": [
+          0,
+          -31,
+          0
+        ],
+        "intensity": 20.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 650.0,
+        "source_width": 260.0,
+        "source_height": 260.0,
+        "cast_shadows": "False",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          255,
+          255
+        ]
+      }
+    ],
+    "fog": [],
+    "stage": {
+      "scale": [
+        22.0,
+        22.0,
+        0.146667
+      ],
+      "loc": [
+        330.0,
+        0.0,
+        -7.333
+      ],
+      "half": [
+        1100.0,
+        1100.0,
+        7.333
+      ],
+      "profile": "BlockAll"
+    },
+    "midr": {
+      "MIDR_SM_Shatter_N_midr": [
+        330.0,
+        22000.0,
+        0.0
+      ],
+      "MIDR_SM_Shatter_S_midr": [
+        330.0,
+        -22000.0,
+        0.0
+      ],
+      "MIDR_SM_Shatter_E_midr": [
+        22680.0,
+        0.0,
+        0.0
+      ],
+      "MIDR_SM_Shatter_W_midr": [
+        -21770.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "LVL_blank": {
+    "light_classes": {
+      "PlayerStart": 1,
+      "StaticMeshActor": 12,
+      "RectLight": 5,
+      "TextRenderActor": 3
+    },
+    "lights": [
+      {
+        "label": "Key_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          0,
+          -280,
+          300
+        ],
+        "rot": [
+          -29,
+          40,
+          0
+        ],
+        "intensity": 78.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1600.0,
+        "source_width": 320.0,
+        "source_height": 200.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          188,
+          224,
+          255
+        ]
+      },
+      {
+        "label": "Fill_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          -40,
+          280,
+          190
+        ],
+        "rot": [
+          -15,
+          -37,
+          0
+        ],
+        "intensity": 24.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1500.0,
+        "source_width": 280.0,
+        "source_height": 170.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          190,
+          150
+        ]
+      },
+      {
+        "label": "Rim_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          640,
+          80,
+          310
+        ],
+        "rot": [
+          -38,
+          -166,
+          0
+        ],
+        "intensity": 62.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1500.0,
+        "source_width": 260.0,
+        "source_height": 180.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          220,
+          190
+        ]
+      },
+      {
+        "label": "Top_RectLight",
+        "cls": "RectLight",
+        "loc": [
+          330,
+          0,
+          430
+        ],
+        "rot": [
+          -90,
+          0,
+          0
+        ],
+        "intensity": 16.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 1200.0,
+        "source_width": 230.0,
+        "source_height": 220.0,
+        "cast_shadows": "True",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          235,
+          225
+        ]
+      },
+      {
+        "label": "Debug_PanelLight",
+        "cls": "RectLight",
+        "loc": [
+          786,
+          -479,
+          217
+        ],
+        "rot": [
+          0,
+          -31,
+          0
+        ],
+        "intensity": 20.0,
+        "intensity_units": "<LightUnits.CANDELAS: 1>",
+        "use_temperature": "False",
+        "temperature": 6500.0,
+        "attenuation_radius": 650.0,
+        "source_width": 260.0,
+        "source_height": 260.0,
+        "cast_shadows": "False",
+        "specular_scale": 1.0,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "color": [
+          255,
+          255,
+          255
+        ]
+      }
+    ],
+    "fog": [],
+    "stage": {
+      "scale": [
+        22.0,
+        22.0,
+        0.146667
+      ],
+      "loc": [
+        330.0,
+        0.0,
+        -7.333
+      ],
+      "half": [
+        1100.0,
+        1100.0,
+        7.333
+      ],
+      "profile": "BlockAll"
+    },
+    "midr": {
+      "MIDR_SM_Blank_N_midr": [
+        330.0,
+        22300.0,
+        0.0
+      ],
+      "MIDR_SM_Blank_S_midr": [
+        330.0,
+        -22400.0,
+        0.0
+      ],
+      "MIDR_SM_Blank_E_midr": [
+        23155.0,
+        0.0,
+        0.0
+      ],
+      "MIDR_SM_Blank_W_midr": [
+        -22070.0,
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

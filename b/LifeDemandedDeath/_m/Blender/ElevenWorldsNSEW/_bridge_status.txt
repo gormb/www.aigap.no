@@ -1,4 +1,0 @@
-runner started
-enable: {'FINISHED'}
-start: {'FINISHED'}
-server=<blender_mcp.BlenderMCPServer object at 0x00000213007ED400> running=True serving=True

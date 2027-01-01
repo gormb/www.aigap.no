@@ -1,0 +1,1140 @@
+{
+  "schema": "ldd.ground_cover.multi.v1",
+  "rule": "Stage is a 100 cm Cube: half-extent cm = 50 * RelativeScale.XY. Stage top held at -2 cm; tile actors sunk 4 m below it.",
+  "levels": {
+    "LVL_barNight": {
+      "stage_scale_before": [
+        622.0,
+        622.0,
+        0.14666666666666667
+      ],
+      "stage_scale_final": [
+        622.0,
+        622.0,
+        0.14666666666666667
+      ],
+      "stage_location": [
+        330.0,
+        0.0,
+        -9.333
+      ],
+      "stage_bounds_half_cm": [
+        31100.0,
+        31100.0,
+        7.333
+      ],
+      "stage_world_xy_cm": [
+        [
+          -30770.0,
+          -31100.0
+        ],
+        [
+          31430.0,
+          31100.0
+        ]
+      ],
+      "stage_top_z_cm": -2.0,
+      "farthest_tile_bound_from_centre_cm": 30300.0,
+      "margin_cm": 800.0,
+      "tile_sink_cm": -400.0,
+      "tiles": {
+        "MIDR_SM_BarNight_N_midr": {
+          "origin_xy": [
+            330.0,
+            21100.0
+          ],
+          "extent_xy": [
+            15006.3,
+            8000.0
+          ],
+          "far_from_stage_centre_cm": 29100.0
+        },
+        "MIDR_SM_BarNight_S_midr": {
+          "origin_xy": [
+            330.0,
+            -21100.0
+          ],
+          "extent_xy": [
+            15000.0,
+            8000.0
+          ],
+          "far_from_stage_centre_cm": 29100.0
+        },
+        "MIDR_SM_BarNight_E_midr": {
+          "origin_xy": [
+            22030.0,
+            0.0
+          ],
+          "extent_xy": [
+            8600.0,
+            16925.1
+          ],
+          "far_from_stage_centre_cm": 30300.0
+        },
+        "MIDR_SM_BarNight_W_midr": {
+          "origin_xy": [
+            -20770.0,
+            0.0
+          ],
+          "extent_xy": [
+            8000.0,
+            15000.0
+          ],
+          "far_from_stage_centre_cm": 29100.0
+        }
+      },
+      "traces_simple": {
+        "north": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_BarNight_N_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 1794.78
+        },
+        "south": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_BarNight_S_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 1581.23
+        },
+        "east": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_BarNight_E_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 699.05
+        },
+        "west": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_BarNight_W_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 659.88
+        }
+      },
+      "saved": true
+    },
+    "LVL_court": {
+      "stage_scale_before": [
+        634.0,
+        634.0,
+        0.14666666666666667
+      ],
+      "stage_scale_final": [
+        634.0,
+        634.0,
+        0.14666666666666667
+      ],
+      "stage_location": [
+        330.0,
+        0.0,
+        -9.333
+      ],
+      "stage_bounds_half_cm": [
+        31700.0,
+        31700.0,
+        7.333
+      ],
+      "stage_world_xy_cm": [
+        [
+          -31370.0,
+          -31700.0
+        ],
+        [
+          32030.0,
+          31700.0
+        ]
+      ],
+      "stage_top_z_cm": -2.0,
+      "farthest_tile_bound_from_centre_cm": 30900.0,
+      "margin_cm": 800.0,
+      "tile_sink_cm": -400.0,
+      "tiles": {
+        "MIDR_SM_Court_N_midr": {
+          "origin_xy": [
+            330.0,
+            21800.0
+          ],
+          "extent_xy": [
+            16000.0,
+            8700.0
+          ],
+          "far_from_stage_centre_cm": 30500.0
+        },
+        "MIDR_SM_Court_S_midr": {
+          "origin_xy": [
+            330.0,
+            -21800.0
+          ],
+          "extent_xy": [
+            16000.0,
+            8700.0
+          ],
+          "far_from_stage_centre_cm": 30500.0
+        },
+        "MIDR_SM_Court_E_midr": {
+          "origin_xy": [
+            22330.0,
+            0.0
+          ],
+          "extent_xy": [
+            8900.0,
+            16000.0
+          ],
+          "far_from_stage_centre_cm": 30900.0
+        },
+        "MIDR_SM_Court_W_midr": {
+          "origin_xy": [
+            -21370.0,
+            0.0
+          ],
+          "extent_xy": [
+            8600.0,
+            15800.0
+          ],
+          "far_from_stage_centre_cm": 30300.0
+        }
+      },
+      "traces_simple": {
+        "north": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_Court_N_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 2460.65
+        },
+        "south": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_Court_S_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 1797.65
+        },
+        "east": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_Court_E_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 1049.66
+        },
+        "west": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_Court_W_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 1157.24
+        }
+      },
+      "saved": true
+    },
+    "LVL_forestRun": {
+      "stage_scale_before": [
+        638.0,
+        638.0,
+        0.14666666666666667
+      ],
+      "stage_scale_final": [
+        638.0,
+        638.0,
+        0.14666666666666667
+      ],
+      "stage_location": [
+        330.0,
+        0.0,
+        -9.333
+      ],
+      "stage_bounds_half_cm": [
+        31900.0,
+        31900.0,
+        7.333
+      ],
+      "stage_world_xy_cm": [
+        [
+          -31570.0,
+          -31900.0
+        ],
+        [
+          32230.0,
+          31900.0
+        ]
+      ],
+      "stage_top_z_cm": -2.0,
+      "farthest_tile_bound_from_centre_cm": 31100.0,
+      "margin_cm": 800.0,
+      "tile_sink_cm": -400.0,
+      "tiles": {
+        "MIDR_SM_ForestRun_N_midr": {
+          "origin_xy": [
+            330.0,
+            21800.0
+          ],
+          "extent_xy": [
+            16000.0,
+            8700.0
+          ],
+          "far_from_stage_centre_cm": 30500.0
+        },
+        "MIDR_SM_ForestRun_S_midr": {
+          "origin_xy": [
+            330.0,
+            -21800.0
+          ],
+          "extent_xy": [
+            16000.0,
+            8700.0
+          ],
+          "far_from_stage_centre_cm": 30500.0
+        },
+        "MIDR_SM_ForestRun_E_midr": {
+          "origin_xy": [
+            22430.0,
+            0.0
+          ],
+          "extent_xy": [
+            9000.0,
+            16000.0
+          ],
+          "far_from_stage_centre_cm": 31100.0
+        },
+        "MIDR_SM_ForestRun_W_midr": {
+          "origin_xy": [
+            -21470.0,
+            0.0
+          ],
+          "extent_xy": [
+            8700.0,
+            15900.0
+          ],
+          "far_from_stage_centre_cm": 30500.0
+        }
+      },
+      "traces_simple": {
+        "north": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_ForestRun_N_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 2937.04
+        },
+        "south": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_ForestRun_S_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 2359.88
+        },
+        "east": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_ForestRun_E_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 972.42
+        },
+        "west": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_ForestRun_W_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 1171.76
+        }
+      },
+      "saved": true
+    },
+    "LVL_gasRain": {
+      "stage_scale_before": [
+        640.0,
+        640.0,
+        0.14666666666666667
+      ],
+      "stage_scale_final": [
+        640.0,
+        640.0,
+        0.14666666666666667
+      ],
+      "stage_location": [
+        330.0,
+        0.0,
+        -9.333
+      ],
+      "stage_bounds_half_cm": [
+        32000.0,
+        32000.0,
+        7.333
+      ],
+      "stage_world_xy_cm": [
+        [
+          -31670.0,
+          -32000.0
+        ],
+        [
+          32330.0,
+          32000.0
+        ]
+      ],
+      "stage_top_z_cm": -2.0,
+      "farthest_tile_bound_from_centre_cm": 31100.0,
+      "margin_cm": 800.0,
+      "tile_sink_cm": -400.0,
+      "tiles": {
+        "MIDR_SM_GasRain_N_midr": {
+          "origin_xy": [
+            330.0,
+            21900.0
+          ],
+          "extent_xy": [
+            16200.0,
+            8800.0
+          ],
+          "far_from_stage_centre_cm": 30700.0
+        },
+        "MIDR_SM_GasRain_S_midr": {
+          "origin_xy": [
+            330.0,
+            -21900.0
+          ],
+          "extent_xy": [
+            16860.0,
+            8800.0
+          ],
+          "far_from_stage_centre_cm": 30700.0
+        },
+        "MIDR_SM_GasRain_E_midr": {
+          "origin_xy": [
+            22280.0,
+            0.0
+          ],
+          "extent_xy": [
+            8850.0,
+            16200.0
+          ],
+          "far_from_stage_centre_cm": 30800.0
+        },
+        "MIDR_SM_GasRain_W_midr": {
+          "origin_xy": [
+            -21770.0,
+            0.0
+          ],
+          "extent_xy": [
+            9000.0,
+            16500.0
+          ],
+          "far_from_stage_centre_cm": 31100.0
+        }
+      },
+      "traces_simple": {
+        "north": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_GasRain_N_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 1837.03
+        },
+        "south": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_GasRain_S_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 1489.28
+        },
+        "east": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_GasRain_E_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 1025.95
+        },
+        "west": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_GasRain_W_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 1746.55
+        }
+      },
+      "saved": true
+    },
+    "LVL_gym": {
+      "stage_scale_before": [
+        638.0,
+        638.0,
+        0.14666666666666667
+      ],
+      "stage_scale_final": [
+        638.0,
+        638.0,
+        0.14666666666666667
+      ],
+      "stage_location": [
+        330.0,
+        0.0,
+        -9.333
+      ],
+      "stage_bounds_half_cm": [
+        31900.0,
+        31900.0,
+        7.333
+      ],
+      "stage_world_xy_cm": [
+        [
+          -31570.0,
+          -31900.0
+        ],
+        [
+          32230.0,
+          31900.0
+        ]
+      ],
+      "stage_top_z_cm": -2.0,
+      "farthest_tile_bound_from_centre_cm": 31000.0,
+      "margin_cm": 800.0,
+      "tile_sink_cm": -400.0,
+      "tiles": {
+        "MIDR_SM_Gym_N_midr": {
+          "origin_xy": [
+            330.0,
+            21900.0
+          ],
+          "extent_xy": [
+            16200.0,
+            8800.0
+          ],
+          "far_from_stage_centre_cm": 30700.0
+        },
+        "MIDR_SM_Gym_S_midr": {
+          "origin_xy": [
+            330.0,
+            -22050.0
+          ],
+          "extent_xy": [
+            16200.0,
+            8950.0
+          ],
+          "far_from_stage_centre_cm": 31000.0
+        },
+        "MIDR_SM_Gym_E_midr": {
+          "origin_xy": [
+            22280.0,
+            0.0
+          ],
+          "extent_xy": [
+            8850.0,
+            16200.0
+          ],
+          "far_from_stage_centre_cm": 30800.0
+        },
+        "MIDR_SM_Gym_W_midr": {
+          "origin_xy": [
+            -21670.0,
+            0.0
+          ],
+          "extent_xy": [
+            8900.0,
+            16300.0
+          ],
+          "far_from_stage_centre_cm": 30900.0
+        }
+      },
+      "traces_simple": {
+        "north": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_Gym_N_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 2509.44
+        },
+        "south": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_Gym_S_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 2530.6
+        },
+        "east": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_Gym_E_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 955.89
+        },
+        "west": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_Gym_W_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 952.27
+        }
+      },
+      "saved": true
+    },
+    "LVL_icu": {
+      "stage_scale_before": [
+        678.0,
+        678.0,
+        0.14666666666666667
+      ],
+      "stage_scale_final": [
+        678.0,
+        678.0,
+        0.14666666666666667
+      ],
+      "stage_location": [
+        330.0,
+        0.0,
+        -9.333
+      ],
+      "stage_bounds_half_cm": [
+        33900.0,
+        33900.0,
+        7.333
+      ],
+      "stage_world_xy_cm": [
+        [
+          -33570.0,
+          -33900.0
+        ],
+        [
+          34230.0,
+          33900.0
+        ]
+      ],
+      "stage_top_z_cm": -2.0,
+      "farthest_tile_bound_from_centre_cm": 33100.0,
+      "margin_cm": 800.0,
+      "tile_sink_cm": -400.0,
+      "tiles": {
+        "MIDR_SM_Icu_N_midr": {
+          "origin_xy": [
+            330.0,
+            21900.0
+          ],
+          "extent_xy": [
+            16200.0,
+            8800.0
+          ],
+          "far_from_stage_centre_cm": 30700.0
+        },
+        "MIDR_SM_Icu_S_midr": {
+          "origin_xy": [
+            330.0,
+            -21900.0
+          ],
+          "extent_xy": [
+            16200.0,
+            8800.0
+          ],
+          "far_from_stage_centre_cm": 30700.0
+        },
+        "MIDR_SM_Icu_E_midr": {
+          "origin_xy": [
+            22330.0,
+            0.0
+          ],
+          "extent_xy": [
+            8900.0,
+            16200.0
+          ],
+          "far_from_stage_centre_cm": 30900.0
+        },
+        "MIDR_SM_Icu_W_midr": {
+          "origin_xy": [
+            -22770.0,
+            0.0
+          ],
+          "extent_xy": [
+            10000.0,
+            16300.0
+          ],
+          "far_from_stage_centre_cm": 33100.0
+        }
+      },
+      "traces_simple": {
+        "north": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_Icu_N_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 1634.01
+        },
+        "south": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_Icu_S_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 2374.53
+        },
+        "east": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_Icu_E_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 1186.71
+        },
+        "west": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_Icu_W_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 633.92
+        }
+      },
+      "saved": true
+    },
+    "LVL_marina": {
+      "stage_scale_before": [
+        646.0,
+        646.0,
+        0.14666666666666667
+      ],
+      "stage_scale_final": [
+        646.0,
+        646.0,
+        0.14666666666666667
+      ],
+      "stage_location": [
+        330.0,
+        0.0,
+        -9.333
+      ],
+      "stage_bounds_half_cm": [
+        32300.0,
+        32300.0,
+        7.333
+      ],
+      "stage_world_xy_cm": [
+        [
+          -31970.0,
+          -32300.0
+        ],
+        [
+          32630.0,
+          32300.0
+        ]
+      ],
+      "stage_top_z_cm": -2.0,
+      "farthest_tile_bound_from_centre_cm": 31450.0,
+      "margin_cm": 800.0,
+      "tile_sink_cm": -400.0,
+      "tiles": {
+        "MIDR_SM_Marina_N_midr": {
+          "origin_xy": [
+            330.0,
+            22250.0
+          ],
+          "extent_xy": [
+            16200.0,
+            9150.0
+          ],
+          "far_from_stage_centre_cm": 31400.0
+        },
+        "MIDR_SM_Marina_S_midr": {
+          "origin_xy": [
+            330.0,
+            -22100.0
+          ],
+          "extent_xy": [
+            16200.0,
+            9000.0
+          ],
+          "far_from_stage_centre_cm": 31100.0
+        },
+        "MIDR_SM_Marina_E_midr": {
+          "origin_xy": [
+            22505.0,
+            0.0
+          ],
+          "extent_xy": [
+            9075.0,
+            16200.0
+          ],
+          "far_from_stage_centre_cm": 31250.0
+        },
+        "MIDR_SM_Marina_W_midr": {
+          "origin_xy": [
+            -21945.0,
+            0.0
+          ],
+          "extent_xy": [
+            9175.0,
+            16200.0
+          ],
+          "far_from_stage_centre_cm": 31450.0
+        }
+      },
+      "traces_simple": {
+        "north": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_Marina_N_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 2291.61
+        },
+        "south": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_Marina_S_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 2198.05
+        },
+        "east": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_Marina_E_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 1113.18
+        },
+        "west": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_Marina_W_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 1373.66
+        }
+      },
+      "saved": true
+    },
+    "LVL_shatter": {
+      "stage_scale_before": [
+        648.0,
+        648.0,
+        0.14666666666666667
+      ],
+      "stage_scale_final": [
+        648.0,
+        648.0,
+        0.14666666666666667
+      ],
+      "stage_location": [
+        330.0,
+        0.0,
+        -9.333
+      ],
+      "stage_bounds_half_cm": [
+        32400.0,
+        32400.0,
+        7.333
+      ],
+      "stage_world_xy_cm": [
+        [
+          -32070.0,
+          -32400.0
+        ],
+        [
+          32730.0,
+          32400.0
+        ]
+      ],
+      "stage_top_z_cm": -2.0,
+      "farthest_tile_bound_from_centre_cm": 31600.0,
+      "margin_cm": 800.0,
+      "tile_sink_cm": -400.0,
+      "tiles": {
+        "MIDR_SM_Shatter_N_midr": {
+          "origin_xy": [
+            330.0,
+            22000.0
+          ],
+          "extent_xy": [
+            16300.0,
+            8900.0
+          ],
+          "far_from_stage_centre_cm": 30900.0
+        },
+        "MIDR_SM_Shatter_S_midr": {
+          "origin_xy": [
+            330.0,
+            -22000.0
+          ],
+          "extent_xy": [
+            16300.0,
+            8900.0
+          ],
+          "far_from_stage_centre_cm": 30900.0
+        },
+        "MIDR_SM_Shatter_E_midr": {
+          "origin_xy": [
+            22680.0,
+            0.0
+          ],
+          "extent_xy": [
+            9250.0,
+            16300.0
+          ],
+          "far_from_stage_centre_cm": 31600.0
+        },
+        "MIDR_SM_Shatter_W_midr": {
+          "origin_xy": [
+            -21770.0,
+            -0.0
+          ],
+          "extent_xy": [
+            9000.0,
+            16641.3
+          ],
+          "far_from_stage_centre_cm": 31100.0
+        }
+      },
+      "traces_simple": {
+        "north": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_Shatter_N_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 3601.88
+        },
+        "south": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_Shatter_S_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 2669.44
+        },
+        "east": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_Shatter_E_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 2810.63
+        },
+        "west": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_Shatter_W_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 1408.22
+        }
+      },
+      "saved": true
+    },
+    "LVL_blank": {
+      "stage_scale_before": [
+        668.0,
+        668.0,
+        0.14666666666666667
+      ],
+      "stage_scale_final": [
+        668.0,
+        668.0,
+        0.14666666666666667
+      ],
+      "stage_location": [
+        330.0,
+        0.0,
+        -9.333
+      ],
+      "stage_bounds_half_cm": [
+        33400.0,
+        33400.0,
+        7.333
+      ],
+      "stage_world_xy_cm": [
+        [
+          -33070.0,
+          -33400.0
+        ],
+        [
+          33730.0,
+          33400.0
+        ]
+      ],
+      "stage_top_z_cm": -2.0,
+      "farthest_tile_bound_from_centre_cm": 32550.0,
+      "margin_cm": 800.0,
+      "tile_sink_cm": -400.0,
+      "tiles": {
+        "MIDR_SM_Blank_N_midr": {
+          "origin_xy": [
+            330.0,
+            22300.0
+          ],
+          "extent_xy": [
+            16600.0,
+            9200.0
+          ],
+          "far_from_stage_centre_cm": 31500.0
+        },
+        "MIDR_SM_Blank_S_midr": {
+          "origin_xy": [
+            330.0,
+            -22400.0
+          ],
+          "extent_xy": [
+            16700.0,
+            9300.0
+          ],
+          "far_from_stage_centre_cm": 31700.0
+        },
+        "MIDR_SM_Blank_E_midr": {
+          "origin_xy": [
+            23155.0,
+            0.0
+          ],
+          "extent_xy": [
+            9725.0,
+            16700.0
+          ],
+          "far_from_stage_centre_cm": 32550.0
+        },
+        "MIDR_SM_Blank_W_midr": {
+          "origin_xy": [
+            -22070.0,
+            0.0
+          ],
+          "extent_xy": [
+            9300.0,
+            16700.0
+          ],
+          "far_from_stage_centre_cm": 31700.0
+        }
+      },
+      "traces_simple": {
+        "north": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_Blank_N_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 1650.53
+        },
+        "south": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_Blank_S_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 1217.14
+        },
+        "east": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_Blank_E_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 829.22
+        },
+        "west": {
+          "points": 41,
+          "gaps": 0,
+          "actors_hit": [
+            "MIDR_SM_Blank_W_midr",
+            "Stage"
+          ],
+          "surface_z_min_cm": -2.0,
+          "surface_z_max_cm": 776.7
+        }
+      },
+      "saved": true
+    }
+  },
+  "summary": {
+    "levels_updated": 9,
+    "all_saved": true,
+    "all_zero_gap": true,
+    "stage_half_m_range": [
+      311.0,
+      339.0
+    ]
+  }
+}

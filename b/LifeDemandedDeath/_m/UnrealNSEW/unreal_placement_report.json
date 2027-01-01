@@ -1,0 +1,2295 @@
+{
+  "schema": "ldd.unreal_nsew.placement.v1",
+  "gap_from_floor_m": 120.0,
+  "levels": [
+    {
+      "level": "LVL_ride",
+      "map": "/Game/_LifeDemandsDeath/Maps/LVL_ride",
+      "tiny_stage_resized": false,
+      "floor_center_xy": [
+        0.0,
+        0.0
+      ],
+      "floor_top_z": 25.0,
+      "floor_half_xy": [
+        7500.0,
+        6000.0
+      ],
+      "placed": [
+        "SM_Ride_N",
+        "SM_Ride_S",
+        "SM_Ride_E",
+        "SM_Ride_W"
+      ],
+      "saved": true
+    },
+    {
+      "level": "LVL_barNight",
+      "map": "/Game/_LifeDemandsDeath/Maps/LVL_barNight",
+      "tiny_stage_resized": true,
+      "floor_center_xy": [
+        330.0,
+        0.0
+      ],
+      "floor_top_z": 0.0,
+      "floor_half_xy": [
+        1100.0,
+        1100.0
+      ],
+      "placed": [
+        "SM_BarNight_N",
+        "SM_BarNight_S",
+        "SM_BarNight_E",
+        "SM_BarNight_W"
+      ],
+      "saved": true
+    },
+    {
+      "level": "LVL_coastSun",
+      "map": "/Game/_LifeDemandsDeath/Maps/LVL_coastSun",
+      "tiny_stage_resized": true,
+      "floor_center_xy": [
+        330.0,
+        0.0
+      ],
+      "floor_top_z": 0.0,
+      "floor_half_xy": [
+        31200.0,
+        31200.0
+      ],
+      "placed": [
+        "SM_CoastSun_N",
+        "SM_CoastSun_S",
+        "SM_CoastSun_E",
+        "SM_CoastSun_W"
+      ],
+      "saved": true,
+      "stage_cover_half_m": 312.0,
+      "stage_cover_world_xy_cm": [
+        [
+          -30870.0,
+          -31200.0
+        ],
+        [
+          31530.0,
+          31200.0
+        ]
+      ],
+      "stage_top_z": -2.0,
+      "stage_scale_xyz": [
+        624.0,
+        624.0,
+        0.14666666666666667
+      ],
+      "midr_sink_cm": 400.0
+    },
+    {
+      "level": "LVL_court",
+      "map": "/Game/_LifeDemandsDeath/Maps/LVL_court",
+      "tiny_stage_resized": true,
+      "floor_center_xy": [
+        330.0,
+        0.0
+      ],
+      "floor_top_z": 0.0,
+      "floor_half_xy": [
+        1100.0,
+        1100.0
+      ],
+      "placed": [
+        "SM_Court_N",
+        "SM_Court_S",
+        "SM_Court_E",
+        "SM_Court_W"
+      ],
+      "saved": true
+    },
+    {
+      "level": "LVL_forestRun",
+      "map": "/Game/_LifeDemandsDeath/Maps/LVL_forestRun",
+      "tiny_stage_resized": true,
+      "floor_center_xy": [
+        330.0,
+        0.0
+      ],
+      "floor_top_z": 0.0,
+      "floor_half_xy": [
+        1100.0,
+        1100.0
+      ],
+      "placed": [
+        "SM_ForestRun_N",
+        "SM_ForestRun_S",
+        "SM_ForestRun_E",
+        "SM_ForestRun_W"
+      ],
+      "saved": true
+    },
+    {
+      "level": "LVL_gasRain",
+      "map": "/Game/_LifeDemandsDeath/Maps/LVL_gasRain",
+      "tiny_stage_resized": true,
+      "floor_center_xy": [
+        330.0,
+        0.0
+      ],
+      "floor_top_z": 0.0,
+      "floor_half_xy": [
+        1100.0,
+        1100.0
+      ],
+      "placed": [
+        "SM_GasRain_N",
+        "SM_GasRain_S",
+        "SM_GasRain_E",
+        "SM_GasRain_W"
+      ],
+      "saved": true
+    },
+    {
+      "level": "LVL_gym",
+      "map": "/Game/_LifeDemandsDeath/Maps/LVL_gym",
+      "tiny_stage_resized": true,
+      "floor_center_xy": [
+        330.0,
+        0.0
+      ],
+      "floor_top_z": 0.0,
+      "floor_half_xy": [
+        1100.0,
+        1100.0
+      ],
+      "placed": [
+        "SM_Gym_N",
+        "SM_Gym_S",
+        "SM_Gym_E",
+        "SM_Gym_W"
+      ],
+      "saved": true
+    },
+    {
+      "level": "LVL_icu",
+      "map": "/Game/_LifeDemandsDeath/Maps/LVL_icu",
+      "tiny_stage_resized": true,
+      "floor_center_xy": [
+        330.0,
+        0.0
+      ],
+      "floor_top_z": 0.0,
+      "floor_half_xy": [
+        1100.0,
+        1100.0
+      ],
+      "placed": [
+        "SM_Icu_N",
+        "SM_Icu_S",
+        "SM_Icu_E",
+        "SM_Icu_W"
+      ],
+      "saved": true
+    },
+    {
+      "level": "LVL_marina",
+      "map": "/Game/_LifeDemandsDeath/Maps/LVL_marina",
+      "tiny_stage_resized": true,
+      "floor_center_xy": [
+        330.0,
+        0.0
+      ],
+      "floor_top_z": 0.0,
+      "floor_half_xy": [
+        1100.0,
+        1100.0
+      ],
+      "placed": [
+        "SM_Marina_N",
+        "SM_Marina_S",
+        "SM_Marina_E",
+        "SM_Marina_W"
+      ],
+      "saved": true
+    },
+    {
+      "level": "LVL_shatter",
+      "map": "/Game/_LifeDemandsDeath/Maps/LVL_shatter",
+      "tiny_stage_resized": true,
+      "floor_center_xy": [
+        330.0,
+        0.0
+      ],
+      "floor_top_z": 0.0,
+      "floor_half_xy": [
+        1100.0,
+        1100.0
+      ],
+      "placed": [
+        "SM_Shatter_N",
+        "SM_Shatter_S",
+        "SM_Shatter_E",
+        "SM_Shatter_W"
+      ],
+      "saved": true
+    },
+    {
+      "level": "LVL_blank",
+      "map": "/Game/_LifeDemandsDeath/Maps/LVL_blank",
+      "tiny_stage_resized": true,
+      "floor_center_xy": [
+        330.0,
+        0.0
+      ],
+      "floor_top_z": 0.0,
+      "floor_half_xy": [
+        1100.0,
+        1100.0
+      ],
+      "placed": [
+        "SM_Blank_N",
+        "SM_Blank_S",
+        "SM_Blank_E",
+        "SM_Blank_W"
+      ],
+      "saved": true
+    }
+  ],
+  "actors": [
+    {
+      "level": "LVL_ride",
+      "layer": "foreground",
+      "asset": "SM_Ride_N",
+      "label": "NSEW_SM_Ride_N",
+      "location_cm": [
+        0.0,
+        5969.0,
+        25.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_ride",
+        "ldd_cardinal=N",
+        "ldd_anchor_id=ride_n_north_pass_marker",
+        "ldd_motif=distant_northern_pass_marker"
+      ]
+    },
+    {
+      "level": "LVL_ride",
+      "layer": "midr",
+      "asset": "SM_Ride_N_midr",
+      "label": "MIDR_SM_Ride_N_midr",
+      "location_cm": [
+        0.0,
+        26000.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 200.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 280.0,
+      "world_extent_cm": [
+        15174.3,
+        8000.0,
+        4804.8
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_ride",
+        "ldd_cardinal=N",
+        "ldd_anchor_id=ride_n_north_pass_marker_midr",
+        "ldd_motif=distant_northern_pass_marker"
+      ]
+    },
+    {
+      "level": "LVL_ride",
+      "layer": "foreground",
+      "asset": "SM_Ride_S",
+      "label": "NSEW_SM_Ride_S",
+      "location_cm": [
+        0.0,
+        -5980.02,
+        25.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_ride",
+        "ldd_cardinal=S",
+        "ldd_anchor_id=ride_s_southern_exit_reflector",
+        "ldd_motif=southern_exit_reflector"
+      ]
+    },
+    {
+      "level": "LVL_ride",
+      "layer": "midr",
+      "asset": "SM_Ride_S_midr",
+      "label": "MIDR_SM_Ride_S_midr",
+      "location_cm": [
+        0.0,
+        -26000.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 200.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 280.0,
+      "world_extent_cm": [
+        15000.0,
+        8000.0,
+        2755.6
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_ride",
+        "ldd_cardinal=S",
+        "ldd_anchor_id=ride_s_southern_exit_reflector_midr",
+        "ldd_motif=southern_exit_reflector"
+      ]
+    },
+    {
+      "level": "LVL_ride",
+      "layer": "foreground",
+      "asset": "SM_Ride_E",
+      "label": "NSEW_SM_Ride_E",
+      "location_cm": [
+        7479.0,
+        3000.0,
+        25.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_ride",
+        "ldd_cardinal=E",
+        "ldd_anchor_id=ride_e_sunrise_shoulder_pylon",
+        "ldd_motif=sunrise_shoulder_pylon"
+      ]
+    },
+    {
+      "level": "LVL_ride",
+      "layer": "midr",
+      "asset": "SM_Ride_E_midr",
+      "label": "MIDR_SM_Ride_E_midr",
+      "location_cm": [
+        27750.0,
+        0.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 202.5,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 285.0,
+      "world_extent_cm": [
+        8250.0,
+        15500.0,
+        3469.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_ride",
+        "ldd_cardinal=E",
+        "ldd_anchor_id=ride_e_sunrise_shoulder_pylon_midr",
+        "ldd_motif=sunrise_shoulder_pylon"
+      ]
+    },
+    {
+      "level": "LVL_ride",
+      "layer": "foreground",
+      "asset": "SM_Ride_W",
+      "label": "NSEW_SM_Ride_W",
+      "location_cm": [
+        -7484.0,
+        3000.0,
+        25.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_ride",
+        "ldd_cardinal=W",
+        "ldd_anchor_id=ride_w_dusk_crosswind_baffle",
+        "ldd_motif=dusk_crosswind_baffle"
+      ]
+    },
+    {
+      "level": "LVL_ride",
+      "layer": "midr",
+      "asset": "SM_Ride_W_midr",
+      "label": "MIDR_SM_Ride_W_midr",
+      "location_cm": [
+        -27700.0,
+        0.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 202.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 284.0,
+      "world_extent_cm": [
+        8200.0,
+        15000.0,
+        3521.2
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_ride",
+        "ldd_cardinal=W",
+        "ldd_anchor_id=ride_w_dusk_crosswind_baffle_midr",
+        "ldd_motif=dusk_crosswind_baffle"
+      ]
+    },
+    {
+      "level": "LVL_barNight",
+      "layer": "foreground",
+      "asset": "SM_BarNight_N",
+      "label": "NSEW_SM_BarNight_N",
+      "location_cm": [
+        330.0,
+        1079.0,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_barNight",
+        "ldd_cardinal=N",
+        "ldd_anchor_id=bar_n_backbar_neon_column",
+        "ldd_motif=back-bar_neon_column"
+      ]
+    },
+    {
+      "level": "LVL_barNight",
+      "layer": "midr",
+      "asset": "SM_BarNight_N_midr",
+      "label": "MIDR_SM_BarNight_N_midr",
+      "location_cm": [
+        330.0,
+        21100.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 200.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 280.0,
+      "world_extent_cm": [
+        15006.3,
+        8000.0,
+        4001.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_barNight",
+        "ldd_cardinal=N",
+        "ldd_anchor_id=bar_n_backbar_neon_column_midr",
+        "ldd_motif=back-bar_neon_column"
+      ]
+    },
+    {
+      "level": "LVL_barNight",
+      "layer": "foreground",
+      "asset": "SM_BarNight_S",
+      "label": "NSEW_SM_BarNight_S",
+      "location_cm": [
+        330.0,
+        -1077.25,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_barNight",
+        "ldd_cardinal=S",
+        "ldd_anchor_id=bar_s_threshold_mat_step",
+        "ldd_motif=threshold_mat/step"
+      ]
+    },
+    {
+      "level": "LVL_barNight",
+      "layer": "midr",
+      "asset": "SM_BarNight_S_midr",
+      "label": "MIDR_SM_BarNight_S_midr",
+      "location_cm": [
+        330.0,
+        -21100.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 200.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 280.0,
+      "world_extent_cm": [
+        15000.0,
+        8000.0,
+        2420.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_barNight",
+        "ldd_cardinal=S",
+        "ldd_anchor_id=bar_s_threshold_mat_step_midr",
+        "ldd_motif=threshold_mat/step"
+      ]
+    },
+    {
+      "level": "LVL_barNight",
+      "layer": "foreground",
+      "asset": "SM_BarNight_E",
+      "label": "NSEW_SM_BarNight_E",
+      "location_cm": [
+        1404.5,
+        0.0,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_barNight",
+        "ldd_cardinal=E",
+        "ldd_anchor_id=bar_e_tap_rail_halo",
+        "ldd_motif=tap-rail_halo"
+      ]
+    },
+    {
+      "level": "LVL_barNight",
+      "layer": "midr",
+      "asset": "SM_BarNight_E_midr",
+      "label": "MIDR_SM_BarNight_E_midr",
+      "location_cm": [
+        22030.0,
+        0.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 206.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 292.0,
+      "world_extent_cm": [
+        8600.0,
+        16925.1,
+        3046.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_barNight",
+        "ldd_cardinal=E",
+        "ldd_anchor_id=bar_e_tap_rail_halo_midr",
+        "ldd_motif=tap-rail_halo"
+      ]
+    },
+    {
+      "level": "LVL_barNight",
+      "layer": "foreground",
+      "asset": "SM_BarNight_W",
+      "label": "NSEW_SM_BarNight_W",
+      "location_cm": [
+        -742.2,
+        0.0,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_barNight",
+        "ldd_cardinal=W",
+        "ldd_anchor_id=bar_w_booth_corner_sconce",
+        "ldd_motif=booth-corner_amber_sconce"
+      ]
+    },
+    {
+      "level": "LVL_barNight",
+      "layer": "midr",
+      "asset": "SM_BarNight_W_midr",
+      "label": "MIDR_SM_BarNight_W_midr",
+      "location_cm": [
+        -20770.0,
+        0.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 200.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 280.0,
+      "world_extent_cm": [
+        8000.0,
+        15000.0,
+        2847.5
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_barNight",
+        "ldd_cardinal=W",
+        "ldd_anchor_id=bar_w_booth_corner_sconce_midr",
+        "ldd_motif=booth-corner_amber_sconce"
+      ]
+    },
+    {
+      "level": "LVL_coastSun",
+      "layer": "foreground",
+      "asset": "SM_CoastSun_N",
+      "label": "NSEW_SM_CoastSun_N",
+      "location_cm": [
+        330.0,
+        1058.5,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_coastSun",
+        "ldd_cardinal=N",
+        "ldd_anchor_id=coast_n_outer_skerry_beacon",
+        "ldd_motif=outer_skerry_beacon"
+      ]
+    },
+    {
+      "level": "LVL_coastSun",
+      "layer": "midr",
+      "asset": "SM_CoastSun_N_midr",
+      "label": "MIDR_SM_CoastSun_N_midr",
+      "location_cm": [
+        330.0,
+        21875.0,
+        -400.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 207.75,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 295.5,
+      "world_extent_cm": [
+        15250.0,
+        8775.0,
+        2796.2
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_coastSun",
+        "ldd_cardinal=N",
+        "ldd_anchor_id=coast_n_outer_skerry_beacon_midr",
+        "ldd_motif=outer_skerry_beacon"
+      ]
+    },
+    {
+      "level": "LVL_coastSun",
+      "layer": "foreground",
+      "asset": "SM_CoastSun_S",
+      "label": "NSEW_SM_CoastSun_S",
+      "location_cm": [
+        330.0,
+        -1074.59,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_coastSun",
+        "ldd_cardinal=S",
+        "ldd_anchor_id=coast_s_beach_path_cairn",
+        "ldd_motif=beach-path_cairn"
+      ]
+    },
+    {
+      "level": "LVL_coastSun",
+      "layer": "midr",
+      "asset": "SM_CoastSun_S_midr",
+      "label": "MIDR_SM_CoastSun_S_midr",
+      "location_cm": [
+        330.0,
+        -21700.0,
+        -400.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 206.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 292.0,
+      "world_extent_cm": [
+        15839.2,
+        8600.0,
+        2980.5
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_coastSun",
+        "ldd_cardinal=S",
+        "ldd_anchor_id=coast_s_beach_path_cairn_midr",
+        "ldd_motif=beach-path_cairn"
+      ]
+    },
+    {
+      "level": "LVL_coastSun",
+      "layer": "foreground",
+      "asset": "SM_CoastSun_E",
+      "label": "NSEW_SM_CoastSun_E",
+      "location_cm": [
+        1393.0,
+        0.0,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_coastSun",
+        "ldd_cardinal=E",
+        "ldd_anchor_id=coast_e_morning_tide_buoy",
+        "ldd_motif=morning-tide_buoy"
+      ]
+    },
+    {
+      "level": "LVL_coastSun",
+      "layer": "midr",
+      "asset": "SM_CoastSun_E_midr",
+      "label": "MIDR_SM_CoastSun_E_midr",
+      "location_cm": [
+        22255.0,
+        0.0,
+        -400.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 208.25,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 296.5,
+      "world_extent_cm": [
+        8825.0,
+        15250.0,
+        2958.3
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_coastSun",
+        "ldd_cardinal=E",
+        "ldd_anchor_id=coast_e_morning_tide_buoy_midr",
+        "ldd_motif=morning-tide_buoy"
+      ]
+    },
+    {
+      "level": "LVL_coastSun",
+      "layer": "foreground",
+      "asset": "SM_CoastSun_W",
+      "label": "NSEW_SM_CoastSun_W",
+      "location_cm": [
+        -718.5,
+        0.0,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_coastSun",
+        "ldd_cardinal=W",
+        "ldd_anchor_id=coast_w_sunset_horizon_rock_fin",
+        "ldd_motif=sunset-horizon_rock_fin"
+      ]
+    },
+    {
+      "level": "LVL_coastSun",
+      "layer": "midr",
+      "asset": "SM_CoastSun_W_midr",
+      "label": "MIDR_SM_CoastSun_W_midr",
+      "location_cm": [
+        -21770.0,
+        0.0,
+        -400.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 210.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 300.0,
+      "world_extent_cm": [
+        9000.0,
+        15500.0,
+        3932.9
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_coastSun",
+        "ldd_cardinal=W",
+        "ldd_anchor_id=coast_w_sunset_horizon_rock_fin_midr",
+        "ldd_motif=sunset-horizon_rock_fin"
+      ]
+    },
+    {
+      "level": "LVL_court",
+      "layer": "foreground",
+      "asset": "SM_Court_N",
+      "label": "NSEW_SM_Court_N",
+      "location_cm": [
+        330.0,
+        1073.0,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_court",
+        "ldd_cardinal=N",
+        "ldd_anchor_id=court_n_bench_crest_pillar",
+        "ldd_motif=bench-crest_pillar"
+      ]
+    },
+    {
+      "level": "LVL_court",
+      "layer": "midr",
+      "asset": "SM_Court_N_midr",
+      "label": "MIDR_SM_Court_N_midr",
+      "location_cm": [
+        330.0,
+        21800.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 207.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 294.0,
+      "world_extent_cm": [
+        16000.0,
+        8700.0,
+        4135.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_court",
+        "ldd_cardinal=N",
+        "ldd_anchor_id=court_n_bench_crest_pillar_midr",
+        "ldd_motif=bench-crest_pillar"
+      ]
+    },
+    {
+      "level": "LVL_court",
+      "layer": "foreground",
+      "asset": "SM_Court_S",
+      "label": "NSEW_SM_Court_S",
+      "location_cm": [
+        330.0,
+        -1076.47,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_court",
+        "ldd_cardinal=S",
+        "ldd_anchor_id=court_s_gallery_door_rail",
+        "ldd_motif=gallery-door_rail"
+      ]
+    },
+    {
+      "level": "LVL_court",
+      "layer": "midr",
+      "asset": "SM_Court_S_midr",
+      "label": "MIDR_SM_Court_S_midr",
+      "location_cm": [
+        330.0,
+        -21800.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 207.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 294.0,
+      "world_extent_cm": [
+        16000.0,
+        8700.0,
+        2889.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_court",
+        "ldd_cardinal=S",
+        "ldd_anchor_id=court_s_gallery_door_rail_midr",
+        "ldd_motif=gallery-door_rail"
+      ]
+    },
+    {
+      "level": "LVL_court",
+      "layer": "foreground",
+      "asset": "SM_Court_E",
+      "label": "NSEW_SM_Court_E",
+      "location_cm": [
+        1407.21,
+        0.0,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_court",
+        "ldd_cardinal=E",
+        "ldd_anchor_id=court_e_docket_lamp_ring",
+        "ldd_motif=docket-lamp_ring"
+      ]
+    },
+    {
+      "level": "LVL_court",
+      "layer": "midr",
+      "asset": "SM_Court_E_midr",
+      "label": "MIDR_SM_Court_E_midr",
+      "location_cm": [
+        22330.0,
+        0.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 209.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 298.0,
+      "world_extent_cm": [
+        8900.0,
+        16000.0,
+        3798.5
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_court",
+        "ldd_cardinal=E",
+        "ldd_anchor_id=court_e_docket_lamp_ring_midr",
+        "ldd_motif=docket-lamp_ring"
+      ]
+    },
+    {
+      "level": "LVL_court",
+      "layer": "foreground",
+      "asset": "SM_Court_W",
+      "label": "NSEW_SM_Court_W",
+      "location_cm": [
+        -751.3,
+        0.0,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_court",
+        "ldd_cardinal=W",
+        "ldd_anchor_id=court_w_recess_wall_fins",
+        "ldd_motif=recess-wall_fins"
+      ]
+    },
+    {
+      "level": "LVL_court",
+      "layer": "midr",
+      "asset": "SM_Court_W_midr",
+      "label": "MIDR_SM_Court_W_midr",
+      "location_cm": [
+        -21370.0,
+        0.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 206.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 292.0,
+      "world_extent_cm": [
+        8600.0,
+        15800.0,
+        3767.4
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_court",
+        "ldd_cardinal=W",
+        "ldd_anchor_id=court_w_recess_wall_fins_midr",
+        "ldd_motif=recess-wall_fins"
+      ]
+    },
+    {
+      "level": "LVL_forestRun",
+      "layer": "foreground",
+      "asset": "SM_ForestRun_N",
+      "label": "NSEW_SM_ForestRun_N",
+      "location_cm": [
+        330.0,
+        1068.86,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_forestRun",
+        "ldd_cardinal=N",
+        "ldd_anchor_id=forest_n_ridge_line_birch_post",
+        "ldd_motif=ridge-line_birch_post"
+      ]
+    },
+    {
+      "level": "LVL_forestRun",
+      "layer": "midr",
+      "asset": "SM_ForestRun_N_midr",
+      "label": "MIDR_SM_ForestRun_N_midr",
+      "location_cm": [
+        330.0,
+        21800.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 207.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 294.0,
+      "world_extent_cm": [
+        16000.0,
+        8700.0,
+        4911.2
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_forestRun",
+        "ldd_cardinal=N",
+        "ldd_anchor_id=forest_n_ridge_line_birch_post_midr",
+        "ldd_motif=ridge-line_birch_post"
+      ]
+    },
+    {
+      "level": "LVL_forestRun",
+      "layer": "foreground",
+      "asset": "SM_ForestRun_S",
+      "label": "NSEW_SM_ForestRun_S",
+      "location_cm": [
+        330.0,
+        -1068.99,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_forestRun",
+        "ldd_cardinal=S",
+        "ldd_anchor_id=forest_s_trailhead_root_step",
+        "ldd_motif=trailhead_root-step"
+      ]
+    },
+    {
+      "level": "LVL_forestRun",
+      "layer": "midr",
+      "asset": "SM_ForestRun_S_midr",
+      "label": "MIDR_SM_ForestRun_S_midr",
+      "location_cm": [
+        330.0,
+        -21800.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 207.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 294.0,
+      "world_extent_cm": [
+        16000.0,
+        8700.0,
+        4110.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_forestRun",
+        "ldd_cardinal=S",
+        "ldd_anchor_id=forest_s_trailhead_root_step_midr",
+        "ldd_motif=trailhead_root-step"
+      ]
+    },
+    {
+      "level": "LVL_forestRun",
+      "layer": "foreground",
+      "asset": "SM_ForestRun_E",
+      "label": "NSEW_SM_ForestRun_E",
+      "location_cm": [
+        1383.76,
+        0.0,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_forestRun",
+        "ldd_cardinal=E",
+        "ldd_anchor_id=forest_e_mist_lit_moss_ring",
+        "ldd_motif=mist-lit_moss_ring"
+      ]
+    },
+    {
+      "level": "LVL_forestRun",
+      "layer": "midr",
+      "asset": "SM_ForestRun_E_midr",
+      "label": "MIDR_SM_ForestRun_E_midr",
+      "location_cm": [
+        22430.0,
+        0.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 210.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 300.0,
+      "world_extent_cm": [
+        9000.0,
+        16000.0,
+        3428.1
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_forestRun",
+        "ldd_cardinal=E",
+        "ldd_anchor_id=forest_e_mist_lit_moss_ring_midr",
+        "ldd_motif=mist-lit_moss_ring"
+      ]
+    },
+    {
+      "level": "LVL_forestRun",
+      "layer": "foreground",
+      "asset": "SM_ForestRun_W",
+      "label": "NSEW_SM_ForestRun_W",
+      "location_cm": [
+        -748.96,
+        0.0,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_forestRun",
+        "ldd_cardinal=W",
+        "ldd_anchor_id=forest_w_windfall_pine_birch_baffle",
+        "ldd_motif=windfall_pine/birch_baffle"
+      ]
+    },
+    {
+      "level": "LVL_forestRun",
+      "layer": "midr",
+      "asset": "SM_ForestRun_W_midr",
+      "label": "MIDR_SM_ForestRun_W_midr",
+      "location_cm": [
+        -21470.0,
+        0.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 207.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 294.0,
+      "world_extent_cm": [
+        8700.0,
+        15900.0,
+        4082.7
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_forestRun",
+        "ldd_cardinal=W",
+        "ldd_anchor_id=forest_w_windfall_pine_birch_baffle_midr",
+        "ldd_motif=windfall_pine/birch_baffle"
+      ]
+    },
+    {
+      "level": "LVL_gasRain",
+      "layer": "foreground",
+      "asset": "SM_GasRain_N",
+      "label": "NSEW_SM_GasRain_N",
+      "location_cm": [
+        330.0,
+        1057.05,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_gasRain",
+        "ldd_cardinal=N",
+        "ldd_anchor_id=gas_n_canopy_edge_mast",
+        "ldd_motif=canopy_edge_mast"
+      ]
+    },
+    {
+      "level": "LVL_gasRain",
+      "layer": "midr",
+      "asset": "SM_GasRain_N_midr",
+      "label": "MIDR_SM_GasRain_N_midr",
+      "location_cm": [
+        330.0,
+        21900.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 208.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 296.0,
+      "world_extent_cm": [
+        16200.0,
+        8800.0,
+        2772.3
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_gasRain",
+        "ldd_cardinal=N",
+        "ldd_anchor_id=gas_n_canopy_edge_mast_midr",
+        "ldd_motif=canopy_edge_mast"
+      ]
+    },
+    {
+      "level": "LVL_gasRain",
+      "layer": "foreground",
+      "asset": "SM_GasRain_S",
+      "label": "NSEW_SM_GasRain_S",
+      "location_cm": [
+        330.0,
+        -1082.0,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_gasRain",
+        "ldd_cardinal=S",
+        "ldd_anchor_id=gas_s_apron_drain_curb",
+        "ldd_motif=apron_drain_curb"
+      ]
+    },
+    {
+      "level": "LVL_gasRain",
+      "layer": "midr",
+      "asset": "SM_GasRain_S_midr",
+      "label": "MIDR_SM_GasRain_S_midr",
+      "location_cm": [
+        330.0,
+        -21900.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 208.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 296.0,
+      "world_extent_cm": [
+        16860.0,
+        8800.0,
+        2709.8
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_gasRain",
+        "ldd_cardinal=S",
+        "ldd_anchor_id=gas_s_apron_drain_curb_midr",
+        "ldd_motif=apron_drain_curb"
+      ]
+    },
+    {
+      "level": "LVL_gasRain",
+      "layer": "foreground",
+      "asset": "SM_GasRain_E",
+      "label": "NSEW_SM_GasRain_E",
+      "location_cm": [
+        1389.0,
+        0.0,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_gasRain",
+        "ldd_cardinal=E",
+        "ldd_anchor_id=gas_e_pump_island_ring",
+        "ldd_motif=pump-island_ring"
+      ]
+    },
+    {
+      "level": "LVL_gasRain",
+      "layer": "midr",
+      "asset": "SM_GasRain_E_midr",
+      "label": "MIDR_SM_GasRain_E_midr",
+      "location_cm": [
+        22280.0,
+        0.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 208.5,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 297.0,
+      "world_extent_cm": [
+        8850.0,
+        16200.0,
+        3305.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_gasRain",
+        "ldd_cardinal=E",
+        "ldd_anchor_id=gas_e_pump_island_ring_midr",
+        "ldd_motif=pump-island_ring"
+      ]
+    },
+    {
+      "level": "LVL_gasRain",
+      "layer": "foreground",
+      "asset": "SM_GasRain_W",
+      "label": "NSEW_SM_GasRain_W",
+      "location_cm": [
+        -753.58,
+        0.0,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_gasRain",
+        "ldd_cardinal=W",
+        "ldd_anchor_id=gas_w_rain_gutter_louvers",
+        "ldd_motif=rain-gutter_louvers"
+      ]
+    },
+    {
+      "level": "LVL_gasRain",
+      "layer": "midr",
+      "asset": "SM_GasRain_W_midr",
+      "label": "MIDR_SM_GasRain_W_midr",
+      "location_cm": [
+        -21770.0,
+        0.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 210.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 300.0,
+      "world_extent_cm": [
+        9000.0,
+        16500.0,
+        5541.8
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_gasRain",
+        "ldd_cardinal=W",
+        "ldd_anchor_id=gas_w_rain_gutter_louvers_midr",
+        "ldd_motif=rain-gutter_louvers"
+      ]
+    },
+    {
+      "level": "LVL_gym",
+      "layer": "foreground",
+      "asset": "SM_Gym_N",
+      "label": "NSEW_SM_Gym_N",
+      "location_cm": [
+        330.0,
+        1073.0,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_gym",
+        "ldd_cardinal=N",
+        "ldd_anchor_id=gym_n_rack_wall_totem",
+        "ldd_motif=rack-wall_totem"
+      ]
+    },
+    {
+      "level": "LVL_gym",
+      "layer": "midr",
+      "asset": "SM_Gym_N_midr",
+      "label": "MIDR_SM_Gym_N_midr",
+      "location_cm": [
+        330.0,
+        21900.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 208.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 296.0,
+      "world_extent_cm": [
+        16200.0,
+        8800.0,
+        3346.3
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_gym",
+        "ldd_cardinal=N",
+        "ldd_anchor_id=gym_n_rack_wall_totem_midr",
+        "ldd_motif=rack-wall_totem"
+      ]
+    },
+    {
+      "level": "LVL_gym",
+      "layer": "foreground",
+      "asset": "SM_Gym_S",
+      "label": "NSEW_SM_Gym_S",
+      "location_cm": [
+        330.0,
+        -1073.33,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_gym",
+        "ldd_cardinal=S",
+        "ldd_anchor_id=gym_s_chalk_bench_block",
+        "ldd_motif=chalk-bench_block"
+      ]
+    },
+    {
+      "level": "LVL_gym",
+      "layer": "midr",
+      "asset": "SM_Gym_S_midr",
+      "label": "MIDR_SM_Gym_S_midr",
+      "location_cm": [
+        330.0,
+        -22050.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 209.5,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 299.0,
+      "world_extent_cm": [
+        16200.0,
+        8950.0,
+        3368.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_gym",
+        "ldd_cardinal=S",
+        "ldd_anchor_id=gym_s_chalk_bench_block_midr",
+        "ldd_motif=chalk-bench_block"
+      ]
+    },
+    {
+      "level": "LVL_gym",
+      "layer": "foreground",
+      "asset": "SM_Gym_E",
+      "label": "NSEW_SM_Gym_E",
+      "location_cm": [
+        1414.0,
+        0.0,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_gym",
+        "ldd_cardinal=E",
+        "ldd_anchor_id=gym_e_clock_timer_ring",
+        "ldd_motif=clock/timer_ring"
+      ]
+    },
+    {
+      "level": "LVL_gym",
+      "layer": "midr",
+      "asset": "SM_Gym_E_midr",
+      "label": "MIDR_SM_Gym_E_midr",
+      "location_cm": [
+        22280.0,
+        0.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 208.5,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 297.0,
+      "world_extent_cm": [
+        8850.0,
+        16200.0,
+        4122.5
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_gym",
+        "ldd_cardinal=E",
+        "ldd_anchor_id=gym_e_clock_timer_ring_midr",
+        "ldd_motif=clock/timer_ring"
+      ]
+    },
+    {
+      "level": "LVL_gym",
+      "layer": "foreground",
+      "asset": "SM_Gym_W",
+      "label": "NSEW_SM_Gym_W",
+      "location_cm": [
+        -745.25,
+        0.0,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_gym",
+        "ldd_cardinal=W",
+        "ldd_anchor_id=gym_w_plate_tree_fins",
+        "ldd_motif=plate-tree_fins"
+      ]
+    },
+    {
+      "level": "LVL_gym",
+      "layer": "midr",
+      "asset": "SM_Gym_W_midr",
+      "label": "MIDR_SM_Gym_W_midr",
+      "location_cm": [
+        -21670.0,
+        0.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 209.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 298.0,
+      "world_extent_cm": [
+        8900.0,
+        16300.0,
+        4538.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_gym",
+        "ldd_cardinal=W",
+        "ldd_anchor_id=gym_w_plate_tree_fins_midr",
+        "ldd_motif=plate-tree_fins"
+      ]
+    },
+    {
+      "level": "LVL_icu",
+      "layer": "foreground",
+      "asset": "SM_Icu_N",
+      "label": "NSEW_SM_Icu_N",
+      "location_cm": [
+        330.0,
+        1059.68,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_icu",
+        "ldd_cardinal=N",
+        "ldd_anchor_id=icu_n_headwall_monitor_mast",
+        "ldd_motif=headwall_monitor_mast"
+      ]
+    },
+    {
+      "level": "LVL_icu",
+      "layer": "midr",
+      "asset": "SM_Icu_N_midr",
+      "label": "MIDR_SM_Icu_N_midr",
+      "location_cm": [
+        330.0,
+        21900.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 208.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 296.0,
+      "world_extent_cm": [
+        16200.0,
+        8800.0,
+        3603.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_icu",
+        "ldd_cardinal=N",
+        "ldd_anchor_id=icu_n_headwall_monitor_mast_midr",
+        "ldd_motif=headwall_monitor_mast"
+      ]
+    },
+    {
+      "level": "LVL_icu",
+      "layer": "foreground",
+      "asset": "SM_Icu_S",
+      "label": "NSEW_SM_Icu_S",
+      "location_cm": [
+        330.0,
+        -1081.25,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_icu",
+        "ldd_cardinal=S",
+        "ldd_anchor_id=icu_s_foot_of_bed_rail",
+        "ldd_motif=foot-of-bed_rail"
+      ]
+    },
+    {
+      "level": "LVL_icu",
+      "layer": "midr",
+      "asset": "SM_Icu_S_midr",
+      "label": "MIDR_SM_Icu_S_midr",
+      "location_cm": [
+        330.0,
+        -21900.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 208.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 296.0,
+      "world_extent_cm": [
+        16200.0,
+        8800.0,
+        3041.2
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_icu",
+        "ldd_cardinal=S",
+        "ldd_anchor_id=icu_s_foot_of_bed_rail_midr",
+        "ldd_motif=foot-of-bed_rail"
+      ]
+    },
+    {
+      "level": "LVL_icu",
+      "layer": "foreground",
+      "asset": "SM_Icu_E",
+      "label": "NSEW_SM_Icu_E",
+      "location_cm": [
+        1403.5,
+        0.0,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_icu",
+        "ldd_cardinal=E",
+        "ldd_anchor_id=icu_e_vitals_light_ring",
+        "ldd_motif=vitals-light_ring"
+      ]
+    },
+    {
+      "level": "LVL_icu",
+      "layer": "midr",
+      "asset": "SM_Icu_E_midr",
+      "label": "MIDR_SM_Icu_E_midr",
+      "location_cm": [
+        22330.0,
+        0.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 209.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 298.0,
+      "world_extent_cm": [
+        8900.0,
+        16200.0,
+        4433.1
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_icu",
+        "ldd_cardinal=E",
+        "ldd_anchor_id=icu_e_vitals_light_ring_midr",
+        "ldd_motif=vitals-light_ring"
+      ]
+    },
+    {
+      "level": "LVL_icu",
+      "layer": "foreground",
+      "asset": "SM_Icu_W",
+      "label": "NSEW_SM_Icu_W",
+      "location_cm": [
+        -748.0,
+        0.0,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_icu",
+        "ldd_cardinal=W",
+        "ldd_anchor_id=icu_w_curtain_track_fins",
+        "ldd_motif=curtain-track_fins"
+      ]
+    },
+    {
+      "level": "LVL_icu",
+      "layer": "midr",
+      "asset": "SM_Icu_W_midr",
+      "label": "MIDR_SM_Icu_W_midr",
+      "location_cm": [
+        -22770.0,
+        0.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 220.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 320.0,
+      "world_extent_cm": [
+        10000.0,
+        16300.0,
+        3973.1
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_icu",
+        "ldd_cardinal=W",
+        "ldd_anchor_id=icu_w_curtain_track_fins_midr",
+        "ldd_motif=curtain-track_fins"
+      ]
+    },
+    {
+      "level": "LVL_marina",
+      "layer": "foreground",
+      "asset": "SM_Marina_N",
+      "label": "NSEW_SM_Marina_N",
+      "location_cm": [
+        330.0,
+        1077.0,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_marina",
+        "ldd_cardinal=N",
+        "ldd_anchor_id=marina_n_fairway_light_post",
+        "ldd_motif=fairway_light-post"
+      ]
+    },
+    {
+      "level": "LVL_marina",
+      "layer": "midr",
+      "asset": "SM_Marina_N_midr",
+      "label": "MIDR_SM_Marina_N_midr",
+      "location_cm": [
+        330.0,
+        22250.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 211.5,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 303.0,
+      "world_extent_cm": [
+        16200.0,
+        9150.0,
+        3101.4
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_marina",
+        "ldd_cardinal=N",
+        "ldd_anchor_id=marina_n_fairway_light_post_midr",
+        "ldd_motif=fairway_light-post"
+      ]
+    },
+    {
+      "level": "LVL_marina",
+      "layer": "foreground",
+      "asset": "SM_Marina_S",
+      "label": "NSEW_SM_Marina_S",
+      "location_cm": [
+        330.0,
+        -1077.7,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_marina",
+        "ldd_cardinal=S",
+        "ldd_anchor_id=marina_s_gangway_bumper",
+        "ldd_motif=gangway_bumper"
+      ]
+    },
+    {
+      "level": "LVL_marina",
+      "layer": "midr",
+      "asset": "SM_Marina_S_midr",
+      "label": "MIDR_SM_Marina_S_midr",
+      "location_cm": [
+        330.0,
+        -22100.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 210.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 300.0,
+      "world_extent_cm": [
+        16200.0,
+        9000.0,
+        3075.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_marina",
+        "ldd_cardinal=S",
+        "ldd_anchor_id=marina_s_gangway_bumper_midr",
+        "ldd_motif=gangway_bumper"
+      ]
+    },
+    {
+      "level": "LVL_marina",
+      "layer": "foreground",
+      "asset": "SM_Marina_E",
+      "label": "NSEW_SM_Marina_E",
+      "location_cm": [
+        1383.5,
+        0.0,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_marina",
+        "ldd_cardinal=E",
+        "ldd_anchor_id=marina_e_slipway_ring",
+        "ldd_motif=slipway_ring"
+      ]
+    },
+    {
+      "level": "LVL_marina",
+      "layer": "midr",
+      "asset": "SM_Marina_E_midr",
+      "label": "MIDR_SM_Marina_E_midr",
+      "location_cm": [
+        22505.0,
+        0.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 210.75,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 301.5,
+      "world_extent_cm": [
+        9075.0,
+        16200.0,
+        3560.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_marina",
+        "ldd_cardinal=E",
+        "ldd_anchor_id=marina_e_slipway_ring_midr",
+        "ldd_motif=slipway_ring"
+      ]
+    },
+    {
+      "level": "LVL_marina",
+      "layer": "foreground",
+      "asset": "SM_Marina_W",
+      "label": "NSEW_SM_Marina_W",
+      "location_cm": [
+        -712.5,
+        0.0,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_marina",
+        "ldd_cardinal=W",
+        "ldd_anchor_id=marina_w_breakwater_fins",
+        "ldd_motif=breakwater_fins"
+      ]
+    },
+    {
+      "level": "LVL_marina",
+      "layer": "midr",
+      "asset": "SM_Marina_W_midr",
+      "label": "MIDR_SM_Marina_W_midr",
+      "location_cm": [
+        -21945.0,
+        0.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 211.75,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 303.5,
+      "world_extent_cm": [
+        9175.0,
+        16200.0,
+        4105.7
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_marina",
+        "ldd_cardinal=W",
+        "ldd_anchor_id=marina_w_breakwater_fins_midr",
+        "ldd_motif=breakwater_fins"
+      ]
+    },
+    {
+      "level": "LVL_shatter",
+      "layer": "foreground",
+      "asset": "SM_Shatter_N",
+      "label": "NSEW_SM_Shatter_N",
+      "location_cm": [
+        330.0,
+        1062.23,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_shatter",
+        "ldd_cardinal=N",
+        "ldd_anchor_id=shatter_n_high_shard_spire",
+        "ldd_motif=high_shard_spire"
+      ]
+    },
+    {
+      "level": "LVL_shatter",
+      "layer": "midr",
+      "asset": "SM_Shatter_N_midr",
+      "label": "MIDR_SM_Shatter_N_midr",
+      "location_cm": [
+        330.0,
+        22000.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 209.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 298.0,
+      "world_extent_cm": [
+        16300.0,
+        8900.0,
+        7183.6
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_shatter",
+        "ldd_cardinal=N",
+        "ldd_anchor_id=shatter_n_high_shard_spire_midr",
+        "ldd_motif=high_shard_spire"
+      ]
+    },
+    {
+      "level": "LVL_shatter",
+      "layer": "foreground",
+      "asset": "SM_Shatter_S",
+      "label": "NSEW_SM_Shatter_S",
+      "location_cm": [
+        330.0,
+        -1064.82,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_shatter",
+        "ldd_cardinal=S",
+        "ldd_anchor_id=shatter_s_fallen_glass_slab",
+        "ldd_motif=fallen-glass_slab"
+      ]
+    },
+    {
+      "level": "LVL_shatter",
+      "layer": "midr",
+      "asset": "SM_Shatter_S_midr",
+      "label": "MIDR_SM_Shatter_S_midr",
+      "location_cm": [
+        330.0,
+        -22000.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 209.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 298.0,
+      "world_extent_cm": [
+        16300.0,
+        8900.0,
+        4925.8
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_shatter",
+        "ldd_cardinal=S",
+        "ldd_anchor_id=shatter_s_fallen_glass_slab_midr",
+        "ldd_motif=fallen-glass_slab"
+      ]
+    },
+    {
+      "level": "LVL_shatter",
+      "layer": "foreground",
+      "asset": "SM_Shatter_E",
+      "label": "NSEW_SM_Shatter_E",
+      "location_cm": [
+        1395.2,
+        0.0,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_shatter",
+        "ldd_cardinal=E",
+        "ldd_anchor_id=shatter_e_refraction_ring",
+        "ldd_motif=refraction_ring"
+      ]
+    },
+    {
+      "level": "LVL_shatter",
+      "layer": "midr",
+      "asset": "SM_Shatter_E_midr",
+      "label": "MIDR_SM_Shatter_E_midr",
+      "location_cm": [
+        22680.0,
+        0.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 212.5,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 305.0,
+      "world_extent_cm": [
+        9250.0,
+        16300.0,
+        6815.5
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_shatter",
+        "ldd_cardinal=E",
+        "ldd_anchor_id=shatter_e_refraction_ring_midr",
+        "ldd_motif=refraction_ring"
+      ]
+    },
+    {
+      "level": "LVL_shatter",
+      "layer": "foreground",
+      "asset": "SM_Shatter_W",
+      "label": "NSEW_SM_Shatter_W",
+      "location_cm": [
+        -739.93,
+        0.0,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_shatter",
+        "ldd_cardinal=W",
+        "ldd_anchor_id=shatter_w_angled_splinter_fins",
+        "ldd_motif=angled_splinter_fins"
+      ]
+    },
+    {
+      "level": "LVL_shatter",
+      "layer": "midr",
+      "asset": "SM_Shatter_W_midr",
+      "label": "MIDR_SM_Shatter_W_midr",
+      "location_cm": [
+        -21770.0,
+        0.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 210.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 300.0,
+      "world_extent_cm": [
+        9000.0,
+        16641.3,
+        5303.5
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_shatter",
+        "ldd_cardinal=W",
+        "ldd_anchor_id=shatter_w_angled_splinter_fins_midr",
+        "ldd_motif=angled_splinter_fins"
+      ]
+    },
+    {
+      "level": "LVL_blank",
+      "layer": "foreground",
+      "asset": "SM_Blank_N",
+      "label": "NSEW_SM_Blank_N",
+      "location_cm": [
+        330.0,
+        1082.4,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_blank",
+        "ldd_cardinal=N",
+        "ldd_anchor_id=blank_n_faint_north_datum_pin",
+        "ldd_motif=faint_north_datum_pin"
+      ]
+    },
+    {
+      "level": "LVL_blank",
+      "layer": "midr",
+      "asset": "SM_Blank_N_midr",
+      "label": "MIDR_SM_Blank_N_midr",
+      "location_cm": [
+        330.0,
+        22300.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 212.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 304.0,
+      "world_extent_cm": [
+        16600.0,
+        9200.0,
+        8957.7
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_blank",
+        "ldd_cardinal=N",
+        "ldd_anchor_id=blank_n_faint_north_datum_pin_midr",
+        "ldd_motif=faint_north_datum_pin"
+      ]
+    },
+    {
+      "level": "LVL_blank",
+      "layer": "foreground",
+      "asset": "SM_Blank_S",
+      "label": "NSEW_SM_Blank_S",
+      "location_cm": [
+        330.0,
+        -1075.5,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_blank",
+        "ldd_cardinal=S",
+        "ldd_anchor_id=blank_s_south_baseline_block",
+        "ldd_motif=south_baseline_block"
+      ]
+    },
+    {
+      "level": "LVL_blank",
+      "layer": "midr",
+      "asset": "SM_Blank_S_midr",
+      "label": "MIDR_SM_Blank_S_midr",
+      "location_cm": [
+        330.0,
+        -22400.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 213.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 306.0,
+      "world_extent_cm": [
+        16700.0,
+        9300.0,
+        4670.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_blank",
+        "ldd_cardinal=S",
+        "ldd_anchor_id=blank_s_south_baseline_block_midr",
+        "ldd_motif=south_baseline_block"
+      ]
+    },
+    {
+      "level": "LVL_blank",
+      "layer": "foreground",
+      "asset": "SM_Blank_E",
+      "label": "NSEW_SM_Blank_E",
+      "location_cm": [
+        1413.8,
+        0.0,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_blank",
+        "ldd_cardinal=E",
+        "ldd_anchor_id=blank_e_east_hairline_ring",
+        "ldd_motif=east_hairline_ring"
+      ]
+    },
+    {
+      "level": "LVL_blank",
+      "layer": "midr",
+      "asset": "SM_Blank_E_midr",
+      "label": "MIDR_SM_Blank_E_midr",
+      "location_cm": [
+        23155.0,
+        0.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 217.25,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 314.5,
+      "world_extent_cm": [
+        9725.0,
+        16700.0,
+        6662.5
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_blank",
+        "ldd_cardinal=E",
+        "ldd_anchor_id=blank_e_east_hairline_ring_midr",
+        "ldd_motif=east_hairline_ring"
+      ]
+    },
+    {
+      "level": "LVL_blank",
+      "layer": "foreground",
+      "asset": "SM_Blank_W",
+      "label": "NSEW_SM_Blank_W",
+      "location_cm": [
+        -752.5,
+        0.0,
+        0.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=foreground",
+        "ldd_level=LVL_blank",
+        "ldd_cardinal=W",
+        "ldd_anchor_id=blank_w_west_mute_fins",
+        "ldd_motif=west_mute_fins"
+      ]
+    },
+    {
+      "level": "LVL_blank",
+      "layer": "midr",
+      "asset": "SM_Blank_W_midr",
+      "label": "MIDR_SM_Blank_W_midr",
+      "location_cm": [
+        -22070.0,
+        0.0,
+        0.0
+      ],
+      "pivot_distance_from_floor_boundary_m": 213.0,
+      "nearest_edge_from_floor_boundary_m": 120.0,
+      "far_edge_from_floor_boundary_m": 306.0,
+      "world_extent_cm": [
+        9300.0,
+        16700.0,
+        5455.0
+      ],
+      "tags": [
+        "LDDNSEW",
+        "ldd_layer=midr",
+        "ldd_level=LVL_blank",
+        "ldd_cardinal=W",
+        "ldd_anchor_id=blank_w_west_mute_fins_midr",
+        "ldd_motif=west_mute_fins"
+      ]
+    }
+  ],
+  "summary": {
+    "levels": 11,
+    "foreground_actors": 44,
+    "midr_actors": 44,
+    "total": 88,
+    "all_maps_saved": true
+  },
+  "coastSun_stage_cover_note": "Final Stage scale XY=624 -> half extent 31,200 cm. World XY -30870..31530, -31200..31200 cm; top z=-2. Stage lies underneath the entire tile ring. All four coastSun _midr actors sunk Z=0 -> -400 cm; terrain bases -400 emerge through Stage -2 as continuous ground. Cardinal 41-point movement traces each: 0 gaps.",
+  "midr_collision": {
+    "all_44_midr_meshes": "CTF_USE_COMPLEX_AS_SIMPLE saved (44/44)",
+    "coastSun_actors": "QueryAndPhysics + BlockAll + trace_complex_on_move=True",
+    "walkability": "Pawn collision follows visible triangles. Flat ground and gentle slopes are walkable; steep cliffs/mountain faces remain naturally unwalkable.",
+    "coastSun_transects": "N/S/E/W 41-point simple traces each: 0 gaps after widening and sink"
+  }
+}
