@@ -79,7 +79,7 @@ She used her blouse to slow the bleeding enough for the ambulance to get me to t
 But I have skipped some stories.
 #### p. 14
 ### Funny at the gas station
-🎵 [Harder Than You Think, Public Enemy](https://aigap.no/mhtyt)
+🎵 [wasm i LVL_funny_at_the_gas_station med PS_htyt](https://aigap.no/mhtyt)
 It's raining a little; I stop to fill up with gas. There's a woman behind the counter smiling. I smile back. "Can you turn off this rain?" "Yes, I'll just turn it off here," she says kindly.
 "I can't turn it off, but I know when it's going to start raining; it gets humid in here before it rains," she continues warmly.
 I play along. "That's interesting; the humidity starts inside and then becomes rain; how strange," I reply with engagement. "But stopping it, that's not possible."
@@ -1069,7 +1069,7 @@ Work with IT shell and quantum security for an insurance company."
 Appendix and more
 #### p. 168
 ### MsR on TikTok
-🎵 [Why can't this be Love?, Van Halen](https://aigap.no/mwctb)
+🎵 [wasm i LVL_msr_on_tiktok med PS_wctb](https://aigap.no/mwctb)
 I have never met a woman online. Well, except for a military woman from the USA many years ago, but we never met physically; I didn't understand that the tough MC woman who worked in IT was attracted to me, an old Recon soldier, until many years later, and I hadn't cared.
 Because I work with AI, I am curious about how good the automated agents have become, and if they are capable of fooling me into thinking they are human. Online scammers use standardized scripts, and if people don't stop the conversation, they connect a human scammer who continues the conversation and tries to swindle money from the user. My interest in TikTok was to see how advanced these scammers had become with AI; I never thought I would meet any exciting people there. I posted some MC videos, commented on a
 #### p. 169
