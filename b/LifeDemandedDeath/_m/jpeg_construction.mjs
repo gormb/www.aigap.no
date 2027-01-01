@@ -24,9 +24,9 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..', '..', '..'); // www.aigap.no
 const OUT = path.join(ROOT, 'i');
 
-const WIDTH = Number(process.env.LDD_POSTER_WIDTH || 960);
-const HEIGHT = Number(process.env.LDD_POSTER_HEIGHT || 540);
-const BLUR = Number(process.env.LDD_POSTER_BLUR || 2); // CSS px in the 960x540 viewport
+const WIDTH = Number(process.env.LDD_POSTER_WIDTH || 1250);
+const HEIGHT = Number(process.env.LDD_POSTER_HEIGHT || 450); // 25:9 landscape, the on-page experience frame
+const BLUR = Number(process.env.LDD_POSTER_BLUR || 2); // CSS px in the 1250x450 viewport
 const QUALITY = Number(process.env.LDD_POSTER_QUALITY || 75);
 const SETTLE_MS = Number(process.env.LDD_POSTER_SETTLE || 1500); // extra time after the PlayerStart move has been confirmed
 const START_WAIT_MS = Number(process.env.LDD_POSTER_START_WAIT || 8000); // wait for the PlayerStart log line; if the page does not surface engine logs, this is the post-lift wait before the poster is taken
