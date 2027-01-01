@@ -124,10 +124,22 @@ const radTitle=async(book,variant)=>{const d=await db();
   const{data}=await d.from('book_versions').select('version,name').eq('book',book);
   const en=(data||[]).find(x=>x.version==='EN'),no=(data||[]).find(x=>x.version==='NO');
   return ((en&&en.name)||(no&&no.name)||book)+' Radio'};
-const radToken=async()=>{const{data,error}=await(await db()).from('cfg').select('val').eq('id','spotify').maybeSingle();
-  if(error)throw new Error('cfg: '+error.message);
-  const t=data&&data.val&&String(data.val).trim();if(!t)throw new Error("mangler cfg-rad id='spotify' (Spotify access-token)");
-  return t.replace(/^Bearer\s+/i,'')};
+const radCfg=async id=>{const{data,error}=await(await db()).from('cfg').select('val').eq('id',id).maybeSingle();
+  if(error)throw new Error('cfg: '+error.message);return data&&data.val?String(data.val).trim():''};
+const radRefresh=async()=>{ // PKCE refresh token + client id (no client secret needed)
+  const rt=await radCfg('spotify_refresh_token'),cid=await radCfg('spotify_client_id');
+  if(!rt||!cid)return '';
+  const r=await fetch('https://accounts.spotify.com/api/token',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({grant_type:'refresh_token',refresh_token:rt,client_id:cid})});
+  const j=await r.json().catch(()=>({}));
+  if(!r.ok||!j.access_token)throw new Error('spotify refresh: '+((j.error_description||j.error)||r.status));
+  const d=await db();await d.from('cfg').upsert({id:'spotify_user_token',val:j.access_token});
+  if(j.refresh_token)await d.from('cfg').upsert({id:'spotify_refresh_token',val:j.refresh_token});
+  return j.access_token};
+const radToken=async()=>{ // user token from b/_adm/music.html (PKCE login + Lagre til cfg); cfg 'spotify' is only an app token and cannot edit playlists
+  let t=(await radCfg('spotify_user_token')).replace(/^Bearer\s+/i,'');
+  if(t){const r=await fetch('https://api.spotify.com/v1/me',{headers:{Authorization:'Bearer '+t}});if(r.ok)return t}
+  const fresh=await radRefresh();if(fresh)return fresh;
+  throw new Error(t?"Spotify-bruker-tokenet er utlopt - apne b/_adm/music.html, logg inn med Spotify og trykk Lagre til cfg":"mangler Spotify-bruker-token - apne b/_adm/music.html, logg inn med Spotify og trykk Lagre til cfg")};
 const spCall=async(tok,path,opt={})=>{const r=await fetch('https://api.spotify.com/v1'+path,
     {...opt,headers:{Authorization:'Bearer '+tok,'Content-Type':'application/json',...(opt.headers||{})}});
   if(r.status===204)return null;const j=await r.json().catch(()=>({}));
