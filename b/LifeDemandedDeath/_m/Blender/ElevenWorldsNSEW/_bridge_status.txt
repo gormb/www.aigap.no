@@ -1,0 +1,4 @@
+runner started
+enable: {'FINISHED'}
+start: {'FINISHED'}
+server=<blender_mcp.BlenderMCPServer object at 0x0000017A94A8D400> running=True serving=True

@@ -67,8 +67,10 @@ if (window.parent !== window) (() => {
 <meta name="ue-memory64" content="lowered">
 <style>
 html,body{margin:0;height:100%;background:transparent;overflow:hidden}
-#canvas{display:block;width:100%;height:100%;outline:none;touch-action:none}
-#cover{position:absolute;inset:0;background:transparent;color:#222;font:600 13px system-ui,sans-serif}
+#canvas{display:block;width:100%;height:100%;outline:none;touch-action:none;position:relative;z-index:1}
+#poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2;pointer-events:none;opacity:1;transition:opacity .45s ease}
+#poster.hide{opacity:0}
+#cover{position:absolute;inset:0;background:transparent;color:#222;font:600 13px system-ui,sans-serif;z-index:3}
 #loader{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:72%}
 #progressbar{position:relative;height:24px;border:1px solid #bbb;border-radius:99px;background:#f3f3f3;overflow:hidden}
 #bar{position:absolute;left:0;top:0;bottom:0;width:0;background:#a8d5ff}
@@ -153,6 +155,19 @@ for (const type of ['gesturestart', 'gesturechange', 'gestureend']) document.add
     .concat(psQ ? ['-LddPlayerStartGiven'] : []);
 
   const canvas = $('canvas');
+  // ?img=... (a poster jpg, e.g. /i/xod.jpg): shown over the canvas while the engine boots, faded out at the first frame
+  const posterSrc = (query.get('img') || '').trim();
+  if (posterSrc) {
+    const poster = document.createElement('img');
+    poster.id = 'poster'; poster.alt = ''; poster.decoding = 'async';
+    const dropPoster = () => { if (poster.isConnected) { poster.classList.add('hide'); setTimeout(() => poster.remove(), 500); } };
+    poster.addEventListener('error', () => poster.remove());
+    poster.addEventListener('load', () => { const s = document.body.dataset.cover; if (s === 'lifted' || s === 'failed' || s === 'ended') dropPoster(); });
+    poster.src = posterSrc;
+    document.body.insertBefore(poster, $('cover'));
+    window.addEventListener('ue-first-canvas-frame', dropPoster);
+    new MutationObserver(() => { const s = document.body.dataset.cover; if (s === 'lifted' || s === 'failed' || s === 'ended') dropPoster(); }).observe(document.body, { attributes: true, attributeFilter: ['data-cover'] });
+  }
   const lock = () => {
     if (!(window.Module && Module.ueWebPage && Module.ueWebPage.wanted) || document.pointerLockElement || !canvas.requestPointerLock) return;
     try { const p = canvas.requestPointerLock({ unadjustedMovement: true }); if (p && p.catch) p.catch(() => { try { const q = canvas.requestPointerLock(); if (q && q.catch) q.catch(() => {}); } catch (e) {} }); } catch (e) {}

@@ -233,6 +233,9 @@ const music={
     ,Experience:el=>{ // experience: an independent 16:9 iframe, toggled only by its own button
         const u=el&&el.dataset&&el.dataset.u;if(!u)return;
         const box=document.getElementById('_dPlay'),mk=el.dataset.mk||'';
+        const xk=el.dataset.xk||music.XKey(mk);
+        let src=u;
+        if(/^x/i.test(xk)){try{const a=new URL(u,location.href);a.searchParams.set('img','/i/'+xk+'.jpg');src=a.href;}catch(e){}} // poster shown by index_inframe while the game loads
         let f=document.getElementById('_xpPlayer');
         const same=!!f&&f.dataset.u===u&&f.dataset.mk===mk;
         if(same){
@@ -253,7 +256,7 @@ const music={
             f.style.visibility='';
             if(f.dataset.where==='page'){f.style.display='block';music.XMaxBtns();}
         });
-        f.src=u;
+        f.src=src;
         box.appendChild(f);
         music.Pos(f,el);
         music.XMaxBtns();
