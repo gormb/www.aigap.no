@@ -236,18 +236,55 @@ const music={
         let f=document.getElementById('_xpPlayer');
         const same=!!f&&f.dataset.u===u&&f.dataset.mk===mk;
         if(same){
-            if(f.dataset.where==='page'&&f.style.display!=='none'){f.style.display='none';return;}
+            if(f.dataset.loading==='1')return; // still loading – leave the empty frame hidden until it is ready
+            if(f.dataset.where==='page'&&f.style.display!=='none'&&f.style.visibility!=='hidden'){f.style.display='none';if(f.dataset.maxed==='1')music.XMaxSet(f,false);else music.XMaxBtns();return;}
             f.dataset.where='page';f.dataset.pn=String(books.book.pn());f.dataset.book=books.book.src; // same url: show it again as it was – no reload
-            f.style.display='block';music.Pos(f,el);return;
+            f.style.display='block';f.style.visibility='';music.Pos(f,el);music.XMaxBtns();return;
         }
         if(f)f.remove(); // different url: drop the old frame so its contents never show while the new one loads
         f=document.createElement('iframe');f.id='_xpPlayer';f.className='spotify-inline onpage';
         f.allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture; cross-origin-isolated';f.allowFullscreen=true;
         f.dataset.kind='experience';f.dataset.mk=mk;f.dataset.u=u;f.dataset.where='page';f.dataset.pn=String(books.book.pn());f.dataset.book=books.book.src;
+        f.dataset.loading='1';
+        f.style.visibility='hidden'; // keep the layout size, but don't paint until the new page has loaded – no old/blank flash
+        f.addEventListener('load',()=>{
+            if(!f.isConnected||f.dataset.kind!=='experience'||f.dataset.loading!=='1')return;
+            delete f.dataset.loading;
+            f.style.visibility='';
+            if(f.dataset.where==='page'){f.style.display='block';music.XMaxBtns();}
+        });
         f.src=u;
         box.appendChild(f);
-        f.style.display='block';
         music.Pos(f,el);
+        music.XMaxBtns();
+    }
+    ,XMaxBtns:()=>{ // show the toggle only for the open game; it is the restore glyph only while maximized
+        const f=document.getElementById('_xpPlayer');
+        const open=!!f&&f.dataset.kind==='experience'&&f.dataset.where==='page'&&f.style.display!=='none'&&f.style.visibility!=='hidden';
+        const maxed=open&&f.dataset.maxed==='1';
+        document.body.classList.toggle('xpMaxed',maxed); // lifts the overlay above the reader controls while maximized
+        document.querySelectorAll('#_dPlay a.xmax').forEach(m=>{
+            const show=open&&f.dataset.mk===m.dataset.mk&&f.dataset.u===m.dataset.u;
+            const on=show&&f.dataset.maxed==='1';
+            m.style.display=show?'block':'none';
+            m.classList.toggle('maxed',on);
+            m.textContent=on?'\u{1F5D7}':'\u26F6';
+            m.title=on?'Restore':'Maximize';m.setAttribute('aria-label',m.title);
+        });
+    }
+    ,XMaxSet:(f,on)=>{ // toggle the maximized layout of the experience frame
+        if(!f)return;
+        if(on)f.dataset.maxed='1';else delete f.dataset.maxed;
+        f.classList.toggle('maxed',!!on);
+        music.XMaxBtns();
+    }
+    ,XMaxToggle:x=>{
+        const u=x.dataset.u,mk=x.dataset.mk||'';
+        let f=document.getElementById('_xpPlayer');
+        const open=!!f&&f.dataset.kind==='experience'&&f.dataset.where==='page'&&f.style.display!=='none'&&f.style.visibility!=='hidden'&&f.dataset.u===u&&f.dataset.mk===mk;
+        if(open&&f.dataset.maxed==='1'){music.XMaxSet(f,false);return;}
+        if(!open){music.Experience(x);f=document.getElementById('_xpPlayer');if(!f)return;}
+        music.XMaxSet(f,true);
     }
     ,Record:async el=>{
         const key=el.dataset.vk;
@@ -385,14 +422,14 @@ const music={
     ,_spots:null
     ,Play:async function(){
         const b=window.cBook,box=document.getElementById('_dPlay');
-        const clearNotes=()=>box.querySelectorAll('a.play,a.vplay,a.xplay,a.mlink').forEach(a=>a.remove());
+        const clearNotes=()=>box.querySelectorAll('a.play,a.vplay,a.xplay,a.xmax,a.mlink').forEach(a=>a.remove());
         const tok=music._playTok=(music._playTok||0)+1; // only the newest Play may draw
         const f=document.getElementById('_spPlayer');
         if(f&&f.dataset.where==='page'&&Number(f.dataset.pn)!==Number(b.pn))music.Park();
         const xp0=document.getElementById('_xpPlayer');
         if(xp0){
-            if(xp0.dataset.book!==books.book.src){xp0.style.display='none';xp0.src='about:blank';xp0.dataset.where=xp0.dataset.kind=xp0.dataset.mk=xp0.dataset.u=xp0.dataset.pn=xp0.dataset.book='';}
-            else if(xp0.dataset.where==='page'&&Number(xp0.dataset.pn)!==Number(b.pn)){xp0.style.display='none';xp0.dataset.where='parked';}
+            if(xp0.dataset.book!==books.book.src){xp0.style.display='none';xp0.classList.remove('maxed');delete xp0.dataset.maxed;delete xp0.dataset.loading;xp0.src='about:blank';xp0.dataset.where=xp0.dataset.kind=xp0.dataset.mk=xp0.dataset.u=xp0.dataset.pn=xp0.dataset.book='';}
+            else if(xp0.dataset.where==='page'&&Number(xp0.dataset.pn)!==Number(b.pn)){xp0.style.display='none';xp0.classList.remove('maxed');delete xp0.dataset.maxed;xp0.dataset.where='parked';}
         }
         if(b.view){box.style.width=(window._cBookWrap?_cBookWrap.offsetWidth:b.view.width)+'px'; box.style.left=(window._cBookWrap?_cBookWrap.offsetLeft:0)+'px';}
         if(!b.page||!b.view||_cBook.style.display=='none'){clearNotes();return;}
@@ -508,7 +545,13 @@ const music={
                 x.style.setProperty('--top',a.dataset.top+'%');
                 x.title='Experience';x.setAttribute('aria-label',x.title);x.textContent='\u203B';
                 x.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();music.Experience(x);});
-                box.appendChild(x);
+                const m=document.createElement('a'); // maximize/restore toggle: only visible while a game is open, just left of the right-hand button
+                m.className='xmax';m.href='#';m.style.display='none';
+                m.dataset.u=xu;m.dataset.mk=mk;m.dataset.x=a.dataset.x;m.dataset.top=a.dataset.top;
+                m.style.setProperty('--top',a.dataset.top+'%');
+                m.title='Maximize';m.setAttribute('aria-label',m.title);m.textContent='\u26F6';
+                m.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();music.XMaxToggle(x);});
+                box.appendChild(m);box.appendChild(x);
             }
             const f=document.getElementById('_spPlayer'); // an open frame follows the re-laid-out buttons on resize/zoom
             if(f&&f.dataset.where==='page'&&f.style.display!=='none'){
@@ -520,6 +563,7 @@ const music={
                 const el=[...box.querySelectorAll('a.xplay')].find(a=>a.dataset.mk===xp.dataset.mk);
                 if(el)music.Pos(xp,el);
             }
+            music.XMaxBtns(); // restored glyph/position after the buttons were rebuilt
         });
     }
 };
