@@ -1,0 +1,314 @@
+{
+  "blender": "5.3.1",
+  "scene": "LDD_NineWorldsProps",
+  "blend": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\NineWorldsProps\\nine_worlds_props.blend",
+  "props": [
+    {
+      "index": 0,
+      "asset": "SM_TungstenCoupe",
+      "level": "LVL_barNight",
+      "id": "xcb",
+      "description": "Smoked-amber coupe glass with a softly glowing tungsten rim",
+      "vertices": 136,
+      "edges": 228,
+      "polygons": 100,
+      "triangles": 256,
+      "materials": [
+        "NW_SmokedAmberGlass",
+        "NW_TungstenRim",
+        "NW_BarDarkMetal",
+        "NW_AmberLiquid"
+      ],
+      "bounds_min_m": [
+        -0.269,
+        -0.269,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.269,
+        0.269,
+        0.799
+      ],
+      "size_m": [
+        0.538,
+        0.538,
+        0.799
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\NineWorldsProps\\FBX\\SM_TungstenCoupe.fbx",
+      "fbx_bytes": 21004
+    },
+    {
+      "index": 1,
+      "asset": "SM_SunlitSkerry",
+      "level": "LVL_coastSun",
+      "id": "xbd",
+      "description": "Sun-bleached skerry outcrop rising from a small pale-teal tidal pool",
+      "vertices": 188,
+      "edges": 510,
+      "polygons": 332,
+      "triangles": 356,
+      "materials": [
+        "NW_TidalTeal",
+        "NW_BleachedGranite",
+        "NW_SkerryShadow",
+        "NW_SunlitCrest"
+      ],
+      "bounds_min_m": [
+        -0.5975,
+        -0.5869,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.5975,
+        0.5869,
+        0.603
+      ],
+      "size_m": [
+        1.195,
+        1.1738,
+        0.603
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\NineWorldsProps\\FBX\\SM_SunlitSkerry.fbx",
+      "fbx_bytes": 28428
+    },
+    {
+      "index": 2,
+      "asset": "SM_BalanceScale",
+      "level": "LVL_court",
+      "id": "xrm",
+      "description": "Antique-gold balance scale with two hanging pans on a jet-iron pillar",
+      "vertices": 264,
+      "edges": 420,
+      "polygons": 186,
+      "triangles": 468,
+      "materials": [
+        "NW_JetIron",
+        "NW_AntiqueGold",
+        "NW_DarkBronze"
+      ],
+      "bounds_min_m": [
+        -0.775,
+        -0.27,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.775,
+        0.27,
+        1.578
+      ],
+      "size_m": [
+        1.55,
+        0.54,
+        1.578
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\NineWorldsProps\\FBX\\SM_BalanceScale.fbx",
+      "fbx_bytes": 22588
+    },
+    {
+      "index": 3,
+      "asset": "SM_BentBirch",
+      "level": "LVL_forestRun",
+      "id": "xfm",
+      "description": "Crooked pale-trunked mountain birch with exposed roots and sparse angular canopy",
+      "vertices": 264,
+      "edges": 444,
+      "polygons": 218,
+      "triangles": 452,
+      "materials": [
+        "NW_BirchBark",
+        "NW_BirchRoots",
+        "NW_BirchLeafDeep",
+        "NW_BirchLeafMid",
+        "NW_BirchLeafLight"
+      ],
+      "bounds_min_m": [
+        -0.4796,
+        -0.2152,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.4796,
+        0.2152,
+        1.7638
+      ],
+      "size_m": [
+        0.9592,
+        0.4304,
+        1.7638
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\NineWorldsProps\\FBX\\SM_BentBirch.fbx",
+      "fbx_bytes": 28556
+    },
+    {
+      "index": 4,
+      "asset": "SM_GasPump",
+      "level": "LVL_gasRain",
+      "id": "xss",
+      "description": "Retro red gas pump with cream panels, warm globe and wrapped hose",
+      "vertices": 246,
+      "edges": 468,
+      "polygons": 242,
+      "triangles": 452,
+      "materials": [
+        "NW_PumpRed",
+        "NW_PumpCream",
+        "NW_RubberCharcoal",
+        "NW_Brass",
+        "NW_GlobeWarm",
+        "NW_PumpDisplay"
+      ],
+      "bounds_min_m": [
+        -0.4425,
+        -0.2,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.4425,
+        0.2,
+        1.665
+      ],
+      "size_m": [
+        0.885,
+        0.4,
+        1.665
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\NineWorldsProps\\FBX\\SM_GasPump.fbx",
+      "fbx_bytes": 26684
+    },
+    {
+      "index": 5,
+      "asset": "SM_Dumbbell",
+      "level": "LVL_gym",
+      "id": "xbt",
+      "description": "Cast-iron dumbbell with chrome grip and orange collars",
+      "vertices": 132,
+      "edges": 198,
+      "polygons": 80,
+      "triangles": 236,
+      "materials": [
+        "NW_CastIron",
+        "NW_Chrome",
+        "NW_AccentOrange"
+      ],
+      "bounds_min_m": [
+        -0.501,
+        -0.22,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.501,
+        0.22,
+        0.4185
+      ],
+      "size_m": [
+        1.002,
+        0.44,
+        0.4185
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\NineWorldsProps\\FBX\\SM_Dumbbell.fbx",
+      "fbx_bytes": 19404
+    },
+    {
+      "index": 6,
+      "asset": "SM_IVDripStand",
+      "level": "LVL_icu",
+      "id": "xma",
+      "description": "Rolling IV pole with twin hooks and a hanging aqua drip bag",
+      "vertices": 280,
+      "edges": 484,
+      "polygons": 234,
+      "triangles": 500,
+      "materials": [
+        "NW_ClinicSteel",
+        "NW_SlateBase",
+        "NW_IVFluid",
+        "NW_LabelCream"
+      ],
+      "bounds_min_m": [
+        -0.4261,
+        -0.448,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.4261,
+        0.448,
+        1.63
+      ],
+      "size_m": [
+        0.8521,
+        0.896,
+        1.63
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\NineWorldsProps\\FBX\\SM_IVDripStand.fbx",
+      "fbx_bytes": 24556
+    },
+    {
+      "index": 7,
+      "asset": "SM_Anchor",
+      "level": "LVL_marina",
+      "id": "xmg",
+      "description": "Brass ship's anchor with curved arms, flukes and top ring",
+      "vertices": 215,
+      "edges": 415,
+      "polygons": 218,
+      "triangles": 394,
+      "materials": [
+        "NW_AnchorBrass",
+        "NW_AgedBronze"
+      ],
+      "bounds_min_m": [
+        -0.4921,
+        -0.105,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.4921,
+        0.105,
+        1.742
+      ],
+      "size_m": [
+        0.9842,
+        0.21,
+        1.742
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\NineWorldsProps\\FBX\\SM_Anchor.fbx",
+      "fbx_bytes": 21868
+    },
+    {
+      "index": 8,
+      "asset": "SM_GlassShards",
+      "level": "LVL_shatter",
+      "id": "xdic",
+      "description": "Cluster of eight faceted ice-blue glass shards bursting upward",
+      "vertices": 96,
+      "edges": 240,
+      "polygons": 160,
+      "triangles": 160,
+      "materials": [
+        "NW_IceGlass",
+        "NW_DeepGlass",
+        "NW_FrostGlass"
+      ],
+      "bounds_min_m": [
+        -0.5444,
+        -0.3181,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.5444,
+        0.3181,
+        1.1074
+      ],
+      "size_m": [
+        1.0888,
+        0.6361,
+        1.1074
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\NineWorldsProps\\FBX\\SM_GlassShards.fbx",
+      "fbx_bytes": 22060
+    }
+  ],
+  "total_triangles": 3274,
+  "total_vertices": 1821,
+  "total_fbx_bytes": 215148
+}
