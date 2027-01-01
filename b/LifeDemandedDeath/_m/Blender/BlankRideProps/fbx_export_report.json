@@ -1,0 +1,45 @@
+{
+  "blender": "5.3.1",
+  "source_blend": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\BlankRideProps\\blank_ride_props.blend",
+  "assets": {
+    "SM_NowhereSignpost": {
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\BlankRideProps\\FBX\\SM_NowhereSignpost.fbx",
+      "fbx_bytes": 27548,
+      "triangles": 304,
+      "vertices": 178,
+      "materials": [
+        "NW_SignpostWeatheredOak",
+        "NW_SignpostMossSlate",
+        "NW_SignpostLichen",
+        "NW_ArrowCoral",
+        "NW_ArrowSage",
+        "NW_ArrowMarigold",
+        "NW_SignpostBolts"
+      ],
+      "export_pivot": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "SM_RiderHelmet": {
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\BlankRideProps\\FBX\\SM_RiderHelmet.fbx",
+      "fbx_bytes": 29756,
+      "triangles": 644,
+      "vertices": 340,
+      "materials": [
+        "NW_HelmetRacingGreen",
+        "NW_HelmetIvoryStripe",
+        "NW_HelmetDeepChin",
+        "NW_HelmetSmokedVisor",
+        "NW_HelmetBrassPivots",
+        "NW_HelmetVentRubber"
+      ],
+      "export_pivot": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

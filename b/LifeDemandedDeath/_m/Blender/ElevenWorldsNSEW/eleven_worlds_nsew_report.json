@@ -1,0 +1,3740 @@
+{
+  "schema": "ldd.eleven_worlds_nsew.report.v1",
+  "generated_utc": "2027-01-01T06:02:48+00:00",
+  "blender": "5.3.1",
+  "scene": "LDD_ElevenWorldsNSEW",
+  "root_collection": "LDD_ElevenWorldsNSEW",
+  "blend": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\eleven_worlds_nsew.blend",
+  "manifest": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\eleven_worlds_nsew_manifest.json",
+  "fbx_dir": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX",
+  "compass_convention": {
+    "blender_world": "+Y = North, +X = East, -Y = South, -X = West; Z up",
+    "bearing_reference": "degrees clockwise from North (+Y)",
+    "authoring": "front authored toward local -Y; bearing baked into mesh vertices around Z before pivot centring",
+    "object_rotation_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "note": "display grid locations are only for gallery inspection; FBX files are exported at the origin"
+  },
+  "wasm_policy": {
+    "textures": 0,
+    "alpha_or_transparent_materials": 0,
+    "emission_strength_cap": 0.24,
+    "shading": "flat faces only",
+    "materials": "shared opaque Principled palette across the set"
+  },
+  "levels": [
+    {
+      "level": "LVL_ride",
+      "level_id": "xod",
+      "level_short": "Ride",
+      "collection": "LVL_ride_NSEW",
+      "assets": [
+        "SM_Ride_N",
+        "SM_Ride_S",
+        "SM_Ride_E",
+        "SM_Ride_W"
+      ]
+    },
+    {
+      "level": "LVL_barNight",
+      "level_id": "xcb",
+      "level_short": "BarNight",
+      "collection": "LVL_barNight_NSEW",
+      "assets": [
+        "SM_BarNight_N",
+        "SM_BarNight_S",
+        "SM_BarNight_E",
+        "SM_BarNight_W"
+      ]
+    },
+    {
+      "level": "LVL_coastSun",
+      "level_id": "xbd",
+      "level_short": "CoastSun",
+      "collection": "LVL_coastSun_NSEW",
+      "assets": [
+        "SM_CoastSun_N",
+        "SM_CoastSun_S",
+        "SM_CoastSun_E",
+        "SM_CoastSun_W"
+      ]
+    },
+    {
+      "level": "LVL_court",
+      "level_id": "xrm",
+      "level_short": "Court",
+      "collection": "LVL_court_NSEW",
+      "assets": [
+        "SM_Court_N",
+        "SM_Court_S",
+        "SM_Court_E",
+        "SM_Court_W"
+      ]
+    },
+    {
+      "level": "LVL_forestRun",
+      "level_id": "xfm",
+      "level_short": "ForestRun",
+      "collection": "LVL_forestRun_NSEW",
+      "assets": [
+        "SM_ForestRun_N",
+        "SM_ForestRun_S",
+        "SM_ForestRun_E",
+        "SM_ForestRun_W"
+      ]
+    },
+    {
+      "level": "LVL_gasRain",
+      "level_id": "xss",
+      "level_short": "GasRain",
+      "collection": "LVL_gasRain_NSEW",
+      "assets": [
+        "SM_GasRain_N",
+        "SM_GasRain_S",
+        "SM_GasRain_E",
+        "SM_GasRain_W"
+      ]
+    },
+    {
+      "level": "LVL_gym",
+      "level_id": "xbt",
+      "level_short": "Gym",
+      "collection": "LVL_gym_NSEW",
+      "assets": [
+        "SM_Gym_N",
+        "SM_Gym_S",
+        "SM_Gym_E",
+        "SM_Gym_W"
+      ]
+    },
+    {
+      "level": "LVL_icu",
+      "level_id": "xma",
+      "level_short": "Icu",
+      "collection": "LVL_icu_NSEW",
+      "assets": [
+        "SM_Icu_N",
+        "SM_Icu_S",
+        "SM_Icu_E",
+        "SM_Icu_W"
+      ]
+    },
+    {
+      "level": "LVL_marina",
+      "level_id": "xmg",
+      "level_short": "Marina",
+      "collection": "LVL_marina_NSEW",
+      "assets": [
+        "SM_Marina_N",
+        "SM_Marina_S",
+        "SM_Marina_E",
+        "SM_Marina_W"
+      ]
+    },
+    {
+      "level": "LVL_shatter",
+      "level_id": "xdic",
+      "level_short": "Shatter",
+      "collection": "LVL_shatter_NSEW",
+      "assets": [
+        "SM_Shatter_N",
+        "SM_Shatter_S",
+        "SM_Shatter_E",
+        "SM_Shatter_W"
+      ]
+    },
+    {
+      "level": "LVL_blank",
+      "level_id": "fallback",
+      "level_short": "Blank",
+      "collection": "LVL_blank_NSEW",
+      "assets": [
+        "SM_Blank_N",
+        "SM_Blank_S",
+        "SM_Blank_E",
+        "SM_Blank_W"
+      ]
+    }
+  ],
+  "props": [
+    {
+      "index": 0,
+      "asset": "SM_Ride_N",
+      "ldd_level": "LVL_ride",
+      "ldd_level_short": "Ride",
+      "ldd_level_id": "xod",
+      "ldd_cardinal": "N",
+      "ldd_bearing_deg": 0,
+      "ldd_facing_axis": "+Y",
+      "ldd_front_vector": [
+        0,
+        1,
+        0
+      ],
+      "ldd_anchor_id": "ride_n_north_pass_marker",
+      "ldd_motif": "distant northern pass marker",
+      "description": "Cold-granite waymarker stele with stacked ice-chevron plates and a faint cyan summit crystal on a wind-scoured plinth.",
+      "collection": "LVL_ride_NSEW",
+      "vertices": 134,
+      "edges": 249,
+      "polygons": 141,
+      "triangles": 216,
+      "flat_shaded": true,
+      "material_slots": 6,
+      "materials": [
+        "NSEW_stone_blue",
+        "NSEW_stone_cool",
+        "NSEW_cold_slate",
+        "NSEW_ice_pale",
+        "NSEW_steel",
+        "NSEW_emit_ride_cyanish"
+      ],
+      "emissive_materials": [
+        {
+          "material": "NSEW_emit_ride_cyanish",
+          "strength": 0.16
+        }
+      ],
+      "emissive_triangles": 20,
+      "max_emission_strength": 0.16,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.36598,
+        -0.3,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.36598,
+        0.3,
+        1.96743
+      ],
+      "size_m": [
+        0.73197,
+        0.6,
+        1.96743
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        -2.625,
+        11.75,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_Ride_N.fbx",
+      "fbx_bytes": 25820,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 1,
+      "asset": "SM_Ride_S",
+      "ldd_level": "LVL_ride",
+      "ldd_level_short": "Ride",
+      "ldd_level_id": "xod",
+      "ldd_cardinal": "S",
+      "ldd_bearing_deg": 180,
+      "ldd_facing_axis": "-Y",
+      "ldd_front_vector": [
+        0,
+        -1,
+        0
+      ],
+      "ldd_anchor_id": "ride_s_southern_exit_reflector",
+      "ldd_motif": "southern exit reflector",
+      "description": "Low rubber-footed exit post carrying twin warm amber reflectors in a chamfered reflective head.",
+      "collection": "LVL_ride_NSEW",
+      "vertices": 208,
+      "edges": 312,
+      "polygons": 132,
+      "triangles": 360,
+      "flat_shaded": true,
+      "material_slots": 7,
+      "materials": [
+        "NSEW_asphalt",
+        "NSEW_rubber",
+        "NSEW_charcoal",
+        "NSEW_steel_light",
+        "NSEW_hazard_yellow",
+        "NSEW_ivory",
+        "NSEW_emit_ride_amber"
+      ],
+      "emissive_materials": [
+        {
+          "material": "NSEW_emit_ride_amber",
+          "strength": 0.2
+        }
+      ],
+      "emissive_triangles": 72,
+      "max_emission_strength": 0.2,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.24,
+        -0.18975,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.24,
+        0.18975,
+        0.79
+      ],
+      "size_m": [
+        0.48,
+        0.3795,
+        0.79
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        -0.875,
+        11.75,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_Ride_S.fbx",
+      "fbx_bytes": 26172,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 2,
+      "asset": "SM_Ride_E",
+      "ldd_level": "LVL_ride",
+      "ldd_level_short": "Ride",
+      "ldd_level_id": "xod",
+      "ldd_cardinal": "E",
+      "ldd_bearing_deg": 90,
+      "ldd_facing_axis": "+X",
+      "ldd_front_vector": [
+        1,
+        0,
+        0
+      ],
+      "ldd_anchor_id": "ride_e_sunrise_shoulder_pylon",
+      "ldd_motif": "sunrise shoulder pylon",
+      "description": "Slanted concrete-and-steel shoulder pylon with a low-glow rising sun disc inside an ivory halo ring.",
+      "collection": "LVL_ride_NSEW",
+      "vertices": 136,
+      "edges": 222,
+      "polygons": 106,
+      "triangles": 232,
+      "flat_shaded": true,
+      "material_slots": 9,
+      "materials": [
+        "NSEW_concrete_dark",
+        "NSEW_concrete",
+        "NSEW_steel",
+        "NSEW_cold_slate",
+        "NSEW_ivory",
+        "NSEW_brass_aged",
+        "NSEW_dusk_plum",
+        "NSEW_sunrise_sand",
+        "NSEW_emit_ride_sunrise"
+      ],
+      "emissive_materials": [
+        {
+          "material": "NSEW_emit_ride_sunrise",
+          "strength": 0.18
+        }
+      ],
+      "emissive_triangles": 36,
+      "max_emission_strength": 0.18,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.2,
+        -0.29,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.2,
+        0.29,
+        1.725
+      ],
+      "size_m": [
+        0.4,
+        0.58,
+        1.725
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        0.875,
+        11.75,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_Ride_E.fbx",
+      "fbx_bytes": 27388,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 3,
+      "asset": "SM_Ride_W",
+      "ldd_level": "LVL_ride",
+      "ldd_level_short": "Ride",
+      "ldd_level_id": "xod",
+      "ldd_cardinal": "W",
+      "ldd_bearing_deg": 270,
+      "ldd_facing_axis": "-X",
+      "ldd_front_vector": [
+        -1,
+        0,
+        0
+      ],
+      "ldd_anchor_id": "ride_w_dusk_crosswind_baffle",
+      "ldd_motif": "dusk crosswind baffle",
+      "description": "Four plum-to-mauve pitched alloy slats stacked in a twin-post roadside wind baffle.",
+      "collection": "LVL_ride_NSEW",
+      "vertices": 112,
+      "edges": 192,
+      "polygons": 106,
+      "triangles": 172,
+      "flat_shaded": true,
+      "material_slots": 7,
+      "materials": [
+        "NSEW_iron",
+        "NSEW_steel",
+        "NSEW_concrete_dark",
+        "NSEW_dusk_plum",
+        "NSEW_dusk_mauve",
+        "NSEW_dusk_heather",
+        "NSEW_dusk_lilac"
+      ],
+      "emissive_materials": [],
+      "emissive_triangles": 0,
+      "max_emission_strength": 0.0,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.15,
+        -0.535,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.15,
+        0.535,
+        1.086
+      ],
+      "size_m": [
+        0.3,
+        1.07,
+        1.086
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        2.625,
+        11.75,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_Ride_W.fbx",
+      "fbx_bytes": 24956,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 4,
+      "asset": "SM_BarNight_N",
+      "ldd_level": "LVL_barNight",
+      "ldd_level_short": "BarNight",
+      "ldd_level_id": "xcb",
+      "ldd_cardinal": "N",
+      "ldd_bearing_deg": 0,
+      "ldd_facing_axis": "+Y",
+      "ldd_front_vector": [
+        0,
+        1,
+        0
+      ],
+      "ldd_anchor_id": "bar_n_backbar_neon_column",
+      "ldd_motif": "back-bar neon column",
+      "description": "Fluted espresso-lacquer pilaster with brass capitals and a restrained warm neon ribbon folded across its front.",
+      "collection": "LVL_barNight_NSEW",
+      "vertices": 220,
+      "edges": 342,
+      "polygons": 160,
+      "triangles": 364,
+      "flat_shaded": true,
+      "material_slots": 7,
+      "materials": [
+        "NSEW_espresso",
+        "NSEW_walnut_dark",
+        "NSEW_burgundy_dark",
+        "NSEW_brass",
+        "NSEW_brass_aged",
+        "NSEW_amber_glass",
+        "NSEW_emit_bar_neon"
+      ],
+      "emissive_materials": [
+        {
+          "material": "NSEW_emit_bar_neon",
+          "strength": 0.22
+        }
+      ],
+      "emissive_triangles": 60,
+      "max_emission_strength": 0.22,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.245,
+        -0.2,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.245,
+        0.2,
+        1.83896
+      ],
+      "size_m": [
+        0.49,
+        0.4,
+        1.83896
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        -2.625,
+        9.4,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_BarNight_N.fbx",
+      "fbx_bytes": 26956,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 5,
+      "asset": "SM_BarNight_S",
+      "ldd_level": "LVL_barNight",
+      "ldd_level_short": "BarNight",
+      "ldd_level_id": "xcb",
+      "ldd_cardinal": "S",
+      "ldd_bearing_deg": 180,
+      "ldd_facing_axis": "-Y",
+      "ldd_front_vector": [
+        0,
+        -1,
+        0
+      ],
+      "ldd_anchor_id": "bar_s_threshold_mat_step",
+      "ldd_motif": "threshold mat/step",
+      "description": "Low walnut threshold step with burgundy ribbed mat, brass nosing and slim brass inlay stripes.",
+      "collection": "LVL_barNight_NSEW",
+      "vertices": 120,
+      "edges": 180,
+      "polygons": 90,
+      "triangles": 180,
+      "flat_shaded": true,
+      "material_slots": 6,
+      "materials": [
+        "NSEW_espresso",
+        "NSEW_walnut_warm",
+        "NSEW_burgundy",
+        "NSEW_burgundy_dark",
+        "NSEW_brass",
+        "NSEW_brass_aged"
+      ],
+      "emissive_materials": [],
+      "emissive_triangles": 0,
+      "max_emission_strength": 0.0,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.61,
+        -0.2175,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.61,
+        0.2175,
+        0.1855
+      ],
+      "size_m": [
+        1.22,
+        0.435,
+        0.1855
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        -0.875,
+        9.4,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_BarNight_S.fbx",
+      "fbx_bytes": 22620,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 6,
+      "asset": "SM_BarNight_E",
+      "ldd_level": "LVL_barNight",
+      "ldd_level_short": "BarNight",
+      "ldd_level_id": "xcb",
+      "ldd_cardinal": "E",
+      "ldd_bearing_deg": 90,
+      "ldd_facing_axis": "+X",
+      "ldd_front_vector": [
+        1,
+        0,
+        0
+      ],
+      "ldd_anchor_id": "bar_e_tap_rail_halo",
+      "ldd_motif": "tap-rail halo",
+      "description": "Brass halo ring with a soft amber diffuser above a twin-upright tap rail and two faceted tap handles.",
+      "collection": "LVL_barNight_NSEW",
+      "vertices": 332,
+      "edges": 588,
+      "polygons": 290,
+      "triangles": 596,
+      "flat_shaded": true,
+      "material_slots": 7,
+      "materials": [
+        "NSEW_marble_dark",
+        "NSEW_brass",
+        "NSEW_brass_aged",
+        "NSEW_steel_light",
+        "NSEW_ivory",
+        "NSEW_burgundy",
+        "NSEW_emit_bar_amber"
+      ],
+      "emissive_materials": [
+        {
+          "material": "NSEW_emit_bar_amber",
+          "strength": 0.19
+        }
+      ],
+      "emissive_triangles": 72,
+      "max_emission_strength": 0.19,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.245,
+        -0.26741,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.245,
+        0.26741,
+        1.112
+      ],
+      "size_m": [
+        0.49,
+        0.53482,
+        1.112
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        0.875,
+        9.4,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_BarNight_E.fbx",
+      "fbx_bytes": 31020,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 7,
+      "asset": "SM_BarNight_W",
+      "ldd_level": "LVL_barNight",
+      "ldd_level_short": "BarNight",
+      "ldd_level_id": "xcb",
+      "ldd_cardinal": "W",
+      "ldd_bearing_deg": 270,
+      "ldd_facing_axis": "-X",
+      "ldd_front_vector": [
+        -1,
+        0,
+        0
+      ],
+      "ldd_anchor_id": "bar_w_booth_corner_sconce",
+      "ldd_motif": "booth-corner amber sconce",
+      "description": "Quilted burgundy booth-corner column with brass studs and a curved brass arm holding a dim amber faceted shade.",
+      "collection": "LVL_barNight_NSEW",
+      "vertices": 280,
+      "edges": 540,
+      "polygons": 302,
+      "triangles": 476,
+      "flat_shaded": true,
+      "material_slots": 8,
+      "materials": [
+        "NSEW_espresso",
+        "NSEW_walnut_dark",
+        "NSEW_walnut_warm",
+        "NSEW_burgundy",
+        "NSEW_burgundy_dark",
+        "NSEW_brass",
+        "NSEW_brass_aged",
+        "NSEW_emit_bar_amber"
+      ],
+      "emissive_materials": [
+        {
+          "material": "NSEW_emit_bar_amber",
+          "strength": 0.19
+        }
+      ],
+      "emissive_triangles": 28,
+      "max_emission_strength": 0.19,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.268,
+        -0.268,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.268,
+        0.268,
+        1.208
+      ],
+      "size_m": [
+        0.536,
+        0.536,
+        1.208
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        2.625,
+        9.4,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_BarNight_W.fbx",
+      "fbx_bytes": 31244,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 8,
+      "asset": "SM_CoastSun_N",
+      "ldd_level": "LVL_coastSun",
+      "ldd_level_short": "CoastSun",
+      "ldd_level_id": "xbd",
+      "ldd_cardinal": "N",
+      "ldd_bearing_deg": 0,
+      "ldd_facing_axis": "+Y",
+      "ldd_front_vector": [
+        0,
+        1,
+        0
+      ],
+      "ldd_anchor_id": "coast_n_outer_skerry_beacon",
+      "ldd_motif": "outer skerry beacon",
+      "description": "Bleached granite rocks carrying a tapered ivory beacon with sea-teal bands and a small mist-green lantern.",
+      "collection": "LVL_coastSun_NSEW",
+      "vertices": 286,
+      "edges": 516,
+      "polygons": 268,
+      "triangles": 496,
+      "flat_shaded": true,
+      "material_slots": 9,
+      "materials": [
+        "NSEW_wet_teal",
+        "NSEW_basalt_wet",
+        "NSEW_stone_cool",
+        "NSEW_bleached_granite",
+        "NSEW_offwhite",
+        "NSEW_sea_teal",
+        "NSEW_iron",
+        "NSEW_copper",
+        "NSEW_emit_coast_lantern"
+      ],
+      "emissive_materials": [
+        {
+          "material": "NSEW_emit_coast_lantern",
+          "strength": 0.17
+        }
+      ],
+      "emissive_triangles": 28,
+      "max_emission_strength": 0.17,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.49177,
+        -0.40498,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.49177,
+        0.40498,
+        1.99452
+      ],
+      "size_m": [
+        0.98354,
+        0.80996,
+        1.99452
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        -2.625,
+        7.05,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_CoastSun_N.fbx",
+      "fbx_bytes": 33036,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 9,
+      "asset": "SM_CoastSun_S",
+      "ldd_level": "LVL_coastSun",
+      "ldd_level_short": "CoastSun",
+      "ldd_level_id": "xbd",
+      "ldd_cardinal": "S",
+      "ldd_bearing_deg": 180,
+      "ldd_facing_axis": "-Y",
+      "ldd_front_vector": [
+        0,
+        -1,
+        0
+      ],
+      "ldd_anchor_id": "coast_s_beach_path_cairn",
+      "ldd_motif": "beach-path cairn",
+      "description": "Five hand-stacked warm sand-and-granite stones tied with a muted coral path ribbon.",
+      "collection": "LVL_coastSun_NSEW",
+      "vertices": 118,
+      "edges": 264,
+      "polygons": 162,
+      "triangles": 204,
+      "flat_shaded": true,
+      "material_slots": 5,
+      "materials": [
+        "NSEW_sand_dark",
+        "NSEW_granite_warm",
+        "NSEW_stone_warm",
+        "NSEW_bleached_granite",
+        "NSEW_fab_coral"
+      ],
+      "emissive_materials": [],
+      "emissive_triangles": 0,
+      "max_emission_strength": 0.0,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.26153,
+        -0.24409,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.26153,
+        0.24409,
+        0.94827
+      ],
+      "size_m": [
+        0.52306,
+        0.48817,
+        0.94827
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        -0.875,
+        7.05,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_CoastSun_S.fbx",
+      "fbx_bytes": 25292,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 10,
+      "asset": "SM_CoastSun_E",
+      "ldd_level": "LVL_coastSun",
+      "ldd_level_short": "CoastSun",
+      "ldd_level_id": "xbd",
+      "ldd_cardinal": "E",
+      "ldd_bearing_deg": 90,
+      "ldd_facing_axis": "+X",
+      "ldd_front_vector": [
+        1,
+        0,
+        0
+      ],
+      "ldd_anchor_id": "coast_e_morning_tide_buoy",
+      "ldd_motif": "morning-tide buoy",
+      "description": "Coral buoy hull with a seafoam band, copper lantern cap and low-glow sea-mint lamp.",
+      "collection": "LVL_coastSun_NSEW",
+      "vertices": 216,
+      "edges": 360,
+      "polygons": 170,
+      "triangles": 380,
+      "flat_shaded": true,
+      "material_slots": 8,
+      "materials": [
+        "NSEW_wet_teal",
+        "NSEW_sun_coral",
+        "NSEW_iron",
+        "NSEW_offwhite",
+        "NSEW_seafoam",
+        "NSEW_sea_teal",
+        "NSEW_copper",
+        "NSEW_emit_coast_lantern"
+      ],
+      "emissive_materials": [
+        {
+          "material": "NSEW_emit_coast_lantern",
+          "strength": 0.17
+        }
+      ],
+      "emissive_triangles": 28,
+      "max_emission_strength": 0.17,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.36,
+        -0.34238,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.36,
+        0.34238,
+        1.441
+      ],
+      "size_m": [
+        0.72,
+        0.68476,
+        1.441
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        0.875,
+        7.05,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_CoastSun_E.fbx",
+      "fbx_bytes": 28524,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 11,
+      "asset": "SM_CoastSun_W",
+      "ldd_level": "LVL_coastSun",
+      "ldd_level_short": "CoastSun",
+      "ldd_level_id": "xbd",
+      "ldd_cardinal": "W",
+      "ldd_bearing_deg": 270,
+      "ldd_facing_axis": "-X",
+      "ldd_front_vector": [
+        -1,
+        0,
+        0
+      ],
+      "ldd_anchor_id": "coast_w_sunset_horizon_rock_fin",
+      "ldd_motif": "sunset-horizon rock fin",
+      "description": "Leaning terracotta sea-stack fin layered with a dusky mauve buttress and sunlit sandstone edge above wet basalt.",
+      "collection": "LVL_coastSun_NSEW",
+      "vertices": 102,
+      "edges": 189,
+      "polygons": 101,
+      "triangles": 176,
+      "flat_shaded": true,
+      "material_slots": 6,
+      "materials": [
+        "NSEW_wet_teal",
+        "NSEW_basalt_wet",
+        "NSEW_stone_warm",
+        "NSEW_terracotta",
+        "NSEW_dune_mauve",
+        "NSEW_sunlit_rim"
+      ],
+      "emissive_materials": [],
+      "emissive_triangles": 0,
+      "max_emission_strength": 0.0,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.505,
+        -0.521,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.505,
+        0.521,
+        1.46076
+      ],
+      "size_m": [
+        1.01,
+        1.04201,
+        1.46076
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        2.625,
+        7.05,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_CoastSun_W.fbx",
+      "fbx_bytes": 24524,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 12,
+      "asset": "SM_Court_N",
+      "ldd_level": "LVL_court",
+      "ldd_level_short": "Court",
+      "ldd_level_id": "xrm",
+      "ldd_cardinal": "N",
+      "ldd_bearing_deg": 0,
+      "ldd_facing_axis": "+Y",
+      "ldd_front_vector": [
+        0,
+        1,
+        0
+      ],
+      "ldd_anchor_id": "court_n_bench_crest_pillar",
+      "ldd_motif": "bench-crest pillar",
+      "description": "Stepped courtroom plinth, octagonal stone shaft and verdigris-brass crest shaped like the back of a judge's bench.",
+      "collection": "LVL_court_NSEW",
+      "vertices": 194,
+      "edges": 303,
+      "polygons": 141,
+      "triangles": 324,
+      "flat_shaded": true,
+      "material_slots": 9,
+      "materials": [
+        "NSEW_court_green",
+        "NSEW_court_stone",
+        "NSEW_stone_cool",
+        "NSEW_walnut_dark",
+        "NSEW_court_bronze",
+        "NSEW_brass",
+        "NSEW_brass_aged",
+        "NSEW_verdigris",
+        "NSEW_ivory"
+      ],
+      "emissive_materials": [],
+      "emissive_triangles": 0,
+      "max_emission_strength": 0.0,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.33,
+        -0.26,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.33,
+        0.26,
+        1.9
+      ],
+      "size_m": [
+        0.66,
+        0.52,
+        1.9
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        -2.625,
+        4.7,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_Court_N.fbx",
+      "fbx_bytes": 29020,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 13,
+      "asset": "SM_Court_S",
+      "ldd_level": "LVL_court",
+      "ldd_level_short": "Court",
+      "ldd_level_id": "xrm",
+      "ldd_cardinal": "S",
+      "ldd_bearing_deg": 180,
+      "ldd_facing_axis": "-Y",
+      "ldd_front_vector": [
+        0,
+        -1,
+        0
+      ],
+      "ldd_anchor_id": "court_s_gallery_door_rail",
+      "ldd_motif": "gallery-door rail",
+      "description": "Walnut newel posts and brass spindles with one half of the gallery gate swung ajar over a stone threshold.",
+      "collection": "LVL_court_NSEW",
+      "vertices": 348,
+      "edges": 558,
+      "polygons": 270,
+      "triangles": 576,
+      "flat_shaded": true,
+      "material_slots": 7,
+      "materials": [
+        "NSEW_court_stone",
+        "NSEW_walnut_dark",
+        "NSEW_walnut_warm",
+        "NSEW_brass",
+        "NSEW_brass_aged",
+        "NSEW_parchment",
+        "NSEW_ink"
+      ],
+      "emissive_materials": [],
+      "emissive_triangles": 0,
+      "max_emission_strength": 0.0,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.565,
+        -0.22533,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.565,
+        0.22533,
+        1.109
+      ],
+      "size_m": [
+        1.13,
+        0.45067,
+        1.109
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        -0.875,
+        4.7,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_Court_S.fbx",
+      "fbx_bytes": 29356,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 14,
+      "asset": "SM_Court_E",
+      "ldd_level": "LVL_court",
+      "ldd_level_short": "Court",
+      "ldd_level_id": "xrm",
+      "ldd_cardinal": "E",
+      "ldd_bearing_deg": 90,
+      "ldd_facing_axis": "+X",
+      "ldd_front_vector": [
+        1,
+        0,
+        0
+      ],
+      "ldd_anchor_id": "court_e_docket_lamp_ring",
+      "ldd_motif": "docket-lamp ring",
+      "description": "Angled brass task lamp with a circular warm diffuser ring poised over a small parchment docket on a dark wood base.",
+      "collection": "LVL_court_NSEW",
+      "vertices": 268,
+      "edges": 468,
+      "polygons": 228,
+      "triangles": 480,
+      "flat_shaded": true,
+      "material_slots": 8,
+      "materials": [
+        "NSEW_marble_dark",
+        "NSEW_walnut_dark",
+        "NSEW_brass",
+        "NSEW_brass_aged",
+        "NSEW_court_bronze",
+        "NSEW_parchment",
+        "NSEW_ink",
+        "NSEW_emit_court_lamp"
+      ],
+      "emissive_materials": [
+        {
+          "material": "NSEW_emit_court_lamp",
+          "strength": 0.18
+        }
+      ],
+      "emissive_triangles": 72,
+      "max_emission_strength": 0.18,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.21791,
+        -0.219,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.21791,
+        0.219,
+        0.95305
+      ],
+      "size_m": [
+        0.43583,
+        0.438,
+        0.95305
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        0.875,
+        4.7,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_Court_E.fbx",
+      "fbx_bytes": 30844,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 15,
+      "asset": "SM_Court_W",
+      "ldd_level": "LVL_court",
+      "ldd_level_short": "Court",
+      "ldd_level_id": "xrm",
+      "ldd_cardinal": "W",
+      "ldd_bearing_deg": 270,
+      "ldd_facing_axis": "-X",
+      "ldd_front_vector": [
+        -1,
+        0,
+        0
+      ],
+      "ldd_anchor_id": "court_w_recess_wall_fins",
+      "ldd_motif": "recess-wall fins",
+      "description": "Deep walnut niche framing six staggered verdigris and bronze acoustic fins.",
+      "collection": "LVL_court_NSEW",
+      "vertices": 112,
+      "edges": 168,
+      "polygons": 84,
+      "triangles": 168,
+      "flat_shaded": true,
+      "material_slots": 6,
+      "materials": [
+        "NSEW_court_green",
+        "NSEW_walnut_dark",
+        "NSEW_walnut_warm",
+        "NSEW_brass_aged",
+        "NSEW_verdigris",
+        "NSEW_court_bronze"
+      ],
+      "emissive_materials": [],
+      "emissive_triangles": 0,
+      "max_emission_strength": 0.0,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.177,
+        -0.5225,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.177,
+        0.5225,
+        1.1895
+      ],
+      "size_m": [
+        0.354,
+        1.045,
+        1.1895
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        2.625,
+        4.7,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_Court_W.fbx",
+      "fbx_bytes": 22892,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 16,
+      "asset": "SM_ForestRun_N",
+      "ldd_level": "LVL_forestRun",
+      "ldd_level_short": "ForestRun",
+      "ldd_level_id": "xfm",
+      "ldd_cardinal": "N",
+      "ldd_bearing_deg": 0,
+      "ldd_facing_axis": "+Y",
+      "ldd_front_vector": [
+        0,
+        1,
+        0
+      ],
+      "ldd_anchor_id": "forest_n_ridge_line_birch_post",
+      "ldd_motif": "ridge-line birch post",
+      "description": "Slim pale birch landmark rising from mossy ridge rocks, marked with dark lenticels and two broken crown twigs.",
+      "collection": "LVL_forestRun_NSEW",
+      "vertices": 234,
+      "edges": 411,
+      "polygons": 213,
+      "triangles": 396,
+      "flat_shaded": true,
+      "material_slots": 7,
+      "materials": [
+        "NSEW_moss_dark",
+        "NSEW_moss_mid",
+        "NSEW_moss_light",
+        "NSEW_stone_cool",
+        "NSEW_birch_pale",
+        "NSEW_birch_lenticel",
+        "NSEW_root_bark"
+      ],
+      "emissive_materials": [],
+      "emissive_triangles": 0,
+      "max_emission_strength": 0.0,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.42847,
+        -0.30143,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.42847,
+        0.30143,
+        1.90829
+      ],
+      "size_m": [
+        0.85693,
+        0.60286,
+        1.90829
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        -2.625,
+        2.35,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_ForestRun_N.fbx",
+      "fbx_bytes": 30796,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 17,
+      "asset": "SM_ForestRun_S",
+      "ldd_level": "LVL_forestRun",
+      "ldd_level_short": "ForestRun",
+      "ldd_level_id": "xfm",
+      "ldd_cardinal": "S",
+      "ldd_bearing_deg": 180,
+      "ldd_facing_axis": "-Y",
+      "ldd_front_vector": [
+        0,
+        -1,
+        0
+      ],
+      "ldd_anchor_id": "forest_s_trailhead_root_step",
+      "ldd_motif": "trailhead root-step",
+      "description": "Worn timber tread resting on a low root-wrapped earth bank with stones and curling root fingers.",
+      "collection": "LVL_forestRun_NSEW",
+      "vertices": 220,
+      "edges": 390,
+      "polygons": 206,
+      "triangles": 368,
+      "flat_shaded": true,
+      "material_slots": 7,
+      "materials": [
+        "NSEW_soil",
+        "NSEW_stone_cool",
+        "NSEW_granite_warm",
+        "NSEW_moss_dark",
+        "NSEW_moss_mid",
+        "NSEW_root_bark",
+        "NSEW_rootwood"
+      ],
+      "emissive_materials": [],
+      "emissive_triangles": 0,
+      "max_emission_strength": 0.0,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.53603,
+        -0.30005,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.53603,
+        0.30005,
+        0.33207
+      ],
+      "size_m": [
+        1.07205,
+        0.6001,
+        0.33207
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        -0.875,
+        2.35,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_ForestRun_S.fbx",
+      "fbx_bytes": 30364,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 18,
+      "asset": "SM_ForestRun_E",
+      "ldd_level": "LVL_forestRun",
+      "ldd_level_short": "ForestRun",
+      "ldd_level_id": "xfm",
+      "ldd_cardinal": "E",
+      "ldd_bearing_deg": 90,
+      "ldd_facing_axis": "+X",
+      "ldd_front_vector": [
+        1,
+        0,
+        0
+      ],
+      "ldd_anchor_id": "forest_e_mist_lit_moss_ring",
+      "ldd_motif": "mist-lit moss ring",
+      "description": "Circle of faceted moss boulders surrounding a pale low-glow mist pool and thin luminous rim.",
+      "collection": "LVL_forestRun_NSEW",
+      "vertices": 192,
+      "edges": 422,
+      "polygons": 248,
+      "triangles": 348,
+      "flat_shaded": true,
+      "material_slots": 5,
+      "materials": [
+        "NSEW_moss_dark",
+        "NSEW_moss_mid",
+        "NSEW_moss_light",
+        "NSEW_basalt_wet",
+        "NSEW_emit_forest_mist"
+      ],
+      "emissive_materials": [
+        {
+          "material": "NSEW_emit_forest_mist",
+          "strength": 0.15
+        }
+      ],
+      "emissive_triangles": 108,
+      "max_emission_strength": 0.15,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.45241,
+        -0.4426,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.45241,
+        0.4426,
+        0.2081
+      ],
+      "size_m": [
+        0.90481,
+        0.88521,
+        0.2081
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        0.875,
+        2.35,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_ForestRun_E.fbx",
+      "fbx_bytes": 27532,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 19,
+      "asset": "SM_ForestRun_W",
+      "ldd_level": "LVL_forestRun",
+      "ldd_level_short": "ForestRun",
+      "ldd_level_id": "xfm",
+      "ldd_cardinal": "W",
+      "ldd_bearing_deg": 270,
+      "ldd_facing_axis": "-X",
+      "ldd_front_vector": [
+        -1,
+        0,
+        0
+      ],
+      "ldd_anchor_id": "forest_w_windfall_pine_birch_baffle",
+      "ldd_motif": "windfall pine/birch baffle",
+      "description": "Leaning birch windfall braced on ridge rocks, with snapped pine boughs and sparse needle tufts forming a windbreak.",
+      "collection": "LVL_forestRun_NSEW",
+      "vertices": 282,
+      "edges": 495,
+      "polygons": 257,
+      "triangles": 476,
+      "flat_shaded": true,
+      "material_slots": 9,
+      "materials": [
+        "NSEW_moss_dark",
+        "NSEW_moss_mid",
+        "NSEW_stone_cool",
+        "NSEW_birch_pale",
+        "NSEW_birch_lenticel",
+        "NSEW_root_bark",
+        "NSEW_rootwood",
+        "NSEW_needle_deep",
+        "NSEW_needle_pine"
+      ],
+      "emissive_materials": [],
+      "emissive_triangles": 0,
+      "max_emission_strength": 0.0,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.20044,
+        -0.66631,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.20044,
+        0.66631,
+        1.21413
+      ],
+      "size_m": [
+        0.40087,
+        1.33261,
+        1.21413
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        2.625,
+        2.35,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_ForestRun_W.fbx",
+      "fbx_bytes": 34796,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 20,
+      "asset": "SM_GasRain_N",
+      "ldd_level": "LVL_gasRain",
+      "ldd_level_short": "GasRain",
+      "ldd_level_id": "xss",
+      "ldd_cardinal": "N",
+      "ldd_bearing_deg": 0,
+      "ldd_facing_axis": "+Y",
+      "ldd_front_vector": [
+        0,
+        1,
+        0
+      ],
+      "ldd_anchor_id": "gas_n_canopy_edge_mast",
+      "ldd_motif": "canopy edge mast",
+      "description": "Enamel forecourt mast with teal canopy fascia, slim downspout and one restrained cool-white under-canopy lamp.",
+      "collection": "LVL_gasRain_NSEW",
+      "vertices": 252,
+      "edges": 378,
+      "polygons": 166,
+      "triangles": 424,
+      "flat_shaded": true,
+      "material_slots": 10,
+      "materials": [
+        "NSEW_wet_concrete_blue",
+        "NSEW_concrete_dark",
+        "NSEW_hazard_yellow",
+        "NSEW_rubber",
+        "NSEW_enamel_cool",
+        "NSEW_enamel_teal",
+        "NSEW_steel",
+        "NSEW_rain_teal_dark",
+        "NSEW_galvanized",
+        "NSEW_emit_gas_cool"
+      ],
+      "emissive_materials": [
+        {
+          "material": "NSEW_emit_gas_cool",
+          "strength": 0.15
+        }
+      ],
+      "emissive_triangles": 36,
+      "max_emission_strength": 0.15,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.466,
+        -0.4195,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.466,
+        0.4195,
+        1.944
+      ],
+      "size_m": [
+        0.932,
+        0.839,
+        1.944
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        -2.625,
+        0.0,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_GasRain_N.fbx",
+      "fbx_bytes": 30524,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 21,
+      "asset": "SM_GasRain_S",
+      "ldd_level": "LVL_gasRain",
+      "ldd_level_short": "GasRain",
+      "ldd_level_id": "xss",
+      "ldd_cardinal": "S",
+      "ldd_bearing_deg": 180,
+      "ldd_facing_axis": "-Y",
+      "ldd_front_vector": [
+        0,
+        -1,
+        0
+      ],
+      "ldd_anchor_id": "gas_s_apron_drain_curb",
+      "ldd_motif": "apron drain curb",
+      "description": "Wet concrete curb blocks flanking a recessed cast-iron apron grate with six steel bars and faded hazard ends.",
+      "collection": "LVL_gasRain_NSEW",
+      "vertices": 160,
+      "edges": 240,
+      "polygons": 120,
+      "triangles": 240,
+      "flat_shaded": true,
+      "material_slots": 8,
+      "materials": [
+        "NSEW_concrete_wet",
+        "NSEW_wet_concrete_blue",
+        "NSEW_faded_yellow",
+        "NSEW_iron",
+        "NSEW_black_glass",
+        "NSEW_steel",
+        "NSEW_zinc_wet",
+        "NSEW_rust"
+      ],
+      "emissive_materials": [],
+      "emissive_triangles": 0,
+      "max_emission_strength": 0.0,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.625,
+        -0.17,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.625,
+        0.17,
+        0.158
+      ],
+      "size_m": [
+        1.25,
+        0.34,
+        0.158
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        -0.875,
+        0.0,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_GasRain_S.fbx",
+      "fbx_bytes": 25260,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 22,
+      "asset": "SM_GasRain_E",
+      "ldd_level": "LVL_gasRain",
+      "ldd_level_short": "GasRain",
+      "ldd_level_id": "xss",
+      "ldd_cardinal": "E",
+      "ldd_bearing_deg": 90,
+      "ldd_facing_axis": "+X",
+      "ldd_front_vector": [
+        1,
+        0,
+        0
+      ],
+      "ldd_anchor_id": "gas_e_pump_island_ring",
+      "ldd_motif": "pump-island ring",
+      "description": "Rounded concrete island with a yellow safety hoop enclosing a compact teal pump nozzle stand.",
+      "collection": "LVL_gasRain_NSEW",
+      "vertices": 208,
+      "edges": 384,
+      "polygons": 206,
+      "triangles": 356,
+      "flat_shaded": true,
+      "material_slots": 9,
+      "materials": [
+        "NSEW_wet_concrete_blue",
+        "NSEW_concrete_wet",
+        "NSEW_hazard_yellow",
+        "NSEW_rubber",
+        "NSEW_enamel_teal",
+        "NSEW_enamel_cool",
+        "NSEW_rain_teal_dark",
+        "NSEW_steel_light",
+        "NSEW_safety_green"
+      ],
+      "emissive_materials": [],
+      "emissive_triangles": 0,
+      "max_emission_strength": 0.0,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.4,
+        -0.4,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.4,
+        0.4,
+        0.892
+      ],
+      "size_m": [
+        0.8,
+        0.8,
+        0.892
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        0.875,
+        0.0,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_GasRain_E.fbx",
+      "fbx_bytes": 30108,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 23,
+      "asset": "SM_GasRain_W",
+      "ldd_level": "LVL_gasRain",
+      "ldd_level_short": "GasRain",
+      "ldd_level_id": "xss",
+      "ldd_cardinal": "W",
+      "ldd_bearing_deg": 270,
+      "ldd_facing_axis": "-X",
+      "ldd_front_vector": [
+        -1,
+        0,
+        0
+      ],
+      "ldd_anchor_id": "gas_w_rain_gutter_louvers",
+      "ldd_motif": "rain-gutter louvers",
+      "description": "Galvanized teal drainage frame with six pitched wet-zinc louver blades, rusted bottom slat and a side downspout.",
+      "collection": "LVL_gasRain_NSEW",
+      "vertices": 160,
+      "edges": 240,
+      "polygons": 116,
+      "triangles": 248,
+      "flat_shaded": true,
+      "material_slots": 6,
+      "materials": [
+        "NSEW_rain_teal_dark",
+        "NSEW_enamel_teal",
+        "NSEW_galvanized",
+        "NSEW_zinc_wet",
+        "NSEW_rust",
+        "NSEW_steel"
+      ],
+      "emissive_materials": [],
+      "emissive_triangles": 0,
+      "max_emission_strength": 0.0,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.15425,
+        -0.45396,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.15425,
+        0.45396,
+        1.17373
+      ],
+      "size_m": [
+        0.3085,
+        0.90793,
+        1.17373
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        2.625,
+        0.0,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_GasRain_W.fbx",
+      "fbx_bytes": 23996,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 24,
+      "asset": "SM_Gym_N",
+      "ldd_level": "LVL_gym",
+      "ldd_level_short": "Gym",
+      "ldd_level_id": "xbt",
+      "ldd_cardinal": "N",
+      "ldd_bearing_deg": 0,
+      "ldd_facing_axis": "+Y",
+      "ldd_front_vector": [
+        0,
+        1,
+        0
+      ],
+      "ldd_anchor_id": "gym_n_rack_wall_totem",
+      "ldd_motif": "rack-wall totem",
+      "description": "Twin steel power-rack uprights on a rubber base, fronted by a stacked totem of colored bumper plates and bronze hubs.",
+      "collection": "LVL_gym_NSEW",
+      "vertices": 324,
+      "edges": 486,
+      "polygons": 206,
+      "triangles": 560,
+      "flat_shaded": true,
+      "material_slots": 9,
+      "materials": [
+        "NSEW_rubber",
+        "NSEW_iron",
+        "NSEW_steel",
+        "NSEW_gym_teal_dark",
+        "NSEW_gym_oxblood",
+        "NSEW_gym_mustard",
+        "NSEW_gym_teal",
+        "NSEW_gym_slate",
+        "NSEW_bronze"
+      ],
+      "emissive_materials": [],
+      "emissive_triangles": 0,
+      "max_emission_strength": 0.0,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.50561,
+        -0.26,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.50561,
+        0.26,
+        1.618
+      ],
+      "size_m": [
+        1.01122,
+        0.52,
+        1.618
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        -2.625,
+        -2.35,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_Gym_N.fbx",
+      "fbx_bytes": 31100,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 25,
+      "asset": "SM_Gym_S",
+      "ldd_level": "LVL_gym",
+      "ldd_level_short": "Gym",
+      "ldd_level_id": "xbt",
+      "ldd_cardinal": "S",
+      "ldd_bearing_deg": 180,
+      "ldd_facing_axis": "-Y",
+      "ldd_front_vector": [
+        0,
+        -1,
+        0
+      ],
+      "ldd_anchor_id": "gym_s_chalk_bench_block",
+      "ldd_motif": "chalk-bench block",
+      "description": "Chamfered plyometric plywood block with deep teal pad, faded gym stripes, chalk bowl and scattered chalk lumps.",
+      "collection": "LVL_gym_NSEW",
+      "vertices": 160,
+      "edges": 300,
+      "polygons": 172,
+      "triangles": 256,
+      "flat_shaded": true,
+      "material_slots": 9,
+      "materials": [
+        "NSEW_rubber",
+        "NSEW_gym_ply",
+        "NSEW_gym_ply_edge",
+        "NSEW_gym_pad",
+        "NSEW_gym_teal_dark",
+        "NSEW_gym_mustard",
+        "NSEW_gym_charcoal",
+        "NSEW_chalk",
+        "NSEW_chalk_shadow"
+      ],
+      "emissive_materials": [],
+      "emissive_triangles": 0,
+      "max_emission_strength": 0.0,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.46,
+        -0.25675,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.46,
+        0.25675,
+        0.71722
+      ],
+      "size_m": [
+        0.92,
+        0.5135,
+        0.71722
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        -0.875,
+        -2.35,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_Gym_S.fbx",
+      "fbx_bytes": 29068,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 26,
+      "asset": "SM_Gym_E",
+      "ldd_level": "LVL_gym",
+      "ldd_level_short": "Gym",
+      "ldd_level_id": "xbt",
+      "ldd_cardinal": "E",
+      "ldd_bearing_deg": 90,
+      "ldd_facing_axis": "+X",
+      "ldd_front_vector": [
+        1,
+        0,
+        0
+      ],
+      "ldd_anchor_id": "gym_e_clock_timer_ring",
+      "ldd_motif": "clock/timer ring",
+      "description": "Oversized interval timer on a rubber pedestal with teal face, twelve ivory ticks, mustard hand and top crown.",
+      "collection": "LVL_gym_NSEW",
+      "vertices": 300,
+      "edges": 474,
+      "polygons": 218,
+      "triangles": 512,
+      "flat_shaded": true,
+      "material_slots": 7,
+      "materials": [
+        "NSEW_rubber",
+        "NSEW_iron",
+        "NSEW_gym_charcoal",
+        "NSEW_gym_teal_dark",
+        "NSEW_gym_mustard",
+        "NSEW_ivory",
+        "NSEW_chalk"
+      ],
+      "emissive_materials": [],
+      "emissive_triangles": 0,
+      "max_emission_strength": 0.0,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.15,
+        -0.355,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.15,
+        0.355,
+        1.185
+      ],
+      "size_m": [
+        0.3,
+        0.71,
+        1.185
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        0.875,
+        -2.35,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_Gym_E.fbx",
+      "fbx_bytes": 28556,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 27,
+      "asset": "SM_Gym_W",
+      "ldd_level": "LVL_gym",
+      "ldd_level_short": "Gym",
+      "ldd_level_id": "xbt",
+      "ldd_cardinal": "W",
+      "ldd_bearing_deg": 270,
+      "ldd_facing_axis": "-X",
+      "ldd_front_vector": [
+        -1,
+        0,
+        0
+      ],
+      "ldd_anchor_id": "gym_w_plate_tree_fins",
+      "ldd_motif": "plate-tree fins",
+      "description": "Heavy iron storage post with four angled weight horns carrying mustard, teal, oxblood and graphite bumper plates.",
+      "collection": "LVL_gym_NSEW",
+      "vertices": 268,
+      "edges": 462,
+      "polygons": 232,
+      "triangles": 460,
+      "flat_shaded": true,
+      "material_slots": 7,
+      "materials": [
+        "NSEW_rubber",
+        "NSEW_iron",
+        "NSEW_steel",
+        "NSEW_gym_slate",
+        "NSEW_gym_mustard",
+        "NSEW_gym_teal",
+        "NSEW_gym_oxblood"
+      ],
+      "emissive_materials": [],
+      "emissive_triangles": 0,
+      "max_emission_strength": 0.0,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.2375,
+        -0.51371,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.2375,
+        0.51371,
+        1.282
+      ],
+      "size_m": [
+        0.475,
+        1.02742,
+        1.282
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        2.625,
+        -2.35,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_Gym_W.fbx",
+      "fbx_bytes": 30684,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 28,
+      "asset": "SM_Icu_N",
+      "ldd_level": "LVL_icu",
+      "ldd_level_short": "Icu",
+      "ldd_level_id": "xma",
+      "ldd_cardinal": "N",
+      "ldd_bearing_deg": 0,
+      "ldd_facing_axis": "+Y",
+      "ldd_front_vector": [
+        0,
+        1,
+        0
+      ],
+      "ldd_anchor_id": "icu_n_headwall_monitor_mast",
+      "ldd_motif": "headwall monitor mast",
+      "description": "Five-caster medical pedestal supporting a slim mast, ivory service panel with muted gas outlets and a bedside monitor showing a small mint trace.",
+      "collection": "LVL_icu_NSEW",
+      "vertices": 360,
+      "edges": 612,
+      "polygons": 314,
+      "triangles": 596,
+      "flat_shaded": true,
+      "material_slots": 11,
+      "materials": [
+        "NSEW_rubber",
+        "NSEW_iron",
+        "NSEW_stainless",
+        "NSEW_medical_ivory",
+        "NSEW_medical_mint",
+        "NSEW_medical_blue",
+        "NSEW_medical_deep",
+        "NSEW_medical_ochre",
+        "NSEW_medical_green",
+        "NSEW_monitor_glass",
+        "NSEW_emit_icu_trace"
+      ],
+      "emissive_materials": [
+        {
+          "material": "NSEW_emit_icu_trace",
+          "strength": 0.16
+        }
+      ],
+      "emissive_triangles": 72,
+      "max_emission_strength": 0.16,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.41053,
+        -0.39319,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.41053,
+        0.39319,
+        1.66927
+      ],
+      "size_m": [
+        0.82107,
+        0.78638,
+        1.66927
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        -2.625,
+        -4.7,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_Icu_N.fbx",
+      "fbx_bytes": 36828,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 29,
+      "asset": "SM_Icu_S",
+      "ldd_level": "LVL_icu",
+      "ldd_level_short": "Icu",
+      "ldd_level_id": "xma",
+      "ldd_cardinal": "S",
+      "ldd_bearing_deg": 180,
+      "ldd_facing_axis": "-Y",
+      "ldd_front_vector": [
+        0,
+        -1,
+        0
+      ],
+      "ldd_anchor_id": "icu_s_foot_of_bed_rail",
+      "ldd_motif": "foot-of-bed rail",
+      "description": "Brushed steel footboard rail with rounded grab bar, lower pale-mint panel and muted blue safety clip.",
+      "collection": "LVL_icu_NSEW",
+      "vertices": 184,
+      "edges": 324,
+      "polygons": 172,
+      "triangles": 304,
+      "flat_shaded": true,
+      "material_slots": 5,
+      "materials": [
+        "NSEW_rubber",
+        "NSEW_stainless",
+        "NSEW_medical_ivory",
+        "NSEW_medical_mint",
+        "NSEW_medical_blue"
+      ],
+      "emissive_materials": [],
+      "emissive_triangles": 0,
+      "max_emission_strength": 0.0,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.44,
+        -0.1775,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.44,
+        0.1775,
+        0.939
+      ],
+      "size_m": [
+        0.88,
+        0.355,
+        0.939
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        -0.875,
+        -4.7,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_Icu_S.fbx",
+      "fbx_bytes": 23868,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 30,
+      "asset": "SM_Icu_E",
+      "ldd_level": "LVL_icu",
+      "ldd_level_short": "Icu",
+      "ldd_level_id": "xma",
+      "ldd_cardinal": "E",
+      "ldd_bearing_deg": 90,
+      "ldd_facing_axis": "+X",
+      "ldd_front_vector": [
+        1,
+        0,
+        0
+      ],
+      "ldd_anchor_id": "icu_e_vitals_light_ring",
+      "ldd_motif": "vitals-light ring",
+      "description": "Slim stainless pedestal carrying a soft ceramic halo with a narrow low-glow mint light ring and tiny pulse glyph.",
+      "collection": "LVL_icu_NSEW",
+      "vertices": 252,
+      "edges": 432,
+      "polygons": 208,
+      "triangles": 448,
+      "flat_shaded": true,
+      "material_slots": 4,
+      "materials": [
+        "NSEW_rubber",
+        "NSEW_stainless",
+        "NSEW_medical_ivory",
+        "NSEW_emit_icu_mint"
+      ],
+      "emissive_materials": [
+        {
+          "material": "NSEW_emit_icu_mint",
+          "strength": 0.18
+        }
+      ],
+      "emissive_triangles": 168,
+      "max_emission_strength": 0.18,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.255,
+        -0.284,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.255,
+        0.284,
+        1.074
+      ],
+      "size_m": [
+        0.51,
+        0.568,
+        1.074
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        0.875,
+        -4.7,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_Icu_E.fbx",
+      "fbx_bytes": 25292,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 31,
+      "asset": "SM_Icu_W",
+      "ldd_level": "LVL_icu",
+      "ldd_level_short": "Icu",
+      "ldd_level_id": "xma",
+      "ldd_cardinal": "W",
+      "ldd_bearing_deg": 270,
+      "ldd_facing_axis": "-X",
+      "ldd_front_vector": [
+        -1,
+        0,
+        0
+      ],
+      "ldd_anchor_id": "icu_w_curtain_track_fins",
+      "ldd_motif": "curtain-track fins",
+      "description": "Mobile stainless privacy-screen track with folded seafoam curtain fins pleated along a hanging rail.",
+      "collection": "LVL_icu_NSEW",
+      "vertices": 260,
+      "edges": 498,
+      "polygons": 290,
+      "triangles": 416,
+      "flat_shaded": true,
+      "material_slots": 7,
+      "materials": [
+        "NSEW_rubber",
+        "NSEW_iron",
+        "NSEW_stainless",
+        "NSEW_medical_blue",
+        "NSEW_brass_aged",
+        "NSEW_curtain_seafoam",
+        "NSEW_curtain_shadow"
+      ],
+      "emissive_materials": [],
+      "emissive_triangles": 0,
+      "max_emission_strength": 0.0,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.21,
+        -0.64,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.21,
+        0.64,
+        1.631
+      ],
+      "size_m": [
+        0.42,
+        1.28,
+        1.631
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        2.625,
+        -4.7,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_Icu_W.fbx",
+      "fbx_bytes": 28460,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 32,
+      "asset": "SM_Marina_N",
+      "ldd_level": "LVL_marina",
+      "ldd_level_short": "Marina",
+      "ldd_level_id": "xmg",
+      "ldd_cardinal": "N",
+      "ldd_bearing_deg": 0,
+      "ldd_facing_axis": "+Y",
+      "ldd_front_vector": [
+        0,
+        1,
+        0
+      ],
+      "ldd_anchor_id": "marina_n_fairway_light_post",
+      "ldd_motif": "fairway light-post",
+      "description": "Rope-wrapped teak piling on a dock plinth with a brass crossarm and tiny red and green fairway lenses.",
+      "collection": "LVL_marina_NSEW",
+      "vertices": 332,
+      "edges": 570,
+      "polygons": 278,
+      "triangles": 584,
+      "flat_shaded": true,
+      "material_slots": 10,
+      "materials": [
+        "NSEW_dock_concrete",
+        "NSEW_marine_iron",
+        "NSEW_teak_dark",
+        "NSEW_offwhite",
+        "NSEW_harbor_green",
+        "NSEW_rope_tan",
+        "NSEW_brass",
+        "NSEW_brass_aged",
+        "NSEW_emit_harbor_red",
+        "NSEW_emit_harbor_green"
+      ],
+      "emissive_materials": [
+        {
+          "material": "NSEW_emit_harbor_red",
+          "strength": 0.16
+        },
+        {
+          "material": "NSEW_emit_harbor_green",
+          "strength": 0.16
+        }
+      ],
+      "emissive_triangles": 72,
+      "max_emission_strength": 0.16,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.40825,
+        -0.22,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.40825,
+        0.22,
+        1.66
+      ],
+      "size_m": [
+        0.8165,
+        0.44,
+        1.66
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        -2.625,
+        -7.05,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_Marina_N.fbx",
+      "fbx_bytes": 33724,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 33,
+      "asset": "SM_Marina_S",
+      "ldd_level": "LVL_marina",
+      "ldd_level_short": "Marina",
+      "ldd_level_id": "xmg",
+      "ldd_cardinal": "S",
+      "ldd_bearing_deg": 180,
+      "ldd_facing_axis": "-Y",
+      "ldd_front_vector": [
+        0,
+        -1,
+        0
+      ],
+      "ldd_anchor_id": "marina_s_gangway_bumper",
+      "ldd_motif": "gangway bumper",
+      "description": "Pair of weathered teak landing posts with a heavy rubber tire fender and brass mooring cleat.",
+      "collection": "LVL_marina_NSEW",
+      "vertices": 260,
+      "edges": 474,
+      "polygons": 250,
+      "triangles": 448,
+      "flat_shaded": true,
+      "material_slots": 6,
+      "materials": [
+        "NSEW_teak_dark",
+        "NSEW_teak_warm",
+        "NSEW_rope_tan",
+        "NSEW_rubber",
+        "NSEW_brass",
+        "NSEW_brass_aged"
+      ],
+      "emissive_materials": [],
+      "emissive_triangles": 0,
+      "max_emission_strength": 0.0,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.54,
+        -0.213,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.54,
+        0.213,
+        0.785
+      ],
+      "size_m": [
+        1.08,
+        0.426,
+        0.785
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        -0.875,
+        -7.05,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_Marina_S.fbx",
+      "fbx_bytes": 27612,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 34,
+      "asset": "SM_Marina_E",
+      "ldd_level": "LVL_marina",
+      "ldd_level_short": "Marina",
+      "ldd_level_id": "xmg",
+      "ldd_cardinal": "E",
+      "ldd_bearing_deg": 90,
+      "ldd_facing_axis": "+X",
+      "ldd_front_vector": [
+        1,
+        0,
+        0
+      ],
+      "ldd_anchor_id": "marina_e_slipway_ring",
+      "ldd_motif": "slipway ring",
+      "description": "Low sea-worn slipway block carrying a thick bronze mooring ring, anchor plate and short rope tail.",
+      "collection": "LVL_marina_NSEW",
+      "vertices": 308,
+      "edges": 570,
+      "polygons": 306,
+      "triangles": 528,
+      "flat_shaded": true,
+      "material_slots": 9,
+      "materials": [
+        "NSEW_wet_teal",
+        "NSEW_basalt_wet",
+        "NSEW_dock_concrete",
+        "NSEW_stone_cool",
+        "NSEW_marine_iron",
+        "NSEW_bronze",
+        "NSEW_rust",
+        "NSEW_rope_tan",
+        "NSEW_salt_crust"
+      ],
+      "emissive_materials": [],
+      "emissive_triangles": 0,
+      "max_emission_strength": 0.0,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.455,
+        -0.44022,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.455,
+        0.44022,
+        0.65779
+      ],
+      "size_m": [
+        0.91,
+        0.88044,
+        0.65779
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        0.875,
+        -7.05,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_Marina_E.fbx",
+      "fbx_bytes": 34060,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 35,
+      "asset": "SM_Marina_W",
+      "ldd_level": "LVL_marina",
+      "ldd_level_short": "Marina",
+      "ldd_level_id": "xmg",
+      "ldd_cardinal": "W",
+      "ldd_bearing_deg": 270,
+      "ldd_facing_axis": "-X",
+      "ldd_front_vector": [
+        -1,
+        0,
+        0
+      ],
+      "ldd_anchor_id": "marina_w_breakwater_fins",
+      "ldd_motif": "breakwater fins",
+      "description": "Row of splayed concrete wave-break fins over wet basalt, with sea-salt crust accents.",
+      "collection": "LVL_marina_NSEW",
+      "vertices": 154,
+      "edges": 315,
+      "polygons": 185,
+      "triangles": 260,
+      "flat_shaded": true,
+      "material_slots": 6,
+      "materials": [
+        "NSEW_wet_teal",
+        "NSEW_basalt_wet",
+        "NSEW_dock_concrete",
+        "NSEW_concrete_wet",
+        "NSEW_stone_cool",
+        "NSEW_salt_crust"
+      ],
+      "emissive_materials": [],
+      "emissive_triangles": 0,
+      "max_emission_strength": 0.0,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.565,
+        -0.61283,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.565,
+        0.61283,
+        1.12082
+      ],
+      "size_m": [
+        1.13,
+        1.22565,
+        1.12082
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        2.625,
+        -7.05,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_Marina_W.fbx",
+      "fbx_bytes": 27436,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 36,
+      "asset": "SM_Shatter_N",
+      "ldd_level": "LVL_shatter",
+      "ldd_level_short": "Shatter",
+      "ldd_level_id": "xdic",
+      "ldd_cardinal": "N",
+      "ldd_bearing_deg": 0,
+      "ldd_facing_axis": "+Y",
+      "ldd_front_vector": [
+        0,
+        1,
+        0
+      ],
+      "ldd_anchor_id": "shatter_n_high_shard_spire",
+      "ldd_motif": "high shard spire",
+      "description": "Cluster of five elongated blue, violet and aqua crystal shards climbing from a faceted obsidian fracture mound.",
+      "collection": "LVL_shatter_NSEW",
+      "vertices": 124,
+      "edges": 258,
+      "polygons": 156,
+      "triangles": 204,
+      "flat_shaded": true,
+      "material_slots": 6,
+      "materials": [
+        "NSEW_obsidian",
+        "NSEW_glass_deep",
+        "NSEW_glass_sky",
+        "NSEW_glass_violet",
+        "NSEW_glass_aqua",
+        "NSEW_crystal_pale"
+      ],
+      "emissive_materials": [],
+      "emissive_triangles": 0,
+      "max_emission_strength": 0.0,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.49073,
+        -0.36767,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.49073,
+        0.36767,
+        2.00424
+      ],
+      "size_m": [
+        0.98147,
+        0.73535,
+        2.00424
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        -2.625,
+        -9.4,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_Shatter_N.fbx",
+      "fbx_bytes": 26524,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 37,
+      "asset": "SM_Shatter_S",
+      "ldd_level": "LVL_shatter",
+      "ldd_level_short": "Shatter",
+      "ldd_level_id": "xdic",
+      "ldd_cardinal": "S",
+      "ldd_bearing_deg": 180,
+      "ldd_facing_axis": "-Y",
+      "ldd_front_vector": [
+        0,
+        -1,
+        0
+      ],
+      "ldd_anchor_id": "shatter_s_fallen_glass_slab",
+      "ldd_motif": "fallen-glass slab",
+      "description": "Three thick teal, blue and rose-violet fractured pane slabs collapsed across dark rubble with pale fracture seams.",
+      "collection": "LVL_shatter_NSEW",
+      "vertices": 136,
+      "edges": 240,
+      "polygons": 130,
+      "triangles": 220,
+      "flat_shaded": true,
+      "material_slots": 6,
+      "materials": [
+        "NSEW_obsidian",
+        "NSEW_glass_deep",
+        "NSEW_glass_sky",
+        "NSEW_glass_rose",
+        "NSEW_crystal_pale",
+        "NSEW_glass_aqua"
+      ],
+      "emissive_materials": [],
+      "emissive_triangles": 0,
+      "max_emission_strength": 0.0,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.58188,
+        -0.34181,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.58188,
+        0.34181,
+        0.42055
+      ],
+      "size_m": [
+        1.16375,
+        0.68362,
+        0.42055
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        -0.875,
+        -9.4,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_Shatter_S.fbx",
+      "fbx_bytes": 26188,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 38,
+      "asset": "SM_Shatter_E",
+      "ldd_level": "LVL_shatter",
+      "ldd_level_short": "Shatter",
+      "ldd_level_id": "xdic",
+      "ldd_cardinal": "E",
+      "ldd_bearing_deg": 90,
+      "ldd_facing_axis": "+X",
+      "ldd_front_vector": [
+        1,
+        0,
+        0
+      ],
+      "ldd_anchor_id": "shatter_e_refraction_ring",
+      "ldd_motif": "refraction ring",
+      "description": "Dark faceted plinth and stem holding a thick faceted halo of low-glow rose, amber, aqua and violet crystal arcs.",
+      "collection": "LVL_shatter_NSEW",
+      "vertices": 160,
+      "edges": 304,
+      "polygons": 166,
+      "triangles": 276,
+      "flat_shaded": true,
+      "material_slots": 6,
+      "materials": [
+        "NSEW_obsidian",
+        "NSEW_bronze",
+        "NSEW_emit_prism_rose",
+        "NSEW_emit_prism_amber",
+        "NSEW_emit_prism_aqua",
+        "NSEW_emit_prism_violet"
+      ],
+      "emissive_materials": [
+        {
+          "material": "NSEW_emit_prism_rose",
+          "strength": 0.14
+        },
+        {
+          "material": "NSEW_emit_prism_amber",
+          "strength": 0.13
+        },
+        {
+          "material": "NSEW_emit_prism_aqua",
+          "strength": 0.15
+        },
+        {
+          "material": "NSEW_emit_prism_violet",
+          "strength": 0.14
+        }
+      ],
+      "emissive_triangles": 112,
+      "max_emission_strength": 0.15,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.338,
+        -0.338,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.338,
+        0.338,
+        1.03393
+      ],
+      "size_m": [
+        0.676,
+        0.676,
+        1.03393
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        0.875,
+        -9.4,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_Shatter_E.fbx",
+      "fbx_bytes": 25692,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 39,
+      "asset": "SM_Shatter_W",
+      "ldd_level": "LVL_shatter",
+      "ldd_level_short": "Shatter",
+      "ldd_level_id": "xdic",
+      "ldd_cardinal": "W",
+      "ldd_bearing_deg": 270,
+      "ldd_facing_axis": "-X",
+      "ldd_front_vector": [
+        -1,
+        0,
+        0
+      ],
+      "ldd_anchor_id": "shatter_w_angled_splinter_fins",
+      "ldd_motif": "angled splinter fins",
+      "description": "Five tapered glass splinters fanned at alternating leans from a dark obsidian base.",
+      "collection": "LVL_shatter_NSEW",
+      "vertices": 84,
+      "edges": 150,
+      "polygons": 80,
+      "triangles": 140,
+      "flat_shaded": true,
+      "material_slots": 6,
+      "materials": [
+        "NSEW_obsidian",
+        "NSEW_glass_violet",
+        "NSEW_glass_aqua",
+        "NSEW_glass_sky",
+        "NSEW_glass_deep",
+        "NSEW_glass_rose"
+      ],
+      "emissive_materials": [],
+      "emissive_triangles": 0,
+      "max_emission_strength": 0.0,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.29068,
+        -0.62168,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.29068,
+        0.62168,
+        1.27547
+      ],
+      "size_m": [
+        0.58137,
+        1.24335,
+        1.27547
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        2.625,
+        -9.4,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_Shatter_W.fbx",
+      "fbx_bytes": 24204,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 40,
+      "asset": "SM_Blank_N",
+      "ldd_level": "LVL_blank",
+      "ldd_level_short": "Blank",
+      "ldd_level_id": "fallback",
+      "ldd_cardinal": "N",
+      "ldd_bearing_deg": 0,
+      "ldd_facing_axis": "+Y",
+      "ldd_front_vector": [
+        0,
+        1,
+        0
+      ],
+      "ldd_anchor_id": "blank_n_faint_north_datum_pin",
+      "ldd_motif": "faint north datum pin",
+      "description": "Slender graphite survey needle with pewter collar and a very faint lavender datum-head crystal.",
+      "collection": "LVL_blank_NSEW",
+      "vertices": 92,
+      "edges": 162,
+      "polygons": 80,
+      "triangles": 164,
+      "flat_shaded": true,
+      "material_slots": 4,
+      "materials": [
+        "NSEW_void_graphite",
+        "NSEW_void_slate",
+        "NSEW_void_pewter",
+        "NSEW_emit_void_lavender"
+      ],
+      "emissive_materials": [
+        {
+          "material": "NSEW_emit_void_lavender",
+          "strength": 0.1
+        }
+      ],
+      "emissive_triangles": 20,
+      "max_emission_strength": 0.1,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.166,
+        -0.166,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.166,
+        0.166,
+        1.67565
+      ],
+      "size_m": [
+        0.332,
+        0.332,
+        1.67565
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        -2.625,
+        -11.75,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_Blank_N.fbx",
+      "fbx_bytes": 21324,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 41,
+      "asset": "SM_Blank_S",
+      "ldd_level": "LVL_blank",
+      "ldd_level_short": "Blank",
+      "ldd_level_id": "fallback",
+      "ldd_cardinal": "S",
+      "ldd_bearing_deg": 180,
+      "ldd_facing_axis": "-Y",
+      "ldd_front_vector": [
+        0,
+        -1,
+        0
+      ],
+      "ldd_anchor_id": "blank_s_south_baseline_block",
+      "ldd_motif": "south baseline block",
+      "description": "Stepped neutral-grey reference plinth incised with a dark baseline, end ticks and a shallow top slot.",
+      "collection": "LVL_blank_NSEW",
+      "vertices": 96,
+      "edges": 144,
+      "polygons": 72,
+      "triangles": 144,
+      "flat_shaded": true,
+      "material_slots": 4,
+      "materials": [
+        "NSEW_void_slate",
+        "NSEW_void_stone_mid",
+        "NSEW_void_stone_light",
+        "NSEW_void_graphite"
+      ],
+      "emissive_materials": [],
+      "emissive_triangles": 0,
+      "max_emission_strength": 0.0,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.625,
+        -0.235,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.625,
+        0.235,
+        0.352
+      ],
+      "size_m": [
+        1.25,
+        0.47,
+        0.352
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        -0.875,
+        -11.75,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_Blank_S.fbx",
+      "fbx_bytes": 20012,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 42,
+      "asset": "SM_Blank_E",
+      "ldd_level": "LVL_blank",
+      "ldd_level_short": "Blank",
+      "ldd_level_id": "fallback",
+      "ldd_cardinal": "E",
+      "ldd_bearing_deg": 90,
+      "ldd_facing_axis": "+X",
+      "ldd_front_vector": [
+        1,
+        0,
+        0
+      ],
+      "ldd_anchor_id": "blank_e_east_hairline_ring",
+      "ldd_motif": "east hairline ring",
+      "description": "Minimal graphite foot and thin pewter stem holding an almost thread-thin pale upright ring with faint cool glow.",
+      "collection": "LVL_blank_NSEW",
+      "vertices": 104,
+      "edges": 192,
+      "polygons": 96,
+      "triangles": 192,
+      "flat_shaded": true,
+      "material_slots": 4,
+      "materials": [
+        "NSEW_void_graphite",
+        "NSEW_void_slate",
+        "NSEW_void_pewter",
+        "NSEW_emit_void_hairline"
+      ],
+      "emissive_materials": [
+        {
+          "material": "NSEW_emit_void_hairline",
+          "strength": 0.09
+        }
+      ],
+      "emissive_triangles": 96,
+      "max_emission_strength": 0.09,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.152,
+        -0.2765,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.152,
+        0.2765,
+        0.8565
+      ],
+      "size_m": [
+        0.304,
+        0.553,
+        0.8565
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        0.875,
+        -11.75,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_Blank_E.fbx",
+      "fbx_bytes": 21644,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    },
+    {
+      "index": 43,
+      "asset": "SM_Blank_W",
+      "ldd_level": "LVL_blank",
+      "ldd_level_short": "Blank",
+      "ldd_level_id": "fallback",
+      "ldd_cardinal": "W",
+      "ldd_bearing_deg": 270,
+      "ldd_facing_axis": "-X",
+      "ldd_front_vector": [
+        -1,
+        0,
+        0
+      ],
+      "ldd_anchor_id": "blank_w_west_mute_fins",
+      "ldd_motif": "west mute fins",
+      "description": "Six tapered acoustic blades in desaturated slate, sage, mist and mauve fading out along a low graphite rail.",
+      "collection": "LVL_blank_NSEW",
+      "vertices": 72,
+      "edges": 108,
+      "polygons": 52,
+      "triangles": 112,
+      "flat_shaded": true,
+      "material_slots": 5,
+      "materials": [
+        "NSEW_void_graphite",
+        "NSEW_void_slate",
+        "NSEW_void_fin_sage",
+        "NSEW_void_fin_mist",
+        "NSEW_void_fin_mauve"
+      ],
+      "emissive_materials": [],
+      "emissive_triangles": 0,
+      "max_emission_strength": 0.0,
+      "textures": 0,
+      "bounds_min_m": [
+        -0.165,
+        -0.525,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.165,
+        0.525,
+        0.89
+      ],
+      "size_m": [
+        0.33,
+        1.05,
+        0.89
+      ],
+      "pivot": "bottom-center, mesh-local (0,0,0)",
+      "pivot_xy_error_m": 0.0,
+      "pivot_floor_error_m": 0.0,
+      "object_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "display_location_m": [
+        2.625,
+        -11.75,
+        0.0
+      ],
+      "fbx": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\ElevenWorldsNSEW\\FBX\\SM_Blank_W.fbx",
+      "fbx_bytes": 21420,
+      "fbx_up_axis": "Y",
+      "fbx_at_origin": true
+    }
+  ],
+  "totals": {
+    "props": 44,
+    "levels": 11,
+    "vertices": 8924,
+    "triangles": 15080,
+    "fbx_files": 44,
+    "fbx_bytes": 1216736,
+    "unique_materials": 133,
+    "materials_used": [
+      "NSEW_amber_glass",
+      "NSEW_asphalt",
+      "NSEW_basalt_wet",
+      "NSEW_birch_lenticel",
+      "NSEW_birch_pale",
+      "NSEW_black_glass",
+      "NSEW_bleached_granite",
+      "NSEW_brass",
+      "NSEW_brass_aged",
+      "NSEW_bronze",
+      "NSEW_burgundy",
+      "NSEW_burgundy_dark",
+      "NSEW_chalk",
+      "NSEW_chalk_shadow",
+      "NSEW_charcoal",
+      "NSEW_cold_slate",
+      "NSEW_concrete",
+      "NSEW_concrete_dark",
+      "NSEW_concrete_wet",
+      "NSEW_copper",
+      "NSEW_court_bronze",
+      "NSEW_court_green",
+      "NSEW_court_stone",
+      "NSEW_crystal_pale",
+      "NSEW_curtain_seafoam",
+      "NSEW_curtain_shadow",
+      "NSEW_dock_concrete",
+      "NSEW_dune_mauve",
+      "NSEW_dusk_heather",
+      "NSEW_dusk_lilac",
+      "NSEW_dusk_mauve",
+      "NSEW_dusk_plum",
+      "NSEW_emit_bar_amber",
+      "NSEW_emit_bar_neon",
+      "NSEW_emit_coast_lantern",
+      "NSEW_emit_court_lamp",
+      "NSEW_emit_forest_mist",
+      "NSEW_emit_gas_cool",
+      "NSEW_emit_harbor_green",
+      "NSEW_emit_harbor_red",
+      "NSEW_emit_icu_mint",
+      "NSEW_emit_icu_trace",
+      "NSEW_emit_prism_amber",
+      "NSEW_emit_prism_aqua",
+      "NSEW_emit_prism_rose",
+      "NSEW_emit_prism_violet",
+      "NSEW_emit_ride_amber",
+      "NSEW_emit_ride_cyanish",
+      "NSEW_emit_ride_sunrise",
+      "NSEW_emit_void_hairline",
+      "NSEW_emit_void_lavender",
+      "NSEW_enamel_cool",
+      "NSEW_enamel_teal",
+      "NSEW_espresso",
+      "NSEW_fab_coral",
+      "NSEW_faded_yellow",
+      "NSEW_galvanized",
+      "NSEW_glass_aqua",
+      "NSEW_glass_deep",
+      "NSEW_glass_rose",
+      "NSEW_glass_sky",
+      "NSEW_glass_violet",
+      "NSEW_granite_warm",
+      "NSEW_gym_charcoal",
+      "NSEW_gym_mustard",
+      "NSEW_gym_oxblood",
+      "NSEW_gym_pad",
+      "NSEW_gym_ply",
+      "NSEW_gym_ply_edge",
+      "NSEW_gym_slate",
+      "NSEW_gym_teal",
+      "NSEW_gym_teal_dark",
+      "NSEW_harbor_green",
+      "NSEW_hazard_yellow",
+      "NSEW_ice_pale",
+      "NSEW_ink",
+      "NSEW_iron",
+      "NSEW_ivory",
+      "NSEW_marble_dark",
+      "NSEW_marine_iron",
+      "NSEW_medical_blue",
+      "NSEW_medical_deep",
+      "NSEW_medical_green",
+      "NSEW_medical_ivory",
+      "NSEW_medical_mint",
+      "NSEW_medical_ochre",
+      "NSEW_monitor_glass",
+      "NSEW_moss_dark",
+      "NSEW_moss_light",
+      "NSEW_moss_mid",
+      "NSEW_needle_deep",
+      "NSEW_needle_pine",
+      "NSEW_obsidian",
+      "NSEW_offwhite",
+      "NSEW_parchment",
+      "NSEW_rain_teal_dark",
+      "NSEW_root_bark",
+      "NSEW_rootwood",
+      "NSEW_rope_tan",
+      "NSEW_rubber",
+      "NSEW_rust",
+      "NSEW_safety_green",
+      "NSEW_salt_crust",
+      "NSEW_sand_dark",
+      "NSEW_sea_teal",
+      "NSEW_seafoam",
+      "NSEW_soil",
+      "NSEW_stainless",
+      "NSEW_steel",
+      "NSEW_steel_light",
+      "NSEW_stone_blue",
+      "NSEW_stone_cool",
+      "NSEW_stone_warm",
+      "NSEW_sun_coral",
+      "NSEW_sunlit_rim",
+      "NSEW_sunrise_sand",
+      "NSEW_teak_dark",
+      "NSEW_teak_warm",
+      "NSEW_terracotta",
+      "NSEW_verdigris",
+      "NSEW_void_fin_mauve",
+      "NSEW_void_fin_mist",
+      "NSEW_void_fin_sage",
+      "NSEW_void_graphite",
+      "NSEW_void_pewter",
+      "NSEW_void_slate",
+      "NSEW_void_stone_light",
+      "NSEW_void_stone_mid",
+      "NSEW_walnut_dark",
+      "NSEW_walnut_warm",
+      "NSEW_wet_concrete_blue",
+      "NSEW_wet_teal",
+      "NSEW_zinc_wet"
+    ],
+    "emissive_materials_used": [
+      "NSEW_emit_bar_amber",
+      "NSEW_emit_bar_neon",
+      "NSEW_emit_coast_lantern",
+      "NSEW_emit_court_lamp",
+      "NSEW_emit_forest_mist",
+      "NSEW_emit_gas_cool",
+      "NSEW_emit_harbor_green",
+      "NSEW_emit_harbor_red",
+      "NSEW_emit_icu_mint",
+      "NSEW_emit_icu_trace",
+      "NSEW_emit_prism_amber",
+      "NSEW_emit_prism_aqua",
+      "NSEW_emit_prism_rose",
+      "NSEW_emit_prism_violet",
+      "NSEW_emit_ride_amber",
+      "NSEW_emit_ride_cyanish",
+      "NSEW_emit_ride_sunrise",
+      "NSEW_emit_void_hairline",
+      "NSEW_emit_void_lavender"
+    ],
+    "max_emission_strength": 0.22,
+    "min_triangles_single_prop": 112,
+    "max_triangles_single_prop": 596,
+    "mean_triangles_single_prop": 342.73,
+    "all_flat_shaded": true,
+    "all_pivots_valid": true,
+    "all_object_rotations_identity": true,
+    "textures_used": 0
+  },
+  "unreal_imported": false,
+  "write_mode": "bpy.data.libraries.write of the isolated LDD_ElevenWorldsNSEW scene",
+  "blend_bytes": 390729
+}

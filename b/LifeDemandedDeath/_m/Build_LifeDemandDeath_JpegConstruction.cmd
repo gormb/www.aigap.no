@@ -3,7 +3,10 @@
 @REM Each LVL/PS scene is loaded once in headless Chrome after the Wasm build and saved as a small JPEG.
 @REM Only missing posters are produced: an existing i\x<id>.jpg is never overwritten – delete one to rebuild it.
 @REM Standalone last step for now: NOT called by Build_LifeDemandDeath.cmd yet.
-@REM Usage: Build_LifeDemandDeath_JpegConstruction.cmd [x<id> ...]   (no arguments = all x<id> rows)
+@REM Usage: Build_LifeDemandDeath_JpegConstruction.cmd all | --overwrite | x<id> ...
+@REM   all          build every missing poster (existing files kept)
+@REM   --overwrite  rebuild ALL posters, overwriting existing ones (-f alias)
+@REM   x<id> ...    build only the listed missing posters; no arguments prints usage
 setlocal
 node "%~dp0jpeg_construction.mjs" %*
 exit /b %ERRORLEVEL%

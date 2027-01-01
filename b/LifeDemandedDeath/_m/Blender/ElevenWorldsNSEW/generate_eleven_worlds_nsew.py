@@ -265,6 +265,15 @@ class PropBuilder(Builder):
         g = bmesh.ops.create_cube(self.bm, size=1.0, matrix=m)
         self._tag(g["verts"], self._idx(mat))
 
+    def finish(self, name, collection, meta, center_xy=True):
+        """Drop declared-but-unused palette entries to keep FBX material slots lean."""
+        used = sorted({f.material_index for f in self.bm.faces})
+        remap = {old: new for new, old in enumerate(used)}
+        for f in self.bm.faces:
+            f.material_index = remap[f.material_index]
+        self.materials = [self.materials[i] for i in used]
+        return super().finish(name, collection, meta, center_xy=center_xy)
+
     def slab(self, points_xy, thickness, mat=0, loc=(0, 0, 0), rot=(0, 0, 0)):
         """Thick plan polygon: extrudes points in local XY symmetrically along Z."""
         m = self._transform(loc, rot)
@@ -994,9 +1003,6 @@ def build_gym_n(item, col):
     b.cube((0.575, 0.120, 0.062), (0, 0.072, 0.128), mat="iron")
     for side in (-1.0, 1.0):
         b.cube((0.075, 0.100, 1.425), (side * 0.255, 0.075, 0.8425), mat="steel")
-        # Dark bolt heads on the foot of each upright.
-        b.cyl(0.021, 0.025, (side * 0.255, 0.018, 0.155), segments=6, rot=(PI / 2, 0, 0), mat="iron")
-        b.cyl(0.021, 0.025, (side * 0.255, 0.018, 0.258), segments=6, rot=(PI / 2, 0, 0), mat="iron")
     b.cube((0.620, 0.110, 0.088), (0, 0.075, 1.574), mat="iron")
     b.cube((0.565, 0.022, 0.030), (0, 0.016, 1.576), mat="gym_teal_dark")
     # Five bumper plates stacked like a totem, tangent crown to toe, faces forward.
@@ -1133,12 +1139,11 @@ def build_icu_n(item, col):
     b.cube((0.565, 0.036, 0.332), (0, -0.073, 1.470), mat="medical_deep")
     b.cube((0.520, 0.022, 0.282), (0, -0.095, 1.470), mat="monitor_glass")
     # One small low-glow mint ECG trace on the glass.
-    trace = [(-0.214, 1.468), (-0.146, 1.468), (-0.110, 1.493), (-0.066, 1.409), (-0.012, 1.550), (0.036, 1.446), (0.091, 1.477), (0.147, 1.463), (0.214, 1.468)]
+    trace = [(-0.214, 1.468), (-0.146, 1.468), (-0.066, 1.409), (-0.012, 1.550), (0.040, 1.446), (0.110, 1.468), (0.214, 1.468)]
     for (x1, z1), (x2, z2) in zip(trace[:-1], trace[1:]):
         b.limb((x1, -0.109, z1), (x2, -0.109, z2), 0.0072, 0.0072, segments=4, mat="emit_icu_trace")
-    # Three tiny neutral control dots along the lower bezel.
-    for x in (-0.052, 0.0, 0.052):
-        b.ico(1, (0.012, 0.010, 0.012), (x, -0.093, 1.325), mat="medical_mint")
+    # One tiny neutral status dot on the lower bezel.
+    b.ico(1, (0.014, 0.011, 0.014), (-0.214, -0.093, 1.325), mat="medical_mint")
     return finish_prop(b, item, col)
 
 
@@ -1232,9 +1237,9 @@ def build_marina_n(item, col):
     # Painted marine daymark bands follow the piling taper.
     b.cyl(0.108, 0.105, (0, 0, 1.035), segments=8, mat="harbor_green")
     b.cyl(0.105, 0.112, (0, 0, 1.300), segments=8, mat="offwhite")
-    # Three low-poly rope coils around the waist, with a short loose end.
-    for z, yaw in ((0.495, 0.0), (0.562, 2.5), (0.629, -1.5)):
-        b.torus(0.134, 0.028, (0, 0, z), (0, 0, rad(yaw)), major=8, minor=3, mat="rope_tan")
+    # Two chunky low-poly rope coils around the waist, with a short loose end.
+    for z, yaw in ((0.512, 0.0), (0.596, 2.0)):
+        b.torus(0.134, 0.031, (0, 0, z), (0, 0, rad(yaw)), major=8, minor=3, mat="rope_tan")
     b.limb((0.145, -0.038, 0.505), (0.168, -0.060, 0.315), 0.022, 0.017, segments=6, mat="rope_tan")
     b.ico(1, (0.037, 0.032, 0.032), (0.129, -0.082, 0.496), mat="rope_tan")
     # Brass crossarm carrying one tiny red and one tiny green fairway lens.
@@ -1297,7 +1302,7 @@ def build_marina_e(item, col):
     b.torus(0.205, 0.048, (0, -0.252, 0.394), (PI / 2, 0, 0), major=12, minor=4, mat="bronze")
     for side in (-1.0, 1.0):
         b.cube((0.058, 0.082, 0.074), (side * 0.146, -0.244, 0.250), (rad(-5), 0, 0), mat="marine_iron")
-        b.cyl(0.020, 0.022, (side * 0.146, -0.295, 0.250), segments=6, rot=(PI / 2, 0, 0), mat="brass_aged" if False else "rust")
+        b.cyl(0.020, 0.022, (side * 0.146, -0.295, 0.250), segments=6, rot=(PI / 2, 0, 0), mat="rust")
     # Short tan rope tail tied through the lower-right quadrant, draped on the stone.
     A, B, C, D = (0.176, -0.276, 0.292), (0.228, -0.296, 0.213), (0.208, -0.195, 0.225), (0.265, -0.118, 0.231)
     b.limb(A, B, 0.027, 0.024, segments=6, mat="rope_tan")

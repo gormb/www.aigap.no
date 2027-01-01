@@ -7,8 +7,11 @@
 // index_inframe.html shows /i/x<id>.jpg as a poster while it boots when the reader passes
 // ?img=/i/x<id>.jpg (music.js Experience() does).
 //
-// Run through Build_LifeDemandDeath_JpegConstruction.cmd. Optional arguments: ids to build
-// (e.g. "xod xbt"); no arguments builds all x<id> rows. Environment:
+// Run through Build_LifeDemandDeath_JpegConstruction.cmd. Arguments:
+//   all              build every missing x<id>.jpg (existing files are kept)
+//   --overwrite      rebuild ALL x<id>.jpg, overwriting existing ones (alias -f)
+//   x<id> [...]      build only those missing ids, e.g. "xod xbt"
+//   (no arguments)   print usage. Environment:
 //   LDD_POSTER_WIDTH, LDD_POSTER_HEIGHT, LDD_POSTER_BLUR, LDD_POSTER_QUALITY, LDD_POSTER_SETTLE,
 //   LDD_POSTER_TIMEOUT, LDD_CHROME, LDD_CHROME_FLAGS
 
@@ -35,6 +38,28 @@ const TIMEOUT_MS = Number(process.env.LDD_POSTER_TIMEOUT || 180000);
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const log = (...a) => console.log('[jpeg]', ...a);
 
+const USAGE = `Usage: Build_LifeDemandDeath_JpegConstruction.cmd [all | --overwrite | x<id> ...]
+
+  all              Build every missing poster i/x<id>.jpg (existing files are skipped).
+  --overwrite, -f  Rebuild ALL posters, overwriting existing i/x<id>.jpg (with x<id> args: overwrite those).
+  x<id> [...]      Build only the listed missing posters, e.g. xod xbt.
+  -h, --help       Show this help.
+
+No arguments prints this help. Delete an i/x<id>.jpg to have just that one rebuilt.`;
+const args = process.argv.slice(2).map(s => s.trim()).filter(Boolean);
+if (!args.length) { console.log(USAGE); process.exit(0); }
+let overwrite = false;
+const only = [];
+for (const a of args) {
+  const l = a.toLowerCase();
+  if (l === '-h' || l === '--help' || l === 'help') { console.log(USAGE); process.exit(0); }
+  else if (l === '--overwrite' || l === '-f' || l === 'overwrite') overwrite = true;
+  else if (l === 'all') { /* all ids */ }
+  else if (a.startsWith('-')) { console.error(`Unknown option: ${a}\n\n${USAGE}`); process.exit(2); }
+  else only.push(a);
+}
+const onlySet = only.length ? new Set(only.map(s => s.toLowerCase())) : null;
+
 // ---------------------------------------------------------------- redir list
 const dbjs = await fsp.readFile(path.join(ROOT, 'db.js'), 'utf8');
 const sbUrl = (dbjs.match(/SUPABASE\s*=\s*\{[^}]*\burl\s*:\s*["']([^"']+)["']/) || [])[1];
@@ -45,9 +70,6 @@ const rr = await fetch(`${sbUrl}/rest/v1/redir?select=id,url&id=like.x*`, {
 });
 if (!rr.ok) throw new Error(`redir fetch failed: HTTP ${rr.status} ${await rr.text()}`);
 const rows = await rr.json();
-
-const only = process.argv.slice(2).map(s => s.trim()).filter(s => s && !s.startsWith('-'));
-const onlySet = only.length ? new Set(only.map(s => s.toLowerCase())) : null;
 
 const targets = new Map(); // id -> {id,url}
 for (const r of rows) {
@@ -110,11 +132,11 @@ fs.mkdirSync(OUT, { recursive: true });
 const havePoster = id => { try { return fs.statSync(path.join(OUT, id + '.jpg')).size > 0; } catch { return false; } };
 let skippedExisting = 0;
 for (const [key, g] of groups) {
-  const missing = g.items.filter(id => !havePoster(id));
+  const missing = overwrite ? g.items.slice() : g.items.filter(id => !havePoster(id));
   skippedExisting += g.items.length - missing.length;
   if (!missing.length) groups.delete(key); else g.write = missing;
 }
-log(`${targets.size} x-ids, ${groups.size} scene(s) to render, ${skippedExisting} already present (skipped), output ${OUT} (${WIDTH}x${HEIGHT}, blur ${BLUR}px, q${QUALITY})`);
+log(`${targets.size} x-ids, ${groups.size} scene(s) to render, ${skippedExisting} already present (skipped${overwrite ? '' : '; use --overwrite to rebuild all'}), output ${OUT} (${WIDTH}x${HEIGHT}, blur ${BLUR}px, q${QUALITY})`);
 if (!groups.size) {
   log('nothing missing – done');
   await new Promise(r => server.close(r));
