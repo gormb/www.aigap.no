@@ -1,0 +1,61 @@
+site: removing LifeDemandDeath\
+site: removing Engine\
+site: removing index.html
+site: removing index.html.br
+site: removing index2.html
+site: removing index2.html.br
+site: removing sw.js
+site: removing sw.js.br
+site: removing NOTICES.txt
+site: removing UECommandLine.txt
+site: removing _headers
+site: removing wasm-gzshim.js
+site: removing wasm-compat.js
+site: removing wasm-debug.js
+site: removing wasm-gate.js
+site: removing wasm-harness.js
+site: removing wasm-loader.js
+site: removing wasm-memory.js
+site: removing wasm-play.js
+site: removing wasm-prewarm.js
+site: removing wasm-profile.js
+site: removing wasm-strings.js
+site: removing wasm-compat.js.br
+site: removing wasm-debug.js.br
+site: removing wasm-gate.js.br
+site: removing wasm-harness.js.br
+site: removing wasm-loader.js.br
+site: removing wasm-memory.js.br
+site: removing wasm-play.js.br
+site: removing wasm-prewarm.js.br
+site: removing wasm-profile.js.br
+site: removing wasm-strings.js.br
+site: removing wasm-cache.json
+site: removing wasm-manifest.json
+site: removing wasm-texture-sets.json
+site: removing wasm-tiers.json
+site: removing wasm-manifest.json.br
+site: removing wasm-texture-sets.json.br
+site: done
+Build: [1/5] BC Shipping build + cook + stage + package into "C:\doc\www.aigap.no\b\LifeDemandedDeath\Wasm"
+Running AutomationTool...
+Using bundled DotNet SDK version: 10.0 win-x64
+Starting AutomationTool...
+Parsing command line: BuildCookRun -project=C:\doc\LifeDemandDeath\LifeDemandDeath.uproject -noP4 -platform=Wasm -clientconfig=Shipping -serverconfig=Shipping -build -cook -cookall -stage -pak -iostore -package -nodebuginfo -stagingdirectory=C:\doc\www.aigap.no\b\LifeDemandedDeath -NoCleanStage -nocompileeditor -unattended -utf8output
+Initializing script modules...
+Total script module initialization time: 48.16 s.
+Using d:\p\Microsoft SQL Server Management Studio 22\Release\MSBuild\Current\Bin\MSBuild.exe
+Executing commands...
+Setting up ProjectParams for C:\doc\LifeDemandDeath\LifeDemandDeath.uproject
+********** BUILD COMMAND STARTED **********
+Running: C:\UE_5.9\Engine\Binaries\ThirdParty\DotNet\10.0\win-x64\dotnet.exe "C:\UE_5.9\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" LifeDemandDeath Wasm Shipping -Project=C:\doc\LifeDemandDeath\LifeDemandDeath.uproject  -remoteini="C:\doc\LifeDemandDeath"  -skipdeploy  -log="C:\Users\gbr\AppData\Roaming\Unreal Engine\AutomationTool\Logs\C+UE_5.9\UBA-LifeDemandDeath-Wasm-Shipping.txt"
+Log file: C:\Users\gbr\AppData\Roaming\Unreal Engine\AutomationTool\Logs\C+UE_5.9\UBA-LifeDemandDeath-Wasm-Shipping.txt
+A conflicting instance of Global\UnrealBuildTool_Mutex_50cf4a1168e5d68c95fcd9abe3d475b8de189308 is already running.
+
+Result: Failed (ConflictingInstance)
+Trace written to file C:\Users\gbr\AppData\Local\UnrealBuildTool\Trace.uba with size 10.3kb
+Took 110.24s to run dotnet.exe, ExitCode=10
+UnrealBuildTool failed. See log for more details. (C:\Users\gbr\AppData\Roaming\Unreal Engine\AutomationTool\Logs\C+UE_5.9\UBA-LifeDemandDeath-Wasm-Shipping.txt)
+AutomationTool executed for 0h 2m 52s
+AutomationTool exiting with ExitCode=10 (Error_SDKNotFound)
+BUILD FAILED

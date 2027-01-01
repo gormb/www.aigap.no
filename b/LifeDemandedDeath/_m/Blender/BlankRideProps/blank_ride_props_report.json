@@ -1,0 +1,92 @@
+{
+  "blender": "5.3.1",
+  "scene": "LDD_BlankAndRideProps",
+  "blend": "C:\\doc\\www.aigap.no\\b\\LifeDemandedDeath\\_m\\Blender\\BlankRideProps\\blank_ride_props.blend",
+  "props": [
+    {
+      "index": 0,
+      "asset": "SM_NowhereSignpost",
+      "level": "LVL_blank",
+      "description": "Leaning weathered signpost with three blank pastel arrows pointing different ways, growing from a mossy islet",
+      "status": "unplaced",
+      "vertices": 178,
+      "edges": 303,
+      "polygons": 151,
+      "triangles": 304,
+      "materials": [
+        "NW_SignpostWeatheredOak",
+        "NW_SignpostMossSlate",
+        "NW_SignpostLichen",
+        "NW_ArrowCoral",
+        "NW_ArrowSage",
+        "NW_ArrowMarigold",
+        "NW_SignpostBolts"
+      ],
+      "bounds_min_m": [
+        -0.4764,
+        -0.1888,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.5142,
+        0.1888,
+        1.7282
+      ],
+      "size_m": [
+        0.9906,
+        0.3776,
+        1.7282
+      ],
+      "display_location_m": [
+        -0.78,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 1,
+      "asset": "SM_RiderHelmet",
+      "level": "LVL_ride",
+      "description": "Faceted racing-green cafe-racer helmet with ivory crown stripe, smoked bubble visor and brass pivot bosses",
+      "status": "unplaced",
+      "vertices": 340,
+      "edges": 658,
+      "polygons": 336,
+      "triangles": 644,
+      "materials": [
+        "NW_HelmetRacingGreen",
+        "NW_HelmetIvoryStripe",
+        "NW_HelmetDeepChin",
+        "NW_HelmetSmokedVisor",
+        "NW_HelmetBrassPivots",
+        "NW_HelmetVentRubber"
+      ],
+      "bounds_min_m": [
+        -0.162,
+        -0.2026,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.162,
+        0.2026,
+        0.3571
+      ],
+      "size_m": [
+        0.324,
+        0.4051,
+        0.3571
+      ],
+      "display_location_m": [
+        0.72,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "total_triangles": 948,
+  "total_vertices": 518,
+  "fbx_exported": false,
+  "unreal_imported": false,
+  "write_mode": "bpy.data.libraries.write of the isolated LDD_BlankAndRideProps scene",
+  "blend_bytes": 501488
+}

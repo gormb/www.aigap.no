@@ -179,13 +179,18 @@ class Builder:
                 f.material_index = mat
                 f.smooth = False
 
-    def finish(self, name, collection, meta):
+    def finish(self, name, collection, meta, center_xy=True):
         bm = self.bm
         bmesh.ops.recalc_face_normals(bm, faces=list(bm.faces))
         xs = [v.co.x for v in bm.verts]
         ys = [v.co.y for v in bm.verts]
         zs = [v.co.z for v in bm.verts]
-        cx, cy, minz = (min(xs) + max(xs)) / 2.0, (min(ys) + max(ys)) / 2.0, min(zs)
+        minz = min(zs)
+        if center_xy:
+            cx, cy = (min(xs) + max(xs)) / 2.0, (min(ys) + max(ys)) / 2.0
+        else:
+            # Asymmetric props keep their authored footprint origin (e.g. a post base).
+            cx, cy = 0.0, 0.0
         for v in bm.verts:
             v.co.x -= cx
             v.co.y -= cy

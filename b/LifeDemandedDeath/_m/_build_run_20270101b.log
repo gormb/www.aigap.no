@@ -1,0 +1,1001 @@
+site: done
+Build: [1/5] BC Shipping build + cook + stage + package into "C:\doc\www.aigap.no\b\LifeDemandedDeath\Wasm"
+Running AutomationTool...
+Using bundled DotNet SDK version: 10.0 win-x64
+Starting AutomationTool...
+Parsing command line: BuildCookRun -project=C:\doc\LifeDemandDeath\LifeDemandDeath.uproject -noP4 -platform=Wasm -clientconfig=Shipping -serverconfig=Shipping -build -cook -cookall -stage -pak -iostore -package -nodebuginfo -stagingdirectory=C:\doc\www.aigap.no\b\LifeDemandedDeath -NoCleanStage -nocompileeditor -unattended -utf8output
+Initializing script modules...
+Total script module initialization time: 1.41 s.
+Using d:\p\Microsoft SQL Server Management Studio 22\Release\MSBuild\Current\Bin\MSBuild.exe
+Executing commands...
+Setting up ProjectParams for C:\doc\LifeDemandDeath\LifeDemandDeath.uproject
+********** BUILD COMMAND STARTED **********
+Running: C:\UE_5.9\Engine\Binaries\ThirdParty\DotNet\10.0\win-x64\dotnet.exe "C:\UE_5.9\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" LifeDemandDeath Wasm Shipping -Project=C:\doc\LifeDemandDeath\LifeDemandDeath.uproject  -remoteini="C:\doc\LifeDemandDeath"  -skipdeploy  -log="C:\Users\gbr\AppData\Roaming\Unreal Engine\AutomationTool\Logs\C+UE_5.9\UBA-LifeDemandDeath-Wasm-Shipping.txt"
+Log file: C:\Users\gbr\AppData\Roaming\Unreal Engine\AutomationTool\Logs\C+UE_5.9\UBA-LifeDemandDeath-Wasm-Shipping.txt
+Deprecated setting found in "C:\Users\gbr\AppData\Roaming\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml":
+The setting "bAllowHybridExecutor" is deprecated. Support for this setting will be removed in a future version of Unreal Engine.
+Deprecated setting found in "C:\Users\gbr\AppData\Roaming\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml":
+The setting "bAllowHybridExecutor" is deprecated. Support for this setting will be removed in a future version of Unreal Engine.
+Executing up to 2 actions based on MaxProcessorCount override
+Using 'git status' to determine working set for adaptive non-unity build (C:\doc\LifeDemandDeath).
+UbaStorageServer - Previous run was not gracefully shutdown. Reparsing cas directory C:\ProgramData\Epic\UnrealBuildAccelerator\cas\ to check for added/missing/corrupt files (Saved 2027-01-01 03:22:44)
+UbaStorageServer - Validated storage (size 0b) in <1ms
+UbaServer - Listening on 0.0.0.0:1345
+Creating makefile for LifeDemandDeath (command line arguments changed)
+-target wasm64-unknown-emscripten -fignore-exceptions -mllvm -combiner-global-alias-analysis=false -mllvm -enable-emscripten-sjlj -mllvm -disable-lsr '--sysroot=C:\emsdk\upstream\emscripten\cache\sysroot' -D__EMSCRIPTEN_SHARED_MEMORY__=1 -Xclang '-iwithsysroot/include\fakesdl' -Xclang '-iwithsysroot/include\compat'
+Building LifeDemandDeath...
+===== Toolchain Information =====
+Using Clang compiler 24.0.0 (C:\emsdk\upstream\bin\clang++.exe)
+  clang version 24.0.0git (https:/github.com/llvm/llvm-project a06d9165905ce89b5ffef2bbb84c886d60a9b8bf) Target: x86_64-pc-windows-msvc Thread model: posix InstalledDir: C:\emsdk\upstream\bin
+Using Clang archiver (C:\emsdk\upstream\bin\llvm-ar.exe)
+  LLVM (http://llvm.org/):   LLVM version 24.0.0git   Optimized build.
+Using Emscripten 6.0.10 at C:\emsdk (linker C:\emsdk\upstream\emscripten\em++.exe)
+[Upgrade]
+[Upgrade] Using backward-compatible include order. The latest version of UE has changed the order of includes, which may require code changes. The current setting is:
+[Upgrade]     IncludeOrderVersion = EngineIncludeOrderVersion.Unreal5_6
+[Upgrade] Suppress this message by setting 'IncludeOrderVersion = EngineIncludeOrderVersion.Unreal5_9;' in LifeDemandDeath.Target.cs.
+[Upgrade] Alternatively you can set this to 'EngineIncludeOrderVersion.Latest' to always use the latest include order. This will potentially cause compile errors when integrating new versions of the engine.
+[Upgrade]
+[Adaptive Build] Excluded from LifeDemandDeath unity file: LddPlayerStart.cpp, supabase.cpp
+===== End Toolchain Information =====
+Using Unreal Build Accelerator local executor to run 2 action(s)
+  CPU 6 physical cores, 12 logical cores
+  Memory 23.42 GB physical, 24.8 GB/42.42 GB committed
+  UBA Storage capacity 40 GB
+[1/2] Link LifeDemandDeath-Wasm-Shipping.js [NoUba]
+em++: warning: -pthread + ALLOW_MEMORY_GROWTH may run non-wasm code slowly, consider -sGROWABLE_ARRAYBUFFERS=2 [-Wpthreads-mem-growth]
+unsigned_heap_offsets: 2 GB heap addressing on (lowered Memory64, maximum heap 4096 MB)
+[2/2] WriteMetadata LifeDemandDeath-Wasm-Shipping.target [NoUba]
+
+Total time in Unreal Build Accelerator local executor: 1616.46 seconds
+Output binary: C:\doc\LifeDemandDeath\Binaries\Wasm\LifeDemandDeath-Wasm-Shipping.js
+
+Result: Succeeded
+Trace written to file C:\Users\gbr\AppData\Local\UnrealBuildTool\Trace.uba with size 175.2kb
+Took 1,648.07s to run dotnet.exe, ExitCode=0
+No build products were made
+Build command time: 1648.09 s
+********** BUILD COMMAND COMPLETED **********
+********** COOK COMMAND STARTED **********
+Running UnrealEditor Cook for project C:\doc\LifeDemandDeath\LifeDemandDeath.uproject
+Commandlet log file is C:\UE_5.9\Engine\Programs\AutomationTool\Saved\Cook-2027.01.01-04.03.09.txt
+Running: C:\UE_5.9\Engine\Binaries\Win64\UnrealEditor-Cmd.exe "C:\doc\LifeDemandDeath\LifeDemandDeath.uproject" -run=Cook  -TargetPlatform=Wasm  -unversioned -fileopenlog -cookall -abslog="C:\UE_5.9\Engine\Programs\AutomationTool\Saved\Cook-2027.01.01-04.03.09.txt" -stdout -CrashForUAT -unattended -NoLogTimes
+LogInit: Display: Running engine for game: LifeDemandDeath
+LogCore: Display: Requested channels: 'cpu,gpu,frame,log,bookmark,screenshot,region'
+LogTrace: Display: Control listening on port 1985
+LogCsvProfiler: Display: Metadata set : platform="Windows"
+LogCsvProfiler: Display: Metadata set : config="Development"
+LogCsvProfiler: Display: Metadata set : buildversion="++UE5+Release-5.9-CL-61469031"
+LogCsvProfiler: Display: Metadata set : engineversion="5.9.0-61469031+++UE5+Release-5.9"
+LogCsvProfiler: Display: Metadata set : enginereleaseversion="5.9.0"
+LogCsvProfiler: Display: Metadata set : os="Windows 11 (26H2) [10.0.26300.10251] "
+LogCsvProfiler: Display: Metadata set : cpu="AuthenticAMD|AMD Ryzen 5 4600H with Radeon Graphics"
+LogCsvProfiler: Display: Metadata set : pgoenabled="0"
+LogCsvProfiler: Display: Metadata set : pgoprofilingenabled="0"
+LogCsvProfiler: Display: Metadata set : ltoenabled="0"
+LogCsvProfiler: Display: Metadata set : asan="0"
+LogCsvProfiler: Display: Metadata set : mergedmodules="0"
+LogCsvProfiler: Display: Metadata set : compacttset="0"
+LogCsvProfiler: Display: Metadata set : commandline="" C:\doc\LifeDemandDeath\LifeDemandDeath.uproject -run=Cook -TargetPlatform=Wasm -unversioned -fileopenlog -cookall -abslog=C:\UE_5.9\Engine\Programs\AutomationTool\Saved\Cook-2027.01.01-04.03.09.txt -stdout -CrashForUAT -unattended -NoLogTimes""
+LogCsvProfiler: Display: Metadata set : loginid="f0c233a440a0d077c7f0ad9f1048960d"
+LogCsvProfiler: Display: Metadata set : llm="0"
+LogCsvProfiler: Display: Metadata set : zenstreaming="0"
+LogCsvProfiler: Display: Metadata set : systemresolution.resx="1280"
+LogCsvProfiler: Display: Metadata set : systemresolution.resy="720"
+LogConfig: Display: Loading VulkanPC ini files took 0.09 seconds
+LogConfig: Display: Loading Mac ini files took 0.12 seconds
+LogConfig: Display: Loading Unix ini files took 0.13 seconds
+LogConfig: Display: Loading Windows ini files took 0.13 seconds
+LogConfig: Display: Loading Android ini files took 0.14 seconds
+LogConfig: Display: Loading Linux ini files took 0.15 seconds
+LogAudio: Display: Audio Device Manager not initializing due to all audio being disabled. If this is not intentional, please check command line arguments for "-nosound".
+LogConfig: Display: Loading IOS ini files took 0.16 seconds
+LogConfig: Display: Loading TVOS ini files took 0.17 seconds
+LogAssetRegistry: Display: FindShardedCacheFiles: 1 via .ref, 0 via migration fallback, 1 total
+LogAssetRegistry: Display: CleanupOrphanedCacheFiles (PreLoad): 1 .ref files found, 1 referenced binaries
+LogAssetRegistry: Display: CleanupOrphanedCacheFiles: 1 total binaries, 1 referenced (kept), 0 old-style pre-migration (kept), 0 orphans deleted, 0 orphans locked (kept)
+LogAssetRegistry: Display: LoadCacheFiles: loading 1 cache files, memory-mapping=enabled
+LogConfig: Display: Loading VisionOS ini files took 0.12 seconds
+LogConfig: Display: Loading Wasm ini files took 0.09 seconds
+Running UnrealBuildTool: dotnet "..\..\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" -Mode=ValidatePlatforms -OutputSDKs  -AllPlatforms  -project="C:/doc/LifeDemandDeath/LifeDemandDeath.uproject" -log="C:/doc/LifeDemandDeath/Saved/Logs/AutoSDKInfo.txt" -verbose -timestamps
+LogAssetRegistry: Display: Asset registry cache read as 107.0 MiB from ../../../../doc/LifeDemandDeath/Intermediate/CachedAssetRegistry/CachedAssetRegistry_0_883C02674A5CAE087A3BD7B947C743F1.bin (memory-mapped=yes)
+Log file: C:\doc\LifeDemandDeath\Saved\Logs\AutoSDKInfo.txt
+##PlatformValidate: Win64 VALID 10.0.26100.0
+##PlatformValidate: Mac INVALID 26.1.1
+##PlatformValidate: IOS INVALID 26.1.1
+##PlatformValidate: Android INVALID r27c
+##PlatformValidate: Linux INVALID v26_clang-20.1.8-rockylinux8
+##PlatformValidate: LinuxArm64 INVALID <UNKNOWN>
+##PlatformValidate: TVOS INVALID 26.1.1
+##PlatformValidate: VisionOS INVALID <UNKNOWN>
+##PlatformValidate: Wasm VALID 6.0.10
+Unable to find required SDK version 'MainVersion' for platform LinuxArm64. Check your SDK.json files
+Unable to find required SDK version 'MainVersion' for platform VisionOS. Check your SDK.json files
+Trace written to file C:\Users\gbr\AppData\Local\UnrealBuildTool\Trace.uba with size 1.1kb
+LogAnalytics: Display: Provider StudioTelemetry.Provider.Log is disabled for this application
+LogAnalytics: Display: Provider StudioTelemetry.Provider.CSV is disabled for this application
+LogAnalytics: Display: Provider StudioTelemetry.Provider.Horde is disabled for this application
+LogAnalytics: Display: Provider StudioTelemetry.Provider.Log is disabled for this application
+LogAnalytics: Display: Provider StudioTelemetry.Provider.CSV is disabled for this application
+LogAnalytics: Display: Provider StudioTelemetry.Provider.Horde is disabled for this application
+LogAsyncCompilation: Display: MemorySharingInfo: UsedMemory=414MiB, MaxMemoryAvailable=43437MiB
+RenderDocPlugin: Display: RenderDoc plugin will not be loaded. Use '-AttachRenderDoc' on the cmd line or enable 'renderdoc.AutoAttach' in the plugin settings.
+LogStreaming: Display: AsyncLoading2 - Created: Async Loading Thread: false, Async Post Load: false, Multithreaded: false
+LogHAL: Display: Platform has ~ 24 GB [25146634240 / 34359738368 / 24], which maps to Larger [LargestMinGB=32, LargerMinGB=12, DefaultMinGB=8, SmallerMinGB=6, SmallestMinGB=0)
+LogCsvProfiler: Display: Metadata set : extradevelopmentmemorymb="0"
+LogObj: Display: Attempting to load config data for Default__DownlinkBandwidthManagerConfig before the Class has been constructed/registered/linked (likely during module loading or early startup). This will result in the load silently failing and should be fixed.
+LogTextureFormatASTC: Display: ASTCEnc version 5.0.1 library loaded
+LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatASTC
+LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatDXT
+LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatETC2
+LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatIntelISPCTexComp
+LogTextureFormatOodle: Display: Oodle Texture TFO init; latest sdk version = 2.9.16
+LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.16.dll
+LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatOodle
+LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatUncompressed
+LogTargetPlatformManager: Display: Failed to SetupSDK for platform 'Android'
+LogTargetPlatformManager: Display: Failed to SetupSDK for platform 'IOS'
+LogTargetPlatformManager: Display: Failed to SetupSDK for platform 'Linux'
+LogTargetPlatformManager: Display: Failed to SetupSDK for platform 'Mac'
+LogTargetPlatformManager: Display: Failed to SetupSDK for platform 'TVOS'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Windows'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsEditor'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsServer'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsClient'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Wasm'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Wasm_ASTC'
+LogTargetPlatformManager: Display: Building Assets For Wasm
+LogAudioDebug: Display: Lib vorbis DLL was dynamically loaded.
+LogObj: Display: Attempting to load config data for Default__SlateThemeManager before the Class has been constructed/registered/linked (likely during module loading or early startup). This will result in the load silently failing and should be fixed.
+LogCsvProfiler: Display: Metadata set : verbatimrhiname="Null"
+LogCsvProfiler: Display: Metadata set : rhiname="Null"
+LogCsvProfiler: Display: Metadata set : rhifeaturelevel="SM6"
+LogCsvProfiler: Display: Metadata set : shaderplatform="PCD3D_SM6"
+LogCsvProfiler: Display: Metadata set : gpu=""
+LogCsvProfiler: Display: Metadata set : gpudriver=""
+LogDerivedDataCache: Display: ../../../Engine/DerivedDataCache/Compressed.ddp: Opened pak cache for reading. (1743 MiB)
+LogZenServiceInstance: Display: Launching zen utility 'C:/UE_5.9/Engine/Binaries/Win64/zen.exe service status'.
+LogZenServiceInstance: Display: Writing plugin version info to 'C:/Users/gbr/AppData/Local/UnrealEngine/Common/Zen/Install/zen_plugin_versions.json'
+LogZenServiceInstance: Display: Read zen version cache file from 'C:/Users/gbr/AppData/Local/UnrealEngine/5.9/Saved/Zen/zen.version', version: '5.8.16-202606120834-windows-x64-release-bfcab991'
+LogZenServiceInstance: Display: Read zen version cache file from 'C:/Users/gbr/AppData/Local/UnrealEngine/Common/Zen/Install/zen.version', version: '5.8.16-202606120834-windows-x64-release-bfcab991'
+LogZenServiceInstance: Display: Installed service at 'C:/Users/gbr/AppData/Local/UnrealEngine/Common/Zen/Install/zenserver.exe' is up to date
+LogZenServiceInstance: Display: Launching executable 'C:/Users/gbr/AppData/Local/UnrealEngine/Common/Zen/Install/zenserver.exe', working dir 'C:/Users/gbr/AppData/Local/UnrealEngine/Common/Zen/Install', data dir 'C:/Users/gbr/AppData/Local/UnrealEngine/Common/Zen/Data', args '--port 8558 --data-dir C:\Users\gbr\AppData\Local\UnrealEngine\Common\Zen\Data --http asio --gc-cache-duration-seconds 1209600 --gc-interval-seconds 21600 --gc-low-diskspace-threshold 2147483648 --cache-bucket-limit-overwrites --quiet --restrict-content-types --allow-external-oidctoken-exe=false --plugins-config "C:/Users/gbr/AppData/Local/UnrealEngine/Common/Zen/Install/zen_plugins_v1.json" --security-config-path "C:/Users/gbr/AppData/Local/UnrealEngine/Common/Zen/Install/security-config.json" --owner-pid 9644  --child-id Zen_9644_Startup'
+LogZenServiceInstance: Display: Unreal Zen Storage Server HTTP service at http://[::1]:8558 status: OK!.
+LogDerivedDataCache: Display: ZenLocal: Using ZenServer HTTP service at [::1] with namespace ue.ddc. Status: OK!.
+LogUbaHorde: Display: UBA/Horde Configuration [Uba.Provider.Horde]: Not Enabled
+LogShaderCompilers: Display: No distributed shader compiler controller found
+LogShaderCompilers: Display: Using 9 local workers for shader compilation
+LogShaderCompilers: Display: Compiling shader autogen file: ../../../../doc/LifeDemandDeath/Intermediate/ShaderAutogen/PCD3D_SM6/AutogenShaderHeaders.ush
+LogShaderCompilers: Display: Autogen file is unchanged, skipping write.
+LogEditorDomain: Display: EditorDomain is Disabled
+LogAssetRegistry: Display: AssetDataGatherer spent 0.000s loading caches from ../../../../doc/LifeDemandDeath/Intermediate/CachedAssetRegistry.
+LogDeviceProfileManager: Display: Deviceprofile LinuxArm64Editor not found.
+LogDeviceProfileManager: Display: Deviceprofile LinuxArm64 not found.
+LogCsvProfiler: Display: Metadata set : deviceprofile="WindowsEditor"
+LogStreaming: Display: FlushAsyncLoading(1): 1 QueuedPackages, 0 AsyncPackages
+LogTextureEncodingSettings: Display: Texture Encode Speed: Final (cook).
+LogTextureEncodingSettings: Display: Oodle Texture Encode Speed settings: Fast: RDO Off Lambda=0, Effort=Normal Final: RDO Off Lambda=0, Effort=Normal
+LogTextureEncodingSettings: Display: Shared linear texture encoding: Disabled
+LogMeshReduction: Display: Using QuadricMeshReduction for automatic static mesh reduction
+LogMeshReduction: Display: Using SkeletalMeshReduction for automatic skeletal mesh reduction
+LogMeshReduction: Display: Using ProxyLODMeshReduction for automatic mesh merging
+LogMeshReduction: Display: No distributed automatic mesh merging module available
+LogVirtualization: Display: VirtualizationSystem name found in ini file: None
+LogVirtualization: Display: FNullVirtualizationSystem mounted, virtualization will be disabled
+LogWorldPartition: Display: FWorldPartitionClassDescRegistry::Initialize started...
+LogWorldPartition: Display: FWorldPartitionClassDescRegistry::Initialize took 3.545 ms
+LogLore: Display: Successfully initialized Lore SDK (0.12.1-nightly+2160_3929)
+LogMetaSound: Display: MetaSound Page Target Initialized to 'Default'
+LogAudio: Display: Registering Engine Module Parameter Interfaces...
+LogToolsetRegistry: Display: Registering Toolset SequencerAnimTools.SequencerAnimToolsEditorLibrary
+LogToolsetRegistry: Display: Registering Toolset PCGEditor.PCGEditorSubsystem
+LogToolsetRegistry: Display: Registering Toolset Engine.WorldPartitionBlueprintLibrary
+LogToolsetRegistry: Display: Registering Toolset UMGEditor.UMGDebuggerSubsystem
+LogToolsetRegistry: Display: Registering Toolset UMGEditor.WidgetBlueprintEditorSubsystem
+LogToolsetRegistry: Display: Registering Toolset UnrealEd.EditorActorSubsystem
+LogToolsetRegistry: Display: Registering Toolset SequencerScriptingEditor.SequencerToolsFunctionLibrary
+LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneConditionExtensions
+LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneEventTrackExtensions
+LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneFolderExtensions
+LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneTrackExtensions
+LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieScenePropertyTrackExtensions
+LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneBindingTagExtensions
+LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneSectionExtensions
+LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneSectionEasingExtensions
+LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneSequenceExtensions
+LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneBindingExtensions
+LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneFloatVectorTrackExtensions
+LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneDoubleVectorTrackExtensions
+LogToolsetRegistry: Display: Registering Toolset SequencerScripting.MovieSceneTimeWarpExtensions
+LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+LogToolsetRegistry: Display: Registering Toolset EaseCurveTool.EaseCurveToolSubsystem
+LogToolsetRegistry: Display: Registering Toolset FabToolset.FabToolset
+LogToolsetRegistry: Display: Registering Toolset Engine.ConsoleSubsystem
+LogToolsetRegistry: Display: Registering Toolset Engine.LogSubsystem
+LogToolsetRegistry: Display: Registering Toolset SkeletalMeshEditor.SkeletalMeshEditorSubsystem
+LogToolsetRegistry: Display: Registering Toolset SkeletalMeshModelingTools.SkeletalMeshConversionSubsystem
+LogToolsetRegistry: Display: Registering Toolset DataflowEditor.DataflowScriptingSubsystem
+LogToolsetRegistry: Display: Registering Toolset ToolsetRegistry.AgentSkillToolset
+LogToolsetRegistry: Display: Registering Toolset AIAssistantEditor.AIAssistantToolset
+LogCsvProfiler: Display: Metadata set : largeworldcoordinates="1"
+LogToolsetRegistry: Display: Registering Toolset SourceControl.SourceControlHelpers
+LogCsvProfiler: Display: Metadata set : raytracing="0"
+LogToolsetRegistry: Display: Registering Toolset SlateDebugger.SlateDebuggerSubsystem
+LogToolsetRegistry: Display: Registering Toolset LevelSequenceEditor.LevelSequenceEditorBlueprintLibrary
+LogToolsetRegistry: Display: Registering Toolset LevelSequenceEditor.LevelSequenceEditorSubsystem
+LogToolsetRegistry: Display: Registering Toolset SequenceValidator.SequenceValidatorSubsystem
+LogToolsetRegistry: Display: Registering Toolset TemplateSequenceEditor.TemplateSequenceEditorSubsystem
+LogToolsetRegistry: Display: Registering Toolset ControlRigEditor.ControlRigSequencerEditorLibrary
+LogToolsetRegistry: Display: Registering Toolset OptimusScripting.DeformerGraphScriptingSubsystem
+LogToolsetRegistry: Display: Registering Toolset IKRigEditor.IKRigToolset
+LogToolsetRegistry: Display: Registering Toolset IKRigEditor.IKRigSolverToolset
+LogToolsetRegistry: Display: Registering Toolset IKRigEditor.IKRetargeterToolset
+LogToolsetRegistry: Display: Registering Toolset IKRigEditor.IKRetargetOpToolset
+LogToolsetRegistry: Display: Registering Toolset IKRigEditor.IKRetargetEvaluationToolset
+LogCook: Display: CookProcessCount=1. CookMultiprocess is disabled and the cooker is running as a single process.
+LogCook: Display: CookSettings for Memory:
+	MemoryMaxUsedVirtual 0MiB
+	MemoryMaxUsedPhysical 0MiB
+	MemoryMinFreeVirtual 2048MiB
+	MemoryMinFreePhysical 2048MiB
+	MemoryTriggerGCAtPressureLevel None
+	SoftGCMemoryUseTrigger disabled
+	SoftGCTimeBudgetTrigger enabled (0.05 budget, 30s min period)
+LogCook: Display: SkipOnlyEditorOnly is enabled, unsolicited packages will not be cooked unless they are referenced from the cooked version of the instigator package.
+LogCook: Display: ---- Pre Content Initialisation: End ----
+LogCook: Display: ---- Post Content Initialisation: Start ----
+LogEditorDomain: Display: Cycle detected in parents of class /Script/RigVMDeveloper.RigVMUnitNode. Allow flags for editordomain and incremental cooking will be invalid.
+LogZenStore: Display: Establishing oplog 'LifeDemandDeath.51f6e307/EditorDomain'
+LogZenStore: Display: Zen project 'LifeDemandDeath.51f6e307' already exists
+LogZenStore: Display: Zen oplog 'LifeDemandDeath.51f6e307/EditorDomain' already exists
+LogCook: Display: Waiting for Asset Registry
+LogAssetRegistry: Display: OnInitialSearchCompleted: requesting cache save: 64 package(s) were parsed from disk since the last save (NumCachedAssetFiles=8870, NumUncachedAssetFiles=64, LastCacheSaveNumUncachedAssetFiles=0) -- the on-disk cache is stale and needs rewriting.
+LogAssetRegistry: Display: Asset registry cache written as 107.1 MiB to ../../../../doc/LifeDemandDeath/Intermediate/CachedAssetRegistry/CachedAssetRegistry_*.ref (1 shards for 8950 assets with 56482101 tag characters, heaviest shard 56482101)
+LogAssetRegistry: Display: CleanupOrphanedCacheFiles (PostWrite): 1 .ref files found, 1 referenced binaries
+LogAssetRegistry: Display:   CachedAssetRegistry_0_883C02674A5CAE087A3BD7B947C743F1.bin: deleted (orphaned, unreferenced by any .ref)
+LogAssetRegistry: Display: CleanupOrphanedCacheFiles: 2 total binaries, 1 referenced (kept), 0 old-style pre-migration (kept), 1 orphans deleted, 0 orphans locked (kept)
+LogAssetRegistry: Display: CleanupOrphanedCacheFiles (PostWrite): 1 .ref files found, 1 referenced binaries
+LogAssetRegistry: Display: CleanupOrphanedCacheFiles: 1 total binaries, 1 referenced (kept), 0 old-style pre-migration (kept), 0 orphans deleted, 0 orphans locked (kept)
+LogCook: Display: INCREMENTAL COOK DEPENDENCIES: Disabled. Incremental Cook Dependencies are disabled because the cooker is not using ZenStore, and we do not yet support storage of Incremental Cook dependency data with loose cooked packages. Falling back to legacy iterative cook mode.
+LogCook: Display: CalculateGlobalDependenciesHash(Wasm):
+LogCook: Display: 	FGuid CookIncrementalVersion = 2a76bc74-3fbc-4203-bddc-20ffa01de846
+LogCook: Display: 	[Editor]:CookSettings.ProjectCookIncrementalVersion = 00000000-0000-0000-0000-000000000000
+LogCook: Display: 	[Engine]:Core.System.CanStripEditorOnlyExportsAndImports = True
+LogCook: Display: 	[Engine]:Core.System.CanSkipEditorReferencedPackagesWhenCooking = False
+LogCook: Display: 	CanUseUnversionedPropertySerialization = True
+LogCook: Display: 	[Editor]:CookSettings.AutomaticOptionalInclusionAssetType = /Script/Niagara.NiagaraScript, /Script/Niagara.NiagaraEmitter, /Script/Niagara.NiagaraSystem, /Script/NiagaraEditor.NiagaraParameterDefinitions, /Script/Niagara.NiagaraEffectType, /Script/Niagara.NiagaraValidationRuleSet, /Script/OptimusCore.OptimusDeformer
+LogCook: Display: 	IsCookFlagSet(ECookInitializationFlags::Unversioned) = True
+LogCook: Display: 	FCoreRedirects::AppendHashOfGlobalRedirects = 244f525b3edaeafb3a31cd9a74446f266c955a243d527358e0e8ca4786e151e3
+LogCook: Display: 	GlobalDependenciesHash(Wasm) = daa612c5bbcfc1f638dc36d86b9ecf2b2eff3522eb560879491b31810440487b
+LogCook: Display: FULL COOK: Incremental Cook Dependencies are disabled, and -legacyiterative was not specified. Deleting previously cooked packages for platform Wasm and recooking all packages discovered in the current cook.
+LogCook: Display: Sandbox cleanup took 0.159 seconds for platforms Wasm
+LogCook: Display: Compiling global changed shaders for platform 'Wasm'
+LogShaderLibrary: Display:
+LogShaderLibrary: Display: Shader Library 'Global' (SF_WEBGPU_ES3_1-SP_WEBGPU_ES3_1) Stats:
+LogShaderLibrary: Display: =================
+LogShaderLibrary: Display: Assets: 1, Unique Shadermaps: 201 (20100.00%)
+LogShaderLibrary: Display: Total Shaders: 1771, Unique Shaders: 1766 (99.72%)
+LogShaderLibrary: Display: Total Shader Size: 4.79mb, Unique Shaders Size: 4.79mb (99.95%)
+LogShaderLibrary: Display: === Extended info:
+LogShaderLibrary: Display: Minimum number of shaders in shadermap: 1
+LogShaderLibrary: Display: Median number of shaders in shadermap: 2
+LogShaderLibrary: Display: Maximum number of shaders in shadermap: 205
+LogShaderLibrary: Display: Number of shadermaps referencing top 10 most shared shaders:
+LogShaderLibrary: Display:     2, 2, 2, 2, 2, 1, 1, 1, 1, 1
+LogShaderLibrary: Display: Unique shaders itemization (sorted by compressed size):
+LogShaderLibrary: Display: SF_Compute: 878 shaders (49.72%), compressed size: 3.00 MB (3.50 KB avg per shader), uncompressed size: 13.00 MB (15.16 KB avg per shader)
+LogShaderLibrary: Display: SF_Pixel: 808 shaders (45.75%), compressed size: 1.72 MB (2.18 KB avg per shader), uncompressed size: 4.46 MB (5.65 KB avg per shader)
+LogShaderLibrary: Display: SF_Vertex: 80 shaders (4.53%), compressed size: 0.07 MB (0.86 KB avg per shader), uncompressed size: 0.13 MB (1.71 KB avg per shader)
+LogShaderLibrary: Display: Textual dump saved to '../../../../doc/LifeDemandDeath/Saved/Shaders/SF_WEBGPU_ES3_1-SP_WEBGPU_ES3_1/ShaderDebug-Global-SF_WEBGPU_ES3_1-SP_WEBGPU_ES3_1/Dump.txt'
+LogShaderLibrary: Display: =================
+LogShaderLibrary: Display:
+LogShaderLibrary: Display: Shader Library 'Global' (SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED) Stats:
+LogShaderLibrary: Display: =================
+LogShaderLibrary: Display: Assets: 1, Unique Shadermaps: 202 (20200.00%)
+LogShaderLibrary: Display: Total Shaders: 1861, Unique Shaders: 1857 (99.79%)
+LogShaderLibrary: Display: Total Shader Size: 5.25mb, Unique Shaders Size: 5.25mb (99.96%)
+LogShaderLibrary: Display: === Extended info:
+LogShaderLibrary: Display: Minimum number of shaders in shadermap: 1
+LogShaderLibrary: Display: Median number of shaders in shadermap: 2
+LogShaderLibrary: Display: Maximum number of shaders in shadermap: 205
+LogShaderLibrary: Display: Number of shadermaps referencing top 10 most shared shaders:
+LogShaderLibrary: Display:     2, 2, 2, 2, 1, 1, 1, 1, 1, 1
+LogShaderLibrary: Display: Unique shaders itemization (sorted by compressed size):
+LogShaderLibrary: Display: SF_Compute: 878 shaders (47.28%), compressed size: 3.01 MB (3.51 KB avg per shader), uncompressed size: 13.01 MB (15.17 KB avg per shader)
+LogShaderLibrary: Display: SF_Pixel: 898 shaders (48.36%), compressed size: 2.17 MB (2.48 KB avg per shader), uncompressed size: 5.89 MB (6.72 KB avg per shader)
+LogShaderLibrary: Display: SF_Vertex: 81 shaders (4.36%), compressed size: 0.07 MB (0.86 KB avg per shader), uncompressed size: 0.14 MB (1.71 KB avg per shader)
+LogShaderLibrary: Display: Textual dump saved to '../../../../doc/LifeDemandDeath/Saved/Shaders/SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED/ShaderDebug-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED/Dump.txt'
+LogShaderLibrary: Display: =================
+LogCook: Display: Discovering localized assets for cultures: en
+LogCook: Display: Found 0 localized assets
+LogCook: Display: ---- Post Content Initialisation: End ----
+LogCook: Display: Cooked packages 0 Packages Remain 1181 Total 1181
+LogCook: Display: Cook Diagnostics: OpenFileHandles=240, VirtualMemory=1548MiB, VirtualMemoryAvailable=17953MiB
+LogCook: Display: Package /Game/LevelPrototyping/Interactable/Target/BP_WobbleTarget has a dependency on package /Game/DemoTemplate/_Core/MI_Intro_Colorway which does not exist.
+LogCook: Display: Garbage collection triggered (Soft). Triggered by conditions:
+  CookSettings.SoftGCTimeTrigger: Periodic triggering of SoftGC: No duration data.
+LogCookCommandlet: Display: GarbageCollection... (Periodic GC)
+LogCook: Display: Cooked packages 3 Packages Remain 935 Total 938
+LogWorldPartition: Display: [Cook] Gathering packages to cook from generators for owner object World /Game/_LifeDemandsDeath/Maps/LVL_ride.LVL_ride.
+LogWorldPartition: Display: WorldPartition initialize started...
+LogWorldPartition: Display: WorldPartition initialize took 7.874 ms
+LogWorldPartition: Display: GenerateStreaming for 'LVL_ride' started...
+LogWorldPartition: Display: GenerateStreaming for 'LVL_ride' took 12.004 ms
+LogWorldPartition: Display: [Cook] Gathered 0 packages to generate from 1 Generators.
+LogWorldPartition: Display: [Cook] Sending 0 packages to be generated.
+LogWorldPartition: Display: [Cook] Debug(GetGenerateList) : OwnerWorld=World /Game/_LifeDemandsDeath/Maps/LVL_ride.LVL_ride
+LogCook: Display: Splitting Package /Game/_LifeDemandsDeath/Maps/LVL_ride with splitter FWorldCookPackageSplitter acting on object World /Game/_LifeDemandsDeath/Maps/LVL_ride.LVL_ride.
+LogWorldPartition: Display: [Cook] Gathering packages to cook from generators for owner object World /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson.
+LogWorldPartition: Display: WorldPartition initialize started...
+LogWorldPartition: Display: WorldPartition initialize took 20.593 ms (total: 28.468 ms)
+LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' started...
+LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' took 27.201 ms (total: 39.206 ms)
+LogWorldPartition: Display: [Cook] Gathered 0 packages to generate from 1 Generators.
+LogWorldPartition: Display: [Cook] Sending 0 packages to be generated.
+LogWorldPartition: Display: [Cook] Debug(GetGenerateList) : OwnerWorld=World /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson
+LogCook: Display: Splitting Package /Game/FirstPerson/Lvl_FirstPerson with splitter FWorldCookPackageSplitter acting on object World /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson.
+LogWorldPartition: Display: [Cook][PopulateGeneratorPackage] Processing 0 packages
+LogWorldPartition: Display: [Cook][PopulateGeneratorPackage] Gathered 82 modified packages
+LogCook: Display: Cooked packages 34 Packages Remain 905 Total 939
+LogWorldPartition: Display: [Cook][PopulateGeneratorPackage] Processing 0 packages
+LogWorldPartition: Display: [Cook][PopulateGeneratorPackage] Gathered 174 modified packages
+LogStaticMesh: Display: Waiting for static meshes to be ready 0/2 (/Game/LevelPrototyping/Meshes/SM_QuarterCylinder) ...
+LogWorldPartition: Display: [Cook] Debug(TearDown): OwnerWorld=World /Game/_LifeDemandsDeath/Maps/LVL_ride.LVL_ride
+LogMaterial: Display: Missing cached shadermap for /Game/Fab/HOSPITAL_BED_LOW_POLY/theappxr_HospitalBed_NODRACO_standard/Materials/HospitalBed.HospitalBed in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: f12b28d4ef94cf8c5b7c9fe2fc8475ff5d10109d), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/Fab/judge_s_gavel/judges_gavel/Materials/wood.wood in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: ab076ed8944365a0cd3a2c5d1ccf25dc95f0553b), compiling.
+LogCook: Display: Cooked packages 49 Packages Remain 907 Total 956
+LogWorldPartition: Display: [Cook] Debug(TearDown): OwnerWorld=World /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson
+LogMaterial: Display: Missing cached shadermap for /Game/Fab/Old_Broken_Mirror/old_broken_mirror/Materials/DefaultMaterial.DefaultMaterial in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: 0689c5c53c83b30fb198d2a553d8493e60d0bc52), compiling.
+LogCook: Display: Cooked packages 82 Packages Remain 876 Total 958
+LogCook: Display: Cooked packages 98 Packages Remain 860 Total 958
+LogCook: Display: Cooked packages 100 Packages Remain 858 Total 958
+LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.12.dll
+LogCook: Display: Cooked packages 132 Packages Remain 826 Total 958
+LogMaterial: Display: Missing cached shadermap for /Game/Fab/Lighthouse/Window.Window in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: 0259a513ef714da71d032c48c8dc90ce7dda8058), compiling.
+LogCook: Display: Cooked packages 159 Packages Remain 799 Total 958
+LogStaticMesh: Display: Waiting for static meshes to be ready 4/12 (/Game/_LifeDemandsDeath/Props/Gavel/SM_GavelLopo) ...
+LogStaticMesh: Display: Waiting for static meshes to be ready 8/12 (/Game/_LifeDemandsDeath/Props/PineTree/SM_PineTreeLopo) ...
+LogStaticMesh: Display: Waiting for static meshes to be ready 9/12 (/ControlRig/Controls/ControlRig_Arrow2_1mm) ...
+LogStaticMesh: Display: Waiting for static meshes to be ready 11/12 (/ControlRig/Controls/ControlRig_Sphere_solid) ...
+LogMaterial: Display: Missing cached shadermap for /Game/Fab/HOSPITAL_BED_LOW_POLY/theappxr_HospitalBed_NODRACO_standard/Materials/HospitalBed.HospitalBed in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: f7f1011ba2e7b3f45b30bd31bf3c5716cf87b442), compiling.
+LogCook: Display: Cooked packages 212 Packages Remain 746 Total 958
+LogStaticMesh: Display: Waiting for static meshes to be ready 0/11 (/ControlRig/Controls/ControlRig_Wedge_solid) ...
+LogStaticMesh: Display: Waiting for static meshes to be ready 1/11 (/ControlRig/Controls/ControlRig_Wedge_3mm) ...
+LogStaticMesh: Display: Waiting for static meshes to be ready 4/11 (/ControlRig/Controls/ControlRig_Wedge_1mm) ...
+LogStaticMesh: Display: Waiting for static meshes to be ready 8/11 (/ControlRig/Controls/ControlRig_Star4_1mm) ...
+LogCook: Display: Cooked packages 273 Packages Remain 685 Total 958
+LogCook: Display: Cooked packages 327 Packages Remain 631 Total 958
+LogCook: Display: Cook Diagnostics: OpenFileHandles=1847, VirtualMemory=2263MiB, VirtualMemoryAvailable=15794MiB
+LogCook: Display: Garbage collection triggered (Soft). Triggered by conditions:
+  CookSettings.SoftGCTimeTrigger: Periodic triggering of SoftGC: SoftGCTimeFractionBudget == 0.050. TimeSinceLastGCSeconds == 30.016. CurrentTimeBudget == 1.580. ExpectedDuration == 0.089.
+LogCookCommandlet: Display: GarbageCollection... (Periodic GC)
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/Anchor/M_Anchor_material.M_Anchor_material in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: fc1f9510a2d022e0117c06aa933ad34833349558), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/BarStool/M_BarStool_material93.M_BarStool_material93 in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: bcbe388a7ad5ab52b7415ba9c81c08af6ca35ef7), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/FuelPump/M_FuelPump_mfuelpump.M_FuelPump_mfuelpump in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: 6abfe7f51b80b6c36c81b682220e967b4be7fa76), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/HospitalBed/M_HospitalBed_hospitalbed.M_HospitalBed_hospitalbed in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: af362aeae9a3d0cb2d6a25b6d01878874db9a7de), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/KettleBell/M_KettleBell_defaultmaterial.M_KettleBell_defaultmaterial in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: a96f7781f6e5f2baefcd4bc995c8f000f76aaeac), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/Lighthouse/M_Lighthouse_door.M_Lighthouse_door in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: 24fb9e80b3c9b7f0962c217310e48763907dd15d), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/Lighthouse/M_Lighthouse_outsidewindows.M_Lighthouse_outsidewindows in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: f01bbf9e10061b12a295aabaacc1552788fac8c6), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/Lighthouse/M_Lighthouse_red.M_Lighthouse_red in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: e702d987a7ca231bf25f25d57198b7ef4c7a0e20), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/Lighthouse/M_Lighthouse_slate.M_Lighthouse_slate in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: 3570f274a627ce4abb4694348ec3f07aed054576), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/Lighthouse/M_Lighthouse_white.M_Lighthouse_white in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: ea8cd2f04dc7060d763773874dfeabe1557fe136), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/Mirror/M_Mirror_defaultmaterial.M_Mirror_defaultmaterial in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: 4ad9f6f2f382250711ca85002da58ac11caf08d6), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/PineTree/M_PineTree_material001.M_PineTree_material001 in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: cbb8df924f88625fb23418d8ee662de944325834), compiling.
+LogCook: Display: Cooked packages 385 Packages Remain 573 Total 958
+LogCook: Display: Cooked packages 402 Packages Remain 556 Total 958
+LogCook: Display: Cooked packages 455 Packages Remain 503 Total 958
+LogTexture: Warning: Texture /InterchangeAssets/Utilities/New_LUT.New_LUT exceeds maximum size of surface or package: 1906 x 596 x 1 x PF_FloatRGBA = {9087808,12114448 bytes} exceeds limit {10485760,10485760 bytes} shrinking...
+LogTexture: Warning: Texture /InterchangeAssets/Utilities/New_LUT.New_LUT exceeds maximum size of surface or package: 1906 x 596 x 1 x PF_FloatRGBA = {9087808,12114448 bytes} exceeds limit {10485760,10485760 bytes} shrinking...
+LogTexture: Warning: Texture /InterchangeAssets/Utilities/New_LUT.New_LUT exceeds maximum size of surface or package: 1906 x 596 x 1 x PF_FloatRGBA = {9087808,12114448 bytes} exceeds limit {10485760,10485760 bytes} shrinking...
+LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.13.dll
+LogTexture: Warning: Texture /InterchangeAssets/Utilities/New_LUT.New_LUT exceeds maximum size of surface or package: 1906 x 596 x 1 x PF_FloatRGBA = {9087808,12114448 bytes} exceeds limit {10485760,10485760 bytes} shrinking...
+LogTexture: Warning: Texture /InterchangeAssets/Utilities/New_LUT.New_LUT exceeds maximum size of surface or package: 1906 x 596 x 1 x PF_FloatRGBA = {9087808,12114448 bytes} exceeds limit {10485760,10485760 bytes} shrinking...
+LogTexture: Warning: Texture /InterchangeAssets/Utilities/New_LUT.New_LUT exceeds maximum size of surface or package: 1906 x 596 x 1 x PF_FloatRGBA = {9087808,12114448 bytes} exceeds limit {10485760,10485760 bytes} shrinking...
+LogTexture: Warning: Texture /InterchangeAssets/Utilities/New_LUT.New_LUT exceeds maximum size of surface or package: 1906 x 596 x 1 x PF_FloatRGBA = {9087808,12114448 bytes} exceeds limit {10485760,10485760 bytes} shrinking...
+LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.5.dll
+LogMaterial: Display: Missing cached shadermap for /Game/Fab/judge_s_gavel/judges_gavel/Materials/wood.wood in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 6070165e629a6e56c41d0e934b0dfe04f01a30f7), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/Lighthouse/M_Lighthouse_lampglass.M_Lighthouse_lampglass in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: 227903da23a15a87dbf577cc0f236d6e92c8ff2a), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/Gavel/M_Gavel_silver.M_Gavel_silver in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: 2dfcf3884e5e5abfd85f948f6bd7cdc7f1036e08), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/Gavel/M_Gavel_wood.M_Gavel_wood in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: dd7499b0c6bc60ee413db8d0402fb6fa8d88dc6c), compiling.
+LogCook: Display: Cooked packages 507 Packages Remain 451 Total 958
+LogTexture: Display: Building texture TwoD: /Game/Fab/Stylized_Anchor_–_Tier_I/aeed18fbb1b6876f2f6283ae2e96563a/Textures/texture_pbr_20250901.texture_pbr_20250901 (TFO_AutoDXT, 4096x4096 x1x1x1) (Required Memory Estimate: 1120.999983 MB), EncodeSpeed: Final
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/Lighthouse/M_Lighthouse_window.M_Lighthouse_window in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: 144fc2c7993e68b91030218e0c1be6d5392ac226), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_AccentOrange.NW_AccentOrange in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: 16b3b52e2fe674f68f0394e236991712dc1b808b), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_AgedBronze.NW_AgedBronze in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: 653e8bfb3b72be935f545c383b76981174859e65), compiling.
+LogTexture: Display: Building texture TwoD: /Game/Fab/Stylized_Anchor_–_Tier_I/aeed18fbb1b6876f2f6283ae2e96563a/Textures/texture_pbr_20250901_normal.texture_pbr_20250901_normal (TFO_BC5, 4096x4096 x1x1x1) (Required Memory Estimate: 1152.999984 MB), EncodeSpeed: Final
+LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.14.dll
+LogTexture: Display: Building texture TwoD: /Game/Fab/Stylized_Anchor_–_Tier_I/aeed18fbb1b6876f2f6283ae2e96563a/Textures/texture_pbr_20250901_metallic-texture_pbr_20250901_roughness.texture_pbr_20250901_metallic-texture_pbr_20250901_roughness (TFO_AutoDXT, 4096x4096 x1x1x1) (Required Memory Estimate: 1120.999983 MB), EncodeSpeed: Final
+LogCook: Display: Cooked packages 593 Packages Remain 365 Total 958
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_Chrome.NW_Chrome in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: f10be1bdd37f45678bd347e4fc1b1083a4886de4), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_ClinicSteel.NW_ClinicSteel in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: a36d5f0792b59b9463ae9c137a97892fe6f19957), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_DarkBronze.NW_DarkBronze in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: 0e7890559d3f9f16e1003560a5f94ba558cc8179), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_DeepGlass.NW_DeepGlass in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: ac4373ef881c01d6683ad381db6ba362225fd112), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_FrostGlass.NW_FrostGlass in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: 090471249436b669f56a57b38a2cf21564bbbe9c), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_GlobeWarm.NW_GlobeWarm in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: b875d3a7e91ddabe21805d7ee879650a82b3050a), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_IceGlass.NW_IceGlass in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: f37dc42aa051dc8a4ed4781eb9dec5b8450daf2a), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_IVFluid.NW_IVFluid in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: 41f2c7ebbcf8788a85d57438d7d614942cc2a3bf), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_JetIron.NW_JetIron in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: e74265adcdfff24ac3cd418e9d2629363c05b551), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_LabelCream.NW_LabelCream in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: b51735f9586d3429522d4d45609191fc90ae65d1), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_PumpCream.NW_PumpCream in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: 17a4241f0fa7b2b29327451770bccc52c04a8679), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_PumpDisplay.NW_PumpDisplay in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: 402a86783ee4d379cd7c14349b74f602e121b23d), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_PumpRed.NW_PumpRed in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: d1f893b4f3771f3da38779bb5d4417cd0db088be), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_RubberCharcoal.NW_RubberCharcoal in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: c22e46079912434b2ec335cdce64c1793a8ca9dd), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_SkerryShadow.NW_SkerryShadow in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: 2f8c7d40a10e0dfb2e66a548caaa370c59604e34), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_SlateBase.NW_SlateBase in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: a057fee8e0d6d2ec7fce3f745905d4374047c1d6), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_SmokedAmberGlass.NW_SmokedAmberGlass in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: a3929747d4ce2ed726fc514ca3711caa9466618d), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_SunlitCrest.NW_SunlitCrest in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: c07d48e6dbcb44fc1e874835c8d04a0030f5c1f9), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_TidalTeal.NW_TidalTeal in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: 0880c004542b9c0b9e63c813f6470ae9b155a767), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_TungstenRim.NW_TungstenRim in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: 43c3a40ddcb0b73556ab55fa3764525e68870a13), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_AmberLiquid.NW_AmberLiquid in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: 8430cd88c3e01ab46b3ac8883bb379650713dd60), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_AnchorBrass.NW_AnchorBrass in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: 2f2bebfdee22e378792ea9832ebc3dfccc881a91), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_AntiqueGold.NW_AntiqueGold in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: 6be30a269c859654f4e190eba40a02e9c269dc6c), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_BarDarkMetal.NW_BarDarkMetal in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: b0aae9b5e5b0059261d143e2e41fe72f30fe4ad1), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_BirchBark.NW_BirchBark in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: a25f5579420195c378263a6735a822e679e7b1bb), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_BirchLeafDeep.NW_BirchLeafDeep in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: 366ac1b74cda01a1eca2a4d73607d08e29c7858a), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_BirchLeafLight.NW_BirchLeafLight in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: 5159e33f055c5e06ea98d346726c4fda67d22e17), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_BirchLeafMid.NW_BirchLeafMid in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: 4db1a8202b19f37a6663533359dfef11c7dccf97), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_BirchRoots.NW_BirchRoots in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: f0811c9c2320bedd2142c9c031b76c362fa7d6db), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_BleachedGranite.NW_BleachedGranite in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: da5c4c0afdbc407f07053ca5da446be3bf95018e), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_Brass.NW_Brass in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: 10bb7ab41094fc396bc9359c339599bca4c65037), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_CastIron.NW_CastIron in SP_WEBGPU_ES3_1, Default, ES3_1, Game (DDC key hash: 8be2e4199918648cb2a31292297b0dce149a44ce), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/Fab/Old_Broken_Mirror/old_broken_mirror/Materials/DefaultMaterial.DefaultMaterial in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: c5f02b7d06631bd356298d9a9a676323ab12e491), compiling.
+LogCook: Display: Cooked packages 629 Packages Remain 329 Total 958
+LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.11.dll
+LogCook: Display: Cooked packages 647 Packages Remain 311 Total 958
+LogCook: Display: Cooked packages 648 Packages Remain 310 Total 958
+LogCook: Display: Cooked packages 649 Packages Remain 309 Total 958
+LogCook: Display: Cook Diagnostics: OpenFileHandles=4406, VirtualMemory=2286MiB, VirtualMemoryAvailable=15720MiB
+LogCook: Display: Garbage collection triggered (Soft). Triggered by conditions:
+  CookSettings.SoftGCTimeTrigger: Periodic triggering of SoftGC: SoftGCTimeFractionBudget == 0.050. TimeSinceLastGCSeconds == 30.004. CurrentTimeBudget == 1.579. ExpectedDuration == 0.153.
+LogCookCommandlet: Display: GarbageCollection... (Periodic GC)
+LogCook: Display: Cooked packages 649 Packages Remain 309 Total 958
+LogTexture: Warning: Texture /Engine/EngineMaterials/DefaultCalibrationGrayscale.DefaultCalibrationGrayscale exceeds maximum size of surface or package: 1920 x 1080 x 1 x PF_B8G8R8A8 = {8294400,11058620 bytes} exceeds limit {10485760,10485760 bytes} shrinking...
+LogTexture: Warning: Texture /Engine/EngineMaterials/DefaultCalibrationGrayscale.DefaultCalibrationGrayscale exceeds maximum size of surface or package: 1920 x 1080 x 1 x PF_B8G8R8A8 = {8294400,11058620 bytes} exceeds limit {10485760,10485760 bytes} shrinking...
+LogCook: Display: Cooked packages 649 Packages Remain 309 Total 958
+LogTexture: Warning: Texture /Engine/EngineMaterials/DefaultCalibrationGrayscale.DefaultCalibrationGrayscale exceeds maximum size of surface or package: 1920 x 1080 x 1 x PF_B8G8R8A8 = {8294400,11058620 bytes} exceeds limit {10485760,10485760 bytes} shrinking...
+LogTexture: Warning: Texture /Engine/EngineMaterials/DefaultCalibrationGrayscale.DefaultCalibrationGrayscale exceeds maximum size of surface or package: 1920 x 1080 x 1 x PF_B8G8R8A8 = {8294400,11058620 bytes} exceeds limit {10485760,10485760 bytes} shrinking...
+LogTexture: Warning: Texture /Engine/EngineMaterials/DefaultCalibrationGrayscale.DefaultCalibrationGrayscale exceeds maximum size of surface or package: 1920 x 1080 x 1 x PF_B8G8R8A8 = {8294400,11058620 bytes} exceeds limit {10485760,10485760 bytes} shrinking...
+LogTexture: Warning: Texture /Engine/EngineMaterials/DefaultCalibrationGrayscale.DefaultCalibrationGrayscale exceeds maximum size of surface or package: 1920 x 1080 x 1 x PF_B8G8R8A8 = {8294400,11058620 bytes} exceeds limit {10485760,10485760 bytes} shrinking...
+LogCook: Display: Cooking /NNEDenoiser/NNEDIM_ColorAlbedoNormal_Default -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDIM_ColorAlbedoNormal_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNED_Oidn2-3_HighQuality -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNED_Oidn2-3_Fast_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNED_Oidn2-3_Fast -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNED_Oidn2-3_Balanced_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNED_Oidn2-3_Balanced -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDT_Oidn2-3_Balanced_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDT_Oidn2-3_Balanced -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDTOM_Output_Default -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDTOM_Output_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDTIM_ColorAlbedoNormal_Default -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDTIM_ColorAlbedoNormal_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDOM_Output_Default -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDOM_Output_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDIM_HighQuality_Default -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDIM_HighQuality_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Splitting Package /ToolsetRegistry/ToolsetManifestSeed with splitter FToolsetManifestCookPackageSplitter acting on object ToolsetManifestSeed /ToolsetRegistry/ToolsetManifestSeed.ToolsetManifestSeed.
+LogMovieScene: Warning: Folder (Actors) in Sequence (/Game/_LifeDemandsDeath/LS_J_Narrative.LS_J_Narrative:MovieScene_0) contained a reference to an Object Binding (5B5D89EE4E8685D2B7BEC390CE901B55) that no longer exists in the sequence, removing.
+LogCook: Display: Cooked packages 718 Packages Remain 242 Total 960
+LogCook: Display: Cooking /NNEDenoiser/NNE_oidn2-3-0_rt_hdr_calb_cnrm_large__dyn__fp16_opset11_ForwardAlpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNE_oidn2-3-0_rt_hdr_calb_cnrm_large__dyn__fp16_opset11_DenoiseAlpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNE_oidn2-3-0_rt_hdr_alb_nrm__dyn__fp16_opset11_ForwardAlpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNE_oidn2-3-0_rt_hdr_alb_nrm__dyn__fp16_opset11_DenoiseAlpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNE_oidn2-3-0_rt_hdr_alb_nrm_small__dyn__fp16_opset11_ForwardAlpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNE_oidn2-3-0_rt_hdr_alb_nrm_small__dyn__fp16_opset11_DenoiseAlpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNED_Oidn2-3_HighQuality_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultTexturePipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultMaterialPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultFBXOBJAssetsPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultGLTFPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultGLTFAssetsPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultMaterialXPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultAssetsPipeline -> Rejected PlatformSpecificNeverCook
+LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.15.dll
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultFBXOBJSceneAssetsPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultGLTFSceneAssetsPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultSceneLevelPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultSceneAssetsPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultAudioPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooked packages 907 Packages Remain 53 Total 960
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/Anchor/M_Anchor_material.M_Anchor_material in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 636939ed9115e9bb3a466270a9ede9948d44a792), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/PineTree/M_PineTree_material001.M_PineTree_material001 in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 112373977f82d9bc9f9059c486ae3e0bf6ea6643), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/Fab/Lighthouse/Window.Window in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 72a669ae9e33ad149dddddc54186a640dd7dbff7), compiling.
+LogCook: Display: Cooked packages 907 Packages Remain 53 Total 960
+LogCook: Display: Cooked packages 907 Packages Remain 53 Total 960
+LogCook: Display: Cook Diagnostics: OpenFileHandles=5434, VirtualMemory=2129MiB, VirtualMemoryAvailable=15918MiB
+LogCook: Display: Cooked packages 907 Packages Remain 53 Total 960
+LogCook: Display: Garbage collection triggered (Soft). Triggered by conditions:
+  CookSettings.SoftGCTimeTrigger: Periodic triggering of SoftGC: SoftGCTimeFractionBudget == 0.050. TimeSinceLastGCSeconds == 30.010. CurrentTimeBudget == 1.579. ExpectedDuration == 0.140.
+LogCookCommandlet: Display: GarbageCollection... (Periodic GC)
+LogCook: Display: Cooked packages 907 Packages Remain 53 Total 960
+LogCook: Display: Cooked packages 907 Packages Remain 53 Total 960
+LogCook: Display: Cooked packages 907 Packages Remain 53 Total 960
+LogCook: Display: Cooked packages 907 Packages Remain 53 Total 960
+LogCook: Display: Cooked packages 907 Packages Remain 53 Total 960
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_CastIron.NW_CastIron in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: aafff333f7af0e9ea5d0b9f321199c8d11f978f3), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/FuelPump/M_FuelPump_mfuelpump.M_FuelPump_mfuelpump in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 28ccedddceb46d2ae6848165a1aff6280372047f), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/KettleBell/M_KettleBell_defaultmaterial.M_KettleBell_defaultmaterial in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 24c2f38d6ce2f14dce3e637a2c4b9da383a50c49), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/Lighthouse/M_Lighthouse_outsidewindows.M_Lighthouse_outsidewindows in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 6f81ea0fef45e561abb6de9b8bf72db69dd7d97f), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/Lighthouse/M_Lighthouse_red.M_Lighthouse_red in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 35d2e01686dc31cf08363ad330866112c71f3d42), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/Lighthouse/M_Lighthouse_white.M_Lighthouse_white in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 23aca59302cdeb9220a02b1e9f821488fa7dab74), compiling.
+LogCook: Display: Cooked packages 908 Packages Remain 52 Total 960
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_BirchRoots.NW_BirchRoots in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: f7d284a60a8e646dc51bba8ede918b4337e65cda), compiling.
+LogCook: Display: Cook Diagnostics: OpenFileHandles=2181, VirtualMemory=2073MiB, VirtualMemoryAvailable=15944MiB
+LogCook: Display: Garbage collection triggered (Soft). Triggered by conditions:
+  CookSettings.SoftGCTimeTrigger: Periodic triggering of SoftGC: SoftGCTimeFractionBudget == 0.050. TimeSinceLastGCSeconds == 30.009. CurrentTimeBudget == 1.579. ExpectedDuration == 0.185.
+LogCookCommandlet: Display: GarbageCollection... (Periodic GC)
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/BarStool/M_BarStool_material93.M_BarStool_material93 in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 4e2addf6920f5c7c27a10bd1d9a28d56fcdeb42e), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_BirchLeafDeep.NW_BirchLeafDeep in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 76bda42fc1004547cf6444b8d7ca4928ce8275d5), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_BleachedGranite.NW_BleachedGranite in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 51747ad8faf0780491a3ade6bbb929d46a37f845), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_Brass.NW_Brass in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 4055f99e5578df58039c322186dbb181cd18234d), compiling.
+LogCook: Display: Cooked packages 909 Packages Remain 51 Total 960
+LogCook: Display: Cooked packages 909 Packages Remain 51 Total 960
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_BirchLeafLight.NW_BirchLeafLight in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 7911c10f59c04df251c37406523609e3fc8a8a97), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_BirchLeafMid.NW_BirchLeafMid in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 4f5ceff99b1f2112207549f88888bd16b6a7b1d9), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/HospitalBed/M_HospitalBed_hospitalbed.M_HospitalBed_hospitalbed in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: c2fdddeefa2f74e2cb2b1402dca701786e1b6ba0), compiling.
+LogCook: Display: Cooked packages 909 Packages Remain 51 Total 960
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_BirchBark.NW_BirchBark in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 2b629b1d4505228630587aaba5146d0e4c449b60), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/Lighthouse/M_Lighthouse_door.M_Lighthouse_door in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: d51d614b3372d10ddbf88f438a2f3a38141545e4), compiling.
+LogCook: Display: Cooked packages 909 Packages Remain 51 Total 960
+LogCook: Display: Cooked packages 909 Packages Remain 51 Total 960
+LogCook: Display: Cooked packages 909 Packages Remain 51 Total 960
+LogCook: Display: Cook Diagnostics: OpenFileHandles=2178, VirtualMemory=2062MiB, VirtualMemoryAvailable=16006MiB
+LogCook: Display: Garbage collection triggered (Soft). Triggered by conditions:
+  CookSettings.SoftGCTimeTrigger: Periodic triggering of SoftGC: SoftGCTimeFractionBudget == 0.050. TimeSinceLastGCSeconds == 30.003. CurrentTimeBudget == 1.579. ExpectedDuration == 0.160.
+LogCookCommandlet: Display: GarbageCollection... (Periodic GC)
+LogCook: Display: Cooked packages 909 Packages Remain 51 Total 960
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_AntiqueGold.NW_AntiqueGold in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 060a728e506d5474990c4b5241ccdb83d02e116e), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_BarDarkMetal.NW_BarDarkMetal in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: dc21feb66efec837fd14ed66659e54505a9fd5f7), compiling.
+LogCook: Display: Cooked packages 910 Packages Remain 50 Total 960
+LogCook: Display: Cooked packages 911 Packages Remain 49 Total 960
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_SmokedAmberGlass.NW_SmokedAmberGlass in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 5769ff3be8b3114ac9a23ff3b35c84ae88a901dd), compiling.
+LogCook: Display: Cooked packages 912 Packages Remain 48 Total 960
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_PumpRed.NW_PumpRed in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 1d7411e3771a6d28d609fe60f4acf9b11e22be0f), compiling.
+LogCook: Display: Cooked packages 917 Packages Remain 43 Total 960
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_RubberCharcoal.NW_RubberCharcoal in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 849ad2922d5675cbe2055ea88746fe1de7803cc4), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_SkerryShadow.NW_SkerryShadow in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 859e9c9bc8ba00e1929c670635a6848e59587668), compiling.
+LogCook: Display: Cooked packages 917 Packages Remain 43 Total 960
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_AnchorBrass.NW_AnchorBrass in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 8ba7ace5d1e2598b9425c12f1b886519ba9601c2), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/Lighthouse/M_Lighthouse_slate.M_Lighthouse_slate in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: a20bd18f3ed0f773a0c07ededf4aa8396f0bb303), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_SlateBase.NW_SlateBase in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: a9bd571aecb5a25e5c1606e846baccb292814d95), compiling.
+LogCook: Display: Cooked packages 921 Packages Remain 39 Total 960
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_AmberLiquid.NW_AmberLiquid in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: d149686ad69d3e6f766e7106437f8cafeeb61a17), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/Mirror/M_Mirror_defaultmaterial.M_Mirror_defaultmaterial in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 5a19c4dc49841bf3b1ffd2219b537ba81c98a22c), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_SunlitCrest.NW_SunlitCrest in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 02e9809871222f7018f74db1c8aa90af765fc5a8), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_TidalTeal.NW_TidalTeal in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 523716b30d7c46d4b9628ff75e0bc0c029f3676d), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_TungstenRim.NW_TungstenRim in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: c750639de107c9ddc9cadadaeafeb9b935107f96), compiling.
+LogCook: Display: Cooked packages 921 Packages Remain 39 Total 960
+LogCook: Display: Cooked packages 922 Packages Remain 38 Total 960
+LogShaderCompilers: Display: ================================================
+LogShaderCompilers: Display: === FShaderJobCache stats ===
+LogShaderCompilers: Display: Total job queries 612, among them cache hits 206 (33.66%), DDC hits 8 (1.31%), Duplicates 33 (5.39%)
+LogShaderCompilers: Display: Tracking 373 distinct input hashes that result in 207 distinct outputs (55.50%)
+LogShaderCompilers: Display: RAM used: 1.00 MiB of 1.20 GiB budget. Usage: 0.08%
+LogShaderCompilers: Display: === Shader Compilation stats ===
+LogShaderCompilers: Display: Shaders Compiled: 277
+LogShaderCompilers: Display: Jobs assigned 331, completed 277 (83.69%)
+LogShaderCompilers: Display: Average time worker was idle: 0.00 s
+LogShaderCompilers: Display: Time job spent in pending queue: average 37.77 s, longest 133.58 s
+LogShaderCompilers: Display: Job execution time: average 37.95 s, max 57.91 s
+LogShaderCompilers: Display: Job life time (pending + execution): average 67.69 s, max 140.82
+LogShaderCompilers: Display: Shader code size: total 2.961 MiB, numShaders 277, average 10.946 KiB, min 726 B, max 31.707 KiB
+LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 169.16 s
+LogShaderCompilers: Display: Jobs were issued in 65 batches (only local compilation was used), average 5.09 jobs/batch
+LogShaderCompilers: Display: Average processing rate: 1.64 jobs/sec
+LogShaderCompilers: Display: Total thread time: 1,403.519 s
+LogShaderCompilers: Display: Total thread preprocess time: 33.047 s
+LogShaderCompilers: Display: Percentage time preprocessing: 2.35%
+LogShaderCompilers: Display: Effective parallelization: 8.30 (times faster than compiling all shaders on one thread). Compare with number of workers: 8 - 1.037132
+LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+LogShaderCompilers: Display: TMobileBasePassPSFMobileDirectionalLightAndCSMPolicyLocalLights (compiled   45 times, average 7.73 sec, max 15.73 sec, min 6.53 sec)
+LogShaderCompilers: Display:                TMobileBasePassPSFNoLightMapPolicyLocalLights (compiled   47 times, average 7.26 sec, max 15.98 sec, min 2.65 sec)
+LogShaderCompilers: Display:         TMobileBasePassPSFMobileDirectionalLightAndCSMPolicy (compiled   39 times, average 5.51 sec, max 11.40 sec, min 4.37 sec)
+LogShaderCompilers: Display:                           TMobileBasePassPSFNoLightMapPolicy (compiled   62 times, average 4.66 sec, max 13.26 sec, min 2.27 sec)
+LogShaderCompilers: Display:         TMobileBasePassVSFMobileDirectionalLightAndCSMPolicy (compiled    1 times, average 4.60 sec, max 4.60 sec, min 4.60 sec)
+LogShaderCompilers: Display: Top 5 shader types by total compile time:
+LogShaderCompilers: Display: TMobileBasePassPSFMobileDirectionalLightAndCSMPolicyLocalLights - 24.78% of total time (compiled   45 times, average 7.73 sec, max 15.73 sec, min 6.53 sec)
+LogShaderCompilers: Display:                TMobileBasePassPSFNoLightMapPolicyLocalLights - 24.32% of total time (compiled   47 times, average 7.26 sec, max 15.98 sec, min 2.65 sec)
+LogShaderCompilers: Display:                           TMobileBasePassPSFNoLightMapPolicy - 20.59% of total time (compiled   62 times, average 4.66 sec, max 13.26 sec, min 2.27 sec)
+LogShaderCompilers: Display:         TMobileBasePassPSFMobileDirectionalLightAndCSMPolicy - 15.31% of total time (compiled   39 times, average 5.51 sec, max 11.40 sec, min 4.37 sec)
+LogShaderCompilers: Display:            TVelocityPS<EVelocityPassMode::Velocity_Standard> - 9.52% of total time (compiled   60 times, average 2.23 sec, max 3.43 sec, min 1.73 sec)
+LogShaderCompilers: Display: === Material stats ===
+LogShaderCompilers: Display: Materials Cooked:        243
+LogShaderCompilers: Display: Materials Translated:    90
+LogShaderCompilers: Display: Material Total Translate Time: 0.36 s
+LogShaderCompilers: Display: Material Translation Only: 0.10 s (27%)
+LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+LogShaderCompilers: Display: Material Cache Hits: 0 (0%)
+LogShaderCompilers: Display: ================================================
+LogCook: Display: Cook Diagnostics: OpenFileHandles=2192, VirtualMemory=2060MiB, VirtualMemoryAvailable=16069MiB
+LogCook: Display: Garbage collection triggered (Soft). Triggered by conditions:
+  CookSettings.SoftGCTimeTrigger: Periodic triggering of SoftGC: SoftGCTimeFractionBudget == 0.050. TimeSinceLastGCSeconds == 30.005. CurrentTimeBudget == 1.579. ExpectedDuration == 0.149.
+LogCookCommandlet: Display: GarbageCollection... (Periodic GC)
+LogCook: Display: Cooked packages 922 Packages Remain 38 Total 960
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/Gavel/M_Gavel_silver.M_Gavel_silver in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 28d571360cdcc499ec0d78eee3d8845cea3fa61b), compiling.
+LogCook: Display: Cooked packages 922 Packages Remain 38 Total 960
+LogCook: Display: Cooked packages 928 Packages Remain 32 Total 960
+LogCook: Display: Cooked packages 929 Packages Remain 31 Total 960
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_IceGlass.NW_IceGlass in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: f8794c860038bee857b4c8b727c72376d38862cc), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_PumpCream.NW_PumpCream in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: a470d91d353dd32cd6afb6fae52611db4816d842), compiling.
+LogCook: Display: Cooked packages 931 Packages Remain 29 Total 960
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/Gavel/M_Gavel_wood.M_Gavel_wood in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: a54f21303312c25f3e8d48bcf0dae4f3d33d5a09), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/Lighthouse/M_Lighthouse_lampglass.M_Lighthouse_lampglass in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 28a4f847b3278960ae6e08f267f6720f85634120), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/Lighthouse/M_Lighthouse_window.M_Lighthouse_window in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: ccbfd1fc818ca0a8f318055e71806824a9983352), compiling.
+LogCook: Display: Cooked packages 932 Packages Remain 28 Total 960
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_JetIron.NW_JetIron in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: b5e91aaf70242b08edd4dd61c839709563ada331), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_PumpDisplay.NW_PumpDisplay in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: eb56df5e93371a6b05d824be5e22416c3f82790f), compiling.
+LogCook: Display: Cooked packages 933 Packages Remain 27 Total 960
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_DarkBronze.NW_DarkBronze in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: d5182b9fa1f3681e8c234069a86e26a9bca13f73), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_AgedBronze.NW_AgedBronze in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 84da8a7634b1cc5ea5edd8d9b96783ff1ed6e847), compiling.
+LogCook: Display: Cooked packages 935 Packages Remain 25 Total 960
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_Chrome.NW_Chrome in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 879ef2b694bbe3f96d2aa221c9a64093f04c12d8), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_ClinicSteel.NW_ClinicSteel in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 738d7ddd50d16815a13b2edb33b624a437789c16), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_AccentOrange.NW_AccentOrange in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 6caea6b5658d8b8b0700360989fd9bf2503d8ede), compiling.
+LogCook: Display: Cooked packages 936 Packages Remain 24 Total 960
+LogCook: Display: Cooked packages 941 Packages Remain 19 Total 960
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_DeepGlass.NW_DeepGlass in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: b80a7f5ac2139fd440b4621c6f967e76027786f0), compiling.
+LogCook: Display: Cook Diagnostics: OpenFileHandles=2184, VirtualMemory=2051MiB, VirtualMemoryAvailable=16050MiB
+LogCook: Display: Cooked packages 942 Packages Remain 18 Total 960
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_GlobeWarm.NW_GlobeWarm in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 9d0731b8c5fed9cf5e1fc46c336bf05a48642af1), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_LabelCream.NW_LabelCream in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: bc9a722d5ffc9864ec42726470732f915ae02e23), compiling.
+LogCook: Display: Garbage collection triggered (Soft). Triggered by conditions:
+  CookSettings.SoftGCTimeTrigger: Periodic triggering of SoftGC: SoftGCTimeFractionBudget == 0.050. TimeSinceLastGCSeconds == 30.007. CurrentTimeBudget == 1.579. ExpectedDuration == 0.118.
+LogCookCommandlet: Display: GarbageCollection... (Periodic GC)
+LogCook: Display: Cooked packages 945 Packages Remain 15 Total 960
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_FrostGlass.NW_FrostGlass in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 7b5db970a5575176922d511814f976435d33a303), compiling.
+LogMaterial: Display: Missing cached shadermap for /Game/_LifeDemandsDeath/Props/NineWorlds/Materials/NW_IVFluid.NW_IVFluid in SP_WEBGPU_ES3_1_DEFERRED, Default, ES3_1, Game (DDC key hash: 0a1af658953a345d2d60491cfebc243a7ccfed84), compiling.
+LogCook: Display: Cooked packages 952 Packages Remain 8 Total 960
+LogCook: Display: Cooked packages 954 Packages Remain 6 Total 960
+LogCook: Display: Cooked packages 960 Packages Remain 0 Total 960
+LogCook: Display: Cook Diagnostics: OpenFileHandles=2194, VirtualMemory=2051MiB, VirtualMemoryAvailable=16089MiB
+LogCook: Display: ---- Finalisation: Start ----
+LogShaderCompilers: Display: ================================================
+LogShaderCompilers: Display: === FShaderJobCache stats ===
+LogShaderCompilers: Display: Total job queries 684, among them cache hits 242 (35.38%), DDC hits 8 (1.17%), Duplicates 33 (4.82%)
+LogShaderCompilers: Display: Tracking 409 distinct input hashes that result in 289 distinct outputs (70.66%)
+LogShaderCompilers: Display: RAM used: 1.28 MiB of 1.20 GiB budget. Usage: 0.10%
+LogShaderCompilers: Display: === Shader Compilation stats ===
+LogShaderCompilers: Display: Shaders Compiled: 401
+LogShaderCompilers: Display: Jobs assigned 401, completed 401 (100%)
+LogShaderCompilers: Display: Average time worker was idle: 0.01 s
+LogShaderCompilers: Display: Time job spent in pending queue: average 39.72 s, longest 157.48 s
+LogShaderCompilers: Display: Job execution time: average 31.40 s, max 57.91 s
+LogShaderCompilers: Display: Job life time (pending + execution): average 71.12 s, max 167.62
+LogShaderCompilers: Display: Shader code size: total 3.692 MiB, numShaders 401, average 9.431 KiB, min 726 B, max 31.707 KiB
+LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 209.90 s
+LogShaderCompilers: Display: Jobs were issued in 101 batches (only local compilation was used), average 3.97 jobs/batch
+LogShaderCompilers: Display: Average processing rate: 1.91 jobs/sec
+LogShaderCompilers: Display: Total thread time: 1,861.253 s
+LogShaderCompilers: Display: Total thread preprocess time: 41.561 s
+LogShaderCompilers: Display: Percentage time preprocessing: 2.23%
+LogShaderCompilers: Display: Effective parallelization: 8.87 (times faster than compiling all shaders on one thread). Compare with number of workers: 8 - 1.108440
+LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+LogShaderCompilers: Display: TMobileBasePassPSFMobileDirectionalLightAndCSMPolicyLocalLights (compiled   55 times, average 7.63 sec, max 15.73 sec, min 6.53 sec)
+LogShaderCompilers: Display:                TMobileBasePassPSFNoLightMapPolicyLocalLights (compiled   57 times, average 7.25 sec, max 15.98 sec, min 2.65 sec)
+LogShaderCompilers: Display:         TMobileBasePassPSFMobileDirectionalLightAndCSMPolicy (compiled   54 times, average 5.37 sec, max 11.40 sec, min 4.37 sec)
+LogShaderCompilers: Display:         TMobileBasePassVSFMobileDirectionalLightAndCSMPolicy (compiled    1 times, average 4.60 sec, max 4.60 sec, min 4.60 sec)
+LogShaderCompilers: Display:                           TMobileBasePassPSFNoLightMapPolicy (compiled  109 times, average 4.01 sec, max 13.26 sec, min 1.90 sec)
+LogShaderCompilers: Display: Top 5 shader types by total compile time:
+LogShaderCompilers: Display:                           TMobileBasePassPSFNoLightMapPolicy - 23.50% of total time (compiled  109 times, average 4.01 sec, max 13.26 sec, min 1.90 sec)
+LogShaderCompilers: Display: TMobileBasePassPSFMobileDirectionalLightAndCSMPolicyLocalLights - 22.54% of total time (compiled   55 times, average 7.63 sec, max 15.73 sec, min 6.53 sec)
+LogShaderCompilers: Display:                TMobileBasePassPSFNoLightMapPolicyLocalLights - 22.21% of total time (compiled   57 times, average 7.25 sec, max 15.98 sec, min 2.65 sec)
+LogShaderCompilers: Display:         TMobileBasePassPSFMobileDirectionalLightAndCSMPolicy - 15.59% of total time (compiled   54 times, average 5.37 sec, max 11.40 sec, min 4.37 sec)
+LogShaderCompilers: Display:            TVelocityPS<EVelocityPassMode::Velocity_Standard> - 12.03% of total time (compiled  102 times, average 2.20 sec, max 3.43 sec, min 1.64 sec)
+LogShaderCompilers: Display: === Material stats ===
+LogShaderCompilers: Display: Materials Cooked:        281
+LogShaderCompilers: Display: Materials Translated:    108
+LogShaderCompilers: Display: Material Total Translate Time: 0.39 s
+LogShaderCompilers: Display: Material Translation Only: 0.10 s (26%)
+LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+LogShaderCompilers: Display: Material Cache Hits: 0 (0%)
+LogShaderCompilers: Display: ================================================
+LogShaderLibrary: Display:
+LogShaderLibrary: Display: Shader Library 'LifeDemandDeath_Chunk0' (SF_WEBGPU_ES3_1-SP_WEBGPU_ES3_1) Stats:
+LogShaderLibrary: Display: =================
+LogShaderLibrary: Display: Assets: 215, Unique Shadermaps: 176 (81.86%)
+LogShaderLibrary: Display: Total Shaders: 1354, Unique Shaders: 894 (66.03%)
+LogShaderLibrary: Display: Total Shader Size: 4.75mb, Unique Shaders Size: 3.64mb (76.53%)
+LogShaderLibrary: Display: === Extended info:
+LogShaderLibrary: Display: Minimum number of shaders in shadermap: 1
+LogShaderLibrary: Display: Median number of shaders in shadermap: 7
+LogShaderLibrary: Display: Maximum number of shaders in shadermap: 164
+LogShaderLibrary: Display: Number of shadermaps referencing top 10 most shared shaders:
+LogShaderLibrary: Display:     71, 64, 48, 28, 17, 17, 17, 13, 13, 10
+LogShaderLibrary: Display: Unique shaders itemization (sorted by compressed size):
+LogShaderLibrary: Display: SF_Pixel: 660 shaders (73.83%), compressed size: 2.85 MB (4.42 KB avg per shader), uncompressed size: 9.03 MB (14.02 KB avg per shader)
+LogShaderLibrary: Display: SF_Vertex: 233 shaders (26.06%), compressed size: 0.78 MB (3.43 KB avg per shader), uncompressed size: 2.41 MB (10.57 KB avg per shader)
+LogShaderLibrary: Display: SF_Compute: 1 shaders (0.11%), compressed size: 0.00 MB (3.92 KB avg per shader), uncompressed size: 0.01 MB (11.27 KB avg per shader)
+LogShaderLibrary: Display: Textual dump saved to '../../../../doc/LifeDemandDeath/Saved/Shaders/SF_WEBGPU_ES3_1-SP_WEBGPU_ES3_1/ShaderDebug-LifeDemandDeath_Chunk0-SF_WEBGPU_ES3_1-SP_WEBGPU_ES3_1/Dump.txt'
+LogShaderLibrary: Display: =================
+LogShaderLibrary: Display:
+LogShaderLibrary: Display: Shader Library 'LifeDemandDeath_Chunk0' (SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED) Stats:
+LogShaderLibrary: Display: =================
+LogShaderLibrary: Display: Assets: 215, Unique Shadermaps: 176 (81.86%)
+LogShaderLibrary: Display: Total Shaders: 1083, Unique Shaders: 625 (57.71%)
+LogShaderLibrary: Display: Total Shader Size: 3.02mb, Unique Shaders Size: 1.92mb (63.61%)
+LogShaderLibrary: Display: === Extended info:
+LogShaderLibrary: Display: Minimum number of shaders in shadermap: 1
+LogShaderLibrary: Display: Median number of shaders in shadermap: 4
+LogShaderLibrary: Display: Maximum number of shaders in shadermap: 140
+LogShaderLibrary: Display: Number of shadermaps referencing top 10 most shared shaders:
+LogShaderLibrary: Display:     71, 64, 48, 28, 17, 17, 17, 13, 13, 10
+LogShaderLibrary: Display: Unique shaders itemization (sorted by compressed size):
+LogShaderLibrary: Display: SF_Pixel: 391 shaders (62.56%), compressed size: 1.14 MB (2.98 KB avg per shader), uncompressed size: 3.40 MB (8.90 KB avg per shader)
+LogShaderLibrary: Display: SF_Vertex: 233 shaders (37.28%), compressed size: 0.78 MB (3.43 KB avg per shader), uncompressed size: 2.41 MB (10.57 KB avg per shader)
+LogShaderLibrary: Display: SF_Compute: 1 shaders (0.16%), compressed size: 0.00 MB (3.92 KB avg per shader), uncompressed size: 0.01 MB (11.27 KB avg per shader)
+LogShaderLibrary: Display: Textual dump saved to '../../../../doc/LifeDemandDeath/Saved/Shaders/SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED/ShaderDebug-LifeDemandDeath_Chunk0-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED/Dump.txt'
+LogShaderLibrary: Display: =================
+LogAssetRegistryGenerator: Error: Failed to add file C:/doc/LifeDemandDeath/Saved/Cooked/Wasm/LifeDemandDeath/Content/Fab/Lighthouse/Lighthouse to paklist 'C:/doc/LifeDemandDeath/Saved/Cooked/Wasm/LifeDemandDeath/Metadata/ChunkManifest/pakchunk0_s17.txt'. The maximum size for a Pakfile is 10MB, but the file to add is 13MB.
+LogCook: Warning: Failed to save chunk manifest
+LogAssetRegistryGenerator: Display: Saving asset registry v24.
+LogAssetRegistryGenerator: Display: Generated development asset registry C:/doc/LifeDemandDeath/Saved/Cooked/Wasm/LifeDemandDeath/Metadata/DevelopmentAssetRegistry.bin num assets 980, size is 795.39kb, XxHash64[LE] = 0x63F3D158ECB251CF, waited on hash 0.00 seconds
+LogAssetRegistryGenerator: Display: Generated asset registry num assets 936, size is 327.78kb
+LogCook: Display: Dependent plugin "SteamShared" referenced by "EOS Shared" wasn't found in enabled plugins list when creating cook metadata file... skipping
+LogCook: Display: Dependent plugin "UAF" referenced by "IK Rig" wasn't found in enabled plugins list when creating cook metadata file... skipping
+LogCook: Display: Dependent plugin "UAFAnimGraph" referenced by "IK Rig" wasn't found in enabled plugins list when creating cook metadata file... skipping
+LogCook: Display: Dependent plugin "UAFAnimNode" referenced by "IK Rig" wasn't found in enabled plugins list when creating cook metadata file... skipping
+LogCook: Display: Finalize package store(s)...
+LogCook: Display: Cook by the book total time in tick 218.258904s total time 230.103226
+LogCook: Display: Peak Used virtual 3527 MiB Peak Used physical 3428 MiB
+LogCook: Display: Packages Cooked: 916, Packages Incrementally Skipped: 0, Packages Skipped by Platform: 44, Total Packages: 960
+LogCookStats: Display: Hierarchy Timer Information:
+LogCookStats: Display:   Root: 0.000s (0)
+LogCookStats: Display:     CleanSandbox: 0.159s (1)
+LogCookStats: Display:     CollectFilesToCook: 1.258s (1)
+LogCookStats: Display:       CookModificationDelegate: 0.001s (1)
+LogCookStats: Display:     GenerateLongPackageName: 0.003s (1)
+LogCookStats: Display:     TickMainCookLoop: 218.294s (Workers: 394.423s) (54677)
+LogCookStats: Display:       PumpPollables: 0.028s (Workers: 0.013s) (614)
+LogCookStats: Display:       PumpRequests: 0.043s (31)
+LogCookStats: Display:       LoadPackageForCooking: 20.999s (Workers: 20.053s) (33049)
+LogCookStats: Display:       ValidateSourcePackage: 0.000s (960)
+LogCookStats: Display:       PostLoadPackageFixup: 0.000s (13)
+LogCookStats: Display:       SavingPackages: 47.751s (Workers: 198.211s) (36673)
+LogCookStats: Display:         PollPendingCookedPlatformDatas: 3.739s (Workers: 42.130s) (816632)
+LogCookStats: Display:         PrepareSave: 8.663s (Workers: 101.572s) (814978)
+LogCookStats: Display:         PrecachePlatformDataForNextPackage: 26.739s (Workers: 9.881s) (6503)
+LogCookStats: Display:           PrepareSave: 26.737s (Workers: 9.880s) (6902)
+LogCookStats: Display:         SaveCookedPackage: 6.783s (Workers: 44.612s) (3035)
+LogCookStats: Display:           GEditorSavePackage: 6.380s (Workers: 0.010s) (1953)
+LogCookStats: Display:             VerifyCanCookPackage: 0.013s (916)
+LogCookStats: Display:         ClearAllCachedCookedPlatformData: 0.197s (Workers: 0.008s) (1178)
+LogCookStats: Display:       WaitForAsync: 144.471s (859115)
+LogCookStats: Display:     CookByTheBookFinished: 0.559s (Workers: 0.049s) (119)
+LogCookStats: Display:       SavingCurrentIniSettings: 0.070s (1)
+LogCookStats: Display:         ProcessingAccessedStrings: 0.004s (1)
+LogCookStats: Display:       ChunkGeneration: 0.019s (1)
+LogCookStats: Display:       FinishPopulateShaderLibrary: 0.001s (1)
+LogCookStats: Display:       CalculateReferencedSet: 0.000s (1)
+LogCookStats: Display:       CookArtifacts.UpdateOplogPackages: 0.011s (Workers: 0.003s) (21)
+LogCookStats: Display:       GeneratorPreSave: 0.000s (1)
+LogCookStats: Display:       BuildChunkManifest: 0.026s (1)
+LogCookStats: Display:         FixupPackageDependenciesForChunks: 0.010s (1)
+LogCookStats: Display:       SaveManifests: 0.195s (1)
+LogCookStats: Display:       SaveAssetRegistry: 0.125s (Workers: 0.046s) (99)
+LogCookStats: Display:       WriteCookerOpenOrder: 0.063s (1)
+LogCookStats: Display:       WriteCookMetadata: 0.002s (1)
+LogCookStats: Display:       WriteReferencedSet: 0.003s (1)
+LogCookStats: Display:       FinalizePackageStore: 0.004s (1)
+LogCookStats: Display: Misc Cook Stats
+LogCookStats: Display: ===============
+LogCookStats: Display: Validation
+LogCookStats: Display:     Stats=[]
+LogCookStats: Display: Niagara
+LogCookStats: Display:     NiagaraScriptTranslationCount=0
+LogCookStats: Display:     NiagaraCpuScriptCompileCount=0
+LogCookStats: Display:     NiagaraCpuScriptDdcCacheHitCount=9
+LogCookStats: Display:     NiagaraCpuScriptDdcCacheMissCount=0
+LogCookStats: Display:     NiagaraGpuScriptCompileCount=0
+LogCookStats: Display:     NiagaraGpuScriptDdcCacheHitCount=2
+LogCookStats: Display:     NiagaraGpuScriptDdcCacheMissCount=0
+LogCookStats: Display:     NiagaraSystemWaitForCompilationCompleteTime=0.000106
+LogCookStats: Display: ComputeKernelShader.Misc
+LogCookStats: Display:     ShadersCompiled=0
+LogCookStats: Display: NiagaraShader.Misc
+LogCookStats: Display:     ShadersCompiled=0
+LogCookStats: Display: ShaderCompiler
+LogCookStats: Display:     BlockingTimeSec=0.000483
+LogCookStats: Display:     AsyncCompileTimeSec=1880.769471
+LogCookStats: Display:     GlobalBeginCompileShaderTimeSec=0.383036
+LogCookStats: Display:     GlobalBeginCompileShaderCalls=684
+LogCookStats: Display:     ProcessAsyncResultsTimeSec=0.569845
+LogCookStats: Display: GlobalShader.Misc
+LogCookStats: Display:     ShadersCompiled=0
+LogCookStats: Display: Material
+LogCookStats: Display:     FinishCacheShadersSec=4.356634
+LogCookStats: Display: Cook.Profile.Params
+LogCookStats: Display:     CookProject=LifeDemandDeath
+LogCookStats: Display:     CookCultures=
+LogCookStats: Display:     CookLabel=
+LogCookStats: Display:     TargetPlatforms=Wasm
+LogCookStats: Display:     IsCookAll=true
+LogCookStats: Display:     IsCookOnTheFly=false
+LogCookStats: Display:     IsIncrementalCook=false
+LogCookStats: Display:     IsIterativeCook=false
+LogCookStats: Display:     IsFastCook=false
+LogCookStats: Display:     IsUnversioned=true
+LogCookStats: Display: CookOnTheFlyServer.Package.Load
+LogCookStats: Display:     NumRequestedLoads=3470
+LogCookStats: Display:     NumPackagesLoaded=4161
+LogCookStats: Display:     NumInlineLoads=691
+LogCookStats: Display: CookOnTheFlyServer.Package.Save
+LogCookStats: Display:     NumPackagesIncrementallySkipped=0
+LogCookStats: Display: CookOnTheFlyServer.QueueSize
+LogCookStats: Display:     PeakRequest=938
+LogCookStats: Display:     PeakLoad=198
+LogCookStats: Display:     PeakSave=215
+LogCookStats: Display: Package.Load
+LogCookStats: Display:     LoadPackageTimeSec=30.346147
+LogCookStats: Display: Package.Save
+LogCookStats: Display:     NumPackagesSaved=924
+LogCookStats: Display:     SavePackageTimeSec=6.290916
+LogCookStats: Display:     TagPackageExportsPresaveTimeSec=0.000000
+LogCookStats: Display:     TagPackageExportsTimeSec=0.000000
+LogCookStats: Display:     FullyLoadLoadersTimeSec=0.000000
+LogCookStats: Display:     ResetLoadersTimeSec=0.000000
+LogCookStats: Display:     TagPackageExportsGetObjectsWithOuter=0.000000
+LogCookStats: Display:     TagPackageExportsGetObjectsWithMarks=0.000000
+LogCookStats: Display:     SerializeImportsTimeSec=0.000000
+LogCookStats: Display:     SortExportsSeekfreeInnerTimeSec=0.000000
+LogCookStats: Display:     SerializeExportsTimeSec=0.000000
+LogCookStats: Display:     SerializeBulkDataTimeSec=0.024138
+LogCookStats: Display:     AsyncWriteTimeSec=0.000000
+LogCookStats: Display:     MBWritten=0.000000
+LogCookStats: Display: Package.DifferentPackagesSizeMBPerAsset
+LogCookStats: Display: Package.NumberOfDifferencesInPackagesPerAsset
+LogCookStats: Display: Package.PackageDifferencesSizeMBPerAsset
+LogCookStats: Display: Package.DiffTotal
+LogCookStats: Display:     NumberOfDifferentPackages=0
+LogCookStats: Display:     DifferentPackagesSizeMB=0.000000
+LogCookStats: Display:     NumberOfDifferencesInPackages=0
+LogCookStats: Display:     PackageDifferencesSizeMB=0.000000
+LogCookStats: Display: UnversionedProperties
+LogCookStats: Display:     SavedStructs=0
+LogCookStats: Display:     SavedMB=0
+LogCookStats: Display:     EquivalentTaggedMB=0
+LogCookStats: Display:     CompressionRatio=-nan(ind)
+LogCookStats: Display:     BitfieldWasteKB=0
+LogCookStats: Display:
+LogCookStats: Display: Cook Profile
+LogCookStats: Display: ============
+LogCookStats: Display:  0.CookWallTimeSec=297.193111
+LogCookStats: Display:  0. 0.StartupWallTimeSec=65.947205
+LogCookStats: Display:  0. 1.CookProcessingTime=231.245906
+LogCookStats: Display:  0. 1. 1.StartCookByTheBookTimeSec=11.463672
+LogCookStats: Display:  0. 1. 1. 0.BlockOnAssetRegistryTimeSec=2.084533
+LogCookStats: Display:  0. 1. 1. 1.GameCookModificationDelegateTimeSec=0.000574
+LogCookStats: Display:  0. 1. 2.TickCookOnTheSideTimeSec=211.982550
+LogCookStats: Display:  0. 1. 2. 0.TickCookOnTheSideLoadPackagesTimeSec=21.007445
+LogCookStats: Display:  0. 1. 2. 1.TickCookOnTheSideSaveCookedPackageTimeSec=51.397313
+LogCookStats: Display:  0. 1. 2. 1. 0.TickCookOnTheSideResolveRedirectorsTimeSec=0.000000
+LogCookStats: Display:  0. 1. 2. 2.TickCookOnTheSidePrepareSaveTimeSec=35.775503
+LogCookStats: Display:  0. 1. 3.TickLoopGCTimeSec=0.956502
+LogCookStats: Display:  0. 1. 4.TickLoopRecompileShaderRequestsTimeSec=0.000000
+LogCookStats: Display:  0. 1. 5.TickLoopShaderProcessAsyncResultsTimeSec=0.001506
+LogCookStats: Display:  0. 1. 6.TickLoopProcessDeferredCommandsTimeSec=0.000093
+LogCookStats: Display:  0. 1. 7.TickLoopTickCommandletStatsTimeSec=0.000039
+LogCookStats: Display:  0. 1. 8.TickLoopFlushRenderingCommandsTimeSec=0.025666
+LogCookStats: Display:  0. 1. 9.ShaderFlushTimeSec=0.000000
+LogCookStats: Display:  0. 1. 10.ValidationTimeSec=0.001450
+LogCookStats: Display:
+LogCookStats: Display: DDC Summary Stats
+LogCookStats: Display: =================
+LogCookStats: Display: BackEnd         = Installed
+LogCookStats: Display: HasLocalCache   =      true
+LogCookStats: Display: HasSharedCache  =     false
+LogCookStats: Display: HasCloudCache   =     false
+LogCookStats: Display: HasZenCache     =      true
+LogCookStats: Display: TotalGetHits    =      5205
+LogCookStats: Display: TotalGetMisses  =       585
+LogCookStats: Display: TotalGets       =      5790
+LogCookStats: Display: TotalGetHitPct  =  0.898964
+LogCookStats: Display: GetMissPct      =  0.101036
+LogCookStats: Display: TotalPutHits    =       691
+LogCookStats: Display: TotalPutMisses  =         0
+LogCookStats: Display: TotalPuts       =       691
+LogCookStats: Display: TotalPutHitPct  =  1.000000
+LogCookStats: Display: PutMissPct      =  0.000000
+LogCookStats: Display: LocalGetHits    =      4558
+LogCookStats: Display: LocalGetMisses  =       581
+LogCookStats: Display: LocalGetTotal   =      5139
+LogCookStats: Display: LocalGetHitPct  =  0.886943
+LogCookStats: Display: SharedGetHits   =         0
+LogCookStats: Display: SharedGetTotal  =         0
+LogCookStats: Display: SharedGetHitPct =  0.000000
+LogCookStats: Display: ZenLocalGetHits =      4558
+LogCookStats: Display: ZenLocalGetTotal=      5139
+LogCookStats: Display: ZenLocalGetHitPct=  0.886943
+LogCookStats: Display: ZenRemoteGetHits=         0
+LogCookStats: Display: ZenRemoteGetTotal=         0
+LogCookStats: Display: ZenRemoteGetHitPct=  0.000000
+LogCookStats: Display: ZenRemoteReadSpeed=  0.000000
+LogCookStats: Display: ZenRemoteWriteSpeed=  0.000000
+LogCookStats: Display: ZenRemoteLatency=  0.000000
+LogCookStats: Display: CloudGetHits    =         0
+LogCookStats: Display: CloudGetTotal   =         0
+LogCookStats: Display: CloudGetHitPct  =  0.000000
+LogCookStats: Display: LocalLatency    =  0.333533
+LogCookStats: Display: LocalReadSpeed  =  4.316556
+LogCookStats: Display: LocalWriteSpeed =  4.906404
+LogCookStats: Display: SharedLatency   =  0.000000
+LogCookStats: Display: SharedReadSpeed =  0.000000
+LogCookStats: Display: SharedWriteSpeed=  0.000000
+LogCookStats: Display: CloudLatency    =  0.000000
+LogCookStats: Display: CloudReadSpeed  =  0.000000
+LogCookStats: Display: CloudWriteSpeed =  0.000000
+LogCookStats: Display:
+LogCookStats: Display: DDC Resource Stats
+LogCookStats: Display: =======================================================================================================
+LogCookStats: Display: Asset Type                          Total Time (Sec)  GameThread Time (Sec)  Assets Built  MB Processed
+LogCookStats: Display: ----------------------------------  ----------------  ---------------------  ------------  ------------
+LogCookStats: Display: Texture                                        15.44                   0.00            21         42.07
+LogCookStats: Display: StaticMesh                                      8.94                   0.00             0         42.72
+LogCookStats: Display: DistanceField                                   8.30                   0.00             0          2.22
+LogCookStats: Display: CardRepresentation                              6.67                   0.00             0          0.03
+LogCookStats: Display: NavCollision                                    4.90                   0.00            14          0.05
+LogCookStats: Display: MaterialShader                                  1.79                   1.76           108          8.38
+LogCookStats: Display: AnimationSequence                               1.27                   0.00             0          2.33
+LogCookStats: Display: BulkDataList                                    0.90                   0.00            38          0.58
+LogCookStats: Display: ShaderCompileJob                                0.63                   0.00           401          0.02
+LogCookStats: Display: BodySetup                                       0.31                   0.00             0         41.33
+LogCookStats: Display: SkeletalMesh                                    0.26                   0.00             1         24.01
+LogCookStats: Display: MaterialTranslation                             0.24                   0.00           108          0.00
+LogCookStats: Display: STREAMEDAUDIO                                   0.05                   0.00             0          0.05
+LogCookStats: Display: GlobalShader                                    0.00                   0.01             0         10.93
+LogCookStats: Display: Audio                                           0.00                   0.00             0          0.04
+LogCookStats: Display: ComputeKernel                                   0.00                   0.00             0          0.00
+LogCookStats: Display: NiagaraScript                                   0.00                   0.00             0          0.07
+LogCookStats: Display:
+LogCookStats: Display: Accumulated DDC Resource Stats Per Asset Type
+LogCookStats: Display: =======================================================================================================
+LogCookStats: Display: AnimationSequence                               1.27                   0.00             0          2.33
+LogCookStats: Display: Audio                                           0.00                   0.00             0          0.04
+LogCookStats: Display: CardRepresentation                              6.67                   0.00             0          0.03
+LogCookStats: Display: DistanceField                                   8.30                   0.00             0          2.22
+LogCookStats: Display: MaterialShader                                  1.79                   1.76           108          8.38
+LogCookStats: Display: MaterialTranslation                             0.24                   0.00           108          0.00
+LogCookStats: Display: NiagaraScript                                   0.00                   0.00             0          0.07
+LogCookStats: Display: SkeletalMesh                                    0.26                   0.00             1         24.01
+LogCookStats: Display: StaticMesh                                      8.94                   0.00             0         42.72
+LogCookStats: Display: Texture                                        15.44                   0.00            21         42.07
+LogCookStats: Display: Other                                           6.79                   0.01           453         52.97
+LogPackageBuildDependencyTracker: Display: Package Accesses (89 referencing packages with a total of 408 unique accesses)
+LogConfigBuildDependencyTracker: Display: Config Accesses (261 referencing packages with a total of 961 unique accesses). 2211 unique accesses that were not associated with a package.
+LogCook: Display: ---- Finalisation: End ----
+LogCook: Display: Done!
+LogSavePackage: Display: Took 0.001508s to verify the EDL loading graph.
+LogInit: Display:
+LogInit: Display: Warning/Error Summary (Unique only)
+LogInit: Display: -----------------------------------
+LogInit: Display: LogAssetRegistryGenerator: Error: Failed to add file C:/doc/LifeDemandDeath/Saved/Cooked/Wasm/LifeDemandDeath/Content/Fab/Lighthouse/Lighthouse to paklist 'C:/doc/LifeDemandDeath/Saved/Cooked/Wasm/LifeDemandDeath/Metadata/ChunkManifest/pakchunk0_s17.txt'. The maximum size for a Pakfile is 10MB, but the file to add is 13MB.
+LogInit: Display: LogTexture: Warning: Texture /InterchangeAssets/Utilities/New_LUT.New_LUT exceeds maximum size of surface or package: 1906 x 596 x 1 x PF_FloatRGBA = {9087808,12114448 bytes} exceeds limit {10485760,10485760 bytes} shrinking...
+LogInit: Display: LogTexture: Warning: Texture /Engine/EngineMaterials/DefaultCalibrationGrayscale.DefaultCalibrationGrayscale exceeds maximum size of surface or package: 1920 x 1080 x 1 x PF_B8G8R8A8 = {8294400,11058620 bytes} exceeds limit {10485760,10485760 bytes} shrinking...
+LogInit: Display: LogMovieScene: Warning: Folder (Actors) in Sequence (/Game/_LifeDemandsDeath/LS_J_Narrative.LS_J_Narrative:MovieScene_0) contained a reference to an Object Binding (5B5D89EE4E8685D2B7BEC390CE901B55) that no longer exists in the sequence, removing.
+LogInit: Display: LogCook: Warning: Failed to save chunk manifest
+LogInit: Display:
+LogInit: Display: Failure - 1 error(s), 15 warning(s)
+LogInit: Display:
+
+Execution of commandlet took:  3m 51s (231.57 seconds), PeakPhysMemoryMB=3428 MB, PeakVirtMemoryMB=3527 MB
+LogToolsetRegistry: Display: Unregistering Toolset SkeletalMeshEditor.SkeletalMeshEditorSubsystem
+LogToolsetRegistry: Display: Unregistering Toolset SkeletalMeshModelingTools.SkeletalMeshConversionSubsystem
+LogToolsetRegistry: Display: Unregistering Toolset DataflowEditor.DataflowScriptingSubsystem
+LogToolsetRegistry: Display: Unregistering Toolset ToolsetRegistry.AgentSkillToolset
+LogToolsetRegistry: Display: Unregistering Toolset AIAssistantEditor.AIAssistantToolset
+LogToolsetRegistry: Display: Unregistering Toolset OptimusScripting.DeformerGraphScriptingSubsystem
+LogToolsetRegistry: Display: Unregistering Toolset Engine.ConsoleSubsystem
+LogToolsetRegistry: Display: Unregistering Toolset Engine.LogSubsystem
+LogToolsetRegistry: Display: Unregistering Toolset PCGEditor.PCGEditorSubsystem
+LogAssetRegistry: Display: CleanupOrphanedCacheFiles (PostWrite): 1 .ref files found, 1 referenced binaries
+LogAssetRegistry: Display: CleanupOrphanedCacheFiles: 1 total binaries, 1 referenced (kept), 0 old-style pre-migration (kept), 0 orphans deleted, 0 orphans locked (kept)
+LogStreaming: Display: ============ Loader Stats ============
+LogStreaming: Display: Unique Partial Flushes: 0
+LogStreaming: Display: ============ Loader Stats End ============
+LogShaderCompilers: Display: Exiting ShaderCompilingThread
+Took 302.72s to run UnrealEditor-Cmd.exe, ExitCode=1
+Cook failed.
+(see C:\Users\gbr\AppData\Roaming\Unreal Engine\AutomationTool\Logs\C+UE_5.9\Log.txt for full exception trace)
+AutomationTool executed for 0h 32m 36s
+AutomationTool exiting with ExitCode=25 (Error_UnknownCookFailure)
+BUILD FAILED

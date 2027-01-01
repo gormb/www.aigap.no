@@ -1,0 +1,75 @@
+﻿FAB: total assets=98
+FAB: TEX|Bar_Stool/barStool_01_D.barStool_01_D|512x512|max=0|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|Bar_Stool/barStool_01_N.barStool_01_N|512x512|max=0|comp=<TextureCompressionSettings.TC_NORMALMAP: 1>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD_NORMAL_MAP: 1>
+FAB: TEX|Bar_Stool/barStool_01_S.barStool_01_S|512x512|max=0|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: MESH|Bar_Stool/bar_stool.bar_stool|tris=396|verts=418|lods=1|slots=1
+FAB: MESH|HOSPITAL_BED_LOW_POLY/theappxr_HospitalBed_NODRACO_standard/StaticMeshes/theappxr_HospitalBed_NODRACO_standard.theappxr_HospitalBed_NODRACO_standard|tris=12086|verts=12341|lods=1|slots=1
+FAB: TEX|HOSPITAL_BED_LOW_POLY/theappxr_HospitalBed_NODRACO_standard/Textures/HospitalBed_DIFFUSE.HospitalBed_DIFFUSE|1024x1024|max=0|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|HOSPITAL_BED_LOW_POLY/theappxr_HospitalBed_NODRACO_standard/Textures/HospitalBed_NORMAL.HospitalBed_NORMAL|1024x1024|max=0|comp=<TextureCompressionSettings.TC_NORMALMAP: 1>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|HOSPITAL_BED_LOW_POLY/theappxr_HospitalBed_NODRACO_standard/Textures/HospitalBed_ORM.HospitalBed_ORM|1024x1024|max=0|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: MESH|Heavy_Rusty_Anchor/heavy_rusty_anchor/StaticMeshes/heavy_rusty_anchor.heavy_rusty_anchor|tris=114176|verts=60180|lods=1|slots=1
+FAB: TEX|Heavy_Rusty_Anchor/heavy_rusty_anchor/Textures/heavy_rusty_anchor_texture_0.heavy_rusty_anchor_texture_0|2048x2048|max=0|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|Heavy_Rusty_Anchor/heavy_rusty_anchor/Textures/heavy_rusty_anchor_texture_1.heavy_rusty_anchor_texture_1|2048x2048|max=0|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|Heavy_Rusty_Anchor/heavy_rusty_anchor/Textures/heavy_rusty_anchor_texture_2.heavy_rusty_anchor_texture_2|2048x2048|max=0|comp=<TextureCompressionSettings.TC_NORMALMAP: 1>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: MESH|IZ-49__clean____lowpoly/iz_49_clean_lowpoly/StaticMeshes/iz_49_clean_lowpoly.iz_49_clean_lowpoly|tris=100449|verts=91394|lods=1|slots=8
+FAB: TEX|IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_0.iz_49_clean_lowpoly_texture_0|4096x4096|max=0|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_1.iz_49_clean_lowpoly_texture_1|2048x2048|max=0|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_10.iz_49_clean_lowpoly_texture_10|512x512|max=0|comp=<TextureCompressionSettings.TC_NORMALMAP: 1>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_11.iz_49_clean_lowpoly_texture_11|2048x2048|max=0|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_12.iz_49_clean_lowpoly_texture_12|2048x2048|max=0|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_13.iz_49_clean_lowpoly_texture_13|2048x2048|max=0|comp=<TextureCompressionSettings.TC_NORMALMAP: 1>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_14.iz_49_clean_lowpoly_texture_14|2048x2048|max=0|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_15.iz_49_clean_lowpoly_texture_15|2048x2048|max=0|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_16.iz_49_clean_lowpoly_texture_16|2048x2048|max=0|comp=<TextureCompressionSettings.TC_NORMALMAP: 1>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_2.iz_49_clean_lowpoly_texture_2|4096x4096|max=0|comp=<TextureCompressionSettings.TC_NORMALMAP: 1>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_3.iz_49_clean_lowpoly_texture_3|4096x4096|max=0|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_4.iz_49_clean_lowpoly_texture_4|2048x2048|max=0|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_5.iz_49_clean_lowpoly_texture_5|4096x4096|max=0|comp=<TextureCompressionSettings.TC_NORMALMAP: 1>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_6.iz_49_clean_lowpoly_texture_6|256x256|max=0|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_7.iz_49_clean_lowpoly_texture_7|256x256|max=0|comp=<TextureCompressionSettings.TC_NORMALMAP: 1>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD_NORMAL_MAP: 1>
+FAB: TEX|IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_8.iz_49_clean_lowpoly_texture_8|256x256|max=0|comp=<TextureCompressionSettings.TC_NORMALMAP: 1>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_9.iz_49_clean_lowpoly_texture_9|512x512|max=0|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: MESH|Kawasaki_ZX10-R/Bike556k.Bike556k|tris=60000|verts=66627|lods=1|slots=1
+FAB: TEX|Kawasaki_ZX10-R/bikeredone_ambient_occlusion.bikeredone_ambient_occlusion|4096x4096|max=256|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|Kawasaki_ZX10-R/bikeredone_bikeredone_Emissive.bikeredone_bikeredone_Emissive|4096x4096|max=256|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|Kawasaki_ZX10-R/bikeredone_bikeredone_Glossiness.bikeredone_bikeredone_Glossiness|4096x4096|max=256|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|Kawasaki_ZX10-R/bikeredone_bikeredone_Normal.bikeredone_bikeredone_Normal|4096x4096|max=256|comp=<TextureCompressionSettings.TC_NORMALMAP: 1>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD_NORMAL_MAP: 1>
+FAB: TEX|Kawasaki_ZX10-R/bikeredone_bikeredone_Specular.bikeredone_bikeredone_Specular|4096x4096|max=256|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|Kawasaki_ZX10-R/bikeredone_u1_v1_result.bikeredone_u1_v1_result|4096x4096|max=256|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|Kawasaki_ZX10-R/internal_ground_ao_texture.internal_ground_ao_texture|512x512|max=256|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: MESH|Kettle_Bell/scene/StaticMeshes/scene.scene|tris=7084|verts=3930|lods=1|slots=1
+FAB: TEX|Kettle_Bell/scene/Textures/DefaultMaterial_baseColor.DefaultMaterial_baseColor|2048x2048|max=0|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|Kettle_Bell/scene/Textures/DefaultMaterial_metallicRoughness.DefaultMaterial_metallicRoughness|2048x2048|max=0|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|Kettle_Bell/scene/Textures/DefaultMaterial_normal.DefaultMaterial_normal|2048x2048|max=0|comp=<TextureCompressionSettings.TC_NORMALMAP: 1>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|Lighthouse/DoorNormal.DoorNormal|789x1024|max=0|comp=<TextureCompressionSettings.TC_EDITOR_ICON: 7>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|Lighthouse/DoorTexture.DoorTexture|789x1024|max=0|comp=<TextureCompressionSettings.TC_EDITOR_ICON: 7>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|Lighthouse/DoorTexture_jpg.DoorTexture_jpg|789x1024|max=0|comp=<TextureCompressionSettings.TC_EDITOR_ICON: 7>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|Lighthouse/GlassNormal.GlassNormal|512x512|max=0|comp=<TextureCompressionSettings.TC_NORMALMAP: 1>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD_NORMAL_MAP: 1>
+FAB: SKM|Lighthouse/Lamp.Lamp
+FAB: OTHER|Lighthouse/Lamp_PhysicsAsset.Lamp_PhysicsAsset|PhysicsAsset
+FAB: OTHER|Lighthouse/Lamp_Skeleton.Lamp_Skeleton|Skeleton
+FAB: MESH|Lighthouse/Lighthouse.Lighthouse|tris=155198|verts=90524|lods=1|slots=6
+FAB: OTHER|Lighthouse/Ligthouse_Anim.Ligthouse_Anim|AnimSequence
+FAB: TEX|Lighthouse/Metal.Metal|1024x1024|max=0|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|Lighthouse/MetalNormal.MetalNormal|1024x1024|max=0|comp=<TextureCompressionSettings.TC_NORMALMAP: 1>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD_NORMAL_MAP: 1>
+FAB: TEX|Lighthouse/OutsideWindows.OutsideWindows|512x512|max=0|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|Lighthouse/OutsideWindowsNormal.OutsideWindowsNormal|512x512|max=0|comp=<TextureCompressionSettings.TC_NORMALMAP: 1>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD_NORMAL_MAP: 1>
+FAB: TEX|Lighthouse/OutsideWindows_jpg.OutsideWindows_jpg|512x512|max=0|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|Lighthouse/RedWall.RedWall|1024x1024|max=0|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|Lighthouse/WallNormal.WallNormal|1024x1024|max=0|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|Lighthouse/WhiteWall.WhiteWall|1024x1024|max=0|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: MESH|Lowpoly_Pine_Tree/PineTree.PineTree|tris=780|verts=1197|lods=1|slots=1
+FAB: TEX|Lowpoly_Pine_Tree/PineTree_001_DefaultMaterial_BaseColor.PineTree_001_DefaultMaterial_BaseColor|1024x1024|max=0|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: MESH|Old_Broken_Mirror/old_broken_mirror/StaticMeshes/old_broken_mirror.old_broken_mirror|tris=298|verts=284|lods=1|slots=1
+FAB: TEX|Old_Broken_Mirror/old_broken_mirror/Textures/old_broken_mirror_texture_0.old_broken_mirror_texture_0|1024x1024|max=0|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|Old_Broken_Mirror/old_broken_mirror/Textures/old_broken_mirror_texture_1.old_broken_mirror_texture_1|1024x1024|max=0|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|Old_Broken_Mirror/old_broken_mirror/Textures/old_broken_mirror_texture_2.old_broken_mirror_texture_2|1024x1024|max=0|comp=<TextureCompressionSettings.TC_NORMALMAP: 1>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|Old_Broken_Mirror/old_broken_mirror/Textures/old_broken_mirror_texture_3.old_broken_mirror_texture_3|1024x1024|max=0|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: MESH|PSX_Fuel_Pump_-_Free_Low_Poly_Prop/SM_FuelPump.SM_FuelPump|tris=1200|verts=3600|lods=1|slots=1
+FAB: TEX|PSX_Fuel_Pump_-_Free_Low_Poly_Prop/T_FuelPump_BaseColor.T_FuelPump_BaseColor|256x256|max=0|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: MESH|Stylized_Anchor_–_Tier_I/aeed18fbb1b6876f2f6283ae2e96563a/StaticMeshes/aeed18fbb1b6876f2f6283ae2e96563a.aeed18fbb1b6876f2f6283ae2e96563a|tris=1500000|verts=804877|lods=1|slots=1
+FAB: TEX|Stylized_Anchor_–_Tier_I/aeed18fbb1b6876f2f6283ae2e96563a/Textures/texture_pbr_20250901.texture_pbr_20250901|4096x4096|max=0|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|Stylized_Anchor_–_Tier_I/aeed18fbb1b6876f2f6283ae2e96563a/Textures/texture_pbr_20250901_metallic-texture_pbr_20250901_roughness.texture_pbr_20250901_metallic-texture_pbr_20250901_roughness|4096x4096|max=0|comp=<TextureCompressionSettings.TC_DEFAULT: 0>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: TEX|Stylized_Anchor_–_Tier_I/aeed18fbb1b6876f2f6283ae2e96563a/Textures/texture_pbr_20250901_normal.texture_pbr_20250901_normal|4096x4096|max=0|comp=<TextureCompressionSettings.TC_NORMALMAP: 1>|lodgroup=<TextureGroup.TEXTUREGROUP_WORLD: 0>
+FAB: MESH|judge_s_gavel/judges_gavel/StaticMeshes/judges_gavel.judges_gavel|tris=75392|verts=62918|lods=1|slots=2
+FAB: AUDIT_FAB DONE

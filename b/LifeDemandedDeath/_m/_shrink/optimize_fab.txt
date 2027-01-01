@@ -1,0 +1,87 @@
+﻿PY: OPT: assets=98
+PY: OPT: TEX Bar_Stool/barStool_01_D.barStool_01_D built=512x512 max 0->256 saved=True
+PY: OPT: TEX Bar_Stool/barStool_01_N.barStool_01_N built=512x512 max 0->256 saved=True
+PY: OPT: TEX Bar_Stool/barStool_01_S.barStool_01_S built=512x512 max 0->256 saved=True
+PY: OPT: TEX HOSPITAL_BED_LOW_POLY/theappxr_HospitalBed_NODRACO_standard/Textures/HospitalBed_DIFFUSE.HospitalBed_DIFFUSE built=1024x1024 max 0->256 saved=True
+PY: OPT: TEX HOSPITAL_BED_LOW_POLY/theappxr_HospitalBed_NODRACO_standard/Textures/HospitalBed_NORMAL.HospitalBed_NORMAL built=1024x1024 max 0->256 saved=True
+PY: OPT: TEX HOSPITAL_BED_LOW_POLY/theappxr_HospitalBed_NODRACO_standard/Textures/HospitalBed_ORM.HospitalBed_ORM built=1024x1024 max 0->256 saved=True
+PY: OPT: TEX Heavy_Rusty_Anchor/heavy_rusty_anchor/Textures/heavy_rusty_anchor_texture_0.heavy_rusty_anchor_texture_0 built=2048x2048 max 0->256 saved=True
+PY: OPT: TEX Heavy_Rusty_Anchor/heavy_rusty_anchor/Textures/heavy_rusty_anchor_texture_1.heavy_rusty_anchor_texture_1 built=2048x2048 max 0->256 saved=True
+PY: OPT: TEX Heavy_Rusty_Anchor/heavy_rusty_anchor/Textures/heavy_rusty_anchor_texture_2.heavy_rusty_anchor_texture_2 built=2048x2048 max 0->256 saved=True
+PY: OPT: TEX IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_0.iz_49_clean_lowpoly_texture_0 built=4096x4096 max 0->256 saved=True
+PY: OPT: TEX IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_1.iz_49_clean_lowpoly_texture_1 built=2048x2048 max 0->256 saved=True
+PY: OPT: TEX IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_10.iz_49_clean_lowpoly_texture_10 built=512x512 max 0->256 saved=True
+PY: OPT: TEX IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_11.iz_49_clean_lowpoly_texture_11 built=2048x2048 max 0->256 saved=True
+PY: OPT: TEX IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_12.iz_49_clean_lowpoly_texture_12 built=2048x2048 max 0->256 saved=True
+PY: OPT: TEX IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_13.iz_49_clean_lowpoly_texture_13 built=2048x2048 max 0->256 saved=True
+PY: OPT: TEX IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_14.iz_49_clean_lowpoly_texture_14 built=2048x2048 max 0->256 saved=True
+PY: OPT: TEX IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_15.iz_49_clean_lowpoly_texture_15 built=2048x2048 max 0->256 saved=True
+PY: OPT: TEX IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_16.iz_49_clean_lowpoly_texture_16 built=2048x2048 max 0->256 saved=True
+PY: OPT: TEX IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_2.iz_49_clean_lowpoly_texture_2 built=4096x4096 max 0->256 saved=True
+PY: OPT: TEX IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_3.iz_49_clean_lowpoly_texture_3 built=4096x4096 max 0->256 saved=True
+PY: OPT: TEX IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_4.iz_49_clean_lowpoly_texture_4 built=2048x2048 max 0->256 saved=True
+PY: OPT: TEX IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_5.iz_49_clean_lowpoly_texture_5 built=4096x4096 max 0->256 saved=True
+PY: OPT: TEX IZ-49__clean____lowpoly/iz_49_clean_lowpoly/Textures/iz_49_clean_lowpoly_texture_9.iz_49_clean_lowpoly_texture_9 built=512x512 max 0->256 saved=True
+PY: OPT: TEX Kawasaki_ZX10-R/bikeredone_ambient_occlusion.bikeredone_ambient_occlusion built=4096x4096 max 256->256 saved=True
+PY: OPT: TEX Kawasaki_ZX10-R/bikeredone_bikeredone_Emissive.bikeredone_bikeredone_Emissive built=4096x4096 max 256->256 saved=True
+PY: OPT: TEX Kawasaki_ZX10-R/bikeredone_bikeredone_Glossiness.bikeredone_bikeredone_Glossiness built=4096x4096 max 256->256 saved=True
+PY: OPT: TEX Kawasaki_ZX10-R/bikeredone_bikeredone_Normal.bikeredone_bikeredone_Normal built=4096x4096 max 256->256 saved=True
+PY: OPT: TEX Kawasaki_ZX10-R/bikeredone_bikeredone_Specular.bikeredone_bikeredone_Specular built=4096x4096 max 256->256 saved=True
+PY: OPT: TEX Kawasaki_ZX10-R/bikeredone_u1_v1_result.bikeredone_u1_v1_result built=4096x4096 max 256->256 saved=True
+PY: OPT: TEX Kawasaki_ZX10-R/internal_ground_ao_texture.internal_ground_ao_texture built=512x512 max 256->256 saved=True
+PY: OPT: TEX Kettle_Bell/scene/Textures/DefaultMaterial_baseColor.DefaultMaterial_baseColor built=2048x2048 max 0->256 saved=True
+PY: OPT: TEX Kettle_Bell/scene/Textures/DefaultMaterial_metallicRoughness.DefaultMaterial_metallicRoughness built=2048x2048 max 0->256 saved=True
+PY: OPT: TEX Kettle_Bell/scene/Textures/DefaultMaterial_normal.DefaultMaterial_normal built=2048x2048 max 0->256 saved=True
+PY: OPT: TEX Lighthouse/DoorNormal.DoorNormal built=789x1024 max 0->256 saved=True
+PY: OPT: TEX Lighthouse/DoorTexture.DoorTexture built=789x1024 max 0->256 saved=True
+PY: OPT: TEX Lighthouse/DoorTexture_jpg.DoorTexture_jpg built=789x1024 max 0->256 saved=True
+PY: OPT: TEX Lighthouse/GlassNormal.GlassNormal built=512x512 max 0->256 saved=True
+PY: OPT: TEX Lighthouse/Metal.Metal built=1024x1024 max 0->256 saved=True
+PY: OPT: TEX Lighthouse/MetalNormal.MetalNormal built=1024x1024 max 0->256 saved=True
+PY: OPT: TEX Lighthouse/OutsideWindows.OutsideWindows built=512x512 max 0->256 saved=True
+PY: OPT: TEX Lighthouse/OutsideWindowsNormal.OutsideWindowsNormal built=512x512 max 0->256 saved=True
+PY: OPT: TEX Lighthouse/OutsideWindows_jpg.OutsideWindows_jpg built=512x512 max 0->256 saved=True
+PY: OPT: TEX Lighthouse/RedWall.RedWall built=1024x1024 max 0->256 saved=True
+PY: OPT: TEX Lighthouse/WallNormal.WallNormal built=1024x1024 max 0->256 saved=True
+PY: OPT: TEX Lighthouse/WhiteWall.WhiteWall built=1024x1024 max 0->256 saved=True
+PY: OPT: TEX Lowpoly_Pine_Tree/PineTree_001_DefaultMaterial_BaseColor.PineTree_001_DefaultMaterial_BaseColor built=1024x1024 max 0->256 saved=True
+PY: OPT: TEX Old_Broken_Mirror/old_broken_mirror/Textures/old_broken_mirror_texture_0.old_broken_mirror_texture_0 built=1024x1024 max 0->256 saved=True
+PY: OPT: TEX Old_Broken_Mirror/old_broken_mirror/Textures/old_broken_mirror_texture_1.old_broken_mirror_texture_1 built=1024x1024 max 0->256 saved=True
+PY: OPT: TEX Old_Broken_Mirror/old_broken_mirror/Textures/old_broken_mirror_texture_2.old_broken_mirror_texture_2 built=1024x1024 max 0->256 saved=True
+PY: OPT: TEX Old_Broken_Mirror/old_broken_mirror/Textures/old_broken_mirror_texture_3.old_broken_mirror_texture_3 built=1024x1024 max 0->256 saved=True
+PY: OPT: TEX Stylized_Anchor_–_Tier_I/aeed18fbb1b6876f2f6283ae2e96563a/Textures/texture_pbr_20250901.texture_pbr_20250901 built=4096x4096 max 0->256 saved=True
+PY: OPT: TEX Stylized_Anchor_–_Tier_I/aeed18fbb1b6876f2f6283ae2e96563a/Textures/texture_pbr_20250901_metallic-texture_pbr_20250901_roughness.texture_pbr_20250901_metallic-texture_pbr_20250901_roughness built=4096x4096 max 0->256 saved=True
+PY: OPT: TEX Stylized_Anchor_–_Tier_I/aeed18fbb1b6876f2f6283ae2e96563a/Textures/texture_pbr_20250901_normal.texture_pbr_20250901_normal built=4096x4096 max 0->256 saved=True
+PY: OPT: MESH start Heavy_Rusty_Anchor/heavy_rusty_anchor/StaticMeshes/heavy_rusty_anchor.heavy_rusty_anchor tris=114176 verts=60180
+PY: OPT:   copy_from=<GeometryScriptOutcomePins.SUCCESS: 1> dyn tris=114176 verts=60180
+PY: OPT:   simplified in 3.8s -> dyn tris=60000 verts=32890
+PY: OPT:   copy_to=<GeometryScriptOutcomePins.SUCCESS: 1> rebuilt tris=60000 verts=32899 (waited 2s)
+PY: OPT:   saved=True reloaded tris=60000 verts=32899 slots=Material
+PY: OPT: MESH start IZ-49__clean____lowpoly/iz_49_clean_lowpoly/StaticMeshes/iz_49_clean_lowpoly.iz_49_clean_lowpoly tris=100449 verts=91394
+PY: OPT:   copy_from=<GeometryScriptOutcomePins.SUCCESS: 1> dyn tris=100449 verts=91372
+PY: OPT:   simplified in 2.5s -> dyn tris=60000 verts=55820
+PY: OPT:   copy_to=<GeometryScriptOutcomePins.SUCCESS: 1> rebuilt tris=60000 verts=55852 (waited 2s)
+PY: OPT:   saved=True reloaded tris=60000 verts=55852 slots=Standardmaterial,Swheel,Standardmaterial_0,Standardmaterial_1,Standardmaterial_2,LP_Pvd__0,Standardmaterial_3,Standardmaterial_4
+PY: OPT: MESH start Lighthouse/Lighthouse.Lighthouse tris=155198 verts=90524
+PY: OPT:   copy_from=<GeometryScriptOutcomePins.SUCCESS: 1> dyn tris=155198 verts=82270
+PY: OPT:   simplified in 4.4s -> dyn tris=59999 verts=33438
+PY: OPT:   copy_to=<GeometryScriptOutcomePins.SUCCESS: 1> rebuilt tris=59999 verts=41545 (waited 2s)
+PY: OPT:   saved=True reloaded tris=59999 verts=41545 slots=Slate,Door,Red,White,Window,WorldGridMaterial
+PY: OPT: MESH start Stylized_Anchor_–_Tier_I/aeed18fbb1b6876f2f6283ae2e96563a/StaticMeshes/aeed18fbb1b6876f2f6283ae2e96563a.aeed18fbb1b6876f2f6283ae2e96563a tris=1500000 verts=804877
+PY: OPT:   copy_from=<GeometryScriptOutcomePins.SUCCESS: 1> dyn tris=1500000 verts=804372
+PY: OPT:   simplified in 79.1s -> dyn tris=60000 verts=43053
+PY: OPT:   copy_to=<GeometryScriptOutcomePins.SUCCESS: 1> rebuilt tris=60000 verts=43983 (waited 2s)
+PY: OPT:   saved=True reloaded tris=60000 verts=43983 slots=Material_001
+PY: OPT: MESH start judge_s_gavel/judges_gavel/StaticMeshes/judges_gavel.judges_gavel tris=75392 verts=62918
+PY: OPT:   copy_from=<GeometryScriptOutcomePins.SUCCESS: 1> dyn tris=75392 verts=67635
+PY: OPT:   simplified in 0.8s -> dyn tris=60000 verts=59268
+PY: OPT:   copy_to=<GeometryScriptOutcomePins.SUCCESS: 1> rebuilt tris=59999 verts=58472 (waited 2s)
+PY: OPT:   saved=True reloaded tris=59999 verts=58472 slots=wood,silver
+PY: OPT: SUMMARY textures capped=53 failed=0
+PY: OPT: SUMMARY mesh Heavy_Rusty_Anchor/heavy_rusty_anchor/StaticMeshes/heavy_rusty_anchor.heavy_rusty_anchor: 114176 -> 60000 tris
+PY: OPT: SUMMARY mesh IZ-49__clean____lowpoly/iz_49_clean_lowpoly/StaticMeshes/iz_49_clean_lowpoly.iz_49_clean_lowpoly: 100449 -> 60000 tris
+PY: OPT: SUMMARY mesh Lighthouse/Lighthouse.Lighthouse: 155198 -> 59999 tris
+PY: OPT: SUMMARY mesh Stylized_Anchor_–_Tier_I/aeed18fbb1b6876f2f6283ae2e96563a/StaticMeshes/aeed18fbb1b6876f2f6283ae2e96563a.aeed18fbb1b6876f2f6283ae2e96563a: 1500000 -> 60000 tris
+PY: OPT: SUMMARY mesh judge_s_gavel/judges_gavel/StaticMeshes/judges_gavel.judges_gavel: 75392 -> 59999 tris
+PY: OPT: SUMMARY meshes failed=0 []
+PY: OPT: OPTIMIZE_FAB DONE

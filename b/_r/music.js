@@ -235,14 +235,17 @@ const music={
         const box=document.getElementById('_dPlay'),mk=el.dataset.mk||'';
         let f=document.getElementById('_xpPlayer');
         const same=!!f&&f.dataset.u===u&&f.dataset.mk===mk;
-        if(same&&f.dataset.where==='page'&&f.style.display!=='none'){f.style.display='none';return;}
-        if(!f){
-            f=document.createElement('iframe');f.id='_xpPlayer';f.className='spotify-inline onpage';
-            f.allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture; cross-origin-isolated';f.allowFullscreen=true;
-            box.appendChild(f);
+        if(same){
+            if(f.dataset.where==='page'&&f.style.display!=='none'){f.style.display='none';return;}
+            f.dataset.where='page';f.dataset.pn=String(books.book.pn());f.dataset.book=books.book.src; // same url: show it again as it was – no reload
+            f.style.display='block';music.Pos(f,el);return;
         }
-        if(!same||!f.src||f.src==='about:blank')f.src=u;
+        if(f)f.remove(); // different url: drop the old frame so its contents never show while the new one loads
+        f=document.createElement('iframe');f.id='_xpPlayer';f.className='spotify-inline onpage';
+        f.allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture; cross-origin-isolated';f.allowFullscreen=true;
         f.dataset.kind='experience';f.dataset.mk=mk;f.dataset.u=u;f.dataset.where='page';f.dataset.pn=String(books.book.pn());f.dataset.book=books.book.src;
+        f.src=u;
+        box.appendChild(f);
         f.style.display='block';
         music.Pos(f,el);
     }
