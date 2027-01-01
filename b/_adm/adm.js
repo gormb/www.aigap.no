@@ -366,3 +366,141 @@ window.tcLoad=async fresh=>{
 };
 tcBoardEl.addEventListener('blur',e=>{if(e.target.classList&&(e.target.classList.contains('tcName')||e.target.classList.contains('tcInp')))tcSave()},true);
 tcLoad();
+
+// === book?media (music link m(id), soundbook v(id), 3d x(id)) – redir rows, group Music ===
+// m(id) = sort 5.5xx (music), v(id) = sort 5.699 (soundbook), x(id) = sort 5.7099 (3D).
+// Edits update only the changed column on that one row; creates insert only a missing id.
+const bmEl=document.getElementById('bmBoard');
+const bmMsgEl=document.getElementById('bmMsg');
+const BM_M=5.55,BM_V=5.699,BM_X=5.7099;
+let bmData=[],bmFiles={},bmFilesTried=false,bmMd=null;
+const bmSay=(h,bad)=>{if(!bmMsgEl)return;bmMsgEl.innerHTML=h;bmMsgEl.className=bad?'exp':'tcVarMsg'};
+const bmStem=id=>{const m=/^([mvx])([A-Za-z0-9][A-Za-z0-9_]*)$/.exec(String(id||''));return m?m[2].replace(/_+$/,''):''};
+const bmEntries=()=>{const map=new Map();
+  for(const r of bmData){const stem=bmStem(r.id);if(!stem)continue;let e=map.get(stem);if(!e){e={id:stem,music:[],soundbook:[],x:[]};map.set(stem,e)}
+    (r.id[0]==='m'?e.music:r.id[0]==='v'?e.soundbook:e.x).push(r)}
+  const key=e=>{const b=e.music.find(r=>r.id==='m'+e.id)||e.music[0];return b&&b.sort!=null?+b.sort:999};
+  return [...map.values()].sort((a,b)=>key(a)-key(b)||a.id.localeCompare(b.id))};
+const bmUrlParts=u=>{const s=String(u||''),g=n=>{const m=new RegExp('[?&]'+n+'=([^&#]*)').exec(s);if(!m)return '';try{return decodeURIComponent(m[1].replace(/\+/g,' '))}catch(e){return m[1]}};return{lvl:g('level'),ps:g('playerpos')}};
+const bmXUrl=(u,lvl,ps)=>{const base=String(u||'').split('?')[0]||'/b/LifeDemandedDeath/Wasm/index_inframe.html';return `${base}?level=${encodeURIComponent(lvl)}&playerpos=${encodeURIComponent(ps)}`};
+let bmSort={key:'',dir:1};
+const bmCols=[{k:'id',t:'id',c:'bmIdCol'},{k:'music',t:'♪ music link m(id)'},{k:'soundbook',t:'📼 soundbook v(id)'},{k:'x',t:'※ 3d x(id)'},{k:'lvl',t:'LVL',c:'bmLvlCol'},{k:'ps',t:'PS',c:'bmPsCol'}];
+const bmSortVal=(e,k)=>{
+  if(k==='id')return e.id.toLowerCase();
+  if(k==='music'){const b=e.music.find(r=>r.id==='m'+e.id)||e.music[0];return b?String(b.desc||b.url||'').toLowerCase():null}
+  if(k==='soundbook'){const r=e.soundbook[0];if(r)return String(r.desc||r.url||'').toLowerCase();const f=bmFiles[e.id];return f?f.toLowerCase():null}
+  if(k==='x'){const r=e.x[0];return r?String(r.desc||r.url||'').toLowerCase():null}
+  if(k==='lvl'||k==='ps'){const r=e.x[0];if(!r)return null;return bmUrlParts(r.url)[k].toLowerCase()||null}
+  return '';
+};
+const bmSorted=()=>{const es=bmEntries();if(!bmSort.key)return es;const k=bmSort.key,dir=bmSort.dir;
+  return es.slice().sort((a,b)=>{const x=bmSortVal(a,k),y=bmSortVal(b,k);if(x==null||y==null){if(x==null&&y==null)return a.id.localeCompare(b.id);return x==null?1:-1}return String(x).localeCompare(String(y),'nb',{numeric:true})*dir||a.id.localeCompare(b.id)*dir})};
+const bmHead=()=>'<tr>'+bmCols.map(c=>{const on=bmSort.key===c.k;return `<th class="bmSortable${on?' bmOn':''}${c.c?' '+c.c:''}" onclick="bmSortBy('${c.k}')" title="sorter etter ${esc(c.t)}">${c.t}${on?(bmSort.dir>0?' ▲':' ▼'):' ⇅'}</th>`}).join('')+'</tr>';
+window.bmSortBy=k=>{if(bmSort.key===k)bmSort.dir=-bmSort.dir;else{bmSort.key=k;bmSort.dir=1}bmRender()};
+const bmItem=r=>`<div class="bmItem" data-id="${esc(r.id)}"><div class="bmTop"><span class="bmTag" title="public.redir id">${esc(r.id)}</span><a class="bmOpen" href="${esc(r.url)||'#'}" target="_blank" rel="noopener" title="åpne lenken">↗</a><input class="bmInp bmD" data-f="desc" value="${esc(r.desc)}" placeholder="beskrivelse" title="desc – lagres i public.redir" spellcheck="false"></div><div class="bmBottom"><input class="bmInp bmU" data-f="url" value="${esc(r.url)}" placeholder="url" title="url – lagres i public.redir" spellcheck="false"><input class="bmInp bmS" data-f="sort" type="number" step="0.0001" value="${r.sort??''}" title="sort i public.redir"></div></div>`;
+const bmAdd=(kind,stem,label)=>`<div class="bmMissing"><button type="button" class="bmAdd" onclick="bmCreate('${kind}','${stem}',this)" title="legg inn manglende public.redir-rad ${kind}${stem} (rører ingen eksisterende rader)">＋ ${label}</button></div>`;
+const bmXCell=(r,f)=>`<div class="bmXCell" data-id="${esc(r.id)}"><input class="bmInp bmXp" data-f="${f}" value="${esc(bmUrlParts(r.url)[f])}" placeholder="${f==='lvl'?'LVL_…':'PS_…'}" title="${f==='lvl'?'level – bygger url ?level=LVL_…&playerpos=PS_…':'playerpos – bygger url ?level=LVL_…&playerpos=PS_…'}" spellcheck="false"></div>`;
+const bmRender=()=>{if(!bmEl)return;
+  const es=bmSorted();
+  bmEl.innerHTML=es.length?`<table class="bmTable">${bmHead()}`+es.map(e=>{
+    const m=e.music.slice().sort((a,b)=>(a.id==='m'+e.id?-1:b.id==='m'+e.id?1:0)||a.id.localeCompare(b.id));
+    const v=e.soundbook.slice().sort((a,b)=>a.id.localeCompare(b.id));
+    const x=e.x.slice().sort((a,b)=>a.id.localeCompare(b.id));
+    const file=bmFiles[e.id];
+    const xp=x.length?x.map(r=>bmXCell(r,'lvl')).join(''):'<span class="bmNone">–</span>';
+    const xs=x.length?x.map(r=>bmXCell(r,'ps')).join(''):'<span class="bmNone">–</span>';
+    return `<tr><td class="bmId">${esc(e.id)}</td><td>${m.map(bmItem).join('')||bmAdd('m',e.id,'m('+esc(e.id)+')')}</td><td>${v.map(bmItem).join('')}${file&&!v.length?`<div class="bmMissing"><span class="bmFile">📼 i/${esc(file)}</span>${bmAdd('v',e.id,'v('+esc(e.id)+')')}</div>`:''}${!v.length&&!file?'<span class="bmNone">–</span>':''}</td><td>${x.map(bmItem).join('')||bmAdd('x',e.id,'x('+esc(e.id)+')')}</td><td>${xp}</td><td>${xs}</td></tr>`}).join('')+'</table>':'<p>(ingen medierader i public.redir)</p>';
+};
+const bmCount=()=>{const es=bmEntries();let m=0,v=0,x=0,missM=0,missX=0,missV=0;
+  es.forEach(e=>{m+=e.music.length;v+=e.soundbook.length;x+=e.x.length;if(!e.music.length)missM++;if(!e.x.length)missX++;if(!e.soundbook.length&&bmFiles[e.id])missV++});
+  const miss=[];if(missM)miss.push(missM+' m(id)');if(missV)miss.push(missV+' v(id)');if(missX)miss.push(missX+' x(id)');
+  bmSay(`${es.length} id · ${m} m-lenker · ${v} soundbook · ${x} 3D`+(miss.length?` · <b>mangler:</b> ${miss.join(', ')}`:' · alt komplett')+(bmFilesTried?'':' · <span class="soon">henter lydfiler …</span>'))};
+const bmSoundFiles=async d=>{ // v*(m4a|mp4|…) files in i/ (best effort, same filtering as i/vlink.py)
+  try{
+    const{data:cfg}=await d.from('cfg').select('val').eq('id','ghtoken').maybeSingle();
+    const tok=cfg&&String(cfg.val||'').trim();
+    const h={Accept:'application/vnd.github+json'};if(tok)h.Authorization='Bearer '+tok;
+    const r=await fetch('https://api.github.com/repos/gormb/www.aigap.no/contents/i?ref=main',{headers:h});
+    if(!r.ok)return {};
+    const list=await r.json();if(!Array.isArray(list))return {};
+    const pri={mp4:0,m4v:1,mov:2,webm:3,mkv:4,avi:5,m4a:6,mp3:7,aac:8,wav:9,flac:10,ogg:11,oga:12,opus:13},out={};
+    for(const f of list){const m=/^v([A-Za-z0-9]+)\.(mp4|m4v|mov|webm|mkv|avi|m4a|mp3|aac|wav|flac|ogg|oga|opus)$/i.exec(f.name||'');if(!m)continue;
+      const stem=m[1].toLowerCase(),ext=m[2].toLowerCase();if(!(stem in out)||pri[ext]<out[stem].pri)out[stem]={file:f.name,pri:pri[ext]}}
+    return Object.fromEntries(Object.entries(out).map(([k,v])=>[k,v.file]));
+  }catch(e){return {}}
+};
+const bmLoadFiles=async()=>{if(bmFilesTried)return;bmFilesTried=true;bmFiles=await bmSoundFiles(await db());bmRender();bmCount()};
+window.bmLoad=async fresh=>{
+  if(!bmEl)return;
+  const btn=document.getElementById('bm_reload');if(btn)btn.disabled=true;
+  if(fresh){bmFilesTried=false;bmFiles={}}
+  bmSay('laster …');
+  try{
+    const d=await db();
+    const{data,error}=await d.from('redir').select('id,url,desc,"group",sort,present,qr').eq('group','Music').gte('sort',5.5).lt('sort',5.8).order('sort',{ascending:true}).order('id',{ascending:true});
+    if(error)throw error;
+    bmData=data||[];
+    bmRender();bmCount();
+    const sec=document.getElementById('bmSec');
+    if(!sec||sec.open)bmLoadFiles();
+  }catch(e){bmEl.innerHTML=`<p class="exp">${esc(e.message||e)}</p>`;bmSay('feil',1)}
+  finally{if(btn)btn.disabled=false}
+};
+const bmSecEl=document.getElementById('bmSec');
+if(bmSecEl)bmSecEl.addEventListener('toggle',()=>{if(bmSecEl.open&&!bmFilesTried)bmLoadFiles()});
+const bmSubchapter=async stem=>{ // same desc as i/vlink.py: nearest ### heading in m.md before aigap.no/m<stem>
+  try{
+    if(bmMd==null){const r=await fetch('../../m.md',{cache:'no-store'});bmMd=r.ok?await r.text():''}
+    if(!bmMd)return '';
+    const mid=('m'+stem).replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),pat=new RegExp('aigap\\.no/'+mid+'(?![A-Za-z0-9])','i');
+    let sub='';for(const line of bmMd.split(/\r?\n/)){const l=line.trim();if(l.startsWith('### '))sub=l.slice(4).trim();else if(pat.test(l))return sub}
+  }catch(e){}
+  return '';
+};
+window.bmCreate=async(kind,stem,btn)=>{
+  if(btn)btn.disabled=true;
+  try{
+    const d=await db(),id=kind+stem;
+    const{data:ex,error:qe}=await d.from('redir').select('id').eq('id',id).maybeSingle();
+    if(qe)throw qe;
+    if(ex)throw new Error(id+' finnes allerede i public.redir – ingenting ble endret');
+    const e=bmEntries().find(x=>x.id===stem)||{music:[],soundbook:[],x:[]};let row;
+    if(kind==='m')row={id,url:'',desc:(e.soundbook[0]&&e.soundbook[0].desc)||(e.x[0]&&e.x[0].desc)||stem,group:'Music',sort:BM_M,present:'qr',qr:null};
+    else if(kind==='x')row={id,url:`/b/LifeDemandedDeath/Wasm/index_inframe.html?level=LVL_blank&playerpos=PS_${stem}`,desc:`wasm i LVL_blank med PS_${stem}`,group:'Music',sort:BM_X,present:'img',qr:null};
+    else if(kind==='v'){const file=bmFiles[stem];if(!file)throw new Error('finner ingen lydfil i/ for '+id);
+      const desc=(await bmSubchapter(stem))||((e.music[0]&&e.music[0].desc||'').split(';')[0].trim())||stem;
+      row={id,url:'https://aigap.no/i/'+file,desc,group:'Music',sort:BM_V,qr:'21M5tu',present:'qr'};}
+    else throw new Error('ukjent medietype: '+kind);
+    const{error}=await d.from('redir').insert(row);
+    if(error)throw error;
+    await bmLoad();
+    bmSay(`opprettet <b>${esc(row.id)}</b> i public.redir`);
+    if(kind==='m'){const inp=bmEl.querySelector(`.bmItem[data-id="${id}"] .bmU`);if(inp){inp.focus();inp.select()}}
+  }catch(err){bmSay(esc(err.message||err),1);if(btn)btn.disabled=false}
+};
+if(bmEl)bmEl.addEventListener('change',async ev=>{
+  const inp=ev.target&&ev.target.closest&&ev.target.closest('.bmInp');if(!inp)return;
+  const host=inp.closest('[data-id]'),id=host&&host.dataset.id,f=inp.dataset.f;if(!id||!f)return;
+  const row=bmData.find(r=>r.id===id);if(!row)return;
+  const xp=f==='lvl'||f==='ps',oldInput=inp.value;
+  let v=inp.value,col=f,old=row[f];
+  if(f==='sort'){v=v.trim();if(v===''||isNaN(+v)){bmSay('sort må være et tall',1);inp.value=row.sort??'';return}v=+v}
+  else v=v.trim();
+  if(xp){ // LVL/PS build the x-row url: …/index_inframe.html?level=LVL_…&playerpos=PS_…
+    if(!v){bmSay(f.toUpperCase()+' kan ikke være tom',1);inp.value=old??'';return}
+    const p=bmUrlParts(row.url),lvl=f==='lvl'?v:p.lvl,ps=f==='ps'?v:p.ps;
+    if(!lvl||!ps){bmSay('url mangler level/playerpos – rediger url-kolonnen direkte først',1);inp.value=old??'';return}
+    v=bmXUrl(row.url,lvl,ps);col='url';old=row.url;
+  }
+  if(old===v)return;
+  try{
+    const{error}=await(await db()).from('redir').update({[col]:v}).eq('id',id);
+    if(error)throw error;
+    row[col]=v;
+    if(col==='url'){const a=host.querySelector('.bmOpen');if(a)a.href=v||'#'}
+    if(id[0]==='x'&&(col==='url'||xp))bmRender(); // sync the url field and the LVL/PS fields both ways
+    bmSay(`lagret <b>${esc(id)}</b> · ${esc(xp?f:col)}`);
+  }catch(err){inp.value=oldInput;bmSay(`${esc(id)} (${esc(f)}): ${esc(err.message||err)}`,1)}
+});
+if(bmEl)bmEl.addEventListener('keydown',ev=>{if(ev.key==='Enter'&&ev.target&&ev.target.classList&&ev.target.classList.contains('bmInp')){ev.preventDefault();ev.target.blur()}});
+bmLoad();

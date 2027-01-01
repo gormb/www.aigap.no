@@ -10,10 +10,11 @@ powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0reset_site.ps1"
 if errorlevel 1 exit /b 1
 
 @REM transient ASTC stage, UAT cook caches, and folders of the old layout (if still present)
+@REM NOTE: ..\Wasm is the live hosted site folder; reset_site.ps1 above removes only its generated files
+@REM and keeps hand-authored files there, so it must not be listed for whole-folder removal here.
 for %%D in (
   "%~dp0..\Wasm-Debug"
   "%~dp0tmp"
-  "%~dp0Wasm"
   "%~dp0Wasm_ASTC"
   "%~dp0Wasm_ASTC-Debug"
   "%~dp0_archive"

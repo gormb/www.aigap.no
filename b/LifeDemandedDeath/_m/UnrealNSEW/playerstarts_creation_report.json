@@ -1,0 +1,1856 @@
+{
+  "rule": {
+    "source": "plain PlayerStart labelled PS_ in the same map",
+    "label": "PS_<id>",
+    "folder": "x<id>",
+    "rotation": "inherited orientation plus random integer yaw offset 1..359 degrees"
+  },
+  "maps": {
+    "LVL_barNight": {
+      "map": "/Game/_LifeDemandsDeath/Maps/LVL_barNight",
+      "created": [
+        {
+          "label": "PS_citc",
+          "name": "PS__1",
+          "folder": "xcitc",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 359,
+          "new_yaw": -1.0,
+          "loc": [
+            0.0,
+            124.934,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_barNight"
+        },
+        {
+          "label": "PS_ebyt",
+          "name": "PS__2",
+          "folder": "xebyt",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 54,
+          "new_yaw": 54.0,
+          "loc": [
+            0.0,
+            124.934,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_barNight"
+        },
+        {
+          "label": "PS_eils",
+          "name": "PS__3",
+          "folder": "xeils",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 233,
+          "new_yaw": -127.0,
+          "loc": [
+            0.0,
+            124.934,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_barNight"
+        },
+        {
+          "label": "PS_eott",
+          "name": "PS__4",
+          "folder": "xeott",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 176,
+          "new_yaw": 176.0,
+          "loc": [
+            0.0,
+            124.934,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_barNight"
+        },
+        {
+          "label": "PS_g",
+          "name": "PS__5",
+          "folder": "xg",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 195,
+          "new_yaw": -165.0,
+          "loc": [
+            0.0,
+            124.934,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_barNight"
+        },
+        {
+          "label": "PS_gsr",
+          "name": "PS__6",
+          "folder": "xgsr",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 142,
+          "new_yaw": 142.0,
+          "loc": [
+            0.0,
+            124.934,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_barNight"
+        },
+        {
+          "label": "PS_its",
+          "name": "PS__7",
+          "folder": "xits",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 359,
+          "new_yaw": -1.0,
+          "loc": [
+            0.0,
+            124.934,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_barNight"
+        },
+        {
+          "label": "PS_llo",
+          "name": "PS__8",
+          "folder": "xllo",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 298,
+          "new_yaw": -62.0,
+          "loc": [
+            0.0,
+            124.934,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_barNight"
+        },
+        {
+          "label": "PS_mem",
+          "name": "PS__9",
+          "folder": "xmem",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 162,
+          "new_yaw": 162.0,
+          "loc": [
+            0.0,
+            124.934,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_barNight"
+        },
+        {
+          "label": "PS_ncty",
+          "name": "PS__10",
+          "folder": "xncty",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 294,
+          "new_yaw": -66.0,
+          "loc": [
+            0.0,
+            124.934,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_barNight"
+        },
+        {
+          "label": "PS_niws",
+          "name": "PS__11",
+          "folder": "xniws",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 295,
+          "new_yaw": -65.0,
+          "loc": [
+            0.0,
+            124.934,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_barNight"
+        },
+        {
+          "label": "PS_re",
+          "name": "PS__12",
+          "folder": "xre",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 356,
+          "new_yaw": -4.0,
+          "loc": [
+            0.0,
+            124.934,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_barNight"
+        },
+        {
+          "label": "PS_rg",
+          "name": "PS__13",
+          "folder": "xrg",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 290,
+          "new_yaw": -70.0,
+          "loc": [
+            0.0,
+            124.934,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_barNight"
+        },
+        {
+          "label": "PS_sh",
+          "name": "PS__14",
+          "folder": "xsh",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 101,
+          "new_yaw": 101.0,
+          "loc": [
+            0.0,
+            124.934,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_barNight"
+        },
+        {
+          "label": "PS_so",
+          "name": "PS__15",
+          "folder": "xso",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 195,
+          "new_yaw": -165.0,
+          "loc": [
+            0.0,
+            124.934,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_barNight"
+        },
+        {
+          "label": "PS_tnt",
+          "name": "PS__16",
+          "folder": "xtnt",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 5,
+          "new_yaw": 5.0,
+          "loc": [
+            0.0,
+            124.934,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_barNight"
+        },
+        {
+          "label": "PS_twtia",
+          "name": "PS__17",
+          "folder": "xtwtia",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 11,
+          "new_yaw": 11.0,
+          "loc": [
+            0.0,
+            124.934,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_barNight"
+        },
+        {
+          "label": "PS_wctbl",
+          "name": "PS__18",
+          "folder": "xwctbl",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 316,
+          "new_yaw": -44.0,
+          "loc": [
+            0.0,
+            124.934,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_barNight"
+        },
+        {
+          "label": "PS_wilty",
+          "name": "PS__19",
+          "folder": "xwilty",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 277,
+          "new_yaw": -83.0,
+          "loc": [
+            0.0,
+            124.934,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_barNight"
+        },
+        {
+          "label": "PS_z",
+          "name": "PS__20",
+          "folder": "xz",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 341,
+          "new_yaw": -19.0,
+          "loc": [
+            0.0,
+            124.934,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_barNight"
+        }
+      ],
+      "skipped_existing": [
+        "PS_cb"
+      ],
+      "source": {
+        "label": "PS_",
+        "name": "PS_",
+        "yaw": 0.0,
+        "roll": 0.0,
+        "pitch": 0.0,
+        "folder": "None",
+        "loc": [
+          0.0,
+          124.9,
+          100.0
+        ]
+      },
+      "playerstarts_before": 3,
+      "saved": true,
+      "playerstarts_after": 23,
+      "missing_after": []
+    },
+    "LVL_coastSun": {
+      "map": "/Game/_LifeDemandsDeath/Maps/LVL_coastSun",
+      "created": [
+        {
+          "label": "PS_aam",
+          "name": "PS__1",
+          "folder": "xaam",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 152,
+          "new_yaw": 152.0,
+          "loc": [
+            0.0,
+            221.237,
+            500.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_coastSun"
+        },
+        {
+          "label": "PS_abg",
+          "name": "PS__2",
+          "folder": "xabg",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 263,
+          "new_yaw": -97.0,
+          "loc": [
+            0.0,
+            221.237,
+            500.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_coastSun"
+        },
+        {
+          "label": "PS_asfos",
+          "name": "PS__3",
+          "folder": "xasfos",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 170,
+          "new_yaw": 170.0,
+          "loc": [
+            0.0,
+            221.237,
+            500.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_coastSun"
+        },
+        {
+          "label": "PS_cali",
+          "name": "PS__4",
+          "folder": "xcali",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 142,
+          "new_yaw": 142.0,
+          "loc": [
+            0.0,
+            221.237,
+            500.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_coastSun"
+        },
+        {
+          "label": "PS_cn",
+          "name": "PS__5",
+          "folder": "xcn",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 30,
+          "new_yaw": 30.0,
+          "loc": [
+            0.0,
+            221.237,
+            500.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_coastSun"
+        },
+        {
+          "label": "PS_ff",
+          "name": "PS__6",
+          "folder": "xff",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 58,
+          "new_yaw": 58.0,
+          "loc": [
+            0.0,
+            221.237,
+            500.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_coastSun"
+        },
+        {
+          "label": "PS_hef",
+          "name": "PS__7",
+          "folder": "xhef",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 252,
+          "new_yaw": -108.0,
+          "loc": [
+            0.0,
+            221.237,
+            500.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_coastSun"
+        },
+        {
+          "label": "PS_ilrr",
+          "name": "PS__8",
+          "folder": "xilrr",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 68,
+          "new_yaw": 68.0,
+          "loc": [
+            0.0,
+            221.237,
+            500.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_coastSun"
+        },
+        {
+          "label": "PS_iwgswt",
+          "name": "PS__9",
+          "folder": "xiwgswt",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 322,
+          "new_yaw": -38.0,
+          "loc": [
+            0.0,
+            221.237,
+            500.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_coastSun"
+        },
+        {
+          "label": "PS_lip",
+          "name": "PS__10",
+          "folder": "xlip",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 60,
+          "new_yaw": 60.0,
+          "loc": [
+            0.0,
+            221.237,
+            500.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_coastSun"
+        },
+        {
+          "label": "PS_ltf",
+          "name": "PS__11",
+          "folder": "xltf",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 319,
+          "new_yaw": -41.0,
+          "loc": [
+            0.0,
+            221.237,
+            500.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_coastSun"
+        },
+        {
+          "label": "PS_oym",
+          "name": "PS__12",
+          "folder": "xoym",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 191,
+          "new_yaw": -169.0,
+          "loc": [
+            0.0,
+            221.237,
+            500.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_coastSun"
+        },
+        {
+          "label": "PS_py",
+          "name": "PS__13",
+          "folder": "xpy",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 338,
+          "new_yaw": -22.0,
+          "loc": [
+            0.0,
+            221.237,
+            500.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_coastSun"
+        }
+      ],
+      "skipped_existing": [
+        "PS_bd",
+        "PS_lw"
+      ],
+      "source": {
+        "label": "PS_",
+        "name": "PS_",
+        "yaw": 0.0,
+        "roll": 0.0,
+        "pitch": 0.0,
+        "folder": "None",
+        "loc": [
+          0.0,
+          221.2,
+          500.0
+        ]
+      },
+      "playerstarts_before": 3,
+      "saved": true,
+      "playerstarts_after": 16,
+      "missing_after": []
+    },
+    "LVL_court": {
+      "map": "/Game/_LifeDemandsDeath/Maps/LVL_court",
+      "created": [
+        {
+          "label": "PS_bss",
+          "name": "PS__0",
+          "folder": "xbss",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 174,
+          "new_yaw": 174.0,
+          "loc": [
+            0.0,
+            275.828,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_court"
+        },
+        {
+          "label": "PS_cd",
+          "name": "PS__1",
+          "folder": "xcd",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 334,
+          "new_yaw": -26.0,
+          "loc": [
+            0.0,
+            275.828,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_court"
+        },
+        {
+          "label": "PS_ct",
+          "name": "PS__2",
+          "folder": "xct",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 112,
+          "new_yaw": 112.0,
+          "loc": [
+            0.0,
+            275.828,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_court"
+        },
+        {
+          "label": "PS_dl",
+          "name": "PS__3",
+          "folder": "xdl",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 115,
+          "new_yaw": 115.0,
+          "loc": [
+            0.0,
+            275.828,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_court"
+        },
+        {
+          "label": "PS_etiirp",
+          "name": "PS__4",
+          "folder": "xetiirp",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 9,
+          "new_yaw": 9.0,
+          "loc": [
+            0.0,
+            275.828,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_court"
+        },
+        {
+          "label": "PS_hl",
+          "name": "PS__5",
+          "folder": "xhl",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 154,
+          "new_yaw": 154.0,
+          "loc": [
+            0.0,
+            275.828,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_court"
+        },
+        {
+          "label": "PS_list",
+          "name": "PS__6",
+          "folder": "xlist",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 117,
+          "new_yaw": 117.0,
+          "loc": [
+            0.0,
+            275.828,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_court"
+        },
+        {
+          "label": "PS_mce",
+          "name": "PS__7",
+          "folder": "xmce",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 230,
+          "new_yaw": -130.0,
+          "loc": [
+            0.0,
+            275.828,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_court"
+        },
+        {
+          "label": "PS_mitm",
+          "name": "PS__8",
+          "folder": "xmitm",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 252,
+          "new_yaw": -108.0,
+          "loc": [
+            0.0,
+            275.828,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_court"
+        },
+        {
+          "label": "PS_mw",
+          "name": "PS__9",
+          "folder": "xmw",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 54,
+          "new_yaw": 54.0,
+          "loc": [
+            0.0,
+            275.828,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_court"
+        },
+        {
+          "label": "PS_obb",
+          "name": "PS__10",
+          "folder": "xobb",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 200,
+          "new_yaw": -160.0,
+          "loc": [
+            0.0,
+            275.828,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_court"
+        },
+        {
+          "label": "PS_sd",
+          "name": "PS__11",
+          "folder": "xsd",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 165,
+          "new_yaw": 165.0,
+          "loc": [
+            0.0,
+            275.828,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_court"
+        },
+        {
+          "label": "PS_td",
+          "name": "PS__12",
+          "folder": "xtd",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 210,
+          "new_yaw": -150.0,
+          "loc": [
+            0.0,
+            275.828,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_court"
+        },
+        {
+          "label": "PS_tt",
+          "name": "PS__13",
+          "folder": "xtt",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 269,
+          "new_yaw": -91.0,
+          "loc": [
+            0.0,
+            275.828,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_court"
+        },
+        {
+          "label": "PS_ttt",
+          "name": "PS__14",
+          "folder": "xttt",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 76,
+          "new_yaw": 76.0,
+          "loc": [
+            0.0,
+            275.828,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_court"
+        },
+        {
+          "label": "PS_way",
+          "name": "PS__15",
+          "folder": "xway",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 168,
+          "new_yaw": 168.0,
+          "loc": [
+            0.0,
+            275.828,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_court"
+        },
+        {
+          "label": "PS_wb",
+          "name": "PS__16",
+          "folder": "xwb",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 29,
+          "new_yaw": 29.0,
+          "loc": [
+            0.0,
+            275.828,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_court"
+        },
+        {
+          "label": "PS_x",
+          "name": "PS__17",
+          "folder": "xx",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 271,
+          "new_yaw": -89.0,
+          "loc": [
+            0.0,
+            275.828,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_court"
+        },
+        {
+          "label": "PS_yb",
+          "name": "PS__18",
+          "folder": "xyb",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 74,
+          "new_yaw": 74.0,
+          "loc": [
+            0.0,
+            275.828,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_court"
+        }
+      ],
+      "skipped_existing": [
+        "PS_rm"
+      ],
+      "source": {
+        "label": "PS_",
+        "name": "PS_",
+        "yaw": 0.0,
+        "roll": 0.0,
+        "pitch": 0.0,
+        "folder": "None",
+        "loc": [
+          0.0,
+          275.8,
+          100.0
+        ]
+      },
+      "playerstarts_before": 2,
+      "saved": true,
+      "playerstarts_after": 21,
+      "missing_after": []
+    },
+    "LVL_forestRun": {
+      "map": "/Game/_LifeDemandsDeath/Maps/LVL_forestRun",
+      "created": [
+        {
+          "label": "PS_fratm",
+          "name": "PS__0",
+          "folder": "xfratm",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 201,
+          "new_yaw": -159.0,
+          "loc": [
+            0.0,
+            323.2,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_forestRun"
+        },
+        {
+          "label": "PS_hltw",
+          "name": "PS__1",
+          "folder": "xhltw",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 105,
+          "new_yaw": 105.0,
+          "loc": [
+            0.0,
+            323.2,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_forestRun"
+        },
+        {
+          "label": "PS_ww",
+          "name": "PS__2",
+          "folder": "xww",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 118,
+          "new_yaw": 118.0,
+          "loc": [
+            0.0,
+            323.2,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_forestRun"
+        }
+      ],
+      "skipped_existing": [
+        "PS_fm"
+      ],
+      "source": {
+        "label": "PS_",
+        "name": "PS_",
+        "yaw": 0.0,
+        "roll": 0.0,
+        "pitch": 0.0,
+        "folder": "None",
+        "loc": [
+          0.0,
+          323.2,
+          100.0
+        ]
+      },
+      "playerstarts_before": 2,
+      "saved": true,
+      "playerstarts_after": 5,
+      "missing_after": []
+    },
+    "LVL_gasRain": {
+      "map": "/Game/_LifeDemandsDeath/Maps/LVL_gasRain",
+      "created": [
+        {
+          "label": "PS_ffcm",
+          "name": "PS__0",
+          "folder": "xffcm",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 191,
+          "new_yaw": -169.0,
+          "loc": [
+            0.0,
+            337.581,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_gasRain"
+        },
+        {
+          "label": "PS_htyt",
+          "name": "PS__1",
+          "folder": "xhtyt",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 11,
+          "new_yaw": 11.0,
+          "loc": [
+            0.0,
+            337.581,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_gasRain"
+        },
+        {
+          "label": "PS_soe",
+          "name": "PS__2",
+          "folder": "xsoe",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 142,
+          "new_yaw": 142.0,
+          "loc": [
+            0.0,
+            337.581,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_gasRain"
+        },
+        {
+          "label": "PS_wg",
+          "name": "PS__3",
+          "folder": "xwg",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 248,
+          "new_yaw": -112.0,
+          "loc": [
+            0.0,
+            337.581,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_gasRain"
+        },
+        {
+          "label": "PS_yllr",
+          "name": "PS__4",
+          "folder": "xyllr",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 317,
+          "new_yaw": -43.0,
+          "loc": [
+            0.0,
+            337.581,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_gasRain"
+        }
+      ],
+      "skipped_existing": [],
+      "source": {
+        "label": "PS_",
+        "name": "PS_",
+        "yaw": 0.0,
+        "roll": 0.0,
+        "pitch": 0.0,
+        "folder": "None",
+        "loc": [
+          0.0,
+          337.6,
+          100.0
+        ]
+      },
+      "playerstarts_before": 2,
+      "saved": true,
+      "playerstarts_after": 7,
+      "missing_after": []
+    },
+    "LVL_gym": {
+      "map": "/Game/_LifeDemandsDeath/Maps/LVL_gym",
+      "created": [
+        {
+          "label": "PS_a",
+          "name": "PS__0",
+          "folder": "xa",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 39,
+          "new_yaw": 39.0,
+          "loc": [
+            0.0,
+            291.612,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_gym"
+        },
+        {
+          "label": "PS_blt",
+          "name": "PS__1",
+          "folder": "xblt",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 45,
+          "new_yaw": 45.0,
+          "loc": [
+            0.0,
+            291.612,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_gym"
+        },
+        {
+          "label": "PS_com",
+          "name": "PS__2",
+          "folder": "xcom",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 3,
+          "new_yaw": 3.0,
+          "loc": [
+            0.0,
+            291.612,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_gym"
+        },
+        {
+          "label": "PS_ep",
+          "name": "PS__3",
+          "folder": "xep",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 202,
+          "new_yaw": -158.0,
+          "loc": [
+            0.0,
+            291.612,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_gym"
+        },
+        {
+          "label": "PS_hbfs",
+          "name": "PS__4",
+          "folder": "xhbfs",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 286,
+          "new_yaw": -74.0,
+          "loc": [
+            0.0,
+            291.612,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_gym"
+        },
+        {
+          "label": "PS_itwl",
+          "name": "PS__5",
+          "folder": "xitwl",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 78,
+          "new_yaw": 78.0,
+          "loc": [
+            0.0,
+            291.612,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_gym"
+        },
+        {
+          "label": "PS_jlh",
+          "name": "PS__6",
+          "folder": "xjlh",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 150,
+          "new_yaw": 150.0,
+          "loc": [
+            0.0,
+            291.612,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_gym"
+        },
+        {
+          "label": "PS_p",
+          "name": "PS__7",
+          "folder": "xp",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 299,
+          "new_yaw": -61.0,
+          "loc": [
+            0.0,
+            291.612,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_gym"
+        },
+        {
+          "label": "PS_pa",
+          "name": "PS__8",
+          "folder": "xpa",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 110,
+          "new_yaw": 110.0,
+          "loc": [
+            0.0,
+            291.612,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_gym"
+        },
+        {
+          "label": "PS_sa",
+          "name": "PS__9",
+          "folder": "xsa",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 27,
+          "new_yaw": 27.0,
+          "loc": [
+            0.0,
+            291.612,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_gym"
+        },
+        {
+          "label": "PS_tm",
+          "name": "PS__10",
+          "folder": "xtm",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 102,
+          "new_yaw": 102.0,
+          "loc": [
+            0.0,
+            291.612,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_gym"
+        }
+      ],
+      "skipped_existing": [
+        "PS_bt"
+      ],
+      "source": {
+        "label": "PS_",
+        "name": "PS_",
+        "yaw": 0.0,
+        "roll": 0.0,
+        "pitch": 0.0,
+        "folder": "None",
+        "loc": [
+          0.0,
+          291.6,
+          100.0
+        ]
+      },
+      "playerstarts_before": 2,
+      "saved": true,
+      "playerstarts_after": 13,
+      "missing_after": []
+    },
+    "LVL_icu": {
+      "map": "/Game/_LifeDemandsDeath/Maps/LVL_icu",
+      "created": [
+        {
+          "label": "PS_ed",
+          "name": "PS__1",
+          "folder": "xed",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 314,
+          "new_yaw": -46.0,
+          "loc": [
+            0.0,
+            187.943,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_icu"
+        },
+        {
+          "label": "PS_gt",
+          "name": "PS__2",
+          "folder": "xgt",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 22,
+          "new_yaw": 22.0,
+          "loc": [
+            0.0,
+            187.943,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_icu"
+        },
+        {
+          "label": "PS_mfn",
+          "name": "PS__3",
+          "folder": "xmfn",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 162,
+          "new_yaw": 162.0,
+          "loc": [
+            0.0,
+            187.943,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_icu"
+        },
+        {
+          "label": "PS_ombc",
+          "name": "PS__4",
+          "folder": "xombc",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 242,
+          "new_yaw": -118.0,
+          "loc": [
+            0.0,
+            187.943,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_icu"
+        },
+        {
+          "label": "PS_tims",
+          "name": "PS__5",
+          "folder": "xtims",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 125,
+          "new_yaw": 125.0,
+          "loc": [
+            0.0,
+            187.943,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_icu"
+        },
+        {
+          "label": "PS_tmwstw",
+          "name": "PS__6",
+          "folder": "xtmwstw",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 99,
+          "new_yaw": 99.0,
+          "loc": [
+            0.0,
+            187.943,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_icu"
+        }
+      ],
+      "skipped_existing": [
+        "PS_ma",
+        "PS_ttd"
+      ],
+      "source": {
+        "label": "PS_",
+        "name": "PS_",
+        "yaw": 0.0,
+        "roll": 0.0,
+        "pitch": 0.0,
+        "folder": "None",
+        "loc": [
+          0.0,
+          187.9,
+          100.0
+        ]
+      },
+      "playerstarts_before": 3,
+      "saved": true,
+      "playerstarts_after": 9,
+      "missing_after": []
+    },
+    "LVL_marina": {
+      "map": "/Game/_LifeDemandsDeath/Maps/LVL_marina",
+      "created": [
+        {
+          "label": "PS_cp",
+          "name": "PS__1",
+          "folder": "xcp",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 35,
+          "new_yaw": 35.0,
+          "loc": [
+            0.0,
+            265.665,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_marina"
+        },
+        {
+          "label": "PS_of",
+          "name": "PS__2",
+          "folder": "xof",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 162,
+          "new_yaw": 162.0,
+          "loc": [
+            0.0,
+            265.665,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_marina"
+        },
+        {
+          "label": "PS_ts",
+          "name": "PS__3",
+          "folder": "xts",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 217,
+          "new_yaw": -143.0,
+          "loc": [
+            0.0,
+            265.665,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_marina"
+        }
+      ],
+      "skipped_existing": [
+        "PS_mg",
+        "PS_tls"
+      ],
+      "source": {
+        "label": "PS_",
+        "name": "PS_",
+        "yaw": 0.0,
+        "roll": 0.0,
+        "pitch": 0.0,
+        "folder": "None",
+        "loc": [
+          0.0,
+          265.7,
+          100.0
+        ]
+      },
+      "playerstarts_before": 3,
+      "saved": true,
+      "playerstarts_after": 6,
+      "missing_after": []
+    },
+    "LVL_shatter": {
+      "map": "/Game/_LifeDemandsDeath/Maps/LVL_shatter",
+      "created": [
+        {
+          "label": "PS_c",
+          "name": "PS__0",
+          "folder": "xc",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 336,
+          "new_yaw": -24.0,
+          "loc": [
+            0.0,
+            358.45,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_shatter"
+        },
+        {
+          "label": "PS_itat",
+          "name": "PS__1",
+          "folder": "xitat",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 206,
+          "new_yaw": -154.0,
+          "loc": [
+            0.0,
+            358.45,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_shatter"
+        },
+        {
+          "label": "PS_klz",
+          "name": "PS__2",
+          "folder": "xklz",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 135,
+          "new_yaw": 135.0,
+          "loc": [
+            0.0,
+            358.45,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_shatter"
+        },
+        {
+          "label": "PS_lmr",
+          "name": "PS__3",
+          "folder": "xlmr",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 297,
+          "new_yaw": -63.0,
+          "loc": [
+            0.0,
+            358.45,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_shatter"
+        },
+        {
+          "label": "PS_luka",
+          "name": "PS__4",
+          "folder": "xluka",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 145,
+          "new_yaw": 145.0,
+          "loc": [
+            0.0,
+            358.45,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_shatter"
+        },
+        {
+          "label": "PS_r",
+          "name": "PS__5",
+          "folder": "xr",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 305,
+          "new_yaw": -55.0,
+          "loc": [
+            0.0,
+            358.45,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_shatter"
+        },
+        {
+          "label": "PS_sb",
+          "name": "PS__6",
+          "folder": "xsb",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 309,
+          "new_yaw": -51.0,
+          "loc": [
+            0.0,
+            358.45,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_shatter"
+        },
+        {
+          "label": "PS_vkr",
+          "name": "PS__7",
+          "folder": "xvkr",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 45,
+          "new_yaw": 45.0,
+          "loc": [
+            0.0,
+            358.45,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_shatter"
+        },
+        {
+          "label": "PS_wch",
+          "name": "PS__8",
+          "folder": "xwch",
+          "inherited_yaw": 0.0,
+          "random_yaw_offset": 123,
+          "new_yaw": 123.0,
+          "loc": [
+            0.0,
+            358.45,
+            100.0
+          ],
+          "package": "/Game/_LifeDemandsDeath/Maps/LVL_shatter"
+        }
+      ],
+      "skipped_existing": [
+        "PS_dic"
+      ],
+      "source": {
+        "label": "PS_",
+        "name": "PS_",
+        "yaw": 0.0,
+        "roll": 0.0,
+        "pitch": 0.0,
+        "folder": "None",
+        "loc": [
+          0.0,
+          358.4,
+          100.0
+        ]
+      },
+      "playerstarts_before": 2,
+      "saved": true,
+      "playerstarts_after": 11,
+      "missing_after": []
+    },
+    "LVL_ride": {
+      "map": "/Game/_LifeDemandsDeath/Maps/LVL_ride",
+      "created": [
+        {
+          "label": "PS_ans",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2123574505",
+          "folder": "xans",
+          "inherited_yaw": 40.0,
+          "random_yaw_offset": 63,
+          "new_yaw": 103.0,
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "package": "/Game/__ExternalActors__/_LifeDemandsDeath/Maps/LVL_ride/9/P0/K2URIATEIIIHD3QIYP7RV3"
+        },
+        {
+          "label": "PS_brq",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2123612506",
+          "folder": "xbrq",
+          "inherited_yaw": 40.0,
+          "random_yaw_offset": 210,
+          "new_yaw": -110.0,
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "package": "/Game/__ExternalActors__/_LifeDemandsDeath/Maps/LVL_ride/9/QW/FVJ8CODGK9NST71P79TA4E"
+        },
+        {
+          "label": "PS_btr",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2123648507",
+          "folder": "xbtr",
+          "inherited_yaw": 40.0,
+          "random_yaw_offset": 309,
+          "new_yaw": -11.0,
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "package": "/Game/__ExternalActors__/_LifeDemandsDeath/Maps/LVL_ride/7/OJ/190SMO9PV13UWMO6UVOB7D"
+        },
+        {
+          "label": "PS_comc",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2123684508",
+          "folder": "xcomc",
+          "inherited_yaw": 40.0,
+          "random_yaw_offset": 254,
+          "new_yaw": -66.0,
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "package": "/Game/__ExternalActors__/_LifeDemandsDeath/Maps/LVL_ride/C/A4/YV2F9MQEHKG58LB7WUMORD"
+        },
+        {
+          "label": "PS_cop",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2123720509",
+          "folder": "xcop",
+          "inherited_yaw": 40.0,
+          "random_yaw_offset": 167,
+          "new_yaw": -153.0,
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "package": "/Game/__ExternalActors__/_LifeDemandsDeath/Maps/LVL_ride/3/1K/DIE69H78KGE0MYGG25QK38"
+        },
+        {
+          "label": "PS_hjc",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2123761510",
+          "folder": "xhjc",
+          "inherited_yaw": 40.0,
+          "random_yaw_offset": 148,
+          "new_yaw": -172.0,
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "package": "/Game/__ExternalActors__/_LifeDemandsDeath/Maps/LVL_ride/1/ES/PXW0RTMOBM1OYWZ7372962"
+        },
+        {
+          "label": "PS_ima",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2123792511",
+          "folder": "xima",
+          "inherited_yaw": 40.0,
+          "random_yaw_offset": 11,
+          "new_yaw": 51.0,
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "package": "/Game/__ExternalActors__/_LifeDemandsDeath/Maps/LVL_ride/C/W4/IP4VXDVERX81AHKL8MXK2D"
+        },
+        {
+          "label": "PS_kohd",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2123827512",
+          "folder": "xkohd",
+          "inherited_yaw": 40.0,
+          "random_yaw_offset": 210,
+          "new_yaw": -110.0,
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "package": "/Game/__ExternalActors__/_LifeDemandsDeath/Maps/LVL_ride/B/7V/THWBE0FE47H2PW6JM0BAOC"
+        },
+        {
+          "label": "PS_lll",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2123858513",
+          "folder": "xlll",
+          "inherited_yaw": 40.0,
+          "random_yaw_offset": 129,
+          "new_yaw": 169.0,
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "package": "/Game/__ExternalActors__/_LifeDemandsDeath/Maps/LVL_ride/4/K8/FAU38DLV118J3MI1S5BFIK"
+        },
+        {
+          "label": "PS_ntfl",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2123886514",
+          "folder": "xntfl",
+          "inherited_yaw": 40.0,
+          "random_yaw_offset": 30,
+          "new_yaw": 70.0,
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "package": "/Game/__ExternalActors__/_LifeDemandsDeath/Maps/LVL_ride/7/O7/ST124V1SXPAI1P2DAYRT75"
+        },
+        {
+          "label": "PS_pj",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2123918515",
+          "folder": "xpj",
+          "inherited_yaw": 40.0,
+          "random_yaw_offset": 83,
+          "new_yaw": 123.0,
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "package": "/Game/__ExternalActors__/_LifeDemandsDeath/Maps/LVL_ride/B/GD/58VH76WWG2QKD6HUW1KZGB"
+        },
+        {
+          "label": "PS_rots",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2123957516",
+          "folder": "xrots",
+          "inherited_yaw": 40.0,
+          "random_yaw_offset": 346,
+          "new_yaw": 26.0,
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "package": "/Game/__ExternalActors__/_LifeDemandsDeath/Maps/LVL_ride/B/UO/YKAQKM84JZSHNPEVWUDQRY"
+        },
+        {
+          "label": "PS_rtn",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2124004517",
+          "folder": "xrtn",
+          "inherited_yaw": 40.0,
+          "random_yaw_offset": 78,
+          "new_yaw": 118.0,
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "package": "/Game/__ExternalActors__/_LifeDemandsDeath/Maps/LVL_ride/6/YQ/9DOVRINNOYPG2JYS5E8H1S"
+        },
+        {
+          "label": "PS_s",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2124062518",
+          "folder": "xs",
+          "inherited_yaw": 40.0,
+          "random_yaw_offset": 74,
+          "new_yaw": 114.0,
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "package": "/Game/__ExternalActors__/_LifeDemandsDeath/Maps/LVL_ride/A/T3/6UM1D6XTAJOB6F8OQCJNS5"
+        },
+        {
+          "label": "PS_sdamot",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2124125519",
+          "folder": "xsdamot",
+          "inherited_yaw": 40.0,
+          "random_yaw_offset": 65,
+          "new_yaw": 105.0,
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "package": "/Game/__ExternalActors__/_LifeDemandsDeath/Maps/LVL_ride/3/RW/QV2OYE3S2PYNGW7Q41NHLK"
+        },
+        {
+          "label": "PS_slg",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2124195520",
+          "folder": "xslg",
+          "inherited_yaw": 40.0,
+          "random_yaw_offset": 28,
+          "new_yaw": 68.0,
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "package": "/Game/__ExternalActors__/_LifeDemandsDeath/Maps/LVL_ride/6/UW/V764INTS6JXQPROMX3PIHA"
+        },
+        {
+          "label": "PS_tbsg",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2124257521",
+          "folder": "xtbsg",
+          "inherited_yaw": 40.0,
+          "random_yaw_offset": 67,
+          "new_yaw": 107.0,
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "package": "/Game/__ExternalActors__/_LifeDemandsDeath/Maps/LVL_ride/D/NT/9L4F3GZU1LDFHOAHB94413"
+        },
+        {
+          "label": "PS_titt",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2124318522",
+          "folder": "xtitt",
+          "inherited_yaw": 40.0,
+          "random_yaw_offset": 28,
+          "new_yaw": 68.0,
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "package": "/Game/__ExternalActors__/_LifeDemandsDeath/Maps/LVL_ride/7/7F/S3MR322Q3XTVGACYMPK2D9"
+        },
+        {
+          "label": "PS_tp",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2124363523",
+          "folder": "xtp",
+          "inherited_yaw": 40.0,
+          "random_yaw_offset": 100,
+          "new_yaw": 140.0,
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "package": "/Game/__ExternalActors__/_LifeDemandsDeath/Maps/LVL_ride/9/LO/YCO1YG6RMWYJ33D4KUN05Y"
+        },
+        {
+          "label": "PS_wctb",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2124406524",
+          "folder": "xwctb",
+          "inherited_yaw": 40.0,
+          "random_yaw_offset": 26,
+          "new_yaw": 66.0,
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "package": "/Game/__ExternalActors__/_LifeDemandsDeath/Maps/LVL_ride/B/5B/CAXYR5M6JWCUT2UJWFLHHG"
+        }
+      ],
+      "skipped_existing": [
+        "PS_bwhoh",
+        "PS_od",
+        "PS_wdoa"
+      ],
+      "source": {
+        "label": "PS_",
+        "name": "PlayerStart_UAID_581122E617F4BC2103_1740905771",
+        "yaw": 40.0,
+        "roll": -0.0,
+        "pitch": 0.0,
+        "folder": "None",
+        "loc": [
+          0.0,
+          430.0,
+          142.0
+        ]
+      },
+      "playerstarts_before": 5,
+      "saved": true,
+      "playerstarts_after": 25,
+      "missing_after": []
+    }
+  },
+  "errors": [],
+  "started": "2027-01-01 21:04:13",
+  "returned_to": "LVL_ride",
+  "finished": "2027-01-01 21:06:28",
+  "summary": {
+    "LVL_barNight": {
+      "created": 20,
+      "skipped_existing": 1,
+      "saved": true,
+      "error": null
+    },
+    "LVL_coastSun": {
+      "created": 13,
+      "skipped_existing": 2,
+      "saved": true,
+      "error": null
+    },
+    "LVL_court": {
+      "created": 19,
+      "skipped_existing": 1,
+      "saved": true,
+      "error": null
+    },
+    "LVL_forestRun": {
+      "created": 3,
+      "skipped_existing": 1,
+      "saved": true,
+      "error": null
+    },
+    "LVL_gasRain": {
+      "created": 5,
+      "skipped_existing": 0,
+      "saved": true,
+      "error": null
+    },
+    "LVL_gym": {
+      "created": 11,
+      "skipped_existing": 1,
+      "saved": true,
+      "error": null
+    },
+    "LVL_icu": {
+      "created": 6,
+      "skipped_existing": 2,
+      "saved": true,
+      "error": null
+    },
+    "LVL_marina": {
+      "created": 3,
+      "skipped_existing": 2,
+      "saved": true,
+      "error": null
+    },
+    "LVL_shatter": {
+      "created": 9,
+      "skipped_existing": 1,
+      "saved": true,
+      "error": null
+    },
+    "LVL_ride": {
+      "created": 20,
+      "skipped_existing": 3,
+      "saved": true,
+      "error": null
+    }
+  },
+  "total_created": 109
+}

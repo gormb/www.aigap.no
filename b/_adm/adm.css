@@ -46,3 +46,26 @@ input[type=datetime-local]{min-width:11rem}
 button{cursor:pointer}
 .ok{color:#1a7f37}.exp{color:#c33}.soon{color:#b76e00}
 pre{background:#f4f4f4;padding:.6rem;font-size:.78rem;overflow:auto}
+.bmBoard{display:block}
+.bmBoard table{table-layout:fixed}
+.bmIdCol{width:7.5rem}
+.bmLvlCol{width:8.5rem}
+.bmPsCol{width:7.5rem}
+.bmSortable{cursor:pointer;user-select:none;white-space:nowrap}
+.bmSortable:hover{background:#ececec}
+.bmSortable.bmOn{background:#e8f0fe}
+.bmXCell{margin:.15rem 0}
+.bmXp{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.78rem}
+.bmId{font-weight:600;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;overflow-wrap:anywhere}
+.bmItem{display:flex;flex-direction:column;gap:.12rem;border:1px solid #e2e2e2;border-radius:3px;background:#fff;margin:.15rem 0;padding:.15rem .25rem}
+.bmTop,.bmBottom{display:flex;align-items:center;gap:.25rem;min-width:0}
+.bmTag{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.78rem;color:#555;background:#f1f1f1;border-radius:3px;padding:0 .25rem}
+.bmOpen{text-decoration:none}
+.bmInp{font:inherit;width:100%;min-width:0;box-sizing:border-box;padding:0 .25rem;border:1px solid #e2e2e2;border-radius:3px;background:#fff}
+.bmD{flex:1}
+.bmU{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.78rem}
+.bmS{width:6.5rem;flex:none;font-size:.78rem}
+.bmNone{color:#aaa}
+.bmMissing{display:flex;align-items:center;gap:.3rem;flex-wrap:wrap;margin:.15rem 0}
+.bmFile{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.78rem;color:#555}
+.bmAdd{padding:0 .3rem;line-height:1.3}

@@ -6,7 +6,7 @@
 
 <script src="https://aigap.no/db.js?v=8"></script>
 <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.6/Sortable.min.js"></script>
-<link rel="stylesheet" href="adm.css?v=10">
+<link rel="stylesheet" href="adm.css?v=12">
 </head>
 <body>
 <details>
@@ -154,6 +154,30 @@ insert into public.cfg (id, val) values ('spotify', 'DIN_SPOTIFY_TOKEN')
 </details>
 </details>
 <hr>
+<details id="bmSec">
+<summary>book?media (music link, soundbook and 3d)</summary>
+<p class="tcHint">Én rad per medie-id: <b>id</b> · <b>♪ m(id)</b> musikklenke (redir-serie <code>5.5xx</code>) · <b>📼 v(id)</b> soundbook (serie <code>5.6xx</code>, lydfiler i <code>/i/v…</code>) · <b>※ x(id)</b> 3D (serie <code>5.7xx</code>) · <b>LVL</b> og <b>PS</b> = <code>level=LVL_…</code> og <code>playerpos=PS_…</code> i 3D-lenken (<code>/b/LifeDemandedDeath/Wasm/index_inframe.html?level=LVL_id&amp;playerpos=PS_id</code>); endrer du LVL eller PS bygges x(id)-url-en om, og endrer du x(id)-url-en oppdateres LVL/PS. Klikk på en kolonneoverskrift for å sortere (▲/▼). Alt ligger i <code>public.redir</code> (gruppe <b>Music</b>). Et felt som endres oppdaterer bare dét feltet på den ene raden – ingenting slettes eller overskrives. Mangler <b>m(id)</b>, <b>x(id)</b> eller en soundbook for en lydfil i <code>i/</code>, vises en <b>＋</b>-knapp som legger inn en ny rad; eksisterende rader røres aldri.</p>
+<p><button type="button" id="bm_reload" onclick="bmLoad(true)">Reload ⟳</button> <span id="bmMsg" class="tcVarMsg"></span></p>
+<div id="bmBoard" class="bmBoard"><p class="soon">laster …</p></div>
+<details>
+<summary>public.redir (eksisterende tabell – brukes, slettes ikke)</summary>
+<pre>-- medierader i public.redir (gruppe Music):
+--   m(id)  musikklenke   sort 5.5xx   present qr    (m(id)_ = alternativ lenke, present img)
+--   v(id)  soundbook     sort 5.699   present qr    url https://aigap.no/i/v(id).m4a|mp4
+--   x(id)  3D            sort 5.7099  present img   url /b/LifeDemandedDeath/Wasm/index_inframe.html?level=…&amp;playerpos=PS_(id)
+create table if not exists public.redir (
+  id text primary key,
+  url text not null default '',
+  "desc" text not null default '',
+  "group" text,
+  sort numeric,
+  qr text,
+  present text,
+  txt text
+);</pre>
+</details>
+</details>
+<hr>
 <details>
 <summary>lakehouse (medallion) deploy</summary>
 <p><a href="Lh/01_medallion_deploy.html" target="_blank">åpne deploy ↗</a> · <a href="Lh/30_medallion_analytics.html" target="_blank">analytics ↗</a></p>
@@ -179,6 +203,6 @@ create policy usage_all on public.usage for all using (true) with check (true);<
 </details>
 <div id="gridU"></div>
 </details>
-<script type="module" src="adm.js?v=22"></script>
+<script type="module" src="adm.js?v=24"></script>
 </body>
 </html>

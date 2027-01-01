@@ -1,0 +1,2307 @@
+{
+  "desired_raw_lines": 124,
+  "desired_unique": 123,
+  "desired": {
+    "LVL_barNight": [
+      "PS_cb",
+      "PS_citc",
+      "PS_ebyt",
+      "PS_eils",
+      "PS_eott",
+      "PS_g",
+      "PS_gsr",
+      "PS_its",
+      "PS_llo",
+      "PS_mem",
+      "PS_ncty",
+      "PS_niws",
+      "PS_re",
+      "PS_rg",
+      "PS_sh",
+      "PS_so",
+      "PS_tnt",
+      "PS_twtia",
+      "PS_wctbl",
+      "PS_wilty",
+      "PS_z"
+    ],
+    "LVL_coastSun": [
+      "PS_aam",
+      "PS_abg",
+      "PS_asfos",
+      "PS_bd",
+      "PS_cali",
+      "PS_cn",
+      "PS_ff",
+      "PS_hef",
+      "PS_ilrr",
+      "PS_iwgswt",
+      "PS_lip",
+      "PS_ltf",
+      "PS_lw",
+      "PS_oym",
+      "PS_py"
+    ],
+    "LVL_court": [
+      "PS_bss",
+      "PS_cd",
+      "PS_ct",
+      "PS_dl",
+      "PS_etiirp",
+      "PS_hl",
+      "PS_list",
+      "PS_mce",
+      "PS_mitm",
+      "PS_mw",
+      "PS_obb",
+      "PS_rm",
+      "PS_sd",
+      "PS_td",
+      "PS_tt",
+      "PS_ttt",
+      "PS_way",
+      "PS_wb",
+      "PS_x",
+      "PS_yb"
+    ],
+    "LVL_forestRun": [
+      "PS_fm",
+      "PS_fratm",
+      "PS_hltw",
+      "PS_ww"
+    ],
+    "LVL_gasRain": [
+      "PS_ffcm",
+      "PS_htyt",
+      "PS_soe",
+      "PS_wg",
+      "PS_yllr"
+    ],
+    "LVL_gym": [
+      "PS_a",
+      "PS_blt",
+      "PS_bt",
+      "PS_com",
+      "PS_ep",
+      "PS_hbfs",
+      "PS_itwl",
+      "PS_jlh",
+      "PS_p",
+      "PS_pa",
+      "PS_sa",
+      "PS_tm"
+    ],
+    "LVL_icu": [
+      "PS_ed",
+      "PS_gt",
+      "PS_ma",
+      "PS_mfn",
+      "PS_ombc",
+      "PS_tims",
+      "PS_tmwstw",
+      "PS_ttd"
+    ],
+    "LVL_marina": [
+      "PS_cp",
+      "PS_mg",
+      "PS_of",
+      "PS_tls",
+      "PS_ts"
+    ],
+    "LVL_ride": [
+      "PS_ans",
+      "PS_brq",
+      "PS_btr",
+      "PS_bwhoh",
+      "PS_comc",
+      "PS_cop",
+      "PS_hjc",
+      "PS_ima",
+      "PS_kohd",
+      "PS_lll",
+      "PS_ntfl",
+      "PS_od",
+      "PS_pj",
+      "PS_rots",
+      "PS_rtn",
+      "PS_s",
+      "PS_sdamot",
+      "PS_slg",
+      "PS_tbsg",
+      "PS_titt",
+      "PS_tp",
+      "PS_wctb",
+      "PS_wdoa"
+    ],
+    "LVL_shatter": [
+      "PS_c",
+      "PS_dic",
+      "PS_itat",
+      "PS_klz",
+      "PS_lmr",
+      "PS_luka",
+      "PS_r",
+      "PS_sb",
+      "PS_vkr",
+      "PS_wch"
+    ]
+  },
+  "maps": {
+    "LVL_ride": {
+      "path": "/Game/_LifeDemandsDeath/Maps/LVL_ride",
+      "loaded": true,
+      "world": "LVL_ride",
+      "actor_count": 69,
+      "playerstarts": [
+        {
+          "label": "PS_wdoa",
+          "name": "PlayerStart_UAID_581122E617F4CF2303_1111999223",
+          "folder": "xwdoa",
+          "loc": [
+            2543.0,
+            -219.9,
+            273.8
+          ],
+          "yaw": -90.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_hjc",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2123761510",
+          "folder": "xhjc",
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "yaw": -172.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_cop",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2123720509",
+          "folder": "xcop",
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "yaw": -153.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_sdamot",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2124125519",
+          "folder": "xsdamot",
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "yaw": 105.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_bwhoh",
+          "name": "PlayerStart_UAID_581122E617F4D92303_1872380990",
+          "folder": "xbwhoh",
+          "loc": [
+            1988.3,
+            -370.1,
+            273.8
+          ],
+          "yaw": 90.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_lw",
+          "name": "PlayerStart_UAID_581122E617F4022303_1721492145",
+          "folder": "xlw",
+          "loc": [
+            0.0,
+            2450.0,
+            142.0
+          ],
+          "yaw": 100.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_lll",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2123858513",
+          "folder": "xlll",
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "yaw": 169.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_slg",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2124195520",
+          "folder": "xslg",
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "yaw": 68.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_rtn",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2124004517",
+          "folder": "xrtn",
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "yaw": 118.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_titt",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2124318522",
+          "folder": "xtitt",
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "yaw": 68.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_ntfl",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2123886514",
+          "folder": "xntfl",
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "yaw": 70.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_btr",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2123648507",
+          "folder": "xbtr",
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "yaw": -11.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_tp",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2124363523",
+          "folder": "xtp",
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "yaw": 140.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_ans",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2123574505",
+          "folder": "xans",
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "yaw": 103.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_brq",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2123612506",
+          "folder": "xbrq",
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "yaw": -110.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_s",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2124062518",
+          "folder": "xs",
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "yaw": 114.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_wctb",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2124406524",
+          "folder": "xwctb",
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "yaw": 66.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_kohd",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2123827512",
+          "folder": "xkohd",
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "yaw": -110.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_pj",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2123918515",
+          "folder": "xpj",
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "yaw": 123.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_rots",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2123957516",
+          "folder": "xrots",
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "yaw": 26.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_comc",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2123684508",
+          "folder": "xcomc",
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "yaw": -66.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_",
+          "name": "PlayerStart_UAID_581122E617F4BC2103_1740905771",
+          "folder": "None",
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "yaw": 40.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_ima",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2123792511",
+          "folder": "xima",
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "yaw": 51.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_tbsg",
+          "name": "PlayerStart_UAID_581122E617F4FE2303_2124257521",
+          "folder": "xtbsg",
+          "loc": [
+            0.0,
+            430.0,
+            142.0
+          ],
+          "yaw": 107.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_od",
+          "name": "PlayerStart_0",
+          "folder": "xod",
+          "loc": [
+            2020.0,
+            -80.0,
+            382.0
+          ],
+          "yaw": -10.0,
+          "pitch": -10.0,
+          "roll": 0.0
+        }
+      ],
+      "ps_prefixed_non_playerstart": [],
+      "present_desired": [
+        "PS_ans",
+        "PS_brq",
+        "PS_btr",
+        "PS_bwhoh",
+        "PS_comc",
+        "PS_cop",
+        "PS_hjc",
+        "PS_ima",
+        "PS_kohd",
+        "PS_lll",
+        "PS_ntfl",
+        "PS_od",
+        "PS_pj",
+        "PS_rots",
+        "PS_rtn",
+        "PS_s",
+        "PS_sdamot",
+        "PS_slg",
+        "PS_tbsg",
+        "PS_titt",
+        "PS_tp",
+        "PS_wctb",
+        "PS_wdoa"
+      ],
+      "missing_desired": [],
+      "extra_actual": [
+        "PS_",
+        "PS_lw"
+      ],
+      "duplicate_labels": []
+    },
+    "LVL_barNight": {
+      "path": "/Game/_LifeDemandsDeath/Maps/LVL_barNight",
+      "loaded": true,
+      "world": "LVL_barNight",
+      "actor_count": 50,
+      "playerstarts": [
+        {
+          "label": "PS_",
+          "name": "PS_",
+          "folder": "None",
+          "loc": [
+            0.0,
+            124.9,
+            100.0
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_cb",
+          "name": "PlayerStart_0",
+          "folder": "xcb",
+          "loc": [
+            0.0,
+            -94.8,
+            100.0
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_ntcty",
+          "name": "PS__0",
+          "folder": "xntcty",
+          "loc": [
+            0.0,
+            4.7,
+            100.0
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_citc",
+          "name": "PS__1",
+          "folder": "xcitc",
+          "loc": [
+            0.0,
+            124.9,
+            100.0
+          ],
+          "yaw": -1.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_ebyt",
+          "name": "PS__2",
+          "folder": "xebyt",
+          "loc": [
+            0.0,
+            124.9,
+            100.0
+          ],
+          "yaw": 54.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_eils",
+          "name": "PS__3",
+          "folder": "xeils",
+          "loc": [
+            0.0,
+            124.9,
+            100.0
+          ],
+          "yaw": -127.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_eott",
+          "name": "PS__4",
+          "folder": "xeott",
+          "loc": [
+            0.0,
+            124.9,
+            100.0
+          ],
+          "yaw": 176.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_g",
+          "name": "PS__5",
+          "folder": "xg",
+          "loc": [
+            0.0,
+            124.9,
+            100.0
+          ],
+          "yaw": -165.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_gsr",
+          "name": "PS__6",
+          "folder": "xgsr",
+          "loc": [
+            0.0,
+            124.9,
+            100.0
+          ],
+          "yaw": 142.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_its",
+          "name": "PS__7",
+          "folder": "xits",
+          "loc": [
+            0.0,
+            124.9,
+            100.0
+          ],
+          "yaw": -1.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_llo",
+          "name": "PS__8",
+          "folder": "xllo",
+          "loc": [
+            0.0,
+            124.9,
+            100.0
+          ],
+          "yaw": -62.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_mem",
+          "name": "PS__9",
+          "folder": "xmem",
+          "loc": [
+            0.0,
+            124.9,
+            100.0
+          ],
+          "yaw": 162.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_ncty",
+          "name": "PS__10",
+          "folder": "xncty",
+          "loc": [
+            0.0,
+            124.9,
+            100.0
+          ],
+          "yaw": -66.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_niws",
+          "name": "PS__11",
+          "folder": "xniws",
+          "loc": [
+            0.0,
+            124.9,
+            100.0
+          ],
+          "yaw": -65.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_re",
+          "name": "PS__12",
+          "folder": "xre",
+          "loc": [
+            0.0,
+            124.9,
+            100.0
+          ],
+          "yaw": -4.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_rg",
+          "name": "PS__13",
+          "folder": "xrg",
+          "loc": [
+            0.0,
+            124.9,
+            100.0
+          ],
+          "yaw": -70.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_sh",
+          "name": "PS__14",
+          "folder": "xsh",
+          "loc": [
+            0.0,
+            124.9,
+            100.0
+          ],
+          "yaw": 101.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_so",
+          "name": "PS__15",
+          "folder": "xso",
+          "loc": [
+            0.0,
+            124.9,
+            100.0
+          ],
+          "yaw": -165.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_tnt",
+          "name": "PS__16",
+          "folder": "xtnt",
+          "loc": [
+            0.0,
+            124.9,
+            100.0
+          ],
+          "yaw": 5.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_twtia",
+          "name": "PS__17",
+          "folder": "xtwtia",
+          "loc": [
+            0.0,
+            124.9,
+            100.0
+          ],
+          "yaw": 11.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_wctbl",
+          "name": "PS__18",
+          "folder": "xwctbl",
+          "loc": [
+            0.0,
+            124.9,
+            100.0
+          ],
+          "yaw": -44.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_wilty",
+          "name": "PS__19",
+          "folder": "xwilty",
+          "loc": [
+            0.0,
+            124.9,
+            100.0
+          ],
+          "yaw": -83.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_z",
+          "name": "PS__20",
+          "folder": "xz",
+          "loc": [
+            0.0,
+            124.9,
+            100.0
+          ],
+          "yaw": -19.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        }
+      ],
+      "ps_prefixed_non_playerstart": [],
+      "present_desired": [
+        "PS_cb",
+        "PS_citc",
+        "PS_ebyt",
+        "PS_eils",
+        "PS_eott",
+        "PS_g",
+        "PS_gsr",
+        "PS_its",
+        "PS_llo",
+        "PS_mem",
+        "PS_ncty",
+        "PS_niws",
+        "PS_re",
+        "PS_rg",
+        "PS_sh",
+        "PS_so",
+        "PS_tnt",
+        "PS_twtia",
+        "PS_wctbl",
+        "PS_wilty",
+        "PS_z"
+      ],
+      "missing_desired": [],
+      "extra_actual": [
+        "PS_",
+        "PS_ntcty"
+      ],
+      "duplicate_labels": []
+    },
+    "LVL_coastSun": {
+      "path": "/Game/_LifeDemandsDeath/Maps/LVL_coastSun",
+      "loaded": true,
+      "world": "LVL_coastSun",
+      "actor_count": 43,
+      "playerstarts": [
+        {
+          "label": "PS_",
+          "name": "PS_",
+          "folder": "None",
+          "loc": [
+            0.0,
+            221.2,
+            500.0
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_bd",
+          "name": "PlayerStart_0",
+          "folder": "xbd",
+          "loc": [
+            0.0,
+            0.0,
+            100.0
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_lw",
+          "name": "PS__0",
+          "folder": "xlw",
+          "loc": [
+            0.0,
+            221.2,
+            100.0
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_aam",
+          "name": "PS__1",
+          "folder": "xaam",
+          "loc": [
+            0.0,
+            221.2,
+            500.0
+          ],
+          "yaw": 152.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_abg",
+          "name": "PS__2",
+          "folder": "xabg",
+          "loc": [
+            0.0,
+            221.2,
+            500.0
+          ],
+          "yaw": -97.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_asfos",
+          "name": "PS__3",
+          "folder": "xasfos",
+          "loc": [
+            0.0,
+            221.2,
+            500.0
+          ],
+          "yaw": 170.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_cali",
+          "name": "PS__4",
+          "folder": "xcali",
+          "loc": [
+            0.0,
+            221.2,
+            500.0
+          ],
+          "yaw": 142.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_cn",
+          "name": "PS__5",
+          "folder": "xcn",
+          "loc": [
+            0.0,
+            221.2,
+            500.0
+          ],
+          "yaw": 30.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_ff",
+          "name": "PS__6",
+          "folder": "xff",
+          "loc": [
+            0.0,
+            221.2,
+            500.0
+          ],
+          "yaw": 58.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_hef",
+          "name": "PS__7",
+          "folder": "xhef",
+          "loc": [
+            0.0,
+            221.2,
+            500.0
+          ],
+          "yaw": -108.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_ilrr",
+          "name": "PS__8",
+          "folder": "xilrr",
+          "loc": [
+            0.0,
+            221.2,
+            500.0
+          ],
+          "yaw": 68.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_iwgswt",
+          "name": "PS__9",
+          "folder": "xiwgswt",
+          "loc": [
+            0.0,
+            221.2,
+            500.0
+          ],
+          "yaw": -38.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_lip",
+          "name": "PS__10",
+          "folder": "xlip",
+          "loc": [
+            0.0,
+            221.2,
+            500.0
+          ],
+          "yaw": 60.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_ltf",
+          "name": "PS__11",
+          "folder": "xltf",
+          "loc": [
+            0.0,
+            221.2,
+            500.0
+          ],
+          "yaw": -41.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_oym",
+          "name": "PS__12",
+          "folder": "xoym",
+          "loc": [
+            0.0,
+            221.2,
+            500.0
+          ],
+          "yaw": -169.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_py",
+          "name": "PS__13",
+          "folder": "xpy",
+          "loc": [
+            0.0,
+            221.2,
+            500.0
+          ],
+          "yaw": -22.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        }
+      ],
+      "ps_prefixed_non_playerstart": [],
+      "present_desired": [
+        "PS_aam",
+        "PS_abg",
+        "PS_asfos",
+        "PS_bd",
+        "PS_cali",
+        "PS_cn",
+        "PS_ff",
+        "PS_hef",
+        "PS_ilrr",
+        "PS_iwgswt",
+        "PS_lip",
+        "PS_ltf",
+        "PS_lw",
+        "PS_oym",
+        "PS_py"
+      ],
+      "missing_desired": [],
+      "extra_actual": [
+        "PS_"
+      ],
+      "duplicate_labels": []
+    },
+    "LVL_court": {
+      "path": "/Game/_LifeDemandsDeath/Maps/LVL_court",
+      "loaded": true,
+      "world": "LVL_court",
+      "actor_count": 48,
+      "playerstarts": [
+        {
+          "label": "PS_",
+          "name": "PS_",
+          "folder": "None",
+          "loc": [
+            0.0,
+            275.8,
+            100.0
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_rm",
+          "name": "PlayerStart_0",
+          "folder": "xrm",
+          "loc": [
+            0.0,
+            0.0,
+            100.0
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_bss",
+          "name": "PS__0",
+          "folder": "xbss",
+          "loc": [
+            0.0,
+            275.8,
+            100.0
+          ],
+          "yaw": 174.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_cd",
+          "name": "PS__1",
+          "folder": "xcd",
+          "loc": [
+            0.0,
+            275.8,
+            100.0
+          ],
+          "yaw": -26.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_ct",
+          "name": "PS__2",
+          "folder": "xct",
+          "loc": [
+            0.0,
+            275.8,
+            100.0
+          ],
+          "yaw": 112.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_dl",
+          "name": "PS__3",
+          "folder": "xdl",
+          "loc": [
+            0.0,
+            275.8,
+            100.0
+          ],
+          "yaw": 115.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_etiirp",
+          "name": "PS__4",
+          "folder": "xetiirp",
+          "loc": [
+            0.0,
+            275.8,
+            100.0
+          ],
+          "yaw": 9.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_hl",
+          "name": "PS__5",
+          "folder": "xhl",
+          "loc": [
+            0.0,
+            275.8,
+            100.0
+          ],
+          "yaw": 154.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_list",
+          "name": "PS__6",
+          "folder": "xlist",
+          "loc": [
+            0.0,
+            275.8,
+            100.0
+          ],
+          "yaw": 117.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_mce",
+          "name": "PS__7",
+          "folder": "xmce",
+          "loc": [
+            0.0,
+            275.8,
+            100.0
+          ],
+          "yaw": -130.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_mitm",
+          "name": "PS__8",
+          "folder": "xmitm",
+          "loc": [
+            0.0,
+            275.8,
+            100.0
+          ],
+          "yaw": -108.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_mw",
+          "name": "PS__9",
+          "folder": "xmw",
+          "loc": [
+            0.0,
+            275.8,
+            100.0
+          ],
+          "yaw": 54.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_obb",
+          "name": "PS__10",
+          "folder": "xobb",
+          "loc": [
+            0.0,
+            275.8,
+            100.0
+          ],
+          "yaw": -160.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_sd",
+          "name": "PS__11",
+          "folder": "xsd",
+          "loc": [
+            0.0,
+            275.8,
+            100.0
+          ],
+          "yaw": 165.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_td",
+          "name": "PS__12",
+          "folder": "xtd",
+          "loc": [
+            0.0,
+            275.8,
+            100.0
+          ],
+          "yaw": -150.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_tt",
+          "name": "PS__13",
+          "folder": "xtt",
+          "loc": [
+            0.0,
+            275.8,
+            100.0
+          ],
+          "yaw": -91.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_ttt",
+          "name": "PS__14",
+          "folder": "xttt",
+          "loc": [
+            0.0,
+            275.8,
+            100.0
+          ],
+          "yaw": 76.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_way",
+          "name": "PS__15",
+          "folder": "xway",
+          "loc": [
+            0.0,
+            275.8,
+            100.0
+          ],
+          "yaw": 168.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_wb",
+          "name": "PS__16",
+          "folder": "xwb",
+          "loc": [
+            0.0,
+            275.8,
+            100.0
+          ],
+          "yaw": 29.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_x",
+          "name": "PS__17",
+          "folder": "xx",
+          "loc": [
+            0.0,
+            275.8,
+            100.0
+          ],
+          "yaw": -89.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_yb",
+          "name": "PS__18",
+          "folder": "xyb",
+          "loc": [
+            0.0,
+            275.8,
+            100.0
+          ],
+          "yaw": 74.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        }
+      ],
+      "ps_prefixed_non_playerstart": [],
+      "present_desired": [
+        "PS_bss",
+        "PS_cd",
+        "PS_ct",
+        "PS_dl",
+        "PS_etiirp",
+        "PS_hl",
+        "PS_list",
+        "PS_mce",
+        "PS_mitm",
+        "PS_mw",
+        "PS_obb",
+        "PS_rm",
+        "PS_sd",
+        "PS_td",
+        "PS_tt",
+        "PS_ttt",
+        "PS_way",
+        "PS_wb",
+        "PS_x",
+        "PS_yb"
+      ],
+      "missing_desired": [],
+      "extra_actual": [
+        "PS_"
+      ],
+      "duplicate_labels": []
+    },
+    "LVL_forestRun": {
+      "path": "/Game/_LifeDemandsDeath/Maps/LVL_forestRun",
+      "loaded": true,
+      "world": "LVL_forestRun",
+      "actor_count": 32,
+      "playerstarts": [
+        {
+          "label": "PS_",
+          "name": "PS_",
+          "folder": "None",
+          "loc": [
+            0.0,
+            323.2,
+            100.0
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_fm",
+          "name": "PlayerStart_0",
+          "folder": "xfm",
+          "loc": [
+            0.0,
+            0.0,
+            100.0
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_fratm",
+          "name": "PS__0",
+          "folder": "xfratm",
+          "loc": [
+            0.0,
+            323.2,
+            100.0
+          ],
+          "yaw": -159.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_hltw",
+          "name": "PS__1",
+          "folder": "xhltw",
+          "loc": [
+            0.0,
+            323.2,
+            100.0
+          ],
+          "yaw": 105.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_ww",
+          "name": "PS__2",
+          "folder": "xww",
+          "loc": [
+            0.0,
+            323.2,
+            100.0
+          ],
+          "yaw": 118.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        }
+      ],
+      "ps_prefixed_non_playerstart": [],
+      "present_desired": [
+        "PS_fm",
+        "PS_fratm",
+        "PS_hltw",
+        "PS_ww"
+      ],
+      "missing_desired": [],
+      "extra_actual": [
+        "PS_"
+      ],
+      "duplicate_labels": []
+    },
+    "LVL_gasRain": {
+      "path": "/Game/_LifeDemandsDeath/Maps/LVL_gasRain",
+      "loaded": true,
+      "world": "LVL_gasRain",
+      "actor_count": 34,
+      "playerstarts": [
+        {
+          "label": "PS_",
+          "name": "PS_",
+          "folder": "None",
+          "loc": [
+            0.0,
+            337.6,
+            100.0
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_ss",
+          "name": "PlayerStart_0",
+          "folder": "xss",
+          "loc": [
+            0.0,
+            0.0,
+            100.0
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_ffcm",
+          "name": "PS__0",
+          "folder": "xffcm",
+          "loc": [
+            0.0,
+            337.6,
+            100.0
+          ],
+          "yaw": -169.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_htyt",
+          "name": "PS__1",
+          "folder": "xhtyt",
+          "loc": [
+            0.0,
+            337.6,
+            100.0
+          ],
+          "yaw": 11.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_soe",
+          "name": "PS__2",
+          "folder": "xsoe",
+          "loc": [
+            0.0,
+            337.6,
+            100.0
+          ],
+          "yaw": 142.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_wg",
+          "name": "PS__3",
+          "folder": "xwg",
+          "loc": [
+            0.0,
+            337.6,
+            100.0
+          ],
+          "yaw": -112.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_yllr",
+          "name": "PS__4",
+          "folder": "xyllr",
+          "loc": [
+            0.0,
+            337.6,
+            100.0
+          ],
+          "yaw": -43.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        }
+      ],
+      "ps_prefixed_non_playerstart": [],
+      "present_desired": [
+        "PS_ffcm",
+        "PS_htyt",
+        "PS_soe",
+        "PS_wg",
+        "PS_yllr"
+      ],
+      "missing_desired": [],
+      "extra_actual": [
+        "PS_",
+        "PS_ss"
+      ],
+      "duplicate_labels": []
+    },
+    "LVL_gym": {
+      "path": "/Game/_LifeDemandsDeath/Maps/LVL_gym",
+      "loaded": true,
+      "world": "LVL_gym",
+      "actor_count": 39,
+      "playerstarts": [
+        {
+          "label": "PS_",
+          "name": "PS_",
+          "folder": "None",
+          "loc": [
+            0.0,
+            291.6,
+            100.0
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_bt",
+          "name": "PlayerStart_0",
+          "folder": "xbt",
+          "loc": [
+            0.0,
+            0.0,
+            100.0
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_a",
+          "name": "PS__0",
+          "folder": "xa",
+          "loc": [
+            0.0,
+            291.6,
+            100.0
+          ],
+          "yaw": 39.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_blt",
+          "name": "PS__1",
+          "folder": "xblt",
+          "loc": [
+            0.0,
+            291.6,
+            100.0
+          ],
+          "yaw": 45.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_com",
+          "name": "PS__2",
+          "folder": "xcom",
+          "loc": [
+            0.0,
+            291.6,
+            100.0
+          ],
+          "yaw": 3.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_ep",
+          "name": "PS__3",
+          "folder": "xep",
+          "loc": [
+            0.0,
+            291.6,
+            100.0
+          ],
+          "yaw": -158.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_hbfs",
+          "name": "PS__4",
+          "folder": "xhbfs",
+          "loc": [
+            0.0,
+            291.6,
+            100.0
+          ],
+          "yaw": -74.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_itwl",
+          "name": "PS__5",
+          "folder": "xitwl",
+          "loc": [
+            0.0,
+            291.6,
+            100.0
+          ],
+          "yaw": 78.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_jlh",
+          "name": "PS__6",
+          "folder": "xjlh",
+          "loc": [
+            0.0,
+            291.6,
+            100.0
+          ],
+          "yaw": 150.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_p",
+          "name": "PS__7",
+          "folder": "xp",
+          "loc": [
+            0.0,
+            291.6,
+            100.0
+          ],
+          "yaw": -61.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_pa",
+          "name": "PS__8",
+          "folder": "xpa",
+          "loc": [
+            0.0,
+            291.6,
+            100.0
+          ],
+          "yaw": 110.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_sa",
+          "name": "PS__9",
+          "folder": "xsa",
+          "loc": [
+            0.0,
+            291.6,
+            100.0
+          ],
+          "yaw": 27.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_tm",
+          "name": "PS__10",
+          "folder": "xtm",
+          "loc": [
+            0.0,
+            291.6,
+            100.0
+          ],
+          "yaw": 102.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        }
+      ],
+      "ps_prefixed_non_playerstart": [],
+      "present_desired": [
+        "PS_a",
+        "PS_blt",
+        "PS_bt",
+        "PS_com",
+        "PS_ep",
+        "PS_hbfs",
+        "PS_itwl",
+        "PS_jlh",
+        "PS_p",
+        "PS_pa",
+        "PS_sa",
+        "PS_tm"
+      ],
+      "missing_desired": [],
+      "extra_actual": [
+        "PS_"
+      ],
+      "duplicate_labels": []
+    },
+    "LVL_icu": {
+      "path": "/Game/_LifeDemandsDeath/Maps/LVL_icu",
+      "loaded": true,
+      "world": "LVL_icu",
+      "actor_count": 35,
+      "playerstarts": [
+        {
+          "label": "PS_",
+          "name": "PS_",
+          "folder": "None",
+          "loc": [
+            0.0,
+            187.9,
+            100.0
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_ma",
+          "name": "PlayerStart_0",
+          "folder": "xma",
+          "loc": [
+            0.0,
+            0.0,
+            100.0
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_ttd",
+          "name": "PS__0",
+          "folder": "xttd",
+          "loc": [
+            0.0,
+            319.9,
+            100.0
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_ed",
+          "name": "PS__1",
+          "folder": "xed",
+          "loc": [
+            0.0,
+            187.9,
+            100.0
+          ],
+          "yaw": -46.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_gt",
+          "name": "PS__2",
+          "folder": "xgt",
+          "loc": [
+            0.0,
+            187.9,
+            100.0
+          ],
+          "yaw": 22.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_mfn",
+          "name": "PS__3",
+          "folder": "xmfn",
+          "loc": [
+            0.0,
+            187.9,
+            100.0
+          ],
+          "yaw": 162.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_ombc",
+          "name": "PS__4",
+          "folder": "xombc",
+          "loc": [
+            0.0,
+            187.9,
+            100.0
+          ],
+          "yaw": -118.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_tims",
+          "name": "PS__5",
+          "folder": "xtims",
+          "loc": [
+            0.0,
+            187.9,
+            100.0
+          ],
+          "yaw": 125.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_tmwstw",
+          "name": "PS__6",
+          "folder": "xtmwstw",
+          "loc": [
+            0.0,
+            187.9,
+            100.0
+          ],
+          "yaw": 99.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        }
+      ],
+      "ps_prefixed_non_playerstart": [],
+      "present_desired": [
+        "PS_ed",
+        "PS_gt",
+        "PS_ma",
+        "PS_mfn",
+        "PS_ombc",
+        "PS_tims",
+        "PS_tmwstw",
+        "PS_ttd"
+      ],
+      "missing_desired": [],
+      "extra_actual": [
+        "PS_"
+      ],
+      "duplicate_labels": []
+    },
+    "LVL_marina": {
+      "path": "/Game/_LifeDemandsDeath/Maps/LVL_marina",
+      "loaded": true,
+      "world": "LVL_marina",
+      "actor_count": 32,
+      "playerstarts": [
+        {
+          "label": "PS_",
+          "name": "PS_",
+          "folder": "None",
+          "loc": [
+            0.0,
+            265.7,
+            100.0
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_mg",
+          "name": "PlayerStart_0",
+          "folder": "xmg",
+          "loc": [
+            0.0,
+            0.0,
+            100.0
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_tls",
+          "name": "PS__0",
+          "folder": "xtls",
+          "loc": [
+            0.0,
+            182.0,
+            100.0
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_cp",
+          "name": "PS__1",
+          "folder": "xcp",
+          "loc": [
+            0.0,
+            265.7,
+            100.0
+          ],
+          "yaw": 35.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_of",
+          "name": "PS__2",
+          "folder": "xof",
+          "loc": [
+            0.0,
+            265.7,
+            100.0
+          ],
+          "yaw": 162.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_ts",
+          "name": "PS__3",
+          "folder": "xts",
+          "loc": [
+            0.0,
+            265.7,
+            100.0
+          ],
+          "yaw": -143.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        }
+      ],
+      "ps_prefixed_non_playerstart": [],
+      "present_desired": [
+        "PS_cp",
+        "PS_mg",
+        "PS_of",
+        "PS_tls",
+        "PS_ts"
+      ],
+      "missing_desired": [],
+      "extra_actual": [
+        "PS_"
+      ],
+      "duplicate_labels": []
+    },
+    "LVL_shatter": {
+      "path": "/Game/_LifeDemandsDeath/Maps/LVL_shatter",
+      "loaded": true,
+      "world": "LVL_shatter",
+      "actor_count": 37,
+      "playerstarts": [
+        {
+          "label": "PS_",
+          "name": "PS_",
+          "folder": "None",
+          "loc": [
+            0.0,
+            358.4,
+            100.0
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_dic",
+          "name": "PlayerStart_0",
+          "folder": "xdic",
+          "loc": [
+            0.0,
+            0.0,
+            100.0
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_c",
+          "name": "PS__0",
+          "folder": "xc",
+          "loc": [
+            0.0,
+            358.4,
+            100.0
+          ],
+          "yaw": -24.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_itat",
+          "name": "PS__1",
+          "folder": "xitat",
+          "loc": [
+            0.0,
+            358.4,
+            100.0
+          ],
+          "yaw": -154.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_klz",
+          "name": "PS__2",
+          "folder": "xklz",
+          "loc": [
+            0.0,
+            358.4,
+            100.0
+          ],
+          "yaw": 135.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_lmr",
+          "name": "PS__3",
+          "folder": "xlmr",
+          "loc": [
+            0.0,
+            358.4,
+            100.0
+          ],
+          "yaw": -63.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_luka",
+          "name": "PS__4",
+          "folder": "xluka",
+          "loc": [
+            0.0,
+            358.4,
+            100.0
+          ],
+          "yaw": 145.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_r",
+          "name": "PS__5",
+          "folder": "xr",
+          "loc": [
+            0.0,
+            358.4,
+            100.0
+          ],
+          "yaw": -55.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_sb",
+          "name": "PS__6",
+          "folder": "xsb",
+          "loc": [
+            0.0,
+            358.4,
+            100.0
+          ],
+          "yaw": -51.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        },
+        {
+          "label": "PS_vkr",
+          "name": "PS__7",
+          "folder": "xvkr",
+          "loc": [
+            0.0,
+            358.4,
+            100.0
+          ],
+          "yaw": 45.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        },
+        {
+          "label": "PS_wch",
+          "name": "PS__8",
+          "folder": "xwch",
+          "loc": [
+            0.0,
+            358.4,
+            100.0
+          ],
+          "yaw": 123.0,
+          "pitch": 0.0,
+          "roll": -0.0
+        }
+      ],
+      "ps_prefixed_non_playerstart": [],
+      "present_desired": [
+        "PS_c",
+        "PS_dic",
+        "PS_itat",
+        "PS_klz",
+        "PS_lmr",
+        "PS_luka",
+        "PS_r",
+        "PS_sb",
+        "PS_vkr",
+        "PS_wch"
+      ],
+      "missing_desired": [],
+      "extra_actual": [
+        "PS_"
+      ],
+      "duplicate_labels": []
+    },
+    "LVL_blank": {
+      "path": "/Game/_LifeDemandsDeath/Maps/LVL_blank",
+      "loaded": true,
+      "world": "LVL_blank",
+      "actor_count": 23,
+      "playerstarts": [
+        {
+          "label": "PS_",
+          "name": "PS_",
+          "folder": "None",
+          "loc": [
+            0.0,
+            0.0,
+            100.0
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "roll": 0.0
+        }
+      ],
+      "ps_prefixed_non_playerstart": [],
+      "present_desired": [],
+      "missing_desired": [],
+      "extra_actual": [
+        "PS_"
+      ],
+      "duplicate_labels": []
+    }
+  },
+  "errors": [],
+  "dirty_before": [],
+  "save_dirty_ok": true,
+  "dirty_after": [],
+  "returned_to": "LVL_ride",
+  "summary": {
+    "LVL_ride": {
+      "have": 23,
+      "want": 23,
+      "missing": 0,
+      "extra_actual": 2
+    },
+    "LVL_barNight": {
+      "have": 21,
+      "want": 21,
+      "missing": 0,
+      "extra_actual": 2
+    },
+    "LVL_coastSun": {
+      "have": 15,
+      "want": 15,
+      "missing": 0,
+      "extra_actual": 1
+    },
+    "LVL_court": {
+      "have": 20,
+      "want": 20,
+      "missing": 0,
+      "extra_actual": 1
+    },
+    "LVL_forestRun": {
+      "have": 4,
+      "want": 4,
+      "missing": 0,
+      "extra_actual": 1
+    },
+    "LVL_gasRain": {
+      "have": 5,
+      "want": 5,
+      "missing": 0,
+      "extra_actual": 2
+    },
+    "LVL_gym": {
+      "have": 12,
+      "want": 12,
+      "missing": 0,
+      "extra_actual": 1
+    },
+    "LVL_icu": {
+      "have": 8,
+      "want": 8,
+      "missing": 0,
+      "extra_actual": 1
+    },
+    "LVL_marina": {
+      "have": 5,
+      "want": 5,
+      "missing": 0,
+      "extra_actual": 1
+    },
+    "LVL_shatter": {
+      "have": 10,
+      "want": 10,
+      "missing": 0,
+      "extra_actual": 1
+    },
+    "LVL_blank": {
+      "have": 0,
+      "want": 0,
+      "missing": 0,
+      "extra_actual": 1
+    }
+  },
+  "total_missing": 0
+}
