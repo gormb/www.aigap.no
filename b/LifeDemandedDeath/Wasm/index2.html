@@ -28,7 +28,7 @@
       try { sessionStorage.setItem(KEY, String(Date.now())); } catch (e) {}
       const here = location.origin + new URL('./', location.href).pathname;
       for (const r of await navigator.serviceWorker.getRegistrations()) if (r.scope === here) await r.unregister();
-      const reg = await navigator.serviceWorker.register('sw.js?isolate=1');
+      const reg = await navigator.serviceWorker.register('sw.js?isolate=1&swv=2');
       await new Promise((ok) => {
         const t = setInterval(() => { if (reg.active && reg.active.state === 'activated' && /isolate=1/.test(reg.active.scriptURL)) { clearInterval(t); ok(); } }, 25);
         setTimeout(() => { clearInterval(t); ok(); }, 5000);

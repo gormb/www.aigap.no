@@ -86,6 +86,16 @@ body.xpMaxed #_dPlay{z-index:115} /* maximized game + its toggle sit above the r
 #_dExportTxt { overflow:auto; -webkit-overflow-scrolling:touch; border:1px solid #000;
     width: 210mm;min-height: 297mm;padding: 25mm;margin: 0 auto;box-sizing: border-box;font-size: 12pt;line-height: 1.5}
 
+#_xpError{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:300;box-sizing:border-box;width:min(92vw,640px);max-height:min(80vh,520px);display:flex;flex-direction:column;gap:.5em;padding:.8em 1em;background:#fff;color:#222;border:1px solid #bbb;border-radius:.6em;box-shadow:0 6px 30px rgba(0,0,0,.35);font:14px/1.4 system-ui,sans-serif;text-align:left}
+#_xpError[hidden]{display:none}
+#_xpError ._xpErrHead{display:flex;align-items:center;justify-content:space-between;gap:.5em}
+#_xpErrTitle{font-size:15px;font-weight:700}
+#_xpErrClose{border:0;background:none;font-size:18px;line-height:1;color:#666;cursor:pointer;padding:.1em .3em}
+#_xpErrText{margin:0;white-space:pre-wrap;word-break:break-word;overflow:auto;font:12px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#444;max-height:50vh}
+#_xpError ._xpErrBtns{display:flex;gap:.5em;justify-content:flex-end}
+#_xpError button{font:inherit;cursor:pointer}
+#_xpErrReload{font:600 13px system-ui,sans-serif;padding:6px 14px;border:1px solid #bbb;border-radius:6px;background:#f5f5f5;color:#222}
+
 @media (max-aspect-ratio: 1/1 ) {
     .bookParent, .shareParent, .tocParent { 
         padding-top: calc(2 * var(--paddingTop1));}

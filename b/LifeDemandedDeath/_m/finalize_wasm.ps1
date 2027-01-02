@@ -4,7 +4,9 @@
 # so there is nothing stale to prune here. This script only finishes the fresh stage in place:
 #   1. gzips the raw .wasm module to .wasm.gz (GitHub Pages rejects files >= 100 MB) and removes the raw .wasm and .wasm.br
 #   2. drops symbol/lock/tmp junk and debug folders
-#   3. copies Build_Overwrite\wasm-gzshim.js (page-side gzip decompression) and patches index.html to load it before wasm-loader.js
+#   3. copies Build_Overwrite\wasm-gzshim.js (page-side gzip decompression), patches index.html to load it before
+#      wasm-loader.js, prepends Build_Overwrite\sw-gzshim.js to sw.js (the worker's own .wasm fetches must also read
+#      the .wasm.gz sibling) and bumps wasm-loader's swv so browsers replace a cached pre-fix worker at once
 #   4. sanity + size report (release_check.py then validates the folder)
 param(
     [string]$Site       = (Join-Path $PSScriptRoot '..\Wasm'),
@@ -61,6 +63,37 @@ if ($page -notmatch 'wasm-gzshim\.js') {
     Say "index.html patched: wasm-gzshim.js before wasm-loader.js"
 } else {
     Say "index.html already loads wasm-gzshim.js"
+}
+
+# ---- 3b. sw.js: the worker's own .wasm fetches must use the .wasm.gz sibling too ----
+# The page shim above only covers page fetches. sw.js's fills and range fallbacks fetch listed URLs directly, and the
+# listed URL is the raw .wasm that step 1 replaced with .wasm.gz: without this the worker gets HTTP 404 and never
+# caches the module (every visit re-downloads it, and a browser without the page shim fails to start at all).
+$swPath = Join-Path $Site 'sw.js'
+if (-not (Test-Path -LiteralPath $swPath)) { throw "service worker missing: $swPath" }
+$sw = [IO.File]::ReadAllText($swPath)
+if ($sw -notmatch 'UE_SW_GZ_SHIM') {
+    $swShim = Join-Path $Overwrite 'sw-gzshim.js'
+    if (-not (Test-Path -LiteralPath $swShim)) { throw "service worker shim missing: $swShim" }
+    $snippet = [IO.File]::ReadAllText($swShim)
+    [IO.File]::WriteAllText($swPath, $snippet + "`n" + $sw, (New-Object System.Text.UTF8Encoding($false)))
+    Say "sw.js patched: .wasm -> .wasm.gz fetch translation"
+} else {
+    Say "sw.js already has the .wasm.gz fetch translation"
+}
+
+# ---- 3c. wasm-loader.js: bump the worker script URL so a cached pre-fix sw.js is replaced at once ----
+$loaderPath = Join-Path $Site 'wasm-loader.js'
+if (-not (Test-Path -LiteralPath $loaderPath)) { throw "loader missing: $loaderPath" }
+$loader = [IO.File]::ReadAllText($loaderPath)
+if ($loader -notmatch "p\.set\('swv'") {
+    $rx = [regex]"(?s)(function swUrl\(\)\s*\{.*?)(\r?\n\s*const q = p\.toString\(\);)"
+    if (-not $rx.IsMatch($loader)) { throw "swUrl() anchor not found in $loaderPath" }
+    $loader = $rx.Replace($loader, '${1}' + "`n  p.set('swv', '2'); // replaces a cached pre-fix sw.js at once" + '${2}', 1)
+    [IO.File]::WriteAllText($loaderPath, $loader, (New-Object System.Text.UTF8Encoding($false)))
+    Say "wasm-loader.js patched: swv=2"
+} else {
+    Say "wasm-loader.js already bumps swv"
 }
 
 # ---- 4. sanity + size report ----

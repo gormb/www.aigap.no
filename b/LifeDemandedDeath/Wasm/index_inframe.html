@@ -40,7 +40,7 @@ if (window.parent !== window) (() => {
     try {
       const here = location.origin + new URL('./', location.href).pathname;
       for (const r of await navigator.serviceWorker.getRegistrations()) if (r.scope === here) await r.unregister();
-      const reg = await navigator.serviceWorker.register('sw.js?isolate=1');
+      const reg = await navigator.serviceWorker.register('sw.js?isolate=1&swv=2');
       await new Promise((ok) => {
         const isolating = () => !!reg.active && reg.active.state === 'activated' && /isolate=1/.test(reg.active.scriptURL);
         if (isolating()) { ok(); return; }
@@ -138,21 +138,40 @@ for (const type of ['gesturestart', 'gesturechange', 'gestureend']) document.add
 (() => {
   // ?id=od (the id of a subchapter's https://aigap.no/m<id> link) -> level LVL_ride and PlayerStart PS_od; ?level= and ?ps=/?playerpos=/?playerstart= override
   // no id and no player start parameter -> the level's default PlayerStart PS_; an unknown start name is reported by the game in its Debug panel
-  const id = query.get('id') || '';
-  const levelQ = query.get('level') || '';
-  const psQ = (query.get('ps') || query.get('playerpos') || query.get('playerstart') || query.get('playerStart') || '').trim();
-  const level = levelQ || 'LVL_ride';
-  const ps = psQ || 'PS_' + id;
-  const map = (level[0] === '/' ? level : '/Game/_LifeDemandsDeath/Maps/' + level) + (ps ? '#' + encodeURIComponent(ps) : '');
-  // -LddId=<id>: supabase.cpp reads public.redir for the id (od -> row xod, its url field) to get level and player start;
-  // the id is also the one a player start named PS_<id> carries (PS_od -> od)
-  const redirId = id || (/^PS_./i.test(ps) ? ps.slice(3) : '');
-  window.ueId = id; window.ueLevel = level; window.uePlayerStart = ps;
-  // -LddLevelGiven / -LddPlayerStartGiven: ?level= / ?ps=/?playerpos=/?playerstart= were given explicitly and win over the redir row
-  window.ueExtraArgs = [map, '-LddLevel=' + level, '-LddPlayerStart=' + ps]
-    .concat(redirId ? ['-LddId=' + redirId] : [])
-    .concat(levelQ ? ['-LddLevelGiven'] : [])
-    .concat(psQ ? ['-LddPlayerStartGiven'] : []);
+  let id='', levelQ='', psQ='', level='LVL_ride', ps='PS_', map='/Game/_LifeDemandsDeath/Maps/LVL_ride#PS_', redirId='';
+  const showStartError = (e) => { // bad parameters or a parse failure end on the error card, never as a blank/frozen frame
+    const msg = String(e && (e.stack || e.message) || e || 'Unknown error');
+    try {
+      const err = $('error'), title = $('error-title'), text = $('error-text');
+      if (err) { err.hidden = false; err.style.display = 'block'; }
+      if (title && !title.textContent) title.textContent = 'The experience could not start';
+      if (text) text.textContent = msg;
+      document.body.dataset.cover = 'failed';
+    } catch (_) {}
+    console.error('PAGE PARAM ERROR ' + msg);
+  };
+  try {
+    const safe = (s) => String(s || '').replace(/[^A-Za-z0-9_\/\-]/g, '');
+    id = safe(query.get('id') || '');
+    levelQ = safe(query.get('level') || '');
+    psQ = safe(query.get('ps') || query.get('playerpos') || query.get('playerstart') || query.get('playerStart') || '');
+    level = levelQ || 'LVL_ride';
+    ps = psQ || 'PS_' + id;
+    map = (level[0] === '/' ? level : '/Game/_LifeDemandsDeath/Maps/' + level) + (ps ? '#' + encodeURIComponent(ps) : '');
+    // -LddId=<id>: supabase.cpp reads public.redir for the id (od -> row xod, its url field) to get level and player start;
+    // the id is also the one a player start named PS_<id> carries (PS_od -> od)
+    redirId = id || (/^PS_./i.test(ps) ? ps.slice(3) : '');
+    window.ueId = id; window.ueLevel = level; window.uePlayerStart = ps;
+    // -LddLevelGiven / -LddPlayerStartGiven: ?level= / ?ps=/?playerpos=/?playerstart= were given explicitly and win over the redir row
+    window.ueExtraArgs = [map, '-LddLevel=' + level, '-LddPlayerStart=' + ps]
+      .concat(redirId ? ['-LddId=' + redirId] : [])
+      .concat(levelQ ? ['-LddLevelGiven'] : [])
+      .concat(psQ ? ['-LddPlayerStartGiven'] : []);
+  } catch (e) {
+    window.ueId = ''; window.ueLevel = level; window.uePlayerStart = ps;
+    window.ueExtraArgs = [map, '-LddLevel=' + level, '-LddPlayerStart=' + ps];
+    showStartError(e);
+  }
 
   const canvas = $('canvas');
   // ?img=... (a poster jpg, e.g. /i/xod.jpg): shown over the canvas while the engine boots, faded out at the first frame

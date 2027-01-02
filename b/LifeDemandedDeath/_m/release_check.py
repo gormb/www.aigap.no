@@ -119,6 +119,14 @@ def main() -> int:
     else:
         fails.append("index.html missing")
 
+    # 4b. The service worker must translate its own .wasm fetches to the .wasm.gz sibling as well.
+    sw = rels.get("sw.js")
+    if sw:
+        if "UE_SW_GZ_SHIM" not in sw.read_text(encoding="utf-8", errors="replace"):
+            fails.append("sw.js lacks the .wasm.gz fetch shim (run finalize_wasm.ps1)")
+    else:
+        fails.append("sw.js missing")
+
     # 5. Validate every .br sibling decompresses; the wasm must be a valid module and match the manifest.
     br_paths = [p for p in files if p.suffix.lower() == ".br"]
     if not br_paths:

@@ -30,8 +30,8 @@
                 })();
             })();
         </script>
-        <script type="module" src="index.js?v=106"></script>
-        <link rel="stylesheet" href="index.css?v=55">
+        <script type="module" src="index.js?v=107"></script>
+        <link rel="stylesheet" href="index.css?v=56">
         <link rel="stylesheet" href="books.map.css?v=9">
         <script src="books.map.js?v=88"></script>
         <script src="books.book.js?v=10"></script>
@@ -375,7 +375,7 @@
                     _dTocTitle.textContent=P.t||'"Liv Krevde Død"'; nav._tocTitle=_dTocTitle.textContent; // cache title (book picker restores it)
                     await window.music.Load();
                     const resolveSpot=url=>window.music.Now(url);
-                    const row=(n,t,u,isCur,k)=>`<a class="toc-nav${isCur?' cur':''}" href="javascript:nav.TocPage(${n})"><span>${t}</span><i></i></a>`+(u?`<a class="toc-play" id="${k}_${want==='no'?'l':'r'}" data-u="${u}" onclick="window.music.Tgl(this);return false;" href="#">\u266B</a>`:'')+`<a class="toc-num" href="javascript:nav.TocPage(${n})">${n}</a>`;
+                    const row=(n,t,u,isCur,k)=>`<a class="toc-nav${isCur?' cur':''}" href="javascript:nav.TocPage(${n})"><span>${t}</span><i></i></a>`+(u?`<a class="toc-play" id="${k}_${want==='no'?'l':'r'}" data-u="${u}" onclick="window.music.Tgl(this);return false;" href="${u}">\u266B</a>`:'')+`<a class="toc-num" href="javascript:nav.TocPage(${n})">${n}</a>`;
                     const html='<ul>'+P.chapters.map(c=>{
                         const subs=(c.subs||[]).filter(s=>!(s.t===c.t&&s.page===c.page)); // the heading's own stand-in is not a sub chapter
                         return `<li class="chap" data-p="${c.page}">${row(c.page,c.t,resolveSpot(c.mus),c.page===cur.page,window.music.Key(c.mus))}</li>`+(subs.length?'<ul>'+subs.map(s=>`<li data-p="${s.page}">${row(s.page,s.t,resolveSpot(s.mus),s.page===cur.page,window.music.Key(s.mus))}</li>`).join('')+'</ul>':'');
@@ -854,8 +854,8 @@
         <div id="_dShare" class="shareParent" style="display:none;">
             <center>
                 <table><tr><td>
-                    <a id="qrA" href="#"><h1>Book</h1></a><td><img id="qr" class="qr" src="failedqr.png"/><hr></td></tr>
-                    <tr><td><a id="qrdA" href="#"><h1>Deep</h1></a></td><td><img id="qrd" class="qr" src="failedqr.png"/></td></tr></table>
+                    <a id="qrA" role="button" tabindex="0"><h1>Book</h1></a><td><img id="qr" class="qr" src="failedqr.png"/><hr></td></tr>
+                    <tr><td><a id="qrdA" role="button" tabindex="0"><h1>Deep</h1></a></td><td><img id="qrd" class="qr" src="failedqr.png"/></td></tr></table>
                 <div class="shareOpts">
                     <input type="checkbox" id="shBook" checked onchange="nav.QrDeep()">book
                     <input type="checkbox" id="shPage" checked onchange="nav.QrDeep()">page

@@ -12,6 +12,7 @@ function swUrl() {
   if (pageMeta('ue-sw-late-fill') === 'early') p.set('late', 'early');
   if (pageMeta('ue-sw-waves') === '1') p.set('waves', '1');
 
+  p.set('swv', '2'); // bumps the worker script URL so browsers replace a cached copy after an sw.js fix
   const q = p.toString();
   return q ? 'sw.js?' + q : 'sw.js';
 }

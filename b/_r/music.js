@@ -7,6 +7,78 @@ const NO_CRED=(()=>{const u=navigator.userAgent||'';return /iPhone|iPad|iPod|Fir
 // so they also work when the reader is opened on a LAN host such as https://192.168.0.7 under COEP: require-corp.
 const ownUrl=u=>{ try{ const x=new URL(u,location.href); if(/^(?:www\.)?aigap\.no$/i.test(x.hostname)) return x.pathname+x.search+x.hash; }catch(e){} return u; };
 
+// The game page (index_inframe.html) runs in an iframe: its error card is inside that small frame and its
+// console/error bridge posts {lddLog:1, level, text} to the parent. Mirror fatal errors above the reader so a
+// crash, a failed load (404 "file not found"), or a bad experience URL is readable instead of silent.
+const xpErrors={
+    el:null,timer:null,shownFor:'',dismissed:''
+    ,ensure(){
+        if(this.el)return this.el;
+        const d=document.createElement('div');d.id='_xpError';d.hidden=true;d.setAttribute('role','alert');
+        d.innerHTML='<div class="_xpErrHead"><strong id="_xpErrTitle">Experience error</strong><button type="button" id="_xpErrClose" aria-label="Close">\u2715</button></div>'
+            +'<pre id="_xpErrText"></pre>'
+            +'<div class="_xpErrBtns"><button type="button" id="_xpErrReload">\u21BB Reload experience</button></div>';
+        document.body.appendChild(d);
+        d.querySelector('#_xpErrClose').addEventListener('click',()=>xpErrors.dismiss());
+        d.querySelector('#_xpErrReload').addEventListener('click',()=>{
+            const f=document.getElementById('_xpPlayer');xpErrors.reset();
+            if(f){delete f.dataset.loading;f.style.visibility='';try{f.contentWindow.location.reload();}catch(e){f.src=f.src;}}
+        });
+        return this.el=d;
+    }
+    ,show(title,text,sig){
+        if(sig&&this.dismissed===sig)return;
+        const d=this.ensure();
+        this.shownFor=sig||'';
+        d.querySelector('#_xpErrTitle').textContent=title||'Experience error';
+        d.querySelector('#_xpErrText').textContent=text||'';
+        d.hidden=false;
+    }
+    ,hide(){if(this.el)this.el.hidden=true;}
+    ,dismiss(){this.dismissed=this.shownFor||'';this.hide();}
+    ,reset(){this.dismissed='';this.shownFor='';this.hide();}
+    ,fromDoc(f){ // the visible error inside the iframe, or an error/404 page where the game should be
+        let d=null;try{d=f.contentDocument;}catch(e){d=null;}
+        if(!d)return f.dataset.loading==='1'?null:{title:'Experience could not be loaded',text:'The experience page could not be read (missing, blocked, or returned an error).\n\n'+(f.src||'')};
+        try{
+            if(!d.documentElement)return f.dataset.loading==='1'?null:{title:'Experience could not be loaded',text:'The experience page returned no document.\n\n'+(f.src||'')};
+            const err=d.getElementById('error');
+            if(err&&(err.style.display==='block'||(err.hidden===false&&err.style.display!=='none'))){
+                const det=d.getElementById('error-details');if(det)det.open=true; // let the frame's own card show it too
+                const t=((d.getElementById('error-title')||{}).textContent||'').trim();
+                const x=((d.getElementById('error-text')||{}).textContent||'').trim();
+                return {title:t||'The experience stopped',text:x};
+            }
+            if(!d.getElementById('canvas')){
+                const title=(d.title||'').trim(),body=((d.body&&d.body.innerText)||'').trim().slice(0,1200);
+                if(!title&&!body)return null; // blank/about:blank while loading
+                if(/(?:404|file not found|not found|page not found|error)/i.test(title+' '+body)||f.dataset.loading!=='1')
+                    return {title:'Experience could not be loaded',text:'The experience page returned an error instead of the game (file not found or server error).\n\n'+(f.src||'')+(body?'\n\n'+body.slice(0,800):'')};
+            }
+            return null;
+        }catch(e){return null;}
+    }
+    ,inspect(f){
+        if(!f||!f.isConnected||f.dataset.kind!=='experience'){if(f&&f._xpTimer){clearInterval(f._xpTimer);f._xpTimer=null;}return;}
+        const e=this.fromDoc(f);
+        if(e)this.show(e.title,e.text,(f.dataset.u||'')+'|'+e.title+'|'+e.text);
+    }
+    ,watch(f){
+        if(f._xpTimer)clearInterval(f._xpTimer);
+        f._xpTimer=setInterval(()=>this.inspect(f),400);
+    }
+};
+window.addEventListener('message',ev=>{
+    const d=ev.data;if(!d||d.lddLog!==1)return;
+    const f=document.getElementById('_xpPlayer');if(!f||ev.source!==f.contentWindow)return;
+    const text=String(d.text==null?'':d.text);
+    if(d.level==='error'||/(?:^|\n)\s*(?:UE_RUN ERROR|PAGE CRASH|PAGE UNSUPPORTED|PAGE ERROR)\b|not cross-origin isolated|Fatal error:/i.test(text)){
+        const card=xpErrors.fromDoc(f);
+        if(card)xpErrors.show(card.title,card.text,(f.dataset.u||'')+'|'+card.title+'|'+card.text);
+        else xpErrors.show('Experience error',text.slice(0,4000),(f.dataset.u||'')+'|'+text.slice(0,4000));
+    }
+});
+
 const sp={
     tok:''
     ,id:''
@@ -231,35 +303,46 @@ const music={
         music.Stop();music.Show(el,'video',el.dataset.mk||'',music.EmbedVideo(v),'');
     }
     ,Experience:el=>{ // experience: an independent 16:9 iframe, toggled only by its own button
-        const u=el&&el.dataset&&el.dataset.u;if(!u)return;
-        const box=document.getElementById('_dPlay'),mk=el.dataset.mk||'';
-        const xk=el.dataset.xk||music.XKey(mk);
-        let src=u;
-        if(/^x/i.test(xk)){try{const a=new URL(u,location.href);a.searchParams.set('img','/i/'+xk+'.jpg');src=a.href;}catch(e){}} // poster shown by index_inframe while the game loads
-        let f=document.getElementById('_xpPlayer');
-        const same=!!f&&f.dataset.u===u&&f.dataset.mk===mk;
-        if(same){
-            if(f.dataset.loading==='1')return; // still loading – leave the empty frame hidden until it is ready
-            if(f.dataset.where==='page'&&f.style.display!=='none'&&f.style.visibility!=='hidden'){f.style.display='none';if(f.dataset.maxed==='1')music.XMaxSet(f,false);else music.XMaxBtns();return;}
-            f.dataset.where='page';f.dataset.pn=String(books.book.pn());f.dataset.book=books.book.src; // same url: show it again as it was – no reload
-            f.style.display='block';f.style.visibility='';music.Pos(f,el);music.XMaxBtns();return;
+        try{
+            const u=el&&el.dataset&&String(el.dataset.u||'').trim();
+            if(!u){xpErrors.show('Experience unavailable','No experience URL is set for this page.');return;}
+            let a;
+            try{a=new URL(u,location.href);}catch(e){xpErrors.show('Experience URL is invalid',u);return;}
+            if(a.protocol!=='http:'&&a.protocol!=='https:'){xpErrors.show('Experience URL is not supported',u);return;}
+            const box=document.getElementById('_dPlay');if(!box){xpErrors.show('Experience failed to open','The reader overlay is missing.');return;}
+            const mk=el.dataset.mk||'';
+            const xk=el.dataset.xk||music.XKey(mk);
+            if(/^x/i.test(xk)){try{a.searchParams.set('img','/i/'+xk+'.jpg');}catch(e){}} // poster shown by index_inframe while the game loads
+            const src=a.href;
+            let f=document.getElementById('_xpPlayer');
+            const same=!!f&&f.dataset.u===u&&f.dataset.mk===mk;
+            if(same){
+                if(f.dataset.loading==='1')return; // still loading – leave the empty frame hidden until it is ready
+                if(f.dataset.where==='page'&&f.style.display!=='none'&&f.style.visibility!=='hidden'){f.style.display='none';xpErrors.hide();if(f.dataset.maxed==='1')music.XMaxSet(f,false);else music.XMaxBtns();return;}
+                f.dataset.where='page';f.dataset.pn=String(books.book.pn());f.dataset.book=books.book.src; // same url: show it again as it was – no reload
+                f.style.display='block';f.style.visibility='';music.Pos(f,el);music.XMaxBtns();xpErrors.inspect(f);return;
+            }
+            xpErrors.reset();
+            if(f){if(f._xpTimer)clearInterval(f._xpTimer);f.remove();} // different url: drop the old frame so its contents never show while the new one loads
+            f=document.createElement('iframe');f.id='_xpPlayer';f.className='spotify-inline onpage';
+            f.allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture; cross-origin-isolated';f.allowFullscreen=true;
+            f.dataset.kind='experience';f.dataset.mk=mk;f.dataset.u=u;f.dataset.where='page';f.dataset.pn=String(books.book.pn());f.dataset.book=books.book.src;
+            f.dataset.loading='1';
+            f.style.visibility='hidden'; // keep the layout size, but don't paint until the new page has loaded – no old/blank flash
+            f.addEventListener('load',()=>{
+                if(!f.isConnected||f.dataset.kind!=='experience')return;
+                if(f.dataset.loading==='1'){delete f.dataset.loading;f.style.visibility='';if(f.dataset.where==='page'){f.style.display='block';music.XMaxBtns();}}
+                xpErrors.inspect(f);
+            });
+            f.src=src;
+            box.appendChild(f);
+            music.Pos(f,el);
+            music.XMaxBtns();
+            xpErrors.watch(f); // the frame may fail after its load event (runtime crash, error card)
+        }catch(e){
+            console.error('[music] Experience',e);
+            xpErrors.show('Experience failed to open',String(e&&(e.stack||e.message)||e));
         }
-        if(f)f.remove(); // different url: drop the old frame so its contents never show while the new one loads
-        f=document.createElement('iframe');f.id='_xpPlayer';f.className='spotify-inline onpage';
-        f.allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture; cross-origin-isolated';f.allowFullscreen=true;
-        f.dataset.kind='experience';f.dataset.mk=mk;f.dataset.u=u;f.dataset.where='page';f.dataset.pn=String(books.book.pn());f.dataset.book=books.book.src;
-        f.dataset.loading='1';
-        f.style.visibility='hidden'; // keep the layout size, but don't paint until the new page has loaded – no old/blank flash
-        f.addEventListener('load',()=>{
-            if(!f.isConnected||f.dataset.kind!=='experience'||f.dataset.loading!=='1')return;
-            delete f.dataset.loading;
-            f.style.visibility='';
-            if(f.dataset.where==='page'){f.style.display='block';music.XMaxBtns();}
-        });
-        f.src=src;
-        box.appendChild(f);
-        music.Pos(f,el);
-        music.XMaxBtns();
     }
     ,XMaxBtns:()=>{ // show the toggle only for the open game; it is the restore glyph only while maximized
         const f=document.getElementById('_xpPlayer');
@@ -431,8 +514,8 @@ const music={
         if(f&&f.dataset.where==='page'&&Number(f.dataset.pn)!==Number(b.pn))music.Park();
         const xp0=document.getElementById('_xpPlayer');
         if(xp0){
-            if(xp0.dataset.book!==books.book.src){xp0.style.display='none';xp0.classList.remove('maxed');delete xp0.dataset.maxed;delete xp0.dataset.loading;xp0.src='about:blank';xp0.dataset.where=xp0.dataset.kind=xp0.dataset.mk=xp0.dataset.u=xp0.dataset.pn=xp0.dataset.book='';}
-            else if(xp0.dataset.where==='page'&&Number(xp0.dataset.pn)!==Number(b.pn)){xp0.style.display='none';xp0.classList.remove('maxed');delete xp0.dataset.maxed;xp0.dataset.where='parked';}
+            if(xp0.dataset.book!==books.book.src){xpErrors.hide();xp0.style.display='none';xp0.classList.remove('maxed');delete xp0.dataset.maxed;delete xp0.dataset.loading;xp0.src='about:blank';xp0.dataset.where=xp0.dataset.kind=xp0.dataset.mk=xp0.dataset.u=xp0.dataset.pn=xp0.dataset.book='';}
+            else if(xp0.dataset.where==='page'&&Number(xp0.dataset.pn)!==Number(b.pn)){xpErrors.hide();xp0.style.display='none';xp0.classList.remove('maxed');delete xp0.dataset.maxed;xp0.dataset.where='parked';}
         }
         if(b.view){box.style.width=(window._cBookWrap?_cBookWrap.offsetWidth:b.view.width)+'px'; box.style.left=(window._cBookWrap?_cBookWrap.offsetLeft:0)+'px';}
         if(!b.page||!b.view||_cBook.style.display=='none'){clearNotes();return;}
@@ -507,11 +590,13 @@ const music={
             a.dataset.top=((top0+(s.y??s.fr)*b.view.height)/h)*100;a.style.setProperty('--top',a.dataset.top+'%');
             const vx=s.link?s.xl+s.link.w:(s.xl??.095)+.36;
             a.dataset.vx=(Math.min(.94,Math.max(0,vx))*100)+'%';
-            a.href='#';a.textContent='\u266A';
+            if(s.url)a.href=s.url;else{a.setAttribute('role','button');a.tabIndex=0;}
+            a.textContent='\u266A';
             a.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();music.Tgl(a);});
             if(s.link){ // pressing the printed URL does the same as pressing the note
                 const l=document.createElement('a');
-                l.className='mlink';l.href='#';l.dataset.u=s.url;l.dataset.mk=s.key;l.dataset.x=a.dataset.x;l.dataset.top=a.dataset.top;
+                l.className='mlink';if(s.url)l.href=s.url;else{l.setAttribute('role','button');l.tabIndex=0;}
+                l.dataset.u=s.url;l.dataset.mk=s.key;l.dataset.x=a.dataset.x;l.dataset.top=a.dataset.top;
                 l.style.setProperty('--lx',(s.xl*100)+'%');l.style.setProperty('--ly',(((top0+s.link.y0)/h)*100)+'%');
                 l.style.setProperty('--lw',(s.link.w*100)+'%');l.style.setProperty('--lh',((s.link.h/h)*100)+'%');
                 l.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();music.Tgl(l);});
@@ -528,32 +613,38 @@ const music={
                 const recordable=music._redirLoaded&&vu===''&&(books.book.prem._||music._rec?.key===vk||music._publishing===vk);
                 if(!vu&&!recordable)continue;
                 const v=document.createElement('a');
-                v.className='vplay'+(recordable?' recordable':'');v.id=`${mk}_v_${right?'r':'l'}`;v.href='#';
-                v.dataset.u=map[mk]||a.dataset.u||a.href;v.dataset.v=vu||'';v.dataset.vk=vk;v.dataset.recordable=recordable?'1':'';
+                v.className='vplay'+(recordable?' recordable':'');v.id=`${mk}_v_${right?'r':'l'}`;
+                const vurl=vu||map[mk]||a.dataset.u||'';
+                if(vurl&&!recordable)v.href=vurl;else{v.setAttribute('role','button');v.tabIndex=0;}
+                v.dataset.u=vurl;v.dataset.v=vu||'';v.dataset.vk=vk;v.dataset.recordable=recordable?'1':'';
                 v.dataset.mk=mk;v.dataset.x=a.dataset.x;v.dataset.top=a.dataset.top;
                 v.style.setProperty('--top',a.dataset.top+'%');
                 v.style.setProperty('--vx',a.dataset.vx||'45%'); // right of the printed URL
                 if(music._rec?.key===vk)v.classList.add('recording');
                 if(music._publishing===vk)v.classList.add('publishing');
                 v.title=recordable?'Record sound book':'Other media';v.setAttribute('aria-label',v.title);v.textContent='\u221E';
-                v.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();v.dataset.recordable?music.Record(v):music.Media(v);});
+                const vAct=()=>v.dataset.recordable?music.Record(v):music.Media(v);
+                v.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();vAct();});
+                v.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();ev.stopPropagation();vAct();}});
                 box.appendChild(v);
             }
             for(let i=0;i<notes.length;i++){
                 const a=notes[i],mk=a.dataset.mk||'',xu=experiences[i];
                 if(!xu)continue;
                 const x=document.createElement('a');
-                x.className='xplay'+(!right?' right':'');x.id=`${mk}_x_${right?'r':'l'}`;x.href='#';
+                x.className='xplay'+(!right?' right':'');x.id=`${mk}_x_${right?'r':'l'}`;x.href=xu; // real href: even if JS fails, no '#' navigation
                 x.dataset.u=xu;x.dataset.mk=mk;x.dataset.xk=music.XKey(mk);x.dataset.x=a.dataset.x;x.dataset.top=a.dataset.top;
                 x.style.setProperty('--top',a.dataset.top+'%');
                 x.title='Experience';x.setAttribute('aria-label',x.title);x.textContent='\u203B';
                 x.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();music.Experience(x);});
                 const m=document.createElement('a'); // maximize/restore toggle: only visible while a game is open, just left of the right-hand button
-                m.className='xmax';m.href='#';m.style.display='none';
+                m.className='xmax';m.style.display='none';m.setAttribute('role','button');m.tabIndex=0;
                 m.dataset.u=xu;m.dataset.mk=mk;m.dataset.x=a.dataset.x;m.dataset.top=a.dataset.top;
                 m.style.setProperty('--top',a.dataset.top+'%');
                 m.title='Maximize';m.setAttribute('aria-label',m.title);m.textContent='\u26F6';
-                m.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();music.XMaxToggle(x);});
+                const mAct=()=>music.XMaxToggle(x);
+                m.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();mAct();});
+                m.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();ev.stopPropagation();mAct();}});
                 box.appendChild(m);box.appendChild(x);
             }
             const f=document.getElementById('_spPlayer'); // an open frame follows the re-laid-out buttons on resize/zoom
